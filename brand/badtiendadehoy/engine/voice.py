@@ -64,6 +64,56 @@ def say(text):
     return " ".join(words_)
 
 
+import unicodedata as _ud
+_plain = lambda s: "".join(c for c in _ud.normalize("NFD", s.lower()) if _ud.category(c) != "Mn")
+_NUMWORDS = None
+
+
+def numbers_in(text):
+    """Every number in a line, whether written in words (as the script writes them) or digits (as Whisper hears them):
+    'trece objetos… once mil novecientas' -> [13, 11900]; 'Trae 13 objetos, 11,900' -> [13, 11900]."""
+    global _NUMWORDS
+    if _NUMWORDS is None:
+        _NUMWORDS = {}
+        for n in range(1, 20001):
+            for w in (words(n), words_f(n)):
+                _NUMWORDS[tuple(_plain(w).split())] = n
+                if w.endswith("uno"):
+                    _NUMWORDS[tuple(_plain(w[:-1]).split())] = n          # veintiún, treinta y un
+    out = []
+    for chunk in re.split(r"(?<!\d)[.,]|[.,](?!\d)|[…!?¡¿:;()]", _plain(text)):     # punctuation ends a number
+        out += _numbers_chunk(re.findall(r"\d[\d.,]*\d|\d|[a-zñ]+", chunk))
+    return out
+
+
+def _numbers_chunk(toks):
+    out, i = [], 0
+    while i < len(toks):
+        t = toks[i]
+        if t[0].isdigit():
+            out.append(int(re.sub(r"[.,]", "", t))); i += 1; continue
+        for k in range(min(8, len(toks) - i), 0, -1):
+            ph = toks[i:i + k]
+            n = _NUMWORDS.get(tuple(ph))
+            if n is None:
+                continue
+            if ph[-1] in ("una", "uno", "un") and (k == 1 and not (i and toks[i - 1] == "numero") or k > 1 and ph[-2] != "y"):
+                continue   # "una locura", "… doscientas. ¡Una…": an article, not a number
+            out.append(n); i += k; break
+        else:
+            i += 1
+    return out
+
+
+def item_count(text):
+    """The N of 'N objetos' in a line (words or digits), or None."""
+    m = re.search(r"((?:\d+)|(?:[a-zñ]+(?: y [a-zñ]+)?))\s+objetos", _plain(text))
+    if not m:
+        return None
+    ns = numbers_in(m.group(1))
+    return ns[-1] if ns else None
+
+
 def bundle_name(raw):
     """Official bundle name without its 'Lote (de)' prefix, any case; ALL-CAPS names in sentence case
     ('LOTE PUNTO EXTRA' -> 'Punto extra')."""

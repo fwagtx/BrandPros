@@ -19,6 +19,10 @@ sys.path.insert(0, ENGINE)
 sys.path.insert(0, os.path.join(BRAND, "..", "_shared", "video"))
 
 
+sys.path.insert(0, ENGINE)
+from voice import numbers_in, item_count  # noqa: E402
+
+
 def sh(*cmd):
     print("+", " ".join(str(c) for c in cmd)[:200], flush=True)
     subprocess.run([str(c) for c in cmd], check=True)
@@ -122,9 +126,12 @@ def check(P):
         y, _ = librosa.load(wav, sr=16000, offset=s["voice_at"], duration=s["voice_len"] + 0.3)
         heard = " ".join(x.text for x in m.transcribe(y, language="es", beam_size=5)[0]).strip()
         r = difflib.SequenceMatcher(None, norm(ln["text"]).split(), norm(heard).split()).ratio()
-        speech.append(dict(scene=s["id"], match=round(r, 2), heard=heard))
+        said_n, heard_n = numbers_in(ln["text"]), numbers_in(heard)
+        speech.append(dict(scene=s["id"], match=round(r, 2), heard=heard, count=item_count(ln["text"]), heard_count=item_count(heard),
+                           numbers_missing=[n for n in said_n if n not in heard_n]))
     checks = dict(loudness_ok=-15.5 <= lufs <= -12.5, lufs=lufs, duration=round(dur, 1), duration_ok=abs(dur - tl["total"]) < 1.0 and dur >= 180,
-                  speech_ok=all(x["match"] >= 0.45 for x in speech), chapters_ok=all(s["dur"] >= 10 for s in tl["scenes"]),
+                  speech_ok=all(x["match"] >= 0.45 for x in speech),
+                  counts_ok=all(x["heard_count"] in (None, x["count"]) for x in speech if x["count"]), chapters_ok=all(s["dur"] >= 10 for s in tl["scenes"]),
                   thumb_ok=os.path.getsize(os.path.join(d, "thumb.jpg")) < 2_000_000, size_mb=round(os.path.getsize(os.path.join(d, "video.mp4")) / 1e6, 1))
     json.dump(dict(P=P, checks=checks, speech=speech), open(os.path.join(qa, "checks.json"), "w"), ensure_ascii=False, indent=1)
     print("BUNDLES:")
@@ -133,6 +140,10 @@ def check(P):
     print("SPEECH:")
     for x in speech:
         print(f"  {x['scene']:6} {x['match']:.2f}  {x['heard'][:150]}")
+        if x["count"] and x["heard_count"] not in (None, x["count"]):
+            print(f"         COUNT MISMATCH: script says {x['count']} objetos, heard {x['heard_count']}")
+        if x["numbers_missing"]:
+            print(f"         numbers not heard: {x['numbers_missing']}")
     print("CHECKS", json.dumps(checks))
     print("REVIEW SHEET:", os.path.join(qa, "review-sheet.jpg"))
     print("THUMBNAIL:", os.path.join(d, "thumb.jpg"))

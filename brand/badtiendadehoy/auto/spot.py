@@ -18,7 +18,7 @@ SR = 48000
 SLOT = datetime.time(11, 30)
 sys.path.insert(0, os.path.join(BRAND, "..", "_shared", "video"))
 sys.path.insert(0, ENGINE)
-from voice import lote_de  # noqa: E402
+from voice import lote_de, numbers_in, item_count  # noqa: E402
 
 
 def sh(*cmd):
@@ -102,13 +102,20 @@ def check(day):
     for ln, s in zip(data["lines"], tl["scenes"]):
         y, _ = librosa.load(wav, sr=16000, offset=s["voice_at"], duration=s["voice_len"] + 0.3)
         heard = " ".join(x.text for x in m.transcribe(y, language="es", beam_size=5)[0]).strip()
-        speech.append(dict(scene=s["id"], match=round(difflib.SequenceMatcher(None, norm(ln["text"]).split(), norm(heard).split()).ratio(), 2), heard=heard))
+        said_n, heard_n = numbers_in(ln["text"]), numbers_in(heard)
+        speech.append(dict(scene=s["id"], match=round(difflib.SequenceMatcher(None, norm(ln["text"]).split(), norm(heard).split()).ratio(), 2), heard=heard,
+                           count=item_count(ln["text"]), heard_count=item_count(heard), numbers_missing=[n for n in said_n if n not in heard_n]))
     checks = dict(loudness_ok=-15.5 <= lufs <= -12.5, lufs=lufs, duration=tl["total"], duration_ok=15 <= tl["total"] <= 60,
-                  speech_ok=all(x["match"] >= 0.45 for x in speech))
+                  speech_ok=all(x["match"] >= 0.45 for x in speech),
+                  counts_ok=all(x["heard_count"] in (None, x["count"]) for x in speech if x["count"]))
     json.dump(dict(day=day, checks=checks, speech=speech), open(os.path.join(d, "qa", "checks.json"), "w"), ensure_ascii=False, indent=1)
     print(f"SPOT {day}: {data['name']} · {data['regular']} -> {data['price']} · ahorra {data['save']} ({data['pct']}%) · hasta {data['out']}")
     for x in speech:
         print(f"  {x['scene']:6} {x['match']:.2f}  {x['heard'][:160]}")
+        if x["count"] and x["heard_count"] not in (None, x["count"]):
+            print(f"         COUNT MISMATCH: script says {x['count']} objetos, heard {x['heard_count']}")
+        if x["numbers_missing"]:
+            print(f"         numbers not heard: {x['numbers_missing']}")
     print("CHECKS", json.dumps(checks))
     print("REVIEW SHEET:", os.path.join(d, "qa", "review-sheet.jpg"))
     print("AUTO CHECKS", "PASS" if all(v for k, v in checks.items() if k.endswith("_ok")) else "FAIL")
