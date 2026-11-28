@@ -1,0 +1,18 @@
+{
+ "via": "fortnite-api.com (mirror of Epic in-game data). Epic CDN and fortnite.com are blocked from cloud sessions.",
+ "files": [
+  {
+   "file": "map.json",
+   "source": "Battle Royale map POI data",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-11-28T15:42:07Z"
+  },
+  {
+   "file": "map-changes.json",
+   "source": "Map POIs: saved 2026-11-11 snapshot vs today's map.json",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-11-28T15:42:07Z",
+   "note": "fetched_utc is today's map fetch; the Nov 11 POIs are the saved snapshot of that day"
+  }
+ ]
+}

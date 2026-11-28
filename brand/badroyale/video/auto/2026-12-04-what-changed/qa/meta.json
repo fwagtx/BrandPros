@@ -1,0 +1,119 @@
+{
+ "duration": 32.6,
+ "caption": "#EpicPartner What changed on the Fortnite map 🗺️ 2 new places, 3 gone\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap",
+ "claims": [
+  {
+   "text": "17 places on Nov 11, 16 today: 2 added, 3 gone",
+   "source": "map-changes.json",
+   "match": [
+    "Nami's Tangerine Grove",
+    "Buggy's Beachhead",
+    "Boogie Boat",
+    "Fortune's Fort",
+    "Loot Lagoon",
+    "\"count_today\": 16"
+   ]
+  },
+  {
+   "text": "Loot Lagoon: named location, removed, in the north",
+   "source": "map-changes.json",
+   "match": [
+    "Loot Lagoon"
+   ],
+   "visual": "map pixel (1070, 870) from the Nov 11 snapshot"
+  },
+  {
+   "text": "Buggy's Beachhead: named location, added, in the north",
+   "source": "map-changes.json",
+   "match": [
+    "Buggy's Beachhead"
+   ],
+   "visual": "map pixel (1031, 851) from today"
+  },
+  {
+   "text": "Buggy's Beachhead ~60 m from Loot Lagoon's old spot",
+   "source": "map-changes.json",
+   "match": [
+    "Buggy's Beachhead",
+    "Loot Lagoon"
+   ],
+   "visual": "distance between the two POI coordinates"
+  },
+  {
+   "text": "Boogie Boat: landmark, removed, in the east",
+   "source": "map-changes.json",
+   "match": [
+    "Boogie Boat"
+   ],
+   "visual": "map pixel (1446, 989) from the Nov 11 snapshot"
+  },
+  {
+   "text": "Fortune's Fort: named location, removed, in the north-east",
+   "source": "map-changes.json",
+   "match": [
+    "Fortune's Fort"
+   ],
+   "visual": "map pixel (1294, 836) from the Nov 11 snapshot"
+  },
+  {
+   "text": "Nami's Tangerine Grove: landmark, added, in the south-west",
+   "source": "map-changes.json",
+   "match": [
+    "Nami's Tangerine Grove"
+   ],
+   "visual": "map pixel (710, 1561) from today"
+  }
+ ],
+ "text": [
+  "LOOT LAGOON",
+  "BUGGY'S BEACHHEAD",
+  "BOOGIE BOAT",
+  "FORTUNE'S FORT",
+  "NAMI'S TANGERINE GROVE",
+  "WHAT CHANGED / ON THE FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "THE FORTNITE MAP",
+  "ISN'T THE SAME",
+  "AS ON NOVEMBER",
+  "11TH.",
+  "TWO PLACES WERE",
+  "ADDED,",
+  "AND THREE WERE",
+  "REMOVED.",
+  "HERE'S EVERY CHANGE.",
+  "GONE: LOOT LAGOON,",
+  "A NAMED LOCATION",
+  "IN THE NORTH.",
+  "NEW: BUGGY'S BEACHHEAD,",
+  "IN THE NORTH,",
+  "ABOUT 60 METERS",
+  "FROM WHERE LOOT",
+  "LAGOON WAS.",
+  "GONE: BOOGIE BOAT,",
+  "A LANDMARK IN",
+  "THE EAST.",
+  "GONE: FORTUNE'S FORT,",
+  "IN THE NORTH-EAST.",
+  "NEW: NAMI'S TANGERINE",
+  "GROVE,",
+  "THE SOUTH-WEST.",
+  "THAT LEAVES 16",
+  "PLACES ON THE",
+  "MAP.",
+  "WHICH ONE DO",
+  "YOU MISS?",
+  "TELL ME IN",
+  "THE COMMENTS!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

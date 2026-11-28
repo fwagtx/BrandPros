@@ -1,0 +1,54 @@
+{
+ "note": "Map POIs in the snapshot saved by fetch_sources.py on 2026-11-11 (v43.00) and in today's map.json; names added and gone in between, with coordinates.",
+ "added": [
+  {
+   "name": "Nami's Tangerine Grove",
+   "id": "Athena.Location.UnNamedPOI.Landmark.07",
+   "location": {
+    "x": -40304.297118999995,
+    "y": 82390.38562,
+    "z": 2175.733648
+   }
+  },
+  {
+   "name": "Buggy's Beachhead",
+   "id": "Athena.Location.POI.Generic.09",
+   "location": {
+    "x": 8270,
+    "y": -25088,
+    "z": 1616
+   }
+  }
+ ],
+ "gone": [
+  {
+   "name": "Boogie Boat",
+   "id": "Athena.Location.UnNamedPOI.PartyBarge",
+   "location": {
+    "x": 71040,
+    "y": -4224,
+    "z": 1152
+   }
+  },
+  {
+   "name": "Fortune's Fort",
+   "id": "Athena.Location.POI.Generic.06",
+   "location": {
+    "x": 48013,
+    "y": -27312,
+    "z": 1616
+   }
+  },
+  {
+   "name": "Loot Lagoon",
+   "id": "Athena.Location.POI.Generic.09",
+   "location": {
+    "x": 14095,
+    "y": -22260,
+    "z": 1616
+   }
+  }
+ ],
+ "count_2026_11_11": 17,
+ "count_today": 16
+}

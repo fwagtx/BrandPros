@@ -1,0 +1,92 @@
+{
+  "video": "badroyale-2026-12-04-what-changed.mp4",
+  "checked_utc": "2026-11-28T15:57:29Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "7/7 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "17 places on Nov 11, 16 today: 2 added, 3 gone",
+          "result": "PASS",
+          "why": "matched in map-changes.json"
+        },
+        {
+          "claim": "Loot Lagoon: named location, removed, in the north",
+          "result": "PASS",
+          "why": "matched in map-changes.json; map pixel (1070, 870) from the Nov 11 snapshot"
+        },
+        {
+          "claim": "Buggy's Beachhead: named location, added, in the north",
+          "result": "PASS",
+          "why": "matched in map-changes.json; map pixel (1031, 851) from today"
+        },
+        {
+          "claim": "Buggy's Beachhead ~60 m from Loot Lagoon's old spot",
+          "result": "PASS",
+          "why": "matched in map-changes.json; distance between the two POI coordinates"
+        },
+        {
+          "claim": "Boogie Boat: landmark, removed, in the east",
+          "result": "PASS",
+          "why": "matched in map-changes.json; map pixel (1446, 989) from the Nov 11 snapshot"
+        },
+        {
+          "claim": "Fortune's Fort: named location, removed, in the north-east",
+          "result": "PASS",
+          "why": "matched in map-changes.json; map pixel (1294, 836) from the Nov 11 snapshot"
+        },
+        {
+          "claim": "Nami's Tangerine Grove: landmark, added, in the south-west",
+          "result": "PASS",
+          "why": "matched in map-changes.json; map pixel (710, 1561) from today"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "50 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.1 LUFS, true peak -2.7 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 32.2s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "What Changed (map): Nov 11 snapshot vs today. Gone (red pins at their old coordinates): Loot Lagoon, Boogie Boat, Fortune's Fort; new (green): Buggy's Beachhead (~60 m from Loot Lagoon's old spot), Nami's Tangerine Grove; 16 places now. One name label at a time, readable. Says since November 11th, not tied to a version. Cover: MAP / CHANGES over the map, chip 2 NEW · 3 GONE.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner What changed on the Fortnite map 🗺️ 2 new places, 3 gone\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap"
+}
