@@ -120,7 +120,8 @@ if (MODE === 'thumb') {
       return `<div class="abs pod" data-r="${r}" style="left:${x}px;top:${y}px;width:${w}px">
         <div class="card" style="position:relative;width:${w}px;height:${w}px"><img src="${o.b.img}"></div>
         <div class="num" style="position:absolute;left:-30px;top:-30px">${r+1}</div>
-        <div style="margin-top:18px;text-align:center"><div class="pill plime" style="font-size:42px;padding:8px 20px 12px">${o.b.pct}% · ${o.b.name}</div></div></div>`; }).join('');
+        <div style="margin-top:18px;text-align:center;width:${w}px"><div class="pill plime" style="font-size:46px;padding:8px 22px 12px">${o.b.pct}%</div>
+          <div style="margin-top:12px;color:#fff;font-weight:800;font-size:36px;line-height:1.1;text-shadow:0 3px 10px rgba(0,0,0,.6);overflow-wrap:anywhere">${o.b.name}</div></div></div>`; }).join('');
 
   // ---------- outro
   const outro = add(`<div class="abs" style="inset:0"></div>`);
