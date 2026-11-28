@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Capitana Hatsune Miku? ¡Mira!",
+  "seconds": 3.87
+ },
+ {
+  "scene": "detail",
+  "text": "Trae seis objetos, con Capitana Hatsune Miku… y más. Por separado costaría cuatro mil cien monedas… y el lote está en dos mil doscientas. ¡Te ahorras el cuarenta y seis por ciento! Está en la tienda hasta el catorce de diciembre.",
+  "seconds": 14.5
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD. ¡Gracias!",
+  "seconds": 6.99
+ }
+]
