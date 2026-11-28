@@ -10,7 +10,7 @@ Writes <spot_root>/<day>/spot.json (bundle data + script) and downloads the imag
 import datetime, json, os, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice import words, words_f, say  # noqa: E402
+from voice import words, words_f, say, bundle_name, lote_de  # noqa: E402
 
 API, ROOT, LEDGER, FIRST, DAYS = sys.argv[1], sys.argv[2], sys.argv[3], datetime.date.fromisoformat(sys.argv[4]), int(sys.argv[5])
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -38,9 +38,7 @@ for x in en["entries"]:
     if not (x.get("bundle") and x.get("brItems") and x["finalPrice"] > 0): continue
     s = es.get(x["offerId"])
     if not s: continue
-    name = s["bundle"]["name"]
-    for pre in ("Lote de ", "Lote "):
-        if name.startswith(pre): name = name[len(pre):]
+    name = bundle_name(s["bundle"]["name"])
     save = x["regularPrice"] - x["finalPrice"]
     if name in seen or name in used or save < 1000: continue
     seen.add(name)
@@ -72,7 +70,7 @@ for k in range(DAYS):
     names = [items_es.get(i["id"], i)["name"] for i in outfits][:2]
     n = say(c["name"])
     lines = [
-        dict(scene="hook", text=f"¿Vale la pena el lote de {n}? ¡Mira!"),
+        dict(scene="hook", text=f"¿Vale la pena {lote_de(n)}? ¡Mira!"),
         dict(scene="detail", text=" ".join([
             f"Trae {words(len(x['brItems']))} objetos" + (", con " + ", ".join(say(m) for m in names) if names else "") + "… y más.",
             f"Por separado costaría {words_f(x['regularPrice'])} monedas… y el lote está en {words_f(x['finalPrice'])}.",

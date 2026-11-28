@@ -17,6 +17,8 @@ TZ = zoneinfo.ZoneInfo("America/Chicago")
 SR = 48000
 SLOT = datetime.time(11, 30)
 sys.path.insert(0, os.path.join(BRAND, "..", "_shared", "video"))
+sys.path.insert(0, ENGINE)
+from voice import lote_de  # noqa: E402
 
 
 def sh(*cmd):
@@ -146,7 +148,7 @@ def ship(day):
                     commercialContentOwnBrand=False, title=tt, autoAddMusic=False, isAigc=True),
         instagram=dict(type="REEL", showReelOnFeed=True, isAiGenerated=True, collaborators=[], carouselTags={}),
         facebook=dict(type="REEL", title=""),
-        youtube=dict(title=f"¿Vale la pena el lote de {data['name']}? 🛒 Fortnite | código BAD #shorts"[:100], type="short", privacy="public",
+        youtube=dict(title=f"¿Vale la pena {lote_de(data['name'])}? 🛒 Fortnite | código BAD #shorts"[:100], type="short", privacy="public",
                      tags=["fortnite", "lotes fortnite", "tienda de fortnite", data["name"], "codigo BAD"], category="GAMING", madeForKids=False,
                      isAiGeneratedContent=False),
         threads={}), thumb=curl)

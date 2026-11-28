@@ -22,6 +22,7 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 sys.path.insert(0, ENGINE)
 sys.path.insert(0, HERE)
 import onepost  # noqa: E402
+from voice import lote_de  # noqa: E402
 
 
 def sh(*cmd, **kw):
@@ -187,7 +188,7 @@ def captions(ep, D):
     new = [s["name"] for s in segs[1:] if any("nuevo" in c["text"] for c in s["captions"])]
     og = [s["name"] for s in segs[1:] if any("og ·" in c["text"] for c in s["captions"])]
     facts = []
-    if b: facts.append(f"🔥 Lote de {b['name']}: de {b['regular']:,} a {b['price']:,} monedas V")
+    if b: facts.append(f"🔥 {lote_de(b['name'], article=False)}: de {b['regular']:,} a {b['price']:,} monedas V")
     if new: facts.append("🆕 Nuevo hoy: " + ", ".join(new[:3]))
     if leaving: facts.append("⏰ Se va hoy: " + ", ".join(leaving[:3]))
     elif og: facts.append("🕹️ OG de regreso: " + ", ".join(og[:2]))

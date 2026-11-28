@@ -64,6 +64,28 @@ def say(text):
     return " ".join(words_)
 
 
+def bundle_name(raw):
+    """Official bundle name without its 'Lote (de)' prefix, any case; ALL-CAPS names in sentence case
+    ('LOTE PUNTO EXTRA' -> 'Punto extra')."""
+    n = raw.strip()
+    for pre in ("lote de ", "lote "):
+        if n.lower().startswith(pre):
+            n = n[len(pre):].strip()
+            break
+    if n.isupper() and len(n) > 4:
+        n = n.capitalize()
+    return n
+
+
+def lote_de(name, article=True):
+    """'el lote de X', or 'el paquete X' when the name already says what it is ('Paquete Leyendas…').
+    article=False gives the caption form: 'Lote de X' / 'Paquete X'."""
+    if name.lower().startswith(("paquete ", "pack ", "conjunto ", "set ")):
+        s = name[0].lower() + name[1:]
+        return ("el " + s) if article else name[0].upper() + name[1:]
+    return ("el lote de " + name) if article else ("Lote de " + name)
+
+
 # ------------------------------------------------------------------ the script, written from today's data
 def auto_lines(ep, seed, hook="greet"):
     rnd = random.Random(seed)
@@ -83,7 +105,7 @@ def auto_lines(ep, seed, hook="greet"):
         p = words_f(s["price"])
         leaving = (s.get("badge") or {}).get("emoji") == "⏰"   # only the shop data's leave date may make her say "se va hoy"
         if s["kind"] == "bundle":
-            lines.append(dict(text=f"Y el lote de {n}… ¡de {words_f(s['regular'])} a {p}! Una locura."))   # "El lote" at the start is often said "loto"
+            lines.append(dict(text=f"Y {lote_de(n)}… ¡de {words_f(s['regular'])} a {p}! Una locura."))   # "El lote" at the start is often said "loto"
         elif "og ·" in caps:
             lines.append(dict(text=pick([f"¡{n}! Un clásico del capítulo uno… ¡a {p} nomás!"]
                                         + ([f"Ojo con {n}: es un clásico del capítulo uno… y se va hoy."] if leaving else []))))

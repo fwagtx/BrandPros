@@ -10,7 +10,7 @@ Writes <out_dir>/long.json and downloads the bundle and item images to <out_dir>
 import datetime, json, os, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice import words, words_f, say  # noqa: E402
+from voice import words, words_f, say, bundle_name, lote_de  # noqa: E402
 
 API, OUT, PUB = sys.argv[1], sys.argv[2], datetime.date.fromisoformat(sys.argv[3])
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
@@ -46,9 +46,7 @@ for x in sorted((x for x in en["entries"] if x.get("bundle") and x.get("brItems"
                 key=lambda x: -(x["regularPrice"] - x["finalPrice"])):
     s = es.get(x["offerId"])
     if not s: continue
-    name = s["bundle"]["name"]
-    for pre in ("Lote de ", "Lote "):
-        if name.startswith(pre): name = name[len(pre):]
+    name = bundle_name(s["bundle"]["name"])
     save = x["regularPrice"] - x["finalPrice"]
     out = day(x["outDate"])
     if name in seen or save < 500 or out <= PUB:
@@ -79,7 +77,7 @@ lines = [dict(scene="intro", text=f"¡Qué onda, banda! Hoy te enseño los {word
 for k, b in enumerate(picks, 1):
     n = say(b["name"])
     who = (", ".join(say(o) for o in b["outfits"][:2]) if b["outfits"] else "")
-    t = [f"Número {words(k)}: el lote de {n}."]
+    t = [f"Número {words(k)}: {lote_de(n)}."]
     t.append(f"Trae {words(b['count'])} objetos" + (f", con {who}" if who else "") + ("… y más." if b["count"] > 2 else "."))
     t.append(f"Por separado costaría {words_f(b['regular'])} monedas… y el lote está en {words_f(b['price'])}.")
     t.append(f"¡Te ahorras {words_f(b['save'])}! O sea, el {words(b['pct'])} por ciento.")

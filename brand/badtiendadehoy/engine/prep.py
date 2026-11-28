@@ -6,6 +6,8 @@ With no names, picks automatically: today's biggest-saving bundle + 8 items
 Pass exactly 1 bundle + 8 items if choosing by hand (the timeline is built for 9 segments).
 """
 import json, os, sys, time, urllib.request, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from voice import bundle_name  # noqa: E402
 
 API, OUT = sys.argv[1], sys.argv[2]
 ORDER = sys.argv[3:]
@@ -114,9 +116,7 @@ for i, x in enumerate(picks):
     it_en = x["brItems"][0]; it_es = s["brItems"][0]
     if is_bundle:
         img = fetch(x["bundle"]["image"], f"{i:02d}.png")
-        es_name = s["bundle"]["name"]
-        for pre in ("Lote de ", "Lote "):
-            if es_name.startswith(pre): es_name = es_name[len(pre):]
+        es_name = bundle_name(s["bundle"]["name"])
         n_items = len(x["brItems"])
         names = [b["name"] for b in sorted(s["brItems"], key=lambda b: b["type"]["value"] != "outfit") if b["type"]["value"] != "shoe"][:3]
         save = x["regularPrice"] - x["finalPrice"]
