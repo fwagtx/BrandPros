@@ -5,7 +5,7 @@ voice (steadier than one long take), and each scene lasts as long as its narrati
 
 Writes <long_dir>/vo/voice.wav, <long_dir>/vo/lines.json and <long_dir>/timeline.json.
 """
-import json, os, re, sys, time
+import hashlib, json, os, re, sys, time
 import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +34,17 @@ def main():
     prompt = model.create_voice_clone_prompt(ref_audio=os.path.join(BRAND, "voice", voice["ref_audio"]), ref_text=voice["ref_text"])
     os.makedirs(os.path.join(ld, "vo"), exist_ok=True)
     clips, report = [], []
+    cache_dir = os.path.join(ld, "vo", "cache"); os.makedirs(cache_dir, exist_ok=True)
     for li, ln in enumerate(data["lines"]):
+        # a scene whose text, voice and seed are unchanged is reused, so fixing one line re-records only that line
+        key = hashlib.sha1(json.dumps([ln["text"], voice.get("ref_audio"), voice.get("seed", 7)]).encode()).hexdigest()[:16]
+        cached = os.path.join(cache_dir, f"{ln['scene']}-{key}.wav")
+        if os.path.exists(cached):
+            clip, _ = sf.read(cached, dtype="float32")
+            clips.append(clip)
+            report.append(dict(scene=ln["scene"], text=ln["text"], seconds=round(len(clip) / SR, 2)))
+            print(f"scene {ln['scene']}: cached", flush=True)
+            continue
         parts = []
         for si, s in enumerate(sentences(ln["text"])):
             torch.manual_seed(voice.get("seed", 7) + si)
@@ -56,6 +66,7 @@ def main():
             parts.append(np.zeros(int(0.22 * SR), np.float32))
             print(f"scene {ln['scene']} sentence {si}: {len(w)/SR:.1f}s in {time.time()-t:.0f}s", flush=True)
         clip = np.concatenate(parts[:-1]) if parts else np.zeros(1, np.float32)
+        sf.write(cached, clip, SR)
         clips.append(clip)
         report.append(dict(scene=ln["scene"], text=ln["text"], seconds=round(len(clip) / SR, 2)))
     # timeline
