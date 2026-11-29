@@ -431,5 +431,33 @@
   "match": "Sábado de debate",
   "topic": "lote vs skin sola",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-11-29",
+  "at": "2026-11-28T18:56:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 29 de noviembre 🛒",
+  "experiment": "E1-hook",
+  "variant": "greet",
+  "hook": "greet",
+  "music": "bounce",
+  "items": [
+   "Scott Pilgrim",
+   "Asesina ártica",
+   "Último aliento",
+   "Cero absoluto",
+   "Jinete de bisutería",
+   "Soldado del silbato",
+   "Tormenta de nieve",
+   "Recluta rayado",
+   "Craneodroide"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

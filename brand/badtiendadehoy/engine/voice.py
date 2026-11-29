@@ -149,6 +149,7 @@ def auto_lines(ep, seed, hook="greet"):
                       "¡Qué onda, banda! Ya está la tienda nueva… vamos a ver qué hay.",
                       "¡Qué onda! Nueva tienda… y hoy hay cosas que no te puedes perder."])
     lines = [dict(text=first)]
+    og_seen = 0
     for s in segs:
         n = say(s["name"])
         caps = " ".join(c["text"] for c in s["captions"])
@@ -157,8 +158,15 @@ def auto_lines(ep, seed, hook="greet"):
         if s["kind"] == "bundle":
             lines.append(dict(text=f"Y {lote_de(n)}… ¡de {words_f(s['regular'])} a {p}! Una locura."))   # "El lote" at the start is often said "loto"
         elif "og ·" in caps:
-            lines.append(dict(text=pick([f"¡{n}! Un clásico del capítulo uno… ¡a {p} nomás!"]
-                                        + ([f"Ojo con {n}: es un clásico del capítulo uno… y se va hoy."] if leaving else []))))
+            # several OG items in one shop: rotate the wording so no two OG lines sound the same
+            og_n, og_seen = og_seen, og_seen + 1
+            opts = [f"¡{n}! Un clásico del capítulo uno… ¡a {p} nomás!",
+                    f"{n}, otro clásico… {p}.",
+                    f"¡{n}! Del capítulo uno… {p}.",
+                    f"{n}… de los clásicos, a {p}."]
+            if leaving:
+                opts = [f"Ojo con {n}: es un clásico del capítulo uno… y se va hoy.", f"{n}, otro clásico… y se va hoy."] + opts[2:]
+            lines.append(dict(text=opts[og_n % len(opts)]))
         elif "llegó el" in caps and "se va" in caps:
             lines.append(dict(text=f"{n}: llegó ayer… y ya se va hoy."))
         elif "del capítulo" in caps:

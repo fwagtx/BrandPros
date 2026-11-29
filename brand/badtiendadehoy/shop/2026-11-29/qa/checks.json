@@ -1,0 +1,104 @@
+{
+ "D": "2026-11-29",
+ "variant": {
+  "slot": "evening",
+  "hook": "greet",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "greet",
+  "experiment": "E1-hook",
+  "variant": "greet"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Mira el lote de Scott Pilgrim… ¡de siete mil a tres mil doscientas! Una locura.",
+   "heard": "¡Mira el lote de Scofield Cream de 7.000 a 3.200! ¡Una locura!",
+   "match": 0.55
+  },
+  "size_mb": 14.2
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Qué onda, banda! Ya cambió la tienda… y hoy viene con todo.",
+   "heard": "¡Qué onda, bonda! ¡Ya cambió la tienda! ¡Y hoy viene con todo!",
+   "match": 0.92
+  },
+  {
+   "i": 1,
+   "said": "Mira el lote de Scott Pilgrim… ¡de siete mil a tres mil doscientas! Una locura.",
+   "heard": "¡Mira el lote de Scofield Cream de 7.000 a 3.200! ¡Una locura!",
+   "match": 0.55
+  },
+  {
+   "i": 2,
+   "said": "¡Ojo, todo esto se va hoy! Asesina ártica… mil doscientas.",
+   "heard": "¡Ojo! ¡Todo esto se va hoy!  ¡Acesina Ártica! ¡1200!",
+   "match": 0.74
+  },
+  {
+   "i": 3,
+   "said": "Último aliento, un clásico del capítulo uno… ochocientas.",
+   "heard": "Último aliento, un clásico del capítulo 1, 800!",
+   "match": 0.75
+  },
+  {
+   "i": 4,
+   "said": "¡Cero absoluto! Otro clásico… mil doscientas.",
+   "heard": "Cero absoluto, otro clásico, mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Jinete de bisutería… quinientas nomás.",
+   "heard": "Quilnete de bisutería, 500 nomás.",
+   "match": 0.6
+  },
+  {
+   "i": 6,
+   "said": "¡Soldado del silbato! Ochocientas.",
+   "heard": "¡Soldado del Silbato! ¡800!",
+   "match": 0.75
+  },
+  {
+   "i": 7,
+   "said": "Tormenta de nieve, del capítulo uno… quinientas.",
+   "heard": "¡Tormenta de nieve del capítulo 1, Inienta!",
+   "match": 0.71
+  },
+  {
+   "i": 8,
+   "said": "Recluta rayado… también se despide hoy.",
+   "heard": "Reclu ta rallado. También se despide hoy.",
+   "match": 0.62
+  },
+  {
+   "i": 9,
+   "said": "Craneodroide: llegó ayer… y ya se va hoy.",
+   "heard": "Graniodroide, llegó ayer y ya se va hoy.",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "¡Pones vea de aceptar y listo! Nos vemos mañana.",
+   "match": 0.84
+  }
+ ]
+}
