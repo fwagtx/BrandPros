@@ -1,0 +1,302 @@
+{
+ "date": "2026-11-29",
+ "dateLabel": "nov 29",
+ "offers": 399,
+ "picks": [
+  {
+   "key": "Scott_Pilgrim_Bundle",
+   "name": "Scott Pilgrim Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 7000,
+   "in": "2026-11-29",
+   "out": "2026-12-08",
+   "c1": "b20d0d",
+   "c2": "5f0000",
+   "count": 13,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "3,800 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Scott Pilgrim Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Scott Pilgrim Bundle",
+      "\"inDate\": \"2026-11-29T"
+     ]
+    },
+    {
+     "text": "Scott Pilgrim Bundle: 3,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Scott Pilgrim Bundle",
+      "\"regularPrice\": 7000",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Scott Pilgrim Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Scott Pilgrim Bundle",
+      "Introduced in Chapter 7, Season 5."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_142_Athena_Commando_M_WWIIPilot",
+   "name": "Sky Stalker",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-11-29",
+   "out": "2026-11-29",
+   "c1": "290f07",
+   "c2": "824100",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Sky Stalker: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Sky Stalker",
+      "\"inDate\": \"2026-11-29T"
+     ]
+    },
+    {
+     "text": "Sky Stalker: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Sky Stalker",
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ]
+    },
+    {
+     "text": "Sky Stalker: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_ButtonCase",
+   "name": "Cody Rhodes",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-11-29",
+   "out": "2026-12-01",
+   "c1": "51e5ff",
+   "c2": "2eb3d9",
+   "count": 1,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 1 ⏰",
+    "from chapter 6, season 2"
+   ],
+   "claims": [
+    {
+     "text": "Cody Rhodes: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Cody Rhodes",
+      "\"inDate\": \"2026-11-29T"
+     ]
+    },
+    {
+     "text": "Cody Rhodes: in the shop until dec 1 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Cody Rhodes",
+      "\"outDate\": \"2026-12-01T"
+     ]
+    },
+    {
+     "text": "Cody Rhodes: from chapter 6, season 2",
+     "source": "shop.json",
+     "match": [
+      "Cody Rhodes",
+      "Introduced in Chapter 6, Season 2."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Persona_5_Royal_Bundle",
+   "name": "Persona 5 Royal Bundle",
+   "kind": "bundle",
+   "final": 3800,
+   "regular": 9600,
+   "in": "2026-11-25",
+   "out": "2026-11-29",
+   "c1": "ff5d5d",
+   "c2": "f8afcf",
+   "count": 15,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "5,800 V-Bucks below regular 🔥",
+    "leaves at the next reset ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Persona 5 Royal Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Persona 5 Royal Bundle",
+      "\"regularPrice\": 9600",
+      "\"finalPrice\": 3800"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Persona 5 Royal Bundle: 5,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Persona 5 Royal Bundle",
+      "\"regularPrice\": 9600",
+      "\"finalPrice\": 3800"
+     ]
+    },
+    {
+     "text": "Persona 5 Royal Bundle: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Persona 5 Royal Bundle",
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_036_Athena_Commando_M_WinterCamo",
+   "name": "Absolute Zero",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-11-27",
+   "out": "2026-11-29",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 1,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Absolute Zero: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Absolute Zero",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Absolute Zero: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Absolute Zero",
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ]
+    },
+    {
+     "text": "Absolute Zero: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_037_Athena_Commando_F_WinterCamo",
+   "name": "Arctic Assassin",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-11-27",
+   "out": "2026-11-29",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Arctic Assassin: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Arctic Assassin",
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ]
+    },
+    {
+     "text": "Arctic Assassin: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-11-29T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Arctic Assassin: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Arctic Assassin",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Scott_Pilgrim_Bundle",
+  "CID_142_Athena_Commando_M_WWIIPilot",
+  "Character_ButtonCase"
+ ],
+ "newCount": 60,
+ "music": {
+  "style": "chip",
+  "bpm": 128,
+  "hook": "arp",
+  "seed": 30343,
+  "card": 8,
+  "variant": "chip-a"
+ }
+}

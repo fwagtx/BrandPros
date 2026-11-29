@@ -1,0 +1,250 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (nov 29): Scott Pilgrim for 3,200 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "399 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 399"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Scott Pilgrim Bundle: 3200 V-Bucks, regular 7000",
+   "source": "shop.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 7000"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"inDate\": \"2026-11-29T"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: 3,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"regularPrice\": 7000",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "Introduced in Chapter 7, Season 5."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Sky Stalker: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Sky Stalker",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Sky Stalker: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Sky Stalker",
+    "\"inDate\": \"2026-11-29T"
+   ]
+  },
+  {
+   "text": "Sky Stalker: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Sky Stalker",
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Sky Stalker: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Cody Rhodes: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Cody Rhodes",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Cody Rhodes: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Cody Rhodes",
+    "\"inDate\": \"2026-11-29T"
+   ]
+  },
+  {
+   "text": "Cody Rhodes: in the shop until dec 1 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Cody Rhodes",
+    "\"outDate\": \"2026-12-01T"
+   ]
+  },
+  {
+   "text": "Cody Rhodes: from chapter 6, season 2",
+   "source": "shop.json",
+   "match": [
+    "Cody Rhodes",
+    "Introduced in Chapter 6, Season 2."
+   ]
+  },
+  {
+   "text": "Persona 5 Royal Bundle: 3800 V-Bucks, regular 9600",
+   "source": "shop.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 9600"
+   ]
+  },
+  {
+   "text": "Persona 5 Royal Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"regularPrice\": 9600",
+    "\"finalPrice\": 3800"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Persona 5 Royal Bundle: 5,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"regularPrice\": 9600",
+    "\"finalPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Persona 5 Royal Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Absolute Zero: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Absolute Zero",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Absolute Zero: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Absolute Zero",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Absolute Zero: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Absolute Zero",
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Absolute Zero: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Arctic Assassin: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Arctic Assassin",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Arctic Assassin: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Arctic Assassin",
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Arctic Assassin: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-11-29T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Arctic Assassin: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Arctic Assassin",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,200",
+  "2,000",
+  "1,500",
+  "399 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,800 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "SCOTT PILGRIM",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "SKY STALKER",
+  "IN THE SHOP UNTIL DEC 1 ⏰",
+  "FROM CHAPTER 6, SEASON 2",
+  "CODY RHODES",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,800 V-BUCKS BELOW REGULAR 🔥",
+  "PERSONA 5 ROYAL",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "ABSOLUTE ZERO",
+  "ARCTIC ASSASSIN",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,800",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "nov 29",
+  " "
+ ]
+}
