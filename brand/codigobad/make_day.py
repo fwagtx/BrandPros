@@ -58,11 +58,14 @@ top_new = {r["name"] for r in sorted(new, key=lambda r: -r["final"])[:5]}
 back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["outDate"] != day and r["name"] not in top_new], key=lambda r: r["intro"])
 strict = [r for r in back if not any((r.get("setName") or "\x00").lower() in t.lower() for t in top_new)]
 back = strict if len(strict) >= 5 else back
+# if an older returning outfit was skipped (it is already in the 12:30 short), "the 5 most OG" would be false
+older_skipped = back[:5] and any(r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["intro"] < back[:5][-1]["intro"] and r not in back for r in new)
+BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if older_skipped else ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"]
 c5 = list(reversed(sorted(outfits, key=lambda r: (-r["final"], r["name"]))[:5]))
 stale = sum(1 for r in (oldest[:5] if wd in (2, 6) else c5) if r["name"] in used or r["outDate"] == day)
 if wd in (1, 2, 3, 5, 6) and stale >= 3 and len(back) >= 5:
     k5 = list(reversed(back[:5]))
-    write("s1-pacotoes", ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"], f"pelo capítulo e temporada de lançamento · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
+    write("s1-pacotoes", BACK_HOOK, f"pelo capítulo e temporada de lançamento · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
           [(r, [f"traje · capítulo {r['intro'][0]}, temporada {r['intro'][1]}", f"{r['rarityLabel'].lower()}" + (f" · {r['setName'].lower()}" if r.get("setName") else ""), "voltou hoje 🔁"]) for r in k5], "qual você estava esperando? 👇")
 elif wd in (2, 6):
     o5 = list(reversed(oldest[:5]))
