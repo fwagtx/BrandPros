@@ -1,0 +1,66 @@
+{
+ "duration": 22.3,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Chapter End Event on Saturday, 12/5",
+ "claims": [
+  {
+   "text": "In-game news tile: Chapter End Event on Saturday, 12/5",
+   "source": "news.json",
+   "match": [
+    "Chapter End Event on Saturday, 12/5"
+   ]
+  },
+  {
+   "text": "The tile says: Time's almost up.",
+   "source": "news.json",
+   "match": [
+    "Time's almost up."
+   ]
+  },
+  {
+   "text": "The tile says: Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET.",
+   "source": "news.json",
+   "match": [
+    "Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / CHAPTER END EVENT ON SATURDAY, 12/5",
+  "TIME'S ALMOST UP.",
+  "JOIN HOPE, JONESY, AND MORE OF REALITY'S HEROES FOR THE EPIC CONCLUSION OF BATTLE ROYALE CHAPTER 7 THAT KICKS OFF WITH A PRE-SHOW ADVENTURE AT 1:20 PM ET.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "CHAPTER END EVENT",
+  "ON SATURDAY,",
+  "12/5.",
+  "JOIN HOPE,",
+  "JONESY,",
+  "AND MORE OF",
+  "REALITY'S HEROES FOR",
+  "THE EPIC CONCLUSION",
+  "OF BATTLE ROYALE",
+  "CHAPTER 7 THAT",
+  "KICKS OFF WITH",
+  "A PRE-SHOW ADVENTURE",
+  "AT 1:20 PM",
+  "ET.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
