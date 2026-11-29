@@ -1,0 +1,39 @@
+{
+ "phrases": [
+  {
+   "text": "Fortnite just put this in the in-game news!",
+   "pause": 0.2
+  },
+  {
+   "text": "Chapter End Event on Saturday, 12/5.",
+   "pause": 0.25,
+   "say": "Chapter End Event on Saturday, December 5th."
+  },
+  {
+   "text": "Time's almost up.",
+   "pause": 0.2
+  },
+  {
+   "text": "Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET.",
+   "pause": 0.2,
+   "say": "Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM Eastern."
+  },
+  {
+   "text": "What do you think? Tell me in the comments.",
+   "pause": 0.2
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "pause": 0.25
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "pause": 0.3
+  }
+ ],
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "lang": "en-us",
+ "lead": 0.2,
+ "mode": "flow"
+}
