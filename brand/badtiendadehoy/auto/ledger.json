@@ -459,5 +459,28 @@
    "youtube",
    "threads"
   ]
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-06",
+  "at": "2026-12-06T11:30:00-06:00",
+  "match": "Lote del día: Scott Pilgrim",
+  "bundle": "Scott Pilgrim",
+  "out": "2026-12-08",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-06T12:45:00-06:00",
+  "post_id": "446582805",
+  "match": "Domingo tranqui",
+  "topic": "regresar una skin",
+  "mentions_code": false
  }
 ]

@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-06",
+ "day_es": "6 de diciembre",
+ "name": "Scott Pilgrim",
+ "regular": 7000,
+ "price": 3200,
+ "save": 3800,
+ "pct": 54,
+ "count": 13,
+ "out": "2026-12-08",
+ "out_es": "8 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Scott Pilgrim",
+  "Ramona Flowers"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Scott Pilgrim? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae trece objetos, con Scott Pilgrim, Ramona Flowers… y más. Por separado costaría siete mil monedas… y el lote está en tres mil doscientas. ¡Te ahorras el cincuenta y cuatro por ciento! Está en la tienda hasta el ocho de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-11-29"
+}

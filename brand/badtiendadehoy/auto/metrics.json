@@ -5,8 +5,8 @@
   "day": "2026-11-24",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7711863755369450766",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 43,
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 48,
   "likes": 1,
   "note": "photo post"
  },
@@ -137,8 +137,8 @@
   "day": "2026-11-25",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1467909391364508/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 28,
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 30,
   "avg_time_watched": 2
  },
  {
@@ -265,7 +265,7 @@
   "day": "2026-11-26",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgNpkFoBC1w/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-11-29T10:35-06:00",
   "views": 118,
   "skip_rate": 51.9,
   "avg_watch_time": 6.038,
@@ -278,7 +278,7 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgOa6lnOf_Z/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-11-29T10:35-06:00",
   "views": 106,
   "skip_rate": 61.2,
   "avg_watch_time": 5.814,
@@ -301,9 +301,9 @@
   "day": "2026-11-27",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/28415473541459414/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 5,
-  "avg_time_watched": 15
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 8,
+  "avg_time_watched": 10
  },
  {
   "key": "spot:2026-11-26|youtube",
@@ -349,12 +349,12 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgQOSsYTCom/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 131,
-  "skip_rate": 43.1,
-  "avg_watch_time": 10.356,
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 152,
+  "skip_rate": 41.7,
+  "avg_watch_time": 10.531,
   "interactions": 3,
-  "reach": 113
+  "reach": 131
  },
  {
   "key": "shop:2026-11-28|instagram",
@@ -362,12 +362,12 @@
   "day": "2026-11-28",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgRA3fshwgV/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 19,
-  "skip_rate": 76.5,
-  "avg_watch_time": 8.681,
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 117,
+  "skip_rate": 52.3,
+  "avg_watch_time": 8.051,
   "interactions": 0,
-  "reach": 17
+  "reach": 110
  },
  {
   "key": "spot:2026-11-27|facebook",
@@ -375,8 +375,8 @@
   "day": "2026-11-27",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2247846489445875/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 183,
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 185,
   "avg_time_watched": 4
  },
  {
@@ -385,9 +385,9 @@
   "day": "2026-11-28",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1693676239165176/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 6,
-  "avg_time_watched": 8
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 17,
+  "avg_time_watched": 3
  },
  {
   "key": "spot:2026-11-27|tiktok",
@@ -422,5 +422,98 @@
   "facebook": 0.0,
   "threads": 0.0,
   "note": "raw evolution values for 2026-11-27 (TKEV07, IGEV01, YTEV01, FBEV17, THEV01); YouTube Shorts newer than Nov 26 not reported yet"
+ },
+ {
+  "key": "shop:2026-11-29|instagram",
+  "kind": "shop",
+  "day": "2026-11-29",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgTmBLvAzOP/",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 131,
+  "skip_rate": 59.0,
+  "avg_watch_time": 15.633,
+  "interactions": 0,
+  "reach": 108
+ },
+ {
+  "key": "spot:2026-11-28|instagram",
+  "kind": "spot",
+  "day": "2026-11-28",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgSzBPOBCiF/",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 128,
+  "skip_rate": 46.3,
+  "avg_watch_time": 7.182,
+  "interactions": 1,
+  "reach": 121
+ },
+ {
+  "key": "shop:2026-11-29|facebook",
+  "kind": "shop",
+  "day": "2026-11-29",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1980384592940945/",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 1,
+  "avg_time_watched": 1
+ },
+ {
+  "key": "spot:2026-11-28|facebook",
+  "kind": "spot",
+  "day": "2026-11-28",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1620914962619145/",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 1,
+  "avg_time_watched": 6
+ },
+ {
+  "key": "spot:2026-11-28|tiktok",
+  "kind": "spot",
+  "day": "2026-11-28",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7713276199706938638",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-11-29|tiktok",
+  "kind": "shop",
+  "day": "2026-11-29",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7713391070855351565",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "long:2026-11-28|youtube",
+  "kind": "long",
+  "day": "2026-11-28",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=i-tDc-9JGZk",
+  "as_of": "2026-11-29T10:35-06:00",
+  "views": null,
+  "avg_view_duration": null,
+  "likes": null,
+  "comments": null,
+  "note": "not reported yet"
+ },
+ {
+  "key": "followers:2026-11-29",
+  "kind": "followers",
+  "day": "2026-11-29",
+  "network": "all",
+  "url": null,
+  "as_of": "2026-11-29T10:35-06:00",
+  "tiktok": 0.0,
+  "instagram": 1.0,
+  "youtube": null,
+  "facebook": 0.0,
+  "threads": 0.0,
+  "note": "raw evolution values for 2026-11-28; YouTube Metricool data stops at Nov 27 (7)"
  }
 ]
