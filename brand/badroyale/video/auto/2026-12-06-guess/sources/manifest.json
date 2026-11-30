@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_142_Athena_Commando_M_WWIIPilot.json",
+   "source": "Epic cosmetics data for Sky Stalker",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Sky%20Stalker",
+   "fetched_utc": "2026-11-30T15:42:48Z"
+  },
+  {
+   "file": "CID_330_Athena_Commando_F_IceQueen.json",
+   "source": "Epic cosmetics data for The Ice Queen",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=The%20Ice%20Queen",
+   "fetched_utc": "2026-11-30T15:42:48Z"
+  },
+  {
+   "file": "CID_433_Athena_Commando_F_TacticalDesert.json",
+   "source": "Epic cosmetics data for Desert Dominator",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Desert%20Dominator",
+   "fetched_utc": "2026-11-30T15:42:48Z"
+  }
+ ]
+}
