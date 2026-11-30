@@ -1,0 +1,182 @@
+{
+ "note": "Outfits in the Item Shop 2026-11-24..2026-11-30 (shop/archive) whose Epic cosmetics data says 'Introduced in Chapter 1'.",
+ "outfits": [
+  {
+   "name": "Assault Trooper",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Absolute Zero",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Arctic Assassin",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Sky Stalker",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Whistle Warrior",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Striped Soldier",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Ludwig",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Heidi",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "The Ice Queen",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "name": "Hayseed",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Sunflower",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Guild",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26"
+   ]
+  },
+  {
+   "name": "Velocity",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-11-27"
+   ]
+  },
+  {
+   "name": "Doggo",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-11-27"
+   ]
+  },
+  {
+   "name": "Desert Dominator",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Mecha Team Leader",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Catastrophe",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  },
+  {
+   "name": "Snakepit",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ]
+  }
+ ]
+}

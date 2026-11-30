@@ -1,0 +1,1137 @@
+{
+ "title": "This Week's Fortnite Item Shop",
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "One-Punch Man Bundle: 3800 (listed 11900), in 2026-11-24 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "One-Punch Man Bundle",
+    "\"final\": 3800, \"regular\": 11900, \"in\": \"2026-11-24\", \"out\": \"2026-11-27\"",
+    "Saitama",
+    "Genos",
+    "Terrible Tornado"
+   ]
+  },
+  {
+   "text": "Genos entry 1500",
+   "source": "week.json",
+   "match": [
+    "Genos",
+    "\"final\": 1500, \"regular\": 1500, \"in\": \"2026-11-24\", \"out\": \"2026-11-27\""
+   ]
+  },
+  {
+   "text": "One-Punch Man Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "One-Punch Man Bundle"
+   ]
+  },
+  {
+   "text": "Solo Leveling:ARISE Bundle: 4500 (listed 9500), in 2026-11-28 out 2026-12-02",
+   "source": "week.json",
+   "match": [
+    "Solo Leveling:ARISE Bundle",
+    "\"final\": 4500, \"regular\": 9500, \"in\": \"2026-11-28\", \"out\": \"2026-12-02\"",
+    "Sung Jinwoo",
+    "Blood-Red Commander Igris",
+    "Cha Hae-In"
+   ]
+  },
+  {
+   "text": "Cha Hae-In entry 1800",
+   "source": "week.json",
+   "match": [
+    "Cha Hae-In",
+    "\"final\": 1800, \"regular\": 1800, \"in\": \"2026-11-28\", \"out\": \"2026-12-02\""
+   ]
+  },
+  {
+   "text": "Persona 5 Royal Bundle: 3800 (listed 9600), in 2026-11-25 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"final\": 3800, \"regular\": 9600, \"in\": \"2026-11-25\", \"out\": \"2026-11-29\"",
+    "Joker (P5R)",
+    "Panther (P5R)"
+   ]
+  },
+  {
+   "text": "Amazing Digital Circus Bundle: 3400 (listed 7100), in 2026-11-25 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Amazing Digital Circus Bundle",
+    "\"final\": 3400, \"regular\": 7100, \"in\": \"2026-11-25\", \"out\": \"2026-11-28\"",
+    "Pomni",
+    "Jax"
+   ]
+  },
+  {
+   "text": "Addison Rae Bundle: 3600 (listed 7600), in 2026-11-25 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Addison Rae Bundle",
+    "\"final\": 3600, \"regular\": 7600, \"in\": \"2026-11-25\", \"out\": \"2026-11-28\"",
+    "Addison Rae",
+    "Famous Addison Rae"
+   ]
+  },
+  {
+   "text": "KizunaAI Bundle: 3200 (listed 6100), in 2026-11-26 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "KizunaAI Bundle",
+    "\"final\": 3200, \"regular\": 6100, \"in\": \"2026-11-26\", \"out\": \"2026-11-29\"",
+    "KizunaAI",
+    "Jersey KizunaAI"
+   ]
+  },
+  {
+   "text": "Puss in Boots Bundle: 2400 (listed 4700), in 2026-11-27 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Puss in Boots Bundle",
+    "\"final\": 2400, \"regular\": 4700, \"in\": \"2026-11-27\", \"out\": \"2026-12-03\"",
+    "Death (Puss in Boots)"
+   ]
+  },
+  {
+   "text": "Black Ice Legends Pack: 2500 (listed 7400), in 2026-11-27 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "Black Ice Legends Pack",
+    "\"final\": 2500, \"regular\": 7400, \"in\": \"2026-11-27\", \"out\": \"2026-11-29\"",
+    "Icebound Midas",
+    "Permafrost Raider",
+    "Ice Crystal"
+   ]
+  },
+  {
+   "text": "Daft Punk Bundle: 3200 (listed 7700), in 2026-11-28 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Daft Punk Bundle",
+    "\"final\": 3200, \"regular\": 7700, \"in\": \"2026-11-28\", \"out\": \"2026-12-01\"",
+    "GM08",
+    "TB3"
+   ]
+  },
+  {
+   "text": "Doki Doki Literature Club! Bundle: 1800 (listed 3600), in 2026-11-28 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Doki Doki Literature Club! Bundle",
+    "\"final\": 1800, \"regular\": 3600, \"in\": \"2026-11-28\", \"out\": \"2026-12-04\"",
+    "Yuri",
+    "Sayori",
+    "Natsuki"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: 3200 (listed 7000), in 2026-11-29 out 2026-12-08",
+   "source": "week.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"final\": 3200, \"regular\": 7000, \"in\": \"2026-11-29\", \"out\": \"2026-12-08\"",
+    "Scott Pilgrim",
+    "Ramona Flowers"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"out\": \"2026-12-08\""
+   ]
+  },
+  {
+   "text": "Becky Lynch & Bianca Belair Bundle: 2400 (listed 4200), in 2026-11-26 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Becky Lynch & Bianca Belair Bundle",
+    "\"final\": 2400, \"regular\": 4200, \"in\": \"2026-11-26\", \"out\": \"2026-11-28\"",
+    "Becky Lynch",
+    "Bianca Belair"
+   ]
+  },
+  {
+   "text": "John Cena Bundle: 2000 (listed 2700), in 2026-11-26 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "John Cena Bundle",
+    "\"final\": 2000, \"regular\": 2700, \"in\": \"2026-11-26\", \"out\": \"2026-11-28\"",
+    "John Cena"
+   ]
+  },
+  {
+   "text": "Undertaker & Cody Rhodes Bundle: 2800 (listed 6300), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Undertaker & Cody Rhodes Bundle",
+    "\"final\": 2800, \"regular\": 6300, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Undertaker",
+    "Cody Rhodes"
+   ]
+  },
+  {
+   "text": "Stone Cold Steve Austin Bundle: 2000 (listed 2700), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Stone Cold Steve Austin Bundle",
+    "\"final\": 2000, \"regular\": 2700, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Stone Cold Steve Austin"
+   ]
+  },
+  {
+   "text": "Liv Morgan Bundle: 1800 (listed 2300), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Liv Morgan Bundle",
+    "\"final\": 1800, \"regular\": 2300, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Liv Morgan"
+   ]
+  },
+  {
+   "text": "MrSavage Bundle: 2800 (listed 5400), in 2026-11-25 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "MrSavage Bundle",
+    "\"final\": 2800, \"regular\": 5400, \"in\": \"2026-11-25\", \"out\": \"2026-11-27\"",
+    "MrSavage",
+    "Savage Siren"
+   ]
+  },
+  {
+   "text": "TheGrefg Bundle: 1800 (listed 2600), in 2026-11-25 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "TheGrefg Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-11-25\", \"out\": \"2026-11-27\"",
+    "TheGrefg"
+   ]
+  },
+  {
+   "text": "Clix Bundle: 2800 (listed 5400), in 2026-11-28 out 2026-11-30",
+   "source": "week.json",
+   "match": [
+    "Clix Bundle",
+    "\"final\": 2800, \"regular\": 5400, \"in\": \"2026-11-28\", \"out\": \"2026-11-30\"",
+    "Clix",
+    "Sparx"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: 3800 (listed 5900), in 2026-11-30 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"final\": 3800, \"regular\": 5900, \"in\": \"2026-11-30\", \"out\": \"2026-12-03\"",
+    "Asta",
+    "Noelle",
+    "Yuno"
+   ]
+  },
+  {
+   "text": "Platinum Gaga entry 1800",
+   "source": "week.json",
+   "match": [
+    "Platinum Gaga",
+    "\"final\": 1800, \"regular\": 1800, \"in\": \"2026-11-30\", \"out\": \"2026-12-03\""
+   ]
+  },
+  {
+   "text": "Big Chuggus Bundle 2000 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Big Chuggus Bundle",
+    "\"final\": 2000, \"regular\": 4500, \"in\": \"2026-11-30\", \"out\": \"2026-12-01\"",
+    "Big Chuggus"
+   ]
+  },
+  {
+   "text": "49 bundles with an in date 2026-11-24..2026-11-30",
+   "source": "week.json",
+   "match": [
+    "Addison Rae Bundle",
+    "Amazing Digital Circus Bundle",
+    "Arctic Command Bundle",
+    "Arctic Renegades Bundle",
+    "Becky Lynch & Bianca Belair Bundle",
+    "Big Chuggus Bundle",
+    "Birds of a Feather Bundle",
+    "Black Clover Bundle",
+    "Black Ice Legends Pack",
+    "Cat Gamer Bundle",
+    "Chess Kingdom Bundle",
+    "Chica Bundle",
+    "Clix Bundle",
+    "Daft Punk Bundle",
+    "Dawning Apocalypse Bundle",
+    "Doki Doki Literature Club! Bundle",
+    "EXTRA POINT BUNDLE",
+    "Eternal Arcana Bundle",
+    "Fae Ballet Bundle",
+    "Ferrari Bundle",
+    "Free Range Bundle",
+    "Get Flocked Bundle",
+    "Good Night, Sweet Dreams Bundle",
+    "Hail To The King Bundle",
+    "Hoppers Bundle",
+    "John Cena Bundle",
+    "King of the Boom Bundle",
+    "KizunaAI Bundle",
+    "Liv Morgan Bundle",
+    "Lost Dolls Bundle",
+    "Metal Menace Bundle",
+    "MrSavage Bundle",
+    "Nightburn Highwire Bundle",
+    "Oathbound Royalty Bundle",
+    "One-Punch Man Bundle",
+    "Outback & Beyond Bundle",
+    "Penalty Patrol Bundle",
+    "Persona 5 Royal Bundle",
+    "Puss in Boots Bundle",
+    "Renegade Ref Bundle",
+    "Roses & Ruin Bundle",
+    "Scott Pilgrim Bundle",
+    "Sisters of the Heart Bundle",
+    "Solo Leveling:ARISE Bundle",
+    "Stone Cold Steve Austin Bundle",
+    "Sunspot Bundle",
+    "TheGrefg Bundle",
+    "ULTIMATE RUSH BUNDLE",
+    "Undertaker & Cody Rhodes Bundle"
+   ]
+  },
+  {
+   "text": "Assault Trooper: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Assault Trooper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Absolute Zero: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Absolute Zero\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Arctic Assassin: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Arctic Assassin\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Sky Stalker: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sky Stalker\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Whistle Warrior: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Whistle Warrior\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Striped Soldier: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Striped Soldier\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Ludwig: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ludwig\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Heidi: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Heidi\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "The Ice Queen: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"The Ice Queen\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Hayseed: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Hayseed\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Sunflower: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sunflower\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Guild: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Guild\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Velocity: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Velocity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Doggo: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Doggo\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Desert Dominator: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Desert Dominator\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Mecha Team Leader: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mecha Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Catastrophe: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Catastrophe\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Snakepit: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snakepit\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Big Chuggus Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Big Chuggus Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Daft Punk Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Daft Punk Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Fae Ballet Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Fae Ballet Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Liv Morgan Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Liv Morgan Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Stone Cold Steve Austin Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Stone Cold Steve Austin Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Undertaker & Cody Rhodes Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Undertaker & Cody Rhodes Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Fae Ballet Bundle: 1700 (listed 2500), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Fae Ballet Bundle",
+    "\"final\": 1700, \"regular\": 2500, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Snowdancer"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "NOV 24 - NOV 30",
+   "lines": [
+    "This Week's",
+    "Item Shop"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 3,
+   "chapter": "Biggest bundle of the week",
+   "kicker": "BIGGEST BUNDLE",
+   "lines": [
+    "One-Punch Man"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 4,
+   "title": "One-Punch Man · 3,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_igniteegg.png",
+     "name": "Saitama",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_armyflour.png",
+     "name": "Genos",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_ivystub.png",
+     "name": "Terrible Tornado",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 8,
+   "chapter": "Priciest bundle",
+   "kicker": "PRICIEST",
+   "lines": [
+    "Solo Leveling"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 9,
+   "title": "Solo Leveling · 4,500",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_rampcanal.png",
+     "name": "Sung Jinwoo",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_birchpalace.png",
+     "name": "Blood-Red Commander Igris",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_quirkluster.png",
+     "name": "Cha Hae-In",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 11,
+   "chapter": "New this week",
+   "kicker": "NEW THIS WEEK",
+   "lines": [
+    "Fresh in",
+    "the shop"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Persona 5 Royal · 3,800",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_cosmictrellis.png",
+     "name": "Joker (P5R)",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_debitscent.png",
+     "name": "Panther (P5R)",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "Digital Circus · 3,400",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_agarbelly.png",
+     "name": "Pomni",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_recipewhole.png",
+     "name": "Jax",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "Addison Rae · 3,600 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_sprintlucksweat.png",
+     "name": "Addison Rae",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_sprintluckslaw.png",
+     "name": "Famous Addison Rae",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 15,
+   "title": "KizunaAI · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_marchtreatcup.png",
+     "name": "KizunaAI",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_marchtreatbay.png",
+     "name": "Jersey KizunaAI",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "Puss in Boots · 2,400",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_toteyurt.png",
+     "name": "Death (Puss in Boots)",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Black Ice Legends Pack · 2,500",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_a_320_athena_commando_m_catburglarwinter.png",
+     "name": "Icebound Midas",
+     "rarity": "frozen"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_a_322_athena_commando_f_renegaderaiderice.png",
+     "name": "Permafrost Raider",
+     "rarity": "frozen"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_a_321_athena_commando_f_jurassicarchaeologywinter.png",
+     "name": "Ice Crystal",
+     "rarity": "frozen"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Daft Punk · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_stridemicedeep.png",
+     "name": "GM08",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_stridemicegiant.png",
+     "name": "TB3",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Doki Doki · 1,800",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_beepprime.png",
+     "name": "Yuri",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_mileahoy.png",
+     "name": "Sayori",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_solvebade.png",
+     "name": "Natsuki",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 20
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "Scott Pilgrim · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_cedarhaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_heatervilla.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 23,
+   "chapter": "WWE week",
+   "kicker": "WWE WEEK",
+   "lines": [
+    "Five WWE",
+    "bundles"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "Becky Lynch + Bianca Belair",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_rollerblade.png",
+     "name": "Becky Lynch",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_brainmatter.png",
+     "name": "Bianca Belair",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "John Cena · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_a_454_athena_commando_m_ohana.png",
+     "name": "John Cena",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 25,
+   "title": "Undertaker + Cody Rhodes · 2,800",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_combcrater.png",
+     "name": "Undertaker",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_buttoncase.png",
+     "name": "Cody Rhodes",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "Stone Cold Steve Austin · 2,000",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_crosswiper.png",
+     "name": "Stone Cold Steve Austin",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "Liv Morgan · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_toothgreek.png",
+     "name": "Liv Morgan",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 28,
+   "chapter": "Creator bundles",
+   "kicker": "CREATORS",
+   "lines": [
+    "Creator",
+    "bundles"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "MrSavage · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_pinetrimpack.png",
+     "name": "MrSavage",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_pinetrimsurge.png",
+     "name": "Savage Siren",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "TheGrefg · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_990_athena_commando_m_grilledcheese_snx4k.png",
+     "name": "TheGrefg",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 30,
+   "title": "Clix · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_twilightspotspell.png",
+     "name": "Clix",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_twilightspotshine.png",
+     "name": "Sparx",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 31,
+   "chapter": "New today",
+   "kicker": "NEW TODAY",
+   "lines": [
+    "Fresh this",
+    "morning"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "Black Clover · 3,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_mimicglean.png",
+     "name": "Asta",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_slumpafter.png",
+     "name": "Noelle",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_swornsnout.png",
+     "name": "Yuno",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Platinum Gaga · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_derbyswarm.png",
+     "name": "Platinum Gaga",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "title": "Big Chuggus · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_620_athena_commando_l_bigchuggus.png",
+     "name": "Big Chuggus",
+     "rarity": "slurp"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 35,
+   "big": "49",
+   "label": "new bundles this week"
+  },
+  {
+   "type": "title",
+   "p": 36,
+   "chapter": "OG check",
+   "kicker": "OG CHECK",
+   "lines": [
+    "Chapter 1",
+    "returns"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_015_athena_commando_f.png",
+     "name": "Assault Trooper",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_036_athena_commando_m_wintercamo.png",
+     "name": "Absolute Zero",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_037_athena_commando_f_wintercamo.png",
+     "name": "Arctic Assassin",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_142_athena_commando_m_wwiipilot.png",
+     "name": "Sky Stalker",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_226_athena_commando_f_octoberfest.png",
+     "name": "Heidi",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_225_athena_commando_m_octoberfest.png",
+     "name": "Ludwig",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_215_athena_commando_m_footballreferee.png",
+     "name": "Striped Soldier",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_214_athena_commando_f_footballreferee.png",
+     "name": "Whistle Warrior",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_330_athena_commando_f_icequeen.png",
+     "name": "The Ice Queen",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_398_athena_commando_m_treasurehunterfashion.png",
+     "name": "Guild",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_355_athena_commando_m_farmer.png",
+     "name": "Hayseed",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_356_athena_commando_f_farmer.png",
+     "name": "Sunflower",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_419_athena_commando_m_pug.png",
+     "name": "Doggo",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_412_athena_commando_f_raptor.png",
+     "name": "Velocity",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_433_athena_commando_f_tacticaldesert.png",
+     "name": "Desert Dominator",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_475_athena_commando_m_multibot.png",
+     "name": "Mecha Team Leader",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_514_athena_commando_f_toxickitty.png",
+     "name": "Catastrophe",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/cid_548_athena_commando_m_yellowcamoa.png",
+     "name": "Snakepit",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 42,
+   "chapter": "Leaving soon",
+   "kicker": "LEAVING SOON",
+   "lines": [
+    "In the shop",
+    "until Dec 1"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 43,
+   "title": "Until Dec 1",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_stridemicedeep.png",
+     "name": "GM08",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_combcrater.png",
+     "name": "Undertaker",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_crosswiper.png",
+     "name": "Stone Cold Steve Austin",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_toothgreek.png",
+     "name": "Liv Morgan",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-11-30-week-item-shop/img/character_ballerina.png",
+     "name": "Snowdancer",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 44,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "One-Punch Man · Solo Leveling",
+    "WWE · Black Clover"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 48
+  }
+ ]
+}
