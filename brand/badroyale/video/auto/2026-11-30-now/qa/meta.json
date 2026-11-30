@@ -1,0 +1,58 @@
+{
+ "duration": 15.5,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 A New Era Begins",
+ "claims": [
+  {
+   "text": "In-game news tile: A New Era Begins",
+   "source": "news.json",
+   "match": [
+    "A New Era Begins"
+   ]
+  },
+  {
+   "text": "The tile says: Battle Royale is evolving!",
+   "source": "news.json",
+   "match": [
+    "Battle Royale is evolving!"
+   ]
+  },
+  {
+   "text": "The tile says: Prepare for Infinite, coming December 5.",
+   "source": "news.json",
+   "match": [
+    "Prepare for Infinite, coming December 5."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / A NEW ERA BEGINS",
+  "BATTLE ROYALE IS EVOLVING!",
+  "PREPARE FOR INFINITE, COMING DECEMBER 5.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "A NEW ERA",
+  "BEGINS.",
+  "BATTLE ROYALE IS",
+  "EVOLVING!",
+  "PREPARE FOR INFINITE,",
+  "COMING DECEMBER 5.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
