@@ -298,7 +298,7 @@
    "date": "2026-11-23",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 255,
+   "views": 256,
    "reach": null,
    "retention": null,
    "avg_watch_s": null,
@@ -354,13 +354,13 @@
    "date": "2026-11-24",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 223
+   "views": 227
   },
   {
    "date": "2026-11-24",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 179
+   "views": 180
   },
   {
    "date": "2026-11-24",
@@ -373,7 +373,7 @@
    "date": "2026-11-25",
    "series": "long og25",
    "network": "youtube",
-   "views": null,
+   "views": 242,
    "voice": "B"
   },
   {
@@ -422,7 +422,7 @@
    "date": "2026-11-25",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 134
+   "views": 135
   },
   {
    "date": "2026-11-26",
@@ -486,19 +486,19 @@
    "date": "2026-11-27",
    "series": "s1 pacotões",
    "network": "instagram",
-   "views": 3,
-   "reach": 3,
-   "retention": 66.7,
-   "avg_watch_s": 4.9,
+   "views": 4,
+   "reach": 4,
+   "retention": 50.0,
+   "avg_watch_s": 7.8,
    "interactions": 0
   },
   {
    "date": "2026-11-27",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 111,
-   "reach": 99,
-   "retention": 63.7,
+   "views": 112,
+   "reach": 100,
+   "retention": 63.1,
    "avg_watch_s": 7.0,
    "interactions": 0
   },
@@ -506,19 +506,19 @@
    "date": "2026-11-27",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 71
+   "views": 75
   },
   {
    "date": "2026-11-27",
    "series": "s1 pacotões",
    "network": "tiktok",
-   "views": 45
+   "views": 46
   },
   {
    "date": "2026-11-27",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 62
+   "views": 63
   },
   {
    "date": "2026-11-28",
@@ -531,9 +531,9 @@
    "date": "2026-11-28",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 109,
-   "reach": 102,
-   "retention": 64.1,
+   "views": 111,
+   "reach": 105,
+   "retention": 63.8,
    "avg_watch_s": 5.6,
    "interactions": 1
   },
@@ -541,46 +541,101 @@
    "date": "2026-11-28",
    "series": "s1 mais caros",
    "network": "instagram",
-   "views": 113,
-   "reach": 106,
-   "retention": 53.3,
-   "avg_watch_s": 11.4,
-   "interactions": 2
+   "views": 156,
+   "reach": 139,
+   "retention": 52.5,
+   "avg_watch_s": 12.1,
+   "interactions": 3
   },
   {
    "date": "2026-11-28",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 101,
-   "reach": 90,
-   "retention": 71.4,
-   "avg_watch_s": 40.2,
+   "views": 121,
+   "reach": 105,
+   "retention": 67.3,
+   "avg_watch_s": 35.2,
    "interactions": 1
   },
   {
    "date": "2026-11-28",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 71
+   "views": 92
   },
   {
    "date": "2026-11-28",
    "series": "s1 mais caros",
    "network": "tiktok",
-   "views": 46
+   "views": 99
   },
   {
    "date": "2026-11-28",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 53
+   "views": 106
   },
   {
    "date": "2026-11-25",
    "series": "long og25",
    "network": "youtube",
-   "views": 225,
+   "views": 242,
    "note": "channel published-video views that day",
+   "voice": "B"
+  },
+  {
+   "date": "2026-11-29",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 115,
+   "reach": 104,
+   "retention": 66.7,
+   "avg_watch_s": 7.3,
+   "interactions": 0
+  },
+  {
+   "date": "2026-11-29",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 142,
+   "reach": 123,
+   "retention": 59.0,
+   "avg_watch_s": 6.9,
+   "interactions": 0
+  },
+  {
+   "date": "2026-11-29",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 193,
+   "reach": 169,
+   "retention": 61.4,
+   "avg_watch_s": 9.3,
+   "interactions": 2
+  },
+  {
+   "date": "2026-11-29",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 61
+  },
+  {
+   "date": "2026-11-29",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 106
+  },
+  {
+   "date": "2026-11-29",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 87
+  },
+  {
+   "date": "2026-11-30",
+   "series": "long og25",
+   "network": "youtube",
+   "views": null,
    "voice": "B"
   }
  ],
@@ -628,6 +683,10 @@
   {
    "date": "2026-11-29",
    "review": "Instagram recovered: 28 Nov reels 109/113/101 views at 18 h (26-27 Nov had 3-47 for two of three slots). TikTok still down: 28 Nov 71/46/53, 27 Nov 71/45/62, against 99-255 on 22-24 Nov. The drop is now TikTok-only. YouTube published-video views: 25 Nov 225 (voice B long day), 26 Nov 216. Keep all. Change none (Sunday). Test next: Monday's single variable for the week targets TikTok reach. Builder accuracy fix: when an older returning outfit is skipped because it is already in the 12:30 short, the 14:30 hook says 'mais 5 trajes OG que voltaram' instead of claiming 'os 5 mais OG'."
+  },
+  {
+   "date": "2026-11-30",
+   "review": "Week review. Instagram fully recovered: 29 Nov reels 115/142/193 (sai hoje 193 is the best non-outlier reel so far). TikTok partly recovered: 26 Nov trough 22-55, 28 Nov 92-106, 29 Nov 61-106 at 18 h; prior week 99-256. The dip came and went without any change, so it reads as a distribution swing, not a content problem. TikTok best-time data puts 14:00 among the weakest afternoon hours, yet our 14:30 short leads TikTok most days, so posting times are not the lever. The 'voltou pra loja' angle led TikTok on 5 of the 6 days it ran (232, 256, 227, 138, 106). Week variable (one change): the returning-outfits angle is the default 14:30 short every day when 5+ fresh returning outfits exist; the weekday rotation is the fallback. Measure: 14:30 TikTok views this week vs last week. Voice: B today (A: 17, 18, 23, 28 Nov; B: 21, 25, 30 Nov). Watch: the long video repeats its top 5 (Patrulheira de Assalto #1 on 25, 28 and 30 Nov); candidate for next week's variable."
   }
  ]
 }

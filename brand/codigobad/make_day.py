@@ -63,7 +63,13 @@ older_skipped = back[:5] and any(r["type"] == "outfit" and r["intro"] and not r[
 BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if older_skipped else ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"]
 c5 = list(reversed(sorted(outfits, key=lambda r: (-r["final"], r["name"]))[:5]))
 stale = sum(1 for r in (oldest[:5] if wd in (2, 6) else c5) if r["name"] in used or r["outDate"] == day)
-if wd in (1, 2, 3, 5, 6) and stale >= 3 and len(back) >= 5:
+# Test week of 30 Nov 2026 (one variable): returning-outfits angle is the default 14:30 short every day
+fresh_back = [r for r in back if r["name"] not in used]
+back = fresh_back if len(fresh_back) >= 5 else back
+older_skipped = back[:5] and any(r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["intro"] < back[:5][-1]["intro"] and r not in back for r in new)
+BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if older_skipped else ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"]
+S1_DONE = len(back) >= 5
+if S1_DONE:
     k5 = list(reversed(back[:5]))
     write("s1-pacotoes", BACK_HOOK, f"pelo capítulo e temporada de lançamento · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
           [(r, [f"traje · capítulo {r['intro'][0]}, temporada {r['intro'][1]}", f"{r['rarityLabel'].lower()}" + (f" · {r['setName'].lower()}" if r.get("setName") else ""), "voltou hoje 🔁"]) for r in k5], "qual você estava esperando? 👇")
@@ -78,7 +84,8 @@ pool = [r for r in bundles if r["outDate"] != day and r["inDate"] != day and r["
 pool = [r for r in pool if r["n"] > 0 and r["regular"] - r["final"] >= 1000]
 b5 = list(reversed(pool[:5]))
 back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"]], key=lambda r: r["intro"])
-if wd in (0, 4) and len(pool) < 5 and len(back) >= 5:
+if S1_DONE: pass
+elif wd in (0, 4) and len(pool) < 5 and len(back) >= 5:
     # not enough fresh bundle deals: the returning OG outfits among today's arrivals
     v5 = list(reversed(back[:5]))
     write("s1-pacotoes", ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"], f"entre os {len(new)} itens novos de hoje · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
