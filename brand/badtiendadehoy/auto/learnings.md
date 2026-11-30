@@ -34,3 +34,31 @@ something without a reason.
 - YouTube Shorts carry the brand so far: shop Nov 25 1,021 views, Lote del día Bandada 932, shop Nov 26 391 (avg view 8-11 s); subscribers 7.
 - Instagram: Lote del día reels ~110 views and ~52% skip vs shop reels 13-33 views and 62-69% skip. The single-bundle opening holds better on IG.
 - TikTok: every VIDEO shows playCount 0 on TikTok's own public page (public, not private) with penaltyContext status 102 / tns 102 ("reviewed": "0"); the welcome PHOTO post (no penalty, auto-added music) has 40 plays. Account has 0 followers. Cause not visible from outside; owner to check TikTok app > Settings > Account > Account status and a video's analytics. Not changing the branded-content (commercialContentThirdParty) or AI label settings without the owner, since they are disclosure choices.
+
+## Week 1 · 2026-11-24 → 2026-11-30 (WEEKLY review 2026-11-30)
+**Experiment E1-hook → winner: `stat`** ("¡Ojo! Hoy te puedes ahorrar X monedas… mira esto.").
+Instagram shop reels, 3 per variant: skip rate stat 54.7% vs greet 64.0% (14.5% better; stat lower in all 3 back-to-back
+pairs), views stat 91.7 vs greet 84.7 (not worse). Avg watch was mixed (mean greet 7.9 s vs stat 7.1 s, pulled up by one
+15.5 s greet reel; medians stat 7.3 s vs greet 5.8 s). Why we think it works: the number is a concrete promise in the first
+second; the greeting asks the viewer to wait. Default hook is now `stat` from Dec 2.
+Caveats: TikTok could not be measured (0 plays on every video); YouTube data in Metricool stops at Nov 26; the Nov 30 reel
+had < 72 h.
+
+**What else the week showed (observations, not tests):**
+- Lote del día (11:30 AM, one bundle) beats the shop short on Instagram: 108-169 views and 42-53% skip vs shop 16-140 views
+  and 52-71% skip. Best IG reel: Botín de la cosecha spot (169 views); lowest skip: El asombroso circo digital (41.7%, 10.5 s).
+- Facebook only moves on the 11:30 AM spots (circo digital 187, Botín 133); evening shop reels get 0-29. Time of day may
+  matter more on FB than the hook.
+- YouTube Shorts were the biggest reach early (shop Nov 25: 1,021 views, Bandada spot: 932) but Metricool stopped reporting
+  YouTube after Nov 26, so the week can't be compared there yet.
+- Threads: 1-3 views per post, no replies recorded. Questions aren't getting traction yet with ~0 followers.
+- TikTok: every video 0 plays with TikTok penalty status 102 (photo post: 50). Owner asked to check Account status.
+- Production: 4 of 7 shop builds needed one fix (TTS "loto", overlong line, repeated OG lines, "trece"→"tres" in the long
+  video). Fixed in code: "Y el lote de…", OG wording rotation, shorter leaving-OG line, bundle_name/lote_de, counts_ok QA.
+
+**Next tests (queue, one variable per week):**
+- E2-time (Dec 2-8, scheduled): shop short right after the reset (6:40 PM CST) vs later (8:15 PM CST).
+- E3 candidate (Dec 9-15): shop short opening frame: the bundle "hero" card first (like Lote del día) vs the 3-card intro,
+  since the single-bundle format holds IG viewers better. Needs a template variant before it can run.
+- Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
+  shows nothing; the disclosure stays in the caption (#EpicPartner).

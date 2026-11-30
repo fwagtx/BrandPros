@@ -1,14 +1,58 @@
 {
  "note": "One variable per week (controlled test). The WEEKLY run reads the results, moves the winner into defaults, and adds the next test. History and conclusions live in auto/learnings.md.",
- "defaults": {"slot": "evening", "hook": "greet", "music": {"style": "bounce", "bpm": 116, "hook": "impact"}},
+ "defaults": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  }
+ },
  "schedule": [
-  {"id": "E1-hook", "from": "2026-11-25", "to": "2026-12-01",
+  {
+   "id": "E1-hook",
+   "from": "2026-11-25",
+   "to": "2026-12-01",
    "question": "Does opening on the bundle saving ('¡Ojo! Hoy te puedes ahorrar…') hold viewers better than the greeting ('¡Qué onda, banda!…')?",
    "measure": "Instagram skip rate (IGRE30, lower is better) and avg watch time (IGRE24); TikTok full-watch rate (TKPO13) and avg time watched (TKPO15); views at 72 h on all networks.",
-   "variants": [{"name": "greet", "hook": "greet"}, {"name": "stat", "hook": "stat"}]},
-  {"id": "E2-time", "from": "2026-12-02", "to": "2026-12-08",
+   "variants": [
+    {
+     "name": "greet",
+     "hook": "greet"
+    },
+    {
+     "name": "stat",
+     "hook": "stat"
+    }
+   ]
+  },
+  {
+   "id": "E2-time",
+   "from": "2026-12-02",
+   "to": "2026-12-08",
    "question": "Right after the reset (6:40 PM CST) or later in the evening (8:15 PM CST)?",
    "measure": "Views and reach at 72 h per network; follows gained.",
-   "variants": [{"name": "evening", "slot": "evening"}, {"name": "late", "slot": "late"}]}
+   "variants": [
+    {
+     "name": "evening",
+     "slot": "evening"
+    },
+    {
+     "name": "late",
+     "slot": "late"
+    }
+   ]
+  }
+ ],
+ "results": [
+  {
+   "id": "E1-hook",
+   "decided": "2026-11-30",
+   "winner": "stat",
+   "data": "Instagram shop reels, 3 per variant (greet: Nov 25/27/29, stat: Nov 26/28/30), Metricool IGRE30/IGRE24/IGRE23 read 2026-11-30 09:28 CT",
+   "result": "skip rate stat 54.7% vs greet 64.0% (14.5% better, stat lower in all 3 consecutive pairs); avg watch stat 7.05 s vs greet 7.89 s (mean skewed by one 15.5 s greet reel; medians stat 7.28 vs greet 5.81); views stat 91.7 vs greet 84.7 (not worse)",
+   "caveats": "TikTok returned 0 plays for every video (distribution flag), so TikTok could not be measured; YouTube Metricool data stops at Nov 26; Nov 30 reel was under 72 h; the Nov 25 greet reel was the account's first video. Default changes from 2026-12-02 (Dec 1 still runs the test's greet slot)."
+  }
  ]
 }

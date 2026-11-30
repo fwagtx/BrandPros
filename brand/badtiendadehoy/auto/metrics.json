@@ -5,8 +5,8 @@
   "day": "2026-11-24",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7711863755369450766",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 48,
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 50,
   "likes": 1,
   "note": "photo post"
  },
@@ -29,12 +29,13 @@
   "day": "2026-11-25",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgJQ-cECPYX/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 16,
   "skip_rate": 71.4,
   "avg_watch_time": 2.351,
   "interactions": 0,
-  "reach": 13
+  "reach": 13,
+  "variant": "greet"
  },
  {
   "key": "shop:2026-11-25|facebook",
@@ -111,7 +112,7 @@
   "day": "2026-11-25",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgLE4f6z1-3/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 108,
   "skip_rate": 52.9,
   "avg_watch_time": 6.411,
@@ -124,12 +125,13 @@
   "day": "2026-11-26",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgL3QEsvfyS/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 18,
   "skip_rate": 58.8,
   "avg_watch_time": 5.833,
   "interactions": 0,
-  "reach": 17
+  "reach": 17,
+  "variant": "stat"
  },
  {
   "key": "spot:2026-11-25|facebook",
@@ -265,12 +267,13 @@
   "day": "2026-11-26",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgNpkFoBC1w/",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 118,
   "skip_rate": 51.9,
   "avg_watch_time": 6.038,
   "interactions": 2,
-  "reach": 107
+  "reach": 107,
+  "saves": 1
  },
  {
   "key": "shop:2026-11-27|instagram",
@@ -278,12 +281,13 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgOa6lnOf_Z/",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 106,
   "skip_rate": 61.2,
   "avg_watch_time": 5.814,
   "interactions": 1,
-  "reach": 98
+  "reach": 98,
+  "variant": "greet"
  },
  {
   "key": "spot:2026-11-26|facebook",
@@ -349,12 +353,13 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgQOSsYTCom/",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 152,
   "skip_rate": 41.7,
   "avg_watch_time": 10.531,
   "interactions": 3,
-  "reach": 131
+  "reach": 131,
+  "saves": 1
  },
  {
   "key": "shop:2026-11-28|instagram",
@@ -362,12 +367,13 @@
   "day": "2026-11-28",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgRA3fshwgV/",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-11-30T09:28-06:00",
   "views": 117,
   "skip_rate": 52.3,
   "avg_watch_time": 8.051,
   "interactions": 0,
-  "reach": 110
+  "reach": 110,
+  "variant": "stat"
  },
  {
   "key": "spot:2026-11-27|facebook",
@@ -375,8 +381,8 @@
   "day": "2026-11-27",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2247846489445875/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 185,
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 187,
   "avg_time_watched": 4
  },
  {
@@ -385,8 +391,8 @@
   "day": "2026-11-28",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1693676239165176/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 17,
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 20,
   "avg_time_watched": 3
  },
  {
@@ -429,12 +435,13 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgTmBLvAzOP/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 131,
-  "skip_rate": 59.0,
-  "avg_watch_time": 15.633,
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 132,
+  "skip_rate": 59.3,
+  "avg_watch_time": 15.501,
   "interactions": 0,
-  "reach": 108
+  "reach": 108,
+  "variant": "greet"
  },
  {
   "key": "spot:2026-11-28|instagram",
@@ -442,12 +449,12 @@
   "day": "2026-11-28",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgSzBPOBCiF/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 128,
-  "skip_rate": 46.3,
-  "avg_watch_time": 7.182,
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 160,
+  "skip_rate": 44.1,
+  "avg_watch_time": 7.246,
   "interactions": 1,
-  "reach": 121
+  "reach": 152
  },
  {
   "key": "shop:2026-11-29|facebook",
@@ -455,9 +462,9 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1980384592940945/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 1,
-  "avg_time_watched": 1
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 3,
+  "avg_time_watched": 4
  },
  {
   "key": "spot:2026-11-28|facebook",
@@ -515,5 +522,52 @@
   "facebook": 0.0,
   "threads": 0.0,
   "note": "raw evolution values for 2026-11-28; YouTube Metricool data stops at Nov 27 (7)"
+ },
+ {
+  "key": "shop:2026-11-30|instagram",
+  "kind": "shop",
+  "day": "2026-11-30",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgWKIr4BipA/",
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 140,
+  "skip_rate": 52.9,
+  "avg_watch_time": 7.277,
+  "interactions": 2,
+  "reach": 118,
+  "variant": "stat"
+ },
+ {
+  "key": "spot:2026-11-29|instagram",
+  "kind": "spot",
+  "day": "2026-11-29",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgVX7QNB_t2/",
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 169,
+  "skip_rate": 45.2,
+  "avg_watch_time": 7.09,
+  "interactions": 1,
+  "reach": 156
+ },
+ {
+  "key": "spot:2026-11-29|facebook",
+  "kind": "spot",
+  "day": "2026-11-29",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1167376899563260/",
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 133,
+  "avg_time_watched": 3
+ },
+ {
+  "key": "shop:2026-11-30|facebook",
+  "kind": "shop",
+  "day": "2026-11-30",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1975598860490480/",
+  "as_of": "2026-11-30T09:28-06:00",
+  "views": 0,
+  "avg_time_watched": 0
  }
 ]
