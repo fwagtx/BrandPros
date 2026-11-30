@@ -146,6 +146,9 @@ P = `TZ=America/Chicago date +%F` (the publish day; the video goes out at 4:00 P
    with the one call in `spot/DAY/posts.json` (all five networks in one post, rule 9), verify the five providers, `spot.py done DAY`.
    Days queued before 2026-11-25 noon are five separate posts (one per network); leave them as they are.
    At most 3 new per run. If a queued bundle's leave date moves earlier (fetch shows it gone), set that post to draft and say so.
+   If plan prints "no bundle left that stays past this day" (few bundles last 7+ days), leave that day open: the next DAY
+   run tries again with the new shop. Only when an open day is 2 days away or closer, run `spot.py plan <day> 1 repeat`, which
+   may re-feature a bundle last shown 7+ days before (still in the shop past that day). Never leave tomorrow empty.
 3. **Threads queue.** Keep a conversation post at 12:15 PM (12:45 PM Sat/Sun) for each of the next 7 days. Write new ones in
    the brand's voice: one question that's easy to answer, about buying habits, favorite skins, OG items, the code (at most
    one in four posts, with `#EpicPartner` at the end, never first); never news, never a fact that isn't in today's shop data. Record each in

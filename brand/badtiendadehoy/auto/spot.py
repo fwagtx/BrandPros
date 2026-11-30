@@ -30,13 +30,13 @@ def sdir(day):
     return os.path.join(BRAND, "spot", day)
 
 
-def plan(first, days):
+def plan(first, days, mode=""):
     api = os.path.join(BRAND, "spot", "_api"); os.makedirs(api, exist_ok=True)
     for lang, name in (("es-419", "shop_es.json"), ("en", "shop_en.json")):
         req = urllib.request.Request(f"https://fortnite-api.com/v2/shop?language={lang}", headers={"User-Agent": "badtiendadehoy"})
         with urllib.request.urlopen(req, timeout=60) as r:
             open(os.path.join(api, name), "wb").write(r.read())
-    sh("python3", "-I", os.path.join(ENGINE, "spot_prep.py"), api, os.path.join(BRAND, "spot"), os.path.join(HERE, "ledger.json"), first, days)
+    sh("python3", "-I", os.path.join(ENGINE, "spot_prep.py"), api, os.path.join(BRAND, "spot"), os.path.join(HERE, "ledger.json"), first, days, *([mode] if mode else []))
 
 
 def mix(d, day):
@@ -179,6 +179,6 @@ def done(day):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "plan":
-        plan(sys.argv[2], sys.argv[3])
+        plan(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     else:
         {"build": build, "check": check, "ship": ship, "done": done}[cmd](sys.argv[2])

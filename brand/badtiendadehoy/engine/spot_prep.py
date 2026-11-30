@@ -18,7 +18,12 @@ fecha = lambda d: f"{d.day} de {MESES[d.month - 1]}"
 day = lambda s: datetime.datetime.fromisoformat(s.replace("Z", "+00:00")).date()
 en = json.load(open(os.path.join(API, "shop_en.json")))["data"]
 es = {x["offerId"]: x for x in json.load(open(os.path.join(API, "shop_es.json")))["data"]["entries"]}
-used = {r["bundle"] for r in (json.load(open(LEDGER)) if os.path.exists(LEDGER) else []) if r.get("kind") == "spot"}
+REPEAT = len(sys.argv) > 6 and sys.argv[6] == "repeat"   # emergency only: allow bundles last featured 7+ days before the day
+_spots = [r for r in (json.load(open(LEDGER)) if os.path.exists(LEDGER) else []) if r.get("kind") == "spot"]
+used = {r["bundle"] for r in _spots}
+last_shown = {}
+for r in _spots:
+    last_shown[r["bundle"]] = max(last_shown.get(r["bundle"], ""), r["day"])
 
 
 def fetch(url, path):
@@ -40,7 +45,8 @@ for x in en["entries"]:
     if not s: continue
     name = bundle_name(s["bundle"]["name"])
     save = x["regularPrice"] - x["finalPrice"]
-    if name in seen or name in used or save < 1000: continue
+    if name in seen or save < 1000: continue
+    if name in used and not REPEAT: continue
     seen.add(name)
     cands.append(dict(x=x, s=s, name=name, save=save, out=day(x["outDate"])))
 
@@ -49,7 +55,8 @@ for k in range(DAYS):
     d = FIRST + datetime.timedelta(days=k)
     if os.path.exists(os.path.join(ROOT, d.isoformat(), "spot.json")):
         continue                                          # already planned (or built) for that day
-    ok = [c for c in cands if c["out"] > d]               # still in the shop the day after it posts
+    ok = [c for c in cands if c["out"] > d                # still in the shop the day after it posts
+          and (c["name"] not in used or (d - datetime.date.fromisoformat(last_shown[c["name"]])).days >= 7)]
     if not ok:
         print(f"{d}: no bundle left that stays past this day"); continue
     c = sorted(ok, key=lambda c: (c["out"], -c["save"]))[0]
