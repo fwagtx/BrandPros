@@ -1,0 +1,807 @@
+{
+ "duration": 268.5,
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "One-Punch Man Bundle: 3800 (listed 11900), in 2026-11-24 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "One-Punch Man Bundle",
+    "\"final\": 3800, \"regular\": 11900, \"in\": \"2026-11-24\", \"out\": \"2026-11-27\"",
+    "Saitama",
+    "Genos",
+    "Terrible Tornado"
+   ]
+  },
+  {
+   "text": "Genos entry 1500",
+   "source": "week.json",
+   "match": [
+    "Genos",
+    "\"final\": 1500, \"regular\": 1500, \"in\": \"2026-11-24\", \"out\": \"2026-11-27\""
+   ]
+  },
+  {
+   "text": "One-Punch Man Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "One-Punch Man Bundle"
+   ]
+  },
+  {
+   "text": "Solo Leveling:ARISE Bundle: 4500 (listed 9500), in 2026-11-28 out 2026-12-02",
+   "source": "week.json",
+   "match": [
+    "Solo Leveling:ARISE Bundle",
+    "\"final\": 4500, \"regular\": 9500, \"in\": \"2026-11-28\", \"out\": \"2026-12-02\"",
+    "Sung Jinwoo",
+    "Blood-Red Commander Igris",
+    "Cha Hae-In"
+   ]
+  },
+  {
+   "text": "Cha Hae-In entry 1800",
+   "source": "week.json",
+   "match": [
+    "Cha Hae-In",
+    "\"final\": 1800, \"regular\": 1800, \"in\": \"2026-11-28\", \"out\": \"2026-12-02\""
+   ]
+  },
+  {
+   "text": "Persona 5 Royal Bundle: 3800 (listed 9600), in 2026-11-25 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "Persona 5 Royal Bundle",
+    "\"final\": 3800, \"regular\": 9600, \"in\": \"2026-11-25\", \"out\": \"2026-11-29\"",
+    "Joker (P5R)",
+    "Panther (P5R)"
+   ]
+  },
+  {
+   "text": "Amazing Digital Circus Bundle: 3400 (listed 7100), in 2026-11-25 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Amazing Digital Circus Bundle",
+    "\"final\": 3400, \"regular\": 7100, \"in\": \"2026-11-25\", \"out\": \"2026-11-28\"",
+    "Pomni",
+    "Jax"
+   ]
+  },
+  {
+   "text": "Addison Rae Bundle: 3600 (listed 7600), in 2026-11-25 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Addison Rae Bundle",
+    "\"final\": 3600, \"regular\": 7600, \"in\": \"2026-11-25\", \"out\": \"2026-11-28\"",
+    "Addison Rae",
+    "Famous Addison Rae"
+   ]
+  },
+  {
+   "text": "KizunaAI Bundle: 3200 (listed 6100), in 2026-11-26 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "KizunaAI Bundle",
+    "\"final\": 3200, \"regular\": 6100, \"in\": \"2026-11-26\", \"out\": \"2026-11-29\"",
+    "KizunaAI",
+    "Jersey KizunaAI"
+   ]
+  },
+  {
+   "text": "Puss in Boots Bundle: 2400 (listed 4700), in 2026-11-27 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Puss in Boots Bundle",
+    "\"final\": 2400, \"regular\": 4700, \"in\": \"2026-11-27\", \"out\": \"2026-12-03\"",
+    "Death (Puss in Boots)"
+   ]
+  },
+  {
+   "text": "Black Ice Legends Pack: 2500 (listed 7400), in 2026-11-27 out 2026-11-29",
+   "source": "week.json",
+   "match": [
+    "Black Ice Legends Pack",
+    "\"final\": 2500, \"regular\": 7400, \"in\": \"2026-11-27\", \"out\": \"2026-11-29\"",
+    "Icebound Midas",
+    "Permafrost Raider",
+    "Ice Crystal"
+   ]
+  },
+  {
+   "text": "Daft Punk Bundle: 3200 (listed 7700), in 2026-11-28 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Daft Punk Bundle",
+    "\"final\": 3200, \"regular\": 7700, \"in\": \"2026-11-28\", \"out\": \"2026-12-01\"",
+    "GM08",
+    "TB3"
+   ]
+  },
+  {
+   "text": "Doki Doki Literature Club! Bundle: 1800 (listed 3600), in 2026-11-28 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Doki Doki Literature Club! Bundle",
+    "\"final\": 1800, \"regular\": 3600, \"in\": \"2026-11-28\", \"out\": \"2026-12-04\"",
+    "Yuri",
+    "Sayori",
+    "Natsuki"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: 3200 (listed 7000), in 2026-11-29 out 2026-12-08",
+   "source": "week.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"final\": 3200, \"regular\": 7000, \"in\": \"2026-11-29\", \"out\": \"2026-12-08\"",
+    "Scott Pilgrim",
+    "Ramona Flowers"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"out\": \"2026-12-08\""
+   ]
+  },
+  {
+   "text": "Becky Lynch & Bianca Belair Bundle: 2400 (listed 4200), in 2026-11-26 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "Becky Lynch & Bianca Belair Bundle",
+    "\"final\": 2400, \"regular\": 4200, \"in\": \"2026-11-26\", \"out\": \"2026-11-28\"",
+    "Becky Lynch",
+    "Bianca Belair"
+   ]
+  },
+  {
+   "text": "John Cena Bundle: 2000 (listed 2700), in 2026-11-26 out 2026-11-28",
+   "source": "week.json",
+   "match": [
+    "John Cena Bundle",
+    "\"final\": 2000, \"regular\": 2700, \"in\": \"2026-11-26\", \"out\": \"2026-11-28\"",
+    "John Cena"
+   ]
+  },
+  {
+   "text": "Undertaker & Cody Rhodes Bundle: 2800 (listed 6300), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Undertaker & Cody Rhodes Bundle",
+    "\"final\": 2800, \"regular\": 6300, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Undertaker",
+    "Cody Rhodes"
+   ]
+  },
+  {
+   "text": "Stone Cold Steve Austin Bundle: 2000 (listed 2700), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Stone Cold Steve Austin Bundle",
+    "\"final\": 2000, \"regular\": 2700, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Stone Cold Steve Austin"
+   ]
+  },
+  {
+   "text": "Liv Morgan Bundle: 1800 (listed 2300), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Liv Morgan Bundle",
+    "\"final\": 1800, \"regular\": 2300, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Liv Morgan"
+   ]
+  },
+  {
+   "text": "MrSavage Bundle: 2800 (listed 5400), in 2026-11-25 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "MrSavage Bundle",
+    "\"final\": 2800, \"regular\": 5400, \"in\": \"2026-11-25\", \"out\": \"2026-11-27\"",
+    "MrSavage",
+    "Savage Siren"
+   ]
+  },
+  {
+   "text": "TheGrefg Bundle: 1800 (listed 2600), in 2026-11-25 out 2026-11-27",
+   "source": "week.json",
+   "match": [
+    "TheGrefg Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-11-25\", \"out\": \"2026-11-27\"",
+    "TheGrefg"
+   ]
+  },
+  {
+   "text": "Clix Bundle: 2800 (listed 5400), in 2026-11-28 out 2026-11-30",
+   "source": "week.json",
+   "match": [
+    "Clix Bundle",
+    "\"final\": 2800, \"regular\": 5400, \"in\": \"2026-11-28\", \"out\": \"2026-11-30\"",
+    "Clix",
+    "Sparx"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: 3800 (listed 5900), in 2026-11-30 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"final\": 3800, \"regular\": 5900, \"in\": \"2026-11-30\", \"out\": \"2026-12-03\"",
+    "Asta",
+    "Noelle",
+    "Yuno"
+   ]
+  },
+  {
+   "text": "Platinum Gaga entry 1800",
+   "source": "week.json",
+   "match": [
+    "Platinum Gaga",
+    "\"final\": 1800, \"regular\": 1800, \"in\": \"2026-11-30\", \"out\": \"2026-12-03\""
+   ]
+  },
+  {
+   "text": "Big Chuggus Bundle 2000 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Big Chuggus Bundle",
+    "\"final\": 2000, \"regular\": 4500, \"in\": \"2026-11-30\", \"out\": \"2026-12-01\"",
+    "Big Chuggus"
+   ]
+  },
+  {
+   "text": "49 bundles with an in date 2026-11-24..2026-11-30",
+   "source": "week.json",
+   "match": [
+    "Addison Rae Bundle",
+    "Amazing Digital Circus Bundle",
+    "Arctic Command Bundle",
+    "Arctic Renegades Bundle",
+    "Becky Lynch & Bianca Belair Bundle",
+    "Big Chuggus Bundle",
+    "Birds of a Feather Bundle",
+    "Black Clover Bundle",
+    "Black Ice Legends Pack",
+    "Cat Gamer Bundle",
+    "Chess Kingdom Bundle",
+    "Chica Bundle",
+    "Clix Bundle",
+    "Daft Punk Bundle",
+    "Dawning Apocalypse Bundle",
+    "Doki Doki Literature Club! Bundle",
+    "EXTRA POINT BUNDLE",
+    "Eternal Arcana Bundle",
+    "Fae Ballet Bundle",
+    "Ferrari Bundle",
+    "Free Range Bundle",
+    "Get Flocked Bundle",
+    "Good Night, Sweet Dreams Bundle",
+    "Hail To The King Bundle",
+    "Hoppers Bundle",
+    "John Cena Bundle",
+    "King of the Boom Bundle",
+    "KizunaAI Bundle",
+    "Liv Morgan Bundle",
+    "Lost Dolls Bundle",
+    "Metal Menace Bundle",
+    "MrSavage Bundle",
+    "Nightburn Highwire Bundle",
+    "Oathbound Royalty Bundle",
+    "One-Punch Man Bundle",
+    "Outback & Beyond Bundle",
+    "Penalty Patrol Bundle",
+    "Persona 5 Royal Bundle",
+    "Puss in Boots Bundle",
+    "Renegade Ref Bundle",
+    "Roses & Ruin Bundle",
+    "Scott Pilgrim Bundle",
+    "Sisters of the Heart Bundle",
+    "Solo Leveling:ARISE Bundle",
+    "Stone Cold Steve Austin Bundle",
+    "Sunspot Bundle",
+    "TheGrefg Bundle",
+    "ULTIMATE RUSH BUNDLE",
+    "Undertaker & Cody Rhodes Bundle"
+   ]
+  },
+  {
+   "text": "Assault Trooper: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Assault Trooper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Absolute Zero: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Absolute Zero\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Arctic Assassin: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Arctic Assassin\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Sky Stalker: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sky Stalker\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Whistle Warrior: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Whistle Warrior\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Striped Soldier: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Striped Soldier\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Ludwig: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ludwig\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Heidi: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Heidi\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "The Ice Queen: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"The Ice Queen\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Hayseed: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Hayseed\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Sunflower: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sunflower\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Guild: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Guild\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Velocity: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Velocity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Doggo: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Doggo\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Desert Dominator: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Desert Dominator\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Mecha Team Leader: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mecha Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Catastrophe: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Catastrophe\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Snakepit: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snakepit\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Big Chuggus Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Big Chuggus Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Daft Punk Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Daft Punk Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Fae Ballet Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Fae Ballet Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Liv Morgan Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Liv Morgan Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Stone Cold Steve Austin Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Stone Cold Steve Austin Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Undertaker & Cody Rhodes Bundle out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Undertaker & Cody Rhodes Bundle",
+    "\"out\": \"2026-12-01\""
+   ]
+  },
+  {
+   "text": "Fae Ballet Bundle: 1700 (listed 2500), in 2026-11-29 out 2026-12-01",
+   "source": "week.json",
+   "match": [
+    "Fae Ballet Bundle",
+    "\"final\": 1700, \"regular\": 2500, \"in\": \"2026-11-29\", \"out\": \"2026-12-01\"",
+    "Snowdancer"
+   ]
+  }
+ ],
+ "text": [
+  "NOV 24 - NOV 30 / THIS WEEK'S / ITEM SHOP",
+  "BIGGEST BUNDLE / ONE-PUNCH MAN",
+  "BIGGEST BUNDLE OF THE WEEK",
+  "ONE-PUNCH MAN · 3,800 V-BUCKS",
+  "SAITAMA",
+  "GENOS",
+  "TERRIBLE TORNADO",
+  "PRICIEST / SOLO LEVELING",
+  "PRICIEST BUNDLE",
+  "SOLO LEVELING · 4,500",
+  "SUNG JINWOO",
+  "BLOOD-RED COMMANDER IGRIS",
+  "CHA HAE-IN",
+  "NEW THIS WEEK / FRESH IN / THE SHOP",
+  "NEW THIS WEEK",
+  "PERSONA 5 ROYAL · 3,800",
+  "JOKER (P5R)",
+  "PANTHER (P5R)",
+  "DIGITAL CIRCUS · 3,400",
+  "POMNI",
+  "JAX",
+  "ADDISON RAE · 3,600 V-BUCKS",
+  "ADDISON RAE",
+  "FAMOUS ADDISON RAE",
+  "KIZUNAAI · 3,200 V-BUCKS",
+  "KIZUNAAI",
+  "JERSEY KIZUNAAI",
+  "PUSS IN BOOTS · 2,400",
+  "DEATH (PUSS IN BOOTS)",
+  "BLACK ICE LEGENDS PACK · 2,500",
+  "ICEBOUND MIDAS",
+  "PERMAFROST RAIDER",
+  "ICE CRYSTAL",
+  "DAFT PUNK · 3,200 V-BUCKS",
+  "GM08",
+  "TB3",
+  "DOKI DOKI · 1,800",
+  "YURI",
+  "SAYORI",
+  "NATSUKI",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "SCOTT PILGRIM · 3,200 V-BUCKS",
+  "SCOTT PILGRIM",
+  "RAMONA FLOWERS",
+  "WWE WEEK / FIVE WWE / BUNDLES",
+  "WWE WEEK",
+  "BECKY LYNCH + BIANCA BELAIR",
+  "BECKY LYNCH",
+  "BIANCA BELAIR",
+  "JOHN CENA · 2,000 V-BUCKS",
+  "JOHN CENA",
+  "UNDERTAKER + CODY RHODES · 2,800",
+  "UNDERTAKER",
+  "CODY RHODES",
+  "STONE COLD STEVE AUSTIN · 2,000",
+  "STONE COLD STEVE AUSTIN",
+  "LIV MORGAN · 1,800 V-BUCKS",
+  "LIV MORGAN",
+  "CREATORS / CREATOR / BUNDLES",
+  "CREATOR BUNDLES",
+  "MRSAVAGE · 2,800 V-BUCKS",
+  "MRSAVAGE",
+  "SAVAGE SIREN",
+  "THEGREFG · 1,800 V-BUCKS",
+  "THEGREFG",
+  "CLIX · 2,800 V-BUCKS",
+  "CLIX",
+  "SPARX",
+  "NEW TODAY / FRESH THIS / MORNING",
+  "NEW TODAY",
+  "BLACK CLOVER · 3,800 V-BUCKS",
+  "ASTA",
+  "NOELLE",
+  "YUNO",
+  "PLATINUM GAGA · 1,800 V-BUCKS",
+  "PLATINUM GAGA",
+  "BIG CHUGGUS · 2,000 V-BUCKS",
+  "BIG CHUGGUS",
+  "49 / NEW BUNDLES THIS WEEK",
+  "OG CHECK / CHAPTER 1 / RETURNS",
+  "OG CHECK",
+  "CHAPTER 1 OGS THIS WEEK",
+  "ASSAULT TROOPER",
+  "ABSOLUTE ZERO",
+  "ARCTIC ASSASSIN",
+  "SKY STALKER",
+  "HEIDI",
+  "LUDWIG",
+  "STRIPED SOLDIER",
+  "WHISTLE WARRIOR",
+  "THE ICE QUEEN",
+  "GUILD",
+  "HAYSEED",
+  "SUNFLOWER",
+  "DOGGO",
+  "VELOCITY",
+  "DESERT DOMINATOR",
+  "MECHA TEAM LEADER",
+  "CATASTROPHE",
+  "SNAKEPIT",
+  "LEAVING SOON / IN THE SHOP / UNTIL DEC 1",
+  "LEAVING SOON",
+  "UNTIL DEC 1",
+  "SNOWDANCER",
+  "QUICK RECAP / ONE-PUNCH MAN · SOLO LEVELING / WWE · BLACK CLOVER",
+  "RECAP",
+  "THIS IS THIS WEEK'S FORTNITE ITEM",
+  "SHOP!",
+  "ONE-PUNCH MAN,",
+  "SOLO LEVELING,",
+  "PERSONA 5,",
+  "A WHOLE WEEK OF WWE,",
+  "AND BLACK CLOVER TODAY.",
+  "SEVEN DAYS OF THE SHOP,",
+  "FROM NOVEMBER 24TH TO NOVEMBER 30TH,",
+  "WITH EVERY PRICE,",
+  "STRAIGHT FROM EPIC'S OWN ITEM SHOP",
+  "DATA.",
+  "LET'S GET INTO IT!",
+  "FIRST,",
+  "THE BIGGEST NEW BUNDLE OF THE",
+  "WEEK.",
+  "THE ONE-PUNCH MAN BUNDLE!",
+  "SAITAMA,",
+  "GENOS AND TERRIBLE TORNADO,",
+  "WITH 18 ITEMS IN TOTAL.",
+  "THAT'S THE MOST IN ANY NEW",
+  "BUNDLE THIS WEEK.",
+  "LISTED AT 11,900 V-BUCKS,",
+  "IT WAS 3,800.",
+  "THAT'S 8,100 UNDER THE LISTED PRICE,",
+  "THE BIGGEST GAP OF THE WEEK.",
+  "GENOS WAS ALSO SOLD ON HIS",
+  "OWN FOR 1,500.",
+  "IT WENT LIVE ON NOVEMBER 24TH,",
+  "AND IT WAS IN THE SHOP",
+  "UNTIL NOVEMBER 27TH.",
+  "THE PRICIEST NEW BUNDLE,",
+  "THOUGH,",
+  "WAS A DIFFERENT ONE.",
+  "THE SOLO LEVELING:ARISE BUNDLE,",
+  "WITH SUNG JINWOO,",
+  "BLOOD-RED COMMANDER IGRIS AND CHA HAE-IN,",
+  "FOR 4,500 V-BUCKS,",
+  "LISTED AT 9,500.",
+  "CHA HAE-IN IS ALSO SOLD ON",
+  "HER OWN,",
+  "FOR 1,800.",
+  "IT WENT LIVE ON NOVEMBER 28TH,",
+  "AND IT'S IN THE SHOP UNTIL",
+  "DECEMBER 2ND.",
+  "NOW,",
+  "THE REST OF THE NEW STUFF,",
+  "DAY BY DAY.",
+  "ON NOVEMBER 25TH,",
+  "THE PERSONA 5 ROYAL BUNDLE,",
+  "WITH JOKER AND PANTHER.",
+  "3,800 V-BUCKS,",
+  "LISTED AT 9,600,",
+  "UNTIL NOVEMBER 29TH.",
+  "SAME DAY,",
+  "THE AMAZING DIGITAL CIRCUS BUNDLE,",
+  "WITH POMNI AND JAX,",
+  "FOR 3,400.",
+  "AND THE ADDISON RAE BUNDLE,",
+  "FOR 3,600,",
+  "LISTED AT 7,600.",
+  "BOTH OF THOSE WERE IN THE",
+  "SHOP UNTIL NOVEMBER 28TH.",
+  "ON NOVEMBER 26TH,",
+  "THE KIZUNAAI BUNDLE,",
+  "WITH KIZUNAAI AND JERSEY KIZUNAAI,",
+  "FOR 3,200 V-BUCKS,",
+  "ON NOVEMBER 27TH,",
+  "THE PUSS IN BOOTS BUNDLE,",
+  "WITH DEATH,",
+  "FOR 2,400,",
+  "LISTED AT 4,700.",
+  "DECEMBER 3RD.",
+  "THE BLACK ICE LEGENDS PACK,",
+  "WITH ICEBOUND MIDAS,",
+  "PERMAFROST RAIDER AND ICE CRYSTAL,",
+  "FOR 2,500,",
+  "LISTED AT 7,400.",
+  "ON NOVEMBER 28TH,",
+  "THE DAFT PUNK BUNDLE,",
+  "WITH GM08 AND TB3,",
+  "LISTED AT 7,700.",
+  "DECEMBER 1ST.",
+  "THE DOKI DOKI LITERATURE CLUB!",
+  "BUNDLE,",
+  "WITH YURI,",
+  "SAYORI AND NATSUKI,",
+  "FOR 1,800,",
+  "UNTIL DECEMBER 4TH.",
+  "IF YOU'RE GRABBING ANY OF THESE,",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "ON NOVEMBER 29TH,",
+  "THE SCOTT PILGRIM BUNDLE,",
+  "WITH SCOTT PILGRIM AND RAMONA FLOWERS,",
+  "LISTED AT 7,000.",
+  "THAT ONE IS IN THE SHOP",
+  "UNTIL DECEMBER 8TH,",
+  "THE LONGEST OF ANY NEW BUNDLE",
+  "THIS WEEK.",
+  "IT WAS ALSO A HUGE WEEK",
+  "FOR WWE.",
+  "BECKY LYNCH AND BIANCA BELAIR,",
+  "FOR 2,400 V-BUCKS,",
+  "AND THE JOHN CENA BUNDLE,",
+  "FOR 2,000.",
+  "BOTH WERE IN THE SHOP UNTIL",
+  "NOVEMBER 28TH.",
+  "THEN ON NOVEMBER 29TH,",
+  "THREE MORE.",
+  "UNDERTAKER AND CODY RHODES,",
+  "FOR 2,800,",
+  "LISTED AT 6,300.",
+  "STONE COLD STEVE AUSTIN,",
+  "FOR 2,000,",
+  "AND LIV MORGAN,",
+  "ALL THREE ARE IN THE SHOP",
+  "UNTIL DECEMBER 1ST.",
+  "CREATORS GOT THEIR BUNDLES TOO.",
+  "THE MRSAVAGE BUNDLE,",
+  "FOR 2,800 V-BUCKS,",
+  "AND THE THEGREFG BUNDLE,",
+  "AND ON NOVEMBER 28TH,",
+  "THE CLIX BUNDLE,",
+  "WITH CLIX AND SPARX,",
+  "FOR 2,800.",
+  "AND TODAY'S SHOP BROUGHT ANOTHER BATCH.",
+  "THE BLACK CLOVER BUNDLE,",
+  "WITH ASTA,",
+  "NOELLE AND YUNO.",
+  "LISTED AT 5,900,",
+  "PLATINUM GAGA,",
+  "UNTIL DECEMBER 3RD.",
+  "AND THE BIG CHUGGUS BUNDLE,",
+  "BUT ONLY UNTIL DECEMBER 1ST.",
+  "ADD IT ALL UP,",
+  "AND 49 NEW BUNDLES WENT LIVE",
+  "THE OG CHECK.",
+  "18 CHAPTER 1 OUTFITS WERE IN",
+  "THE SHOP THIS WEEK.",
+  "FROM CHAPTER 1,",
+  "SEASON 1,",
+  "ASSAULT TROOPER,",
+  "ABSOLUTE ZERO AND ARCTIC ASSASSIN.",
+  "AND SKY STALKER,",
+  "FROM SEASON 4.",
+  "HEIDI,",
+  "LUDWIG,",
+  "STRIPED SOLDIER AND WHISTLE WARRIOR,",
+  "FROM SEASON 6.",
+  "AND THE ICE QUEEN,",
+  "FROM SEASON 7.",
+  "GUILD,",
+  "HAYSEED AND SUNFLOWER,",
+  "FROM SEASON 8.",
+  "DOGGO AND VELOCITY,",
+  "FROM SEASON 9.",
+  "DESERT DOMINATOR AND MECHA TEAM LEADER,",
+  "ALSO FROM SEASON 9.",
+  "AND FROM SEASON X,",
+  "CATASTROPHE AND SNAKEPIT.",
+  "HAYSEED,",
+  "SUNFLOWER AND SNAKEPIT WERE IN THE",
+  "SHOP ALL SEVEN DAYS.",
+  "LAST THING:",
+  "A LOT IS LEAVING SOON.",
+  "DAFT PUNK,",
+  "LIV MORGAN,",
+  "BIG CHUGGUS AND THE FAE BALLET",
+  "BUNDLE ARE ALL IN THE SHOP",
+  "QUICK RECAP.",
+  "BIGGEST BUNDLE:",
+  "ONE-PUNCH MAN.",
+  "PRICIEST:",
+  "IN THE SHOP UNTIL DECEMBER 2ND.",
+  "NEW TODAY:",
+  "BLACK CLOVER.",
+  "49 NEW BUNDLES IN SEVEN DAYS,",
+  "AND 18 CHAPTER 1 OGS IN",
+  "THE SHOP.",
+  "WHICH BUNDLE DID YOU GRAB THIS",
+  "WEEK?",
+  "TELL ME IN THE COMMENTS!",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}
