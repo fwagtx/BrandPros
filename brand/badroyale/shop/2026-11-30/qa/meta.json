@@ -1,0 +1,252 @@
+{
+ "duration": 39.31,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (nov 30): Black Clover for 3,800 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "355 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 355"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Black Clover Bundle: 3800 V-Bucks, regular 5900",
+   "source": "shop.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 5900"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"inDate\": \"2026-11-30T"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: 2,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"regularPrice\": 5900",
+    "\"finalPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: in the shop until dec 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"outDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Asta: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Asta",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Asta: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Asta",
+    "\"inDate\": \"2026-11-30T"
+   ]
+  },
+  {
+   "text": "Asta: in the shop until dec 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Asta",
+    "\"outDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Asta: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Asta",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Noelle: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Noelle",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Noelle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Noelle",
+    "\"inDate\": \"2026-11-30T"
+   ]
+  },
+  {
+   "text": "Noelle: in the shop until dec 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Noelle",
+    "\"outDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Noelle: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Noelle",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: 3200 V-Bucks, regular 8800",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8800"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "A$AP Rocky Bundle: 5,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "Introduced in Chapter 7, Season 5."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Assault Trooper: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Assault Trooper",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Assault Trooper: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Assault Trooper",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Assault Trooper: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Assault Trooper",
+    "\"outDate\": \"2026-11-30T23:59:59"
+   ]
+  },
+  {
+   "text": "Assault Trooper: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-11-30T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Ludwig: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ludwig",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Ludwig: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ludwig",
+    "\"outDate\": \"2026-11-30T23:59:59"
+   ]
+  },
+  {
+   "text": "Ludwig: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-11-30T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Ludwig: og · chapter 1, season 6 🔥",
+   "source": "shop.json",
+   "match": [
+    "Ludwig",
+    "Introduced in Chapter 1, Season 6."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,800",
+  "2,000",
+  "1,800",
+  "355 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,100 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 3 ⏰",
+  "BLACK CLOVER",
+  "FROM CHAPTER 7, SEASON 4",
+  "ASTA",
+  "NOELLE",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,600 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "A$AP ROCKY",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "ASSAULT TROOPER",
+  "OG · CHAPTER 1, SEASON 6 🔥",
+  "LUDWIG",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "800",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "nov 30",
+  " "
+ ]
+}

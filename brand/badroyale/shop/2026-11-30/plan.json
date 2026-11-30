@@ -1,0 +1,302 @@
+{
+ "date": "2026-11-30",
+ "dateLabel": "nov 30",
+ "offers": 355,
+ "picks": [
+  {
+   "key": "Black_Clover_Bundle",
+   "name": "Black Clover Bundle",
+   "kind": "bundle",
+   "final": 3800,
+   "regular": 5900,
+   "in": "2026-11-30",
+   "out": "2026-12-03",
+   "c1": "6f0b83",
+   "c2": "7c1d8f",
+   "count": 11,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "2,100 V-Bucks below regular 🔥",
+    "in the shop until dec 3 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Black Clover Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Black Clover Bundle",
+      "\"inDate\": \"2026-11-30T"
+     ]
+    },
+    {
+     "text": "Black Clover Bundle: 2,100 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Black Clover Bundle",
+      "\"regularPrice\": 5900",
+      "\"finalPrice\": 3800"
+     ]
+    },
+    {
+     "text": "Black Clover Bundle: in the shop until dec 3 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Black Clover Bundle",
+      "\"outDate\": \"2026-12-03T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_MimicGlean",
+   "name": "Asta",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-11-30",
+   "out": "2026-12-03",
+   "c1": "6f0b83",
+   "c2": "7c1d8f",
+   "count": 4,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 3 ⏰",
+    "from chapter 7, season 4"
+   ],
+   "claims": [
+    {
+     "text": "Asta: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Asta",
+      "\"inDate\": \"2026-11-30T"
+     ]
+    },
+    {
+     "text": "Asta: in the shop until dec 3 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Asta",
+      "\"outDate\": \"2026-12-03T"
+     ]
+    },
+    {
+     "text": "Asta: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "Asta",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_SlumpAfter",
+   "name": "Noelle",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-11-30",
+   "out": "2026-12-03",
+   "c1": "6f0b83",
+   "c2": "7c1d8f",
+   "count": 3,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 3 ⏰",
+    "from chapter 7, season 4"
+   ],
+   "claims": [
+    {
+     "text": "Noelle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Noelle",
+      "\"inDate\": \"2026-11-30T"
+     ]
+    },
+    {
+     "text": "Noelle: in the shop until dec 3 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Noelle",
+      "\"outDate\": \"2026-12-03T"
+     ]
+    },
+    {
+     "text": "Noelle: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "Noelle",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "AAP_Rocky_Bundle",
+   "name": "A$AP Rocky Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 8800,
+   "in": "2026-11-06",
+   "out": "2026-12-06",
+   "c1": "b93034",
+   "c2": "3c0002",
+   "count": 13,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "5,600 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "A$AP Rocky Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "\"regularPrice\": 8800",
+      "\"finalPrice\": 3200"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "A$AP Rocky Bundle: 5,600 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "\"regularPrice\": 8800",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "A$AP Rocky Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "Introduced in Chapter 7, Season 5."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_015_Athena_Commando_F",
+   "name": "Assault Trooper",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-11-24",
+   "out": "2026-11-30",
+   "c1": "ca531d",
+   "c2": "c22d1a",
+   "count": 1,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Assault Trooper: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Assault Trooper",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Assault Trooper: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Assault Trooper",
+      "\"outDate\": \"2026-11-30T23:59:59"
+     ]
+    },
+    {
+     "text": "Assault Trooper: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-11-30T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_225_Athena_Commando_M_Octoberfest",
+   "name": "Ludwig",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-11-23",
+   "out": "2026-11-30",
+   "c1": "d9bb7f",
+   "c2": "b47940",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 6 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Ludwig: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Ludwig",
+      "\"outDate\": \"2026-11-30T23:59:59"
+     ]
+    },
+    {
+     "text": "Ludwig: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-11-30T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Ludwig: og · chapter 1, season 6 🔥",
+     "source": "shop.json",
+     "match": [
+      "Ludwig",
+      "Introduced in Chapter 1, Season 6."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Black_Clover_Bundle",
+  "Character_MimicGlean",
+  "Character_SlumpAfter"
+ ],
+ "newCount": 96,
+ "music": {
+  "style": "bounce",
+  "bpm": 116,
+  "hook": "impact",
+  "seed": 80318,
+  "card": 8,
+  "variant": "bounce-a"
+ }
+}
