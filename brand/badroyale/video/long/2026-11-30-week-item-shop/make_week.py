@@ -336,6 +336,6 @@ json.dump({"youtubeTitle": yt,
                       "five WWE bundles, MrSavage, TheGrefg and Clix, today's Black Clover Bundle, "
                       f"and {len(og)} Chapter 1 OGs, with every price.\n\nWhich bundle did you grab this week? Tell me in the comments 👇\n\nUse code BAD in the Item Shop 💛\n\n{{chapters}}\n\n#Fortnite #FortniteItemShop #OnePunchMan",
            "tags": ["fortnite", "fortnite item shop", "item shop this week", "one punch man fortnite", "solo leveling fortnite", "wwe fortnite", "black clover fortnite", "fortnite og skins"],
-           "thumb": {"lines": ["THIS WEEK'S"], "big": "ITEM SHOP", "chip": "NOV 24 - NOV 30",
+           "thumb": {"lines": ["THIS WEEK"], "big": "ITEM SHOP", "chip": "NOV 24 - NOV 30",
                      "chars": [featured("Saitama"), featured("Asta")]}}, open(D + "/post.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "phrases,", len(S), "segments,", len(C), "claims,", sum(len(x["text"].split()) for x in P), "words")
