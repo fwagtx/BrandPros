@@ -165,7 +165,7 @@ def auto_lines(ep, seed, hook="greet"):
                     f"¡{n}! Del capítulo uno… {p}.",
                     f"{n}… de los clásicos, a {p}."]
             if leaving:
-                opts = [f"Ojo con {n}: es un clásico del capítulo uno… y se va hoy.", f"{n}, otro clásico… y se va hoy."] + opts[2:]
+                opts = [f"¡{n}! Un clásico… y se va hoy.", f"{n}, otro clásico… y se va hoy."] + opts[2:]   # short: long names must fit ~4.5 s
             lines.append(dict(text=opts[og_n % len(opts)]))
         elif "llegó el" in caps and "se va" in caps:
             lines.append(dict(text=f"{n}: llegó ayer… y ya se va hoy."))
