@@ -486,10 +486,10 @@
    "date": "2026-11-27",
    "series": "s1 pacotões",
    "network": "instagram",
-   "views": 4,
-   "reach": 4,
-   "retention": 50.0,
-   "avg_watch_s": 7.8,
+   "views": 13,
+   "reach": 5,
+   "retention": 71.4,
+   "avg_watch_s": 6.1,
    "interactions": 0
   },
   {
@@ -541,9 +541,9 @@
    "date": "2026-11-28",
    "series": "s1 mais caros",
    "network": "instagram",
-   "views": 156,
-   "reach": 139,
-   "retention": 52.5,
+   "views": 160,
+   "reach": 140,
+   "retention": 52.1,
    "avg_watch_s": 12.1,
    "interactions": 3
   },
@@ -561,19 +561,19 @@
    "date": "2026-11-28",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 92
+   "views": 94
   },
   {
    "date": "2026-11-28",
    "series": "s1 mais caros",
    "network": "tiktok",
-   "views": 99
+   "views": 101
   },
   {
    "date": "2026-11-28",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 106
+   "views": 110
   },
   {
    "date": "2026-11-25",
@@ -597,39 +597,39 @@
    "date": "2026-11-29",
    "series": "s1 voltou pra loja",
    "network": "instagram",
-   "views": 142,
-   "reach": 123,
-   "retention": 59.0,
-   "avg_watch_s": 6.9,
+   "views": 149,
+   "reach": 128,
+   "retention": 60.2,
+   "avg_watch_s": 6.7,
    "interactions": 0
   },
   {
    "date": "2026-11-29",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 193,
-   "reach": 169,
-   "retention": 61.4,
-   "avg_watch_s": 9.3,
-   "interactions": 2
+   "views": 228,
+   "reach": 197,
+   "retention": 60.8,
+   "avg_watch_s": 10.0,
+   "interactions": 3
   },
   {
    "date": "2026-11-29",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 61
+   "views": 74
   },
   {
    "date": "2026-11-29",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 106
+   "views": 142
   },
   {
    "date": "2026-11-29",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 87
+   "views": 119
   },
   {
    "date": "2026-11-30",
@@ -637,6 +637,62 @@
    "network": "youtube",
    "views": null,
    "voice": "B"
+  },
+  {
+   "date": "2026-11-30",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 131,
+   "reach": 111,
+   "retention": 63.2,
+   "avg_watch_s": 7.1,
+   "interactions": 2
+  },
+  {
+   "date": "2026-11-30",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 136,
+   "reach": 121,
+   "retention": 54.0,
+   "avg_watch_s": 10.7,
+   "interactions": 2
+  },
+  {
+   "date": "2026-11-30",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 188,
+   "reach": 164,
+   "retention": 62.4,
+   "avg_watch_s": 7.8,
+   "interactions": 2
+  },
+  {
+   "date": "2026-11-30",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 98
+  },
+  {
+   "date": "2026-11-30",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 69
+  },
+  {
+   "date": "2026-11-30",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 74
+  },
+  {
+   "date": "2026-11-28",
+   "series": "long og25",
+   "network": "youtube",
+   "views": 312,
+   "note": "channel daily views that day",
+   "voice": "A"
   }
  ],
  "notes": [
@@ -687,6 +743,10 @@
   {
    "date": "2026-11-30",
    "review": "Week review. Instagram fully recovered: 29 Nov reels 115/142/193 (sai hoje 193 is the best non-outlier reel so far). TikTok partly recovered: 26 Nov trough 22-55, 28 Nov 92-106, 29 Nov 61-106 at 18 h; prior week 99-256. The dip came and went without any change, so it reads as a distribution swing, not a content problem. TikTok best-time data puts 14:00 among the weakest afternoon hours, yet our 14:30 short leads TikTok most days, so posting times are not the lever. The 'voltou pra loja' angle led TikTok on 5 of the 6 days it ran (232, 256, 227, 138, 106). Week variable (one change): the returning-outfits angle is the default 14:30 short every day when 5+ fresh returning outfits exist; the weekday rotation is the fallback. Measure: 14:30 TikTok views this week vs last week. Voice: B today (A: 17, 18, 23, 28 Nov; B: 21, 25, 30 Nov). Watch: the long video repeats its top 5 (Patrulheira de Assalto #1 on 25, 28 and 30 Nov); candidate for next week's variable."
+  },
+  {
+   "date": "2026-12-01",
+   "review": "Instagram healthy: 29 Nov 115/149/228, 30 Nov 131/136/188 at 18 h. TikTok recovering: 28 Nov 94/101/110, 29 Nov 74/142/119 (voltou top), 30 Nov 98/69/74 at 18 h (first day of the week test; too early). YouTube channel views by long-video day: A 235 (17), 206 (18), 323 (23), 312 (28); B 463 (21), 241 (25), 30 Nov not synced. TikTok +3 followers 29-30 Nov. Keep all. Change none (test week running). Test: Wednesday's long video is voice B #4; then compare the voices."
   }
  ]
 }
