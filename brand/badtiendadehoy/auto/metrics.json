@@ -53,11 +53,10 @@
   "day": "2026-11-25",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=x9JZql3WBT4",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 1021,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1080,
   "avg_view_duration": 11,
-  "likes": 8,
-  "comments": 0
+  "likes": 8
  },
  {
   "key": "shop:2026-11-25|threads",
@@ -159,11 +158,10 @@
   "day": "2026-11-25",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=l0jf194skT0",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 932,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1181,
   "avg_view_duration": 8,
-  "likes": 4,
-  "comments": 1
+  "likes": 6
  },
  {
   "key": "long:2026-11-25|youtube",
@@ -171,11 +169,10 @@
   "day": "2026-11-25",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=FORATrxWJxw",
-  "as_of": "2026-11-27T10:35-06:00",
-  "views": null,
-  "avg_view_duration": null,
-  "likes": null,
-  "comments": null
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 13,
+  "avg_view_duration": 30,
+  "likes": 0
  },
  {
   "key": "shop:2026-11-26|youtube",
@@ -183,11 +180,10 @@
   "day": "2026-11-26",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=phEGkgbzFjE",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 391,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1031,
   "avg_view_duration": 11,
-  "likes": 2,
-  "comments": 0
+  "likes": 5
  },
  {
   "key": "spot:2026-11-25|threads",
@@ -315,11 +311,10 @@
   "day": "2026-11-26",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=s8U0w0rJ1W0",
-  "as_of": "2026-11-27T10:35-06:00",
-  "views": null,
-  "avg_view_duration": null,
-  "likes": null,
-  "comments": null
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1182,
+  "avg_view_duration": 7,
+  "likes": 8
  },
  {
   "key": "shop:2026-11-27|youtube",
@@ -327,11 +322,10 @@
   "day": "2026-11-27",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=v1CISC4rbvw",
-  "as_of": "2026-11-27T10:35-06:00",
-  "views": null,
-  "avg_view_duration": null,
-  "likes": null,
-  "comments": null
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 957,
+  "avg_view_duration": 12,
+  "likes": 8
  },
  {
   "key": "followers:2026-11-27",
@@ -502,12 +496,10 @@
   "day": "2026-11-28",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=i-tDc-9JGZk",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": null,
-  "avg_view_duration": null,
-  "likes": null,
-  "comments": null,
-  "note": "not reported yet"
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1,
+  "avg_view_duration": 0,
+  "likes": 0
  },
  {
   "key": "followers:2026-11-29",
@@ -529,12 +521,12 @@
   "day": "2026-11-30",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgWKIr4BipA/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 140,
-  "skip_rate": 52.9,
-  "avg_watch_time": 7.277,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 157,
+  "skip_rate": 53.3,
+  "avg_watch_time": 7.611,
   "interactions": 2,
-  "reach": 118,
+  "reach": 130,
   "variant": "stat"
  },
  {
@@ -543,12 +535,12 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgVX7QNB_t2/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 169,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 182,
   "skip_rate": 45.2,
-  "avg_watch_time": 7.09,
+  "avg_watch_time": 7.14,
   "interactions": 1,
-  "reach": 156
+  "reach": 169
  },
  {
   "key": "spot:2026-11-29|facebook",
@@ -556,8 +548,8 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1167376899563260/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 133,
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 134,
   "avg_time_watched": 3
  },
  {
@@ -569,5 +561,122 @@
   "as_of": "2026-11-30T09:28-06:00",
   "views": 0,
   "avg_time_watched": 0
+ },
+ {
+  "key": "spot:2026-11-27|youtube",
+  "kind": "spot",
+  "day": "2026-11-27",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=QP1Jd6jlsbo",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1052,
+  "avg_view_duration": 10,
+  "likes": 8
+ },
+ {
+  "key": "shop:2026-11-28|youtube",
+  "kind": "shop",
+  "day": "2026-11-28",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=npdDp3mTLMc",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 586,
+  "avg_view_duration": 17,
+  "likes": 3
+ },
+ {
+  "key": "spot:2026-11-28|youtube",
+  "kind": "spot",
+  "day": "2026-11-28",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=InT67XQDPgU",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 835,
+  "avg_view_duration": 7,
+  "likes": 6
+ },
+ {
+  "key": "shop:2026-11-29|youtube",
+  "kind": "shop",
+  "day": "2026-11-29",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=cAhFPgxBJKg",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 705,
+  "avg_view_duration": 11,
+  "likes": 5
+ },
+ {
+  "key": "spot:2026-11-29|youtube",
+  "kind": "spot",
+  "day": "2026-11-29",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=-dbPm7AGgK4",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1001,
+  "avg_view_duration": 8,
+  "likes": 6
+ },
+ {
+  "key": "shop:2026-11-30|youtube",
+  "kind": "shop",
+  "day": "2026-11-30",
+  "network": "youtube",
+  "url": "https://www.youtube.com/watch?v=1Tk5qN_SDW8",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 37,
+  "avg_view_duration": 13,
+  "likes": 0
+ },
+ {
+  "key": "spot:2026-11-30|instagram",
+  "kind": "spot",
+  "day": "2026-11-30",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgX8pE0S0-6/",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 111,
+  "skip_rate": 54.0,
+  "avg_watch_time": 6.228,
+  "interactions": 1,
+  "reach": 102
+ },
+ {
+  "key": "shop:2026-12-01|instagram",
+  "kind": "shop",
+  "day": "2026-12-01",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgYuzwCg8RH/",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 14,
+  "skip_rate": 42.9,
+  "avg_watch_time": 5.678,
+  "interactions": 0,
+  "reach": 14,
+  "variant": "greet"
+ },
+ {
+  "key": "spot:2026-11-30|facebook",
+  "kind": "spot",
+  "day": "2026-11-30",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1187907297150869/",
+  "as_of": "2026-12-01T10:35-06:00",
+  "views": 1,
+  "avg_time_watched": 5
+ },
+ {
+  "key": "followers:2026-12-01",
+  "kind": "followers",
+  "day": "2026-12-01",
+  "network": "all",
+  "url": null,
+  "as_of": "2026-12-01T10:35-06:00",
+  "tiktok": 0.0,
+  "instagram": 1.0,
+  "youtube": 12.0,
+  "facebook": 0.0,
+  "threads": 0.0,
+  "note": "raw evolution values (YTEV01 12 on Nov 30 and Dec 1)"
  }
 ]

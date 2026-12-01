@@ -137,7 +137,7 @@ P = `TZ=America/Chicago date +%F` (the publish day; the video goes out at 4:00 P
    followers (TKEV07, IGEV01, YTEV01, FBEV17, THEV01). Match posts to the ledger by caption start and date; write the numbers
    into auto/metrics.json (one row per post per network, updated in place). Never invent a number: a metric Metricool
    doesn't return stays empty.
-2b. **Lote del día: keep 7 days of videos queued on every network** (owner, 2026-11-25: "make sure you are scheduling
+2b. **Lote del día: keep up to 7 days of videos queued on every network (never fewer than 3)** (owner, 2026-11-25: "make sure you are scheduling
    videos for all platforms"). Check `getScheduledPosts` for the 11:30 AM slots of today+1 … today+7 (posts containing
    `Lote del día:`). For the missing days: `python3 brand/badtiendadehoy/auto/spot.py plan <first missing day> <days>`
    (it fetches the live shop and only plans a bundle that is still in the shop the day after it posts), then for each planned
@@ -146,6 +146,7 @@ P = `TZ=America/Chicago date +%F` (the publish day; the video goes out at 4:00 P
    with the one call in `spot/DAY/posts.json` (all five networks in one post, rule 9), verify the five providers, `spot.py done DAY`.
    Days queued before 2026-11-25 noon are five separate posts (one per network); leave them as they are.
    At most 3 new per run. If a queued bundle's leave date moves earlier (fetch shows it gone), set that post to draft and say so.
+   Most bundles stay 4-5 days, so the queue often runs 4-6 days ahead, which is fine and keeps newer bundles for later days.
    If plan prints "no bundle left that stays past this day" (few bundles last 7+ days), leave that day open: the next DAY
    run tries again with the new shop. Only when an open day is 2 days away or closer, run `spot.py plan <day> 1 repeat`, which
    may re-feature a bundle last shown 7+ days before (still in the shop past that day). Never leave tomorrow empty.

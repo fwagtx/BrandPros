@@ -62,3 +62,11 @@ had < 72 h.
   since the single-bundle format holds IG viewers better. Needs a template variant before it can run.
 - Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
   shows nothing; the disclosure stays in the caption (#EpicPartner).
+
+## 2026-12-01 (DAY run, YouTube data back)
+- YouTube Shorts are the brand's engine: every Short from Nov 25-29 has 586-1,182 views (Lote del día 835-1,182; shop
+  586-1,080; avg view 7-17 s), subscribers 12. The two long videos have 13 and 1 views: long-form isn't finding viewers yet
+  (new channel, little search traffic). Keep the Wed/Sat long video (owner asked for long-form) but watch it; idea for the
+  weekly review: test a shorter long video (8 bundles, ~3 min) or a Shorts-style title.
+- Lote del día queue: most bundles last 4-5 days, so a 7-day queue keeps running out; the target is now "up to 7, never
+  fewer than 3" (PLAYBOOK 2b).
