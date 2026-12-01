@@ -518,5 +518,33 @@
   "match": "Lunes de honestidad",
   "topic": "skin vs gesto",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-01",
+  "at": "2026-11-30T18:49:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 1 de diciembre 🛒",
+  "experiment": "E1-hook",
+  "variant": "greet",
+  "hook": "greet",
+  "music": "bounce",
+  "items": [
+   "Ironmouse",
+   "Defensora de ataque mecha",
+   "Fiestero",
+   "Mercenario de SOMBRA",
+   "Falsa medusa",
+   "Sorbelia",
+   "Ala escarchada",
+   "Undertaker",
+   "Dusa"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]
