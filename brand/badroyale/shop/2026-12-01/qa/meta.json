@@ -1,0 +1,245 @@
+{
+ "duration": 36.77,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 1): Ironmouse for 3,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "324 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 324"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Ironmouse Bundle: 3400 V-Bucks, regular 7600",
+   "source": "shop.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 7600"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"inDate\": \"2026-12-01T"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: 4,200 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"regularPrice\": 7600",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Ironmouse Bundle",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Valkyrie: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Valkyrie: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "\"inDate\": \"2026-12-01T"
+   ]
+  },
+  {
+   "text": "Valkyrie: in the shop until dec 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "\"outDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Valkyrie: og · chapter 1, season 5 🔥",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "Introduced in Chapter 1, Season 5."
+   ]
+  },
+  {
+   "text": "Ali-A: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ali-A",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Ali-A: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ali-A",
+    "\"inDate\": \"2026-12-01T"
+   ]
+  },
+  {
+   "text": "Ali-A: in the shop until dec 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ali-A",
+    "\"outDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Ali-A: from chapter 3, season 2",
+   "source": "shop.json",
+   "match": [
+    "Ali-A",
+    "Introduced in Chapter 3, Season 2."
+   ]
+  },
+  {
+   "text": "Chopper: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Chopper: og · chapter 1, season 5 🔥",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "Introduced in Chapter 1, Season 5."
+   ]
+  },
+  {
+   "text": "Chopper: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "\"inDate\": \"2026-12-01T"
+   ]
+  },
+  {
+   "text": "Chopper: biker brigade set",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "Biker Brigade"
+   ]
+  },
+  {
+   "text": "Big Chuggus: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Big Chuggus",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Big Chuggus: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Big Chuggus",
+    "\"outDate\": \"2026-12-01T23:59:59"
+   ]
+  },
+  {
+   "text": "Big Chuggus: added nov 30 🆕",
+   "source": "shop.json",
+   "match": [
+    "Big Chuggus",
+    "\"inDate\": \"2026-11-30T"
+   ]
+  },
+  {
+   "text": "Big Chuggus: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-01T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Professor Slurpo: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Professor Slurpo",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Professor Slurpo: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Professor Slurpo",
+    "\"outDate\": \"2026-12-01T23:59:59"
+   ]
+  },
+  {
+   "text": "Professor Slurpo: added nov 30 🆕",
+   "source": "shop.json",
+   "match": [
+    "Professor Slurpo",
+    "\"inDate\": \"2026-11-30T"
+   ]
+  },
+  {
+   "text": "Professor Slurpo: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-01T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,400",
+  "2,000",
+  "1,800",
+  "324 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "4,200 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 7, SEASON 4",
+  "IRONMOUSE",
+  "IN THE SHOP UNTIL DEC 3 ⏰",
+  "OG · CHAPTER 1, SEASON 5 🔥",
+  "VALKYRIE",
+  "FROM CHAPTER 3, SEASON 2",
+  "ALI-A",
+  "BIKER BRIGADE SET",
+  "CHOPPER",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "ADDED NOV 30 🆕",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "BIG CHUGGUS",
+  "PROFESSOR SLURPO",
+  "WHAT ARE YOU BUYING? 👇",
+  "1,200",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 1",
+  " "
+ ]
+}

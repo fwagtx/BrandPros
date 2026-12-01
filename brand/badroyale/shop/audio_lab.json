@@ -315,6 +315,13 @@
    "seed": 80318,
    "duration": 39.31,
    "metrics": null
+  },
+  {
+   "day": "2026-12-01",
+   "variant": "house-a",
+   "seed": 14155,
+   "duration": 36.77,
+   "metrics": null
   }
  ],
  "evolutions": []
