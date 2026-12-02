@@ -1,5 +1,5 @@
 {
- "total": 273.948,
+ "total": 275.109,
  "scenes": [
   {
    "id": "intro",
@@ -67,29 +67,29 @@
   {
    "id": "b8",
    "start": 195.573,
-   "dur": 25.483,
+   "dur": 26.645,
    "voice_at": 196.073,
-   "voice_len": 23.883
+   "voice_len": 25.045
   },
   {
    "id": "b9",
-   "start": 221.056,
+   "start": 222.217,
    "dur": 22.469,
-   "voice_at": 221.556,
+   "voice_at": 222.717,
    "voice_len": 20.869
   },
   {
    "id": "top",
-   "start": 243.525,
+   "start": 244.686,
    "dur": 12.633,
-   "voice_at": 243.925,
+   "voice_at": 245.086,
    "voice_len": 10.833
   },
   {
    "id": "outro",
-   "start": 256.157,
+   "start": 257.319,
    "dur": 17.791,
-   "voice_at": 256.557,
+   "voice_at": 257.719,
    "voice_len": 11.39
   }
  ]

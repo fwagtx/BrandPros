@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Build 1 failed counts_ok: b5 Scott Pilgrim 'Trae trece objetos' heard 'tres' (2nd time) and b8 said 'el lote de lotes Messi' (Epic names it 'Lotes Messi'). Fixed in code: bundle_name strips 'Lotes (de)', 13 items -> 'Son trece objetos en total'. Build 2 PASS but b8 'costaría' heard 'que salía' even on the clean voice -> reworded to 'Por separado, todo junto costaría' -> heard right (0.77). Final AUTO CHECKS PASS (speech, counts, chapters, thumb, -14 LUFS, 4:35). All 10 bundles verified vs shop data (prices, item counts, outDate); 'llegó hoy' only on Olivia Rodrigo, Messi, PAC-MAN (inDate 2026-12-02). Podium A$AP Rocky 64%, Ironmouse 55.3%, Lil' Uzi Vert 54.9%. Sheet: real art, struck regular price, saving, date on every card; no overlap. Thumbnail TOP 10 LOTES / AHORRA HASTA 5,600 reads at a glance."
+}
