@@ -617,13 +617,13 @@
    "date": "2026-11-29",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 74
+   "views": 78
   },
   {
    "date": "2026-11-29",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 142
+   "views": 145
   },
   {
    "date": "2026-11-29",
@@ -635,56 +635,57 @@
    "date": "2026-11-30",
    "series": "long og25",
    "network": "youtube",
-   "views": null,
-   "voice": "B"
+   "views": 317,
+   "voice": "B",
+   "note": "channel published-video views that day"
   },
   {
    "date": "2026-11-30",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 131,
-   "reach": 111,
-   "retention": 63.2,
-   "avg_watch_s": 7.1,
-   "interactions": 2
-  },
-  {
-   "date": "2026-11-30",
-   "series": "s1 voltou pra loja",
-   "network": "instagram",
-   "views": 136,
-   "reach": 121,
-   "retention": 54.0,
-   "avg_watch_s": 10.7,
-   "interactions": 2
-  },
-  {
-   "date": "2026-11-30",
-   "series": "sai hoje",
-   "network": "instagram",
-   "views": 188,
-   "reach": 164,
-   "retention": 62.4,
+   "views": 171,
+   "reach": 147,
+   "retention": 61.4,
    "avg_watch_s": 7.8,
+   "interactions": 4
+  },
+  {
+   "date": "2026-11-30",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 178,
+   "reach": 161,
+   "retention": 54.9,
+   "avg_watch_s": 10.6,
+   "interactions": 4
+  },
+  {
+   "date": "2026-11-30",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 237,
+   "reach": 208,
+   "retention": 59.4,
+   "avg_watch_s": 8.7,
    "interactions": 2
   },
   {
    "date": "2026-11-30",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 98
+   "views": 122
   },
   {
    "date": "2026-11-30",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 69
+   "views": 90
   },
   {
    "date": "2026-11-30",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 74
+   "views": 97
   },
   {
    "date": "2026-11-28",
@@ -693,6 +694,58 @@
    "views": 312,
    "note": "channel daily views that day",
    "voice": "A"
+  },
+  {
+   "date": "2026-12-01",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 156,
+   "reach": 142,
+   "retention": 56.3,
+   "avg_watch_s": 11.4,
+   "interactions": 4
+  },
+  {
+   "date": "2026-12-01",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 93,
+   "reach": 82,
+   "retention": 53.6,
+   "avg_watch_s": 7.5,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-01",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 0,
+   "note": "not published: Instagram 'Fatal' and Facebook 500 ProcessingFailedError"
+  },
+  {
+   "date": "2026-12-01",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 66
+  },
+  {
+   "date": "2026-12-01",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 102
+  },
+  {
+   "date": "2026-12-01",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 105
+  },
+  {
+   "date": "2026-12-02",
+   "series": "long og25",
+   "network": "youtube",
+   "views": null,
+   "voice": "B"
   }
  ],
  "notes": [
@@ -747,6 +800,10 @@
   {
    "date": "2026-12-01",
    "review": "Instagram healthy: 29 Nov 115/149/228, 30 Nov 131/136/188 at 18 h. TikTok recovering: 28 Nov 94/101/110, 29 Nov 74/142/119 (voltou top), 30 Nov 98/69/74 at 18 h (first day of the week test; too early). YouTube channel views by long-video day: A 235 (17), 206 (18), 323 (23), 312 (28); B 463 (21), 241 (25), 30 Nov not synced. TikTok +3 followers 29-30 Nov. Keep all. Change none (test week running). Test: Wednesday's long video is voice B #4; then compare the voices."
+  },
+  {
+   "date": "2026-12-02",
+   "review": "FAILED: 1 Dec 16:30 'sai hoje' did not publish on Instagram ('Fatal') or Facebook (500 ProcessingFailedError); TikTok and YouTube published. The items left the shop at 18:00 CT that day, so it was not reposted. Instagram 30 Nov 171/178/237 views; TikTok steady 66-122 per short (30 Nov 122/90/97, 1 Dec 66/102/105 at 18 h). Test week 14:30 'voltou' on TikTok: 90 (30 Nov), 102 (1 Dec, 18 h) - not a standout yet. YouTube channel published-video views: 29 Nov 292, 30 Nov 317 (voice B long day). Voice tally after today: A 4 (17, 18, 23, 28 Nov), B 4 (21, 25, 30 Nov, 2 Dec); compare on Friday once 2 Dec has 48 h. Keep all. Change none. Test: voice comparison Friday."
   }
  ]
 }
