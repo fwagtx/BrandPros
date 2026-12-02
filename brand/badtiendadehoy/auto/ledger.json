@@ -602,5 +602,13 @@
    "Pac-man"
   ],
   "minutes": 4.6
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-09T12:15:00-06:00",
+  "post_id": "451269803",
+  "match": "Mitad de semana 🛒",
+  "topic": "revisas la tienda diario o cuando te avisan",
+  "mentions_code": false
  }
 ]

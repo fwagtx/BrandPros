@@ -5,8 +5,8 @@
   "day": "2026-11-24",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7711863755369450766",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 50,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 52,
   "likes": 1,
   "note": "photo post"
  },
@@ -16,7 +16,7 @@
   "day": "2026-11-25",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7711902505306721550",
-  "as_of": "2026-11-27T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0,
   "comments": 0,
@@ -29,12 +29,12 @@
   "day": "2026-11-25",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgJQ-cECPYX/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 16,
-  "skip_rate": 71.4,
-  "avg_watch_time": 2.351,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 17,
+  "skip_rate": 73.3,
+  "avg_watch_time": 2.372,
   "interactions": 0,
-  "reach": 13,
+  "reach": 14,
   "variant": "greet"
  },
  {
@@ -43,9 +43,9 @@
   "day": "2026-11-25",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/3084388121897097/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 29,
-  "avg_time_watched": 7
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 31,
+  "avg_time_watched": 6
  },
  {
   "key": "shop:2026-11-25|youtube",
@@ -64,7 +64,7 @@
   "day": "2026-11-25",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgJQ7fyh84Q",
-  "as_of": "2026-11-26T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": null,
   "replies": null,
   "likes": null
@@ -75,7 +75,7 @@
   "day": "2026-11-24",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgI_wcdiKc0",
-  "as_of": "2026-11-26T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 2,
   "replies": null,
   "likes": null
@@ -86,7 +86,7 @@
   "day": "2026-11-25",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7712163403187506446",
-  "as_of": "2026-11-27T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0,
   "comments": 0,
@@ -99,7 +99,7 @@
   "day": "2026-11-26",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7712276737073106189",
-  "as_of": "2026-11-27T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0,
   "comments": 0,
@@ -111,12 +111,12 @@
   "day": "2026-11-25",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgLE4f6z1-3/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 108,
-  "skip_rate": 52.9,
-  "avg_watch_time": 6.411,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 109,
+  "skip_rate": 53.4,
+  "avg_watch_time": 6.356,
   "interactions": 0,
-  "reach": 101
+  "reach": 102
  },
  {
   "key": "shop:2026-11-26|instagram",
@@ -124,12 +124,12 @@
   "day": "2026-11-26",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgL3QEsvfyS/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 18,
-  "skip_rate": 58.8,
-  "avg_watch_time": 5.833,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 19,
+  "skip_rate": 61.1,
+  "avg_watch_time": 5.555,
   "interactions": 0,
-  "reach": 17,
+  "reach": 18,
   "variant": "stat"
  },
  {
@@ -138,7 +138,7 @@
   "day": "2026-11-25",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1467909391364508/",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 30,
   "avg_time_watched": 2
  },
@@ -148,9 +148,9 @@
   "day": "2026-11-26",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2044803436207564/",
-  "as_of": "2026-11-28T10:35-06:00",
-  "views": 7,
-  "avg_time_watched": 6
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 10,
+  "avg_time_watched": 4
  },
  {
   "key": "spot:2026-11-25|youtube",
@@ -191,7 +191,7 @@
   "day": "2026-11-25",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgLEpSZBfmP",
-  "as_of": "2026-11-26T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": null,
   "replies": null,
   "likes": null
@@ -202,7 +202,7 @@
   "day": "2026-11-25",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgLJrasCCEx",
-  "as_of": "2026-11-26T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": null,
   "replies": null,
   "likes": null
@@ -213,8 +213,8 @@
   "day": "2026-11-26",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgL3KwChrAl",
-  "as_of": "2026-11-26T10:35-06:00",
-  "views": 2,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 3,
   "replies": null,
   "likes": null
  },
@@ -238,7 +238,7 @@
   "day": "2026-11-26",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7712534163756207374",
-  "as_of": "2026-11-27T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0,
   "comments": 0,
@@ -250,7 +250,7 @@
   "day": "2026-11-27",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7712645488121597215",
-  "as_of": "2026-11-27T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0,
   "comments": 0,
@@ -263,12 +263,12 @@
   "day": "2026-11-26",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgNpkFoBC1w/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 118,
-  "skip_rate": 51.9,
-  "avg_watch_time": 6.038,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 119,
+  "skip_rate": 51.4,
+  "avg_watch_time": 6.023,
   "interactions": 2,
-  "reach": 107,
+  "reach": 108,
   "saves": 1
  },
  {
@@ -277,12 +277,12 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgOa6lnOf_Z/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 106,
-  "skip_rate": 61.2,
-  "avg_watch_time": 5.814,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 107,
+  "skip_rate": 61.6,
+  "avg_watch_time": 5.773,
   "interactions": 1,
-  "reach": 98,
+  "reach": 99,
   "variant": "greet"
  },
  {
@@ -291,7 +291,7 @@
   "day": "2026-11-26",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/993166323411729/",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 9,
   "avg_time_watched": 5
  },
@@ -301,9 +301,9 @@
   "day": "2026-11-27",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/28415473541459414/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 8,
-  "avg_time_watched": 10
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 10,
+  "avg_time_watched": 8
  },
  {
   "key": "spot:2026-11-26|youtube",
@@ -347,12 +347,12 @@
   "day": "2026-11-27",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgQOSsYTCom/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 152,
-  "skip_rate": 41.7,
-  "avg_watch_time": 10.531,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 153,
+  "skip_rate": 41.4,
+  "avg_watch_time": 10.629,
   "interactions": 3,
-  "reach": 131,
+  "reach": 132,
   "saves": 1
  },
  {
@@ -361,12 +361,12 @@
   "day": "2026-11-28",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgRA3fshwgV/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 117,
-  "skip_rate": 52.3,
-  "avg_watch_time": 8.051,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 118,
+  "skip_rate": 52.7,
+  "avg_watch_time": 7.985,
   "interactions": 0,
-  "reach": 110,
+  "reach": 111,
   "variant": "stat"
  },
  {
@@ -375,7 +375,7 @@
   "day": "2026-11-27",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2247846489445875/",
-  "as_of": "2026-11-30T09:28-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 187,
   "avg_time_watched": 4
  },
@@ -385,8 +385,8 @@
   "day": "2026-11-28",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1693676239165176/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 20,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 22,
   "avg_time_watched": 3
  },
  {
@@ -395,7 +395,7 @@
   "day": "2026-11-27",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7712905216080743693",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0
  },
@@ -405,7 +405,7 @@
   "day": "2026-11-28",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713018911570152718",
-  "as_of": "2026-11-28T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0
  },
@@ -429,12 +429,12 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgTmBLvAzOP/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 132,
-  "skip_rate": 59.3,
-  "avg_watch_time": 15.501,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 133,
+  "skip_rate": 59.7,
+  "avg_watch_time": 15.385,
   "interactions": 0,
-  "reach": 108,
+  "reach": 109,
   "variant": "greet"
  },
  {
@@ -443,12 +443,12 @@
   "day": "2026-11-28",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgSzBPOBCiF/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 160,
-  "skip_rate": 44.1,
-  "avg_watch_time": 7.246,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 161,
+  "skip_rate": 44.4,
+  "avg_watch_time": 7.209,
   "interactions": 1,
-  "reach": 152
+  "reach": 153
  },
  {
   "key": "shop:2026-11-29|facebook",
@@ -456,9 +456,9 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1980384592940945/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 3,
-  "avg_time_watched": 4
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 6,
+  "avg_time_watched": 2
  },
  {
   "key": "spot:2026-11-28|facebook",
@@ -466,9 +466,9 @@
   "day": "2026-11-28",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1620914962619145/",
-  "as_of": "2026-11-29T10:35-06:00",
-  "views": 1,
-  "avg_time_watched": 6
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 3,
+  "avg_time_watched": 3
  },
  {
   "key": "spot:2026-11-28|tiktok",
@@ -476,7 +476,7 @@
   "day": "2026-11-28",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713276199706938638",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0
  },
@@ -486,7 +486,7 @@
   "day": "2026-11-29",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713391070855351565",
-  "as_of": "2026-11-29T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 0,
   "likes": 0
  },
@@ -521,7 +521,7 @@
   "day": "2026-11-30",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgWKIr4BipA/",
-  "as_of": "2026-12-01T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 157,
   "skip_rate": 53.3,
   "avg_watch_time": 7.611,
@@ -535,7 +535,7 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgVX7QNB_t2/",
-  "as_of": "2026-12-01T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 182,
   "skip_rate": 45.2,
   "avg_watch_time": 7.14,
@@ -548,8 +548,8 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1167376899563260/",
-  "as_of": "2026-12-01T10:35-06:00",
-  "views": 134,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 135,
   "avg_time_watched": 3
  },
  {
@@ -558,8 +558,8 @@
   "day": "2026-11-30",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1975598860490480/",
-  "as_of": "2026-11-30T09:28-06:00",
-  "views": 0,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 2,
   "avg_time_watched": 0
  },
  {
@@ -623,10 +623,10 @@
   "day": "2026-11-30",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=1Tk5qN_SDW8",
-  "as_of": "2026-12-01T10:35-06:00",
-  "views": 37,
-  "avg_view_duration": 13,
-  "likes": 0
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1080,
+  "avg_view_duration": 11,
+  "likes": 8
  },
  {
   "key": "spot:2026-11-30|instagram",
@@ -634,7 +634,7 @@
   "day": "2026-11-30",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgX8pE0S0-6/",
-  "as_of": "2026-12-01T10:35-06:00",
+  "as_of": "2026-12-02T10:40-06:00",
   "views": 111,
   "skip_rate": 54.0,
   "avg_watch_time": 6.228,
@@ -647,12 +647,12 @@
   "day": "2026-12-01",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgYuzwCg8RH/",
-  "as_of": "2026-12-01T10:35-06:00",
-  "views": 14,
-  "skip_rate": 42.9,
-  "avg_watch_time": 5.678,
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 30,
+  "skip_rate": 51.7,
+  "avg_watch_time": 8.969,
   "interactions": 0,
-  "reach": 14,
+  "reach": 29,
   "variant": "greet"
  },
  {
@@ -661,9 +661,9 @@
   "day": "2026-11-30",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1187907297150869/",
-  "as_of": "2026-12-01T10:35-06:00",
-  "views": 1,
-  "avg_time_watched": 5
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 2,
+  "avg_time_watched": 3
  },
  {
   "key": "followers:2026-12-01",
@@ -678,5 +678,333 @@
   "facebook": 0.0,
   "threads": 0.0,
   "note": "raw evolution values (YTEV01 12 on Nov 30 and Dec 1)"
+ },
+ {
+  "key": "shop:2026-12-02|instagram",
+  "kind": "shop",
+  "day": "2026-12-02",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgbTuVpM9-P/",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 44,
+  "skip_rate": 48.8,
+  "avg_watch_time": 6.417,
+  "interactions": 0,
+  "reach": 38
+ },
+ {
+  "key": "spot:2026-12-01|instagram",
+  "kind": "spot",
+  "day": "2026-12-01",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgahZnBJwzs/",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 112,
+  "skip_rate": 39.8,
+  "avg_watch_time": 7.794,
+  "interactions": 0,
+  "reach": 100
+ },
+ {
+  "key": "shop:2026-12-02|facebook",
+  "kind": "shop",
+  "day": "2026-12-02",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1534895908691531/",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 4,
+  "avg_time_watched": 3
+ },
+ {
+  "key": "spot:2026-12-01|facebook",
+  "kind": "spot",
+  "day": "2026-12-01",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1170469062206037/",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 188,
+  "avg_time_watched": 6
+ },
+ {
+  "key": "shop:2026-12-01|facebook",
+  "kind": "shop",
+  "day": "2026-12-01",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1005156772664991/",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 21,
+  "avg_time_watched": 8
+ },
+ {
+  "key": "shop:2026-12-02|tiktok",
+  "kind": "shop",
+  "day": "2026-12-02",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7714502819008580878",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "spot:2026-12-01|tiktok",
+  "kind": "spot",
+  "day": "2026-12-01",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7714389526889630989",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-12-01|tiktok",
+  "kind": "shop",
+  "day": "2026-12-01",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7714131435375971598",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "spot:2026-11-30|tiktok",
+  "kind": "spot",
+  "day": "2026-11-30",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7714018600713063693",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-11-30|tiktok",
+  "kind": "shop",
+  "day": "2026-11-30",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7713760605995388174",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "spot:2026-11-29|tiktok",
+  "kind": "spot",
+  "day": "2026-11-29",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7713647328309071118",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-12-02|threads",
+  "kind": "shop",
+  "day": "2026-12-02",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgbTuSsz-Yv",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 2,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-12-01|threads",
+  "kind": "threads",
+  "day": "2026-12-01",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgamcEiiH-3",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-12-01|threads",
+  "kind": "spot",
+  "day": "2026-12-01",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgahaNXBBCY",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "shop:2026-12-01|threads",
+  "kind": "shop",
+  "day": "2026-12-01",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgYu0GsNVXm",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 3,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-11-30|threads",
+  "kind": "threads",
+  "day": "2026-11-30",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgYBpuxlZ3A",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-11-30|threads",
+  "kind": "spot",
+  "day": "2026-11-30",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgX80DhNFPJ",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "shop:2026-11-30|threads",
+  "kind": "shop",
+  "day": "2026-11-30",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgWKJRqhNfJ",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-11-29|threads",
+  "kind": "threads",
+  "day": "2026-11-29",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgVgRiCFat6",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-11-29|threads",
+  "kind": "spot",
+  "day": "2026-11-29",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgVXup2pc6b",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 2,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "shop:2026-11-29|threads",
+  "kind": "shop",
+  "day": "2026-11-29",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgTmB9bB6oe",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-11-28|threads",
+  "kind": "threads",
+  "day": "2026-11-28",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgS7eqSCpTl",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-11-28|threads",
+  "kind": "spot",
+  "day": "2026-11-28",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgSzAkOh_BO",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "shop:2026-11-28|threads",
+  "kind": "shop",
+  "day": "2026-11-28",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgRAyIrITQg",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 2,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-11-27|threads",
+  "kind": "threads",
+  "day": "2026-11-27",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgQTREeiEuA",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-11-27|threads",
+  "kind": "spot",
+  "day": "2026-11-27",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgQOSzcusV5",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "shop:2026-11-27|threads",
+  "kind": "shop",
+  "day": "2026-11-27",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgOa7pDy5C6",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-11-26|threads",
+  "kind": "threads",
+  "day": "2026-11-26",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgNueIdDSz3",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-11-26|threads",
+  "kind": "spot",
+  "day": "2026-11-26",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgNplQPh6h4",
+  "as_of": "2026-12-02T10:40-06:00",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "followers:2026-12-02",
+  "kind": "followers",
+  "day": "2026-12-02",
+  "network": "all",
+  "url": null,
+  "as_of": "2026-12-02T10:40-06:00",
+  "tiktok": null,
+  "instagram": null,
+  "youtube": 12.0,
+  "facebook": 0.0,
+  "threads": null,
+  "note": "raw evolution values as Metricool returned them (TKEV07, IGEV01, YTEV01, FBEV17, THEV01); partial day"
  }
 ]
