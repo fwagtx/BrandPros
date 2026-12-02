@@ -1,0 +1,705 @@
+{
+ "shop_date": "2026-12-02",
+ "publish": "2026-12-02",
+ "publish_es": "2 de diciembre",
+ "bundles": [
+  {
+   "name": "A$AP Rocky",
+   "regular": 8800,
+   "price": 3200,
+   "save": 5600,
+   "pct": 64,
+   "count": 13,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": false,
+   "img": "img/b00.png",
+   "outfits": [
+    "Flacko Helicopter",
+    "Rocky Rugahand"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Flacko Helicopter",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Rocky Rugahand",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Propulsores de alta fidelidad",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "A$AP ROCKY X PUMA Suede 94 \"Black/White\"",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Helicóptero de Flacko",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Guanteletes de A$AP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Cohetes de A$AP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Helicopter",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Overwatch",
+   "regular": 8800,
+   "price": 4200,
+   "save": 4600,
+   "pct": 52,
+   "count": 18,
+   "out": "2026-12-04",
+   "out_es": "4 de diciembre",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Mercy",
+    "D.Va",
+    "Tracer"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Mercy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "D.Va",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Tracer",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Genji",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Alas de valquiria de Mercy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Alas de valquiria de Mercy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "Bastón caduceo",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Cercenador de Tokki",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "name": "Ironmouse",
+   "regular": 7600,
+   "price": 3400,
+   "save": 4200,
+   "pct": 55,
+   "count": 11,
+   "out": "2026-12-05",
+   "out_es": "5 de diciembre",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Ironmouse decora",
+    "Ironmouse"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Ironmouse decora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Ironmouse",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Ironmouse lombriz",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Espada del amor de Ironmouse",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "Bubi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Cry For Me",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "Hell Again",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "Modo Mouse",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "One Piece",
+   "regular": 8200,
+   "price": 4000,
+   "save": 4200,
+   "pct": 51,
+   "count": 15,
+   "out": "2026-12-05",
+   "out_es": "5 de diciembre",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Monkey D. Luffy",
+    "Nami",
+    "Usopp"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Monkey D. Luffy",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Nami",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Usopp",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Sombrero de paja de Luffy",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Pistola goma goma",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "Ráfaga de puñetazos",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "Mandarinas de Nami",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "Bastón del clima",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Lil' Uzi Vert",
+   "regular": 7100,
+   "price": 3200,
+   "save": 3900,
+   "pct": 55,
+   "count": 12,
+   "out": "2026-12-12",
+   "out_es": "12 de diciembre",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Lil Uzi Vert",
+    "Lil Uzi Vert de gira"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Lil Uzi Vert",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Lil Uzi Vert de gira",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Alas de Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Estrella de Lil Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Hacha de Picco",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "XO Tour Llif3",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "What You Saying",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b04_7.png",
+     "name": "Cuerdas de gira de Uzi",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Scott Pilgrim",
+   "regular": 7000,
+   "price": 3200,
+   "save": 3800,
+   "pct": 54,
+   "count": 13,
+   "out": "2026-12-08",
+   "out_es": "8 de diciembre",
+   "new": false,
+   "img": "img/b05.png",
+   "outfits": [
+    "Scott Pilgrim",
+    "Ramona Flowers"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "¡Vida extra para Scott!",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Bate de béisbol de titanio",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "El poder del amor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Portal del poder del amor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Martillo enorme",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Maleta subespacial",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Olivia Rodrigo",
+   "regular": 6100,
+   "price": 3200,
+   "save": 2900,
+   "pct": 48,
+   "count": 10,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": true,
+   "img": "img/b06.png",
+   "outfits": [
+    "Olivia Rodrigo SOUR",
+    "Olivia Rodrigo enamorada"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Olivia Rodrigo SOUR",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Olivia Rodrigo enamorada",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Bidón de pegatinas",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Alas de mariposa de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Guitarra de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Guitarra de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_6.png",
+     "name": "Voz de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_7.png",
+     "name": "Voz de Olivia",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Widowmaker y Kiriko",
+   "regular": 5000,
+   "price": 2400,
+   "save": 2600,
+   "pct": 52,
+   "count": 9,
+   "out": "2026-12-04",
+   "out_es": "4 de diciembre",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Widowmaker",
+    "Kiriko"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Widowmaker",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Kiriko",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "Colmillo de Widowmaker",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Beso de viuda",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Kitsune de Kiriko",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "Kunais de Kiriko",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "Pantuflas de Kitsune",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b07_7.png",
+     "name": "Tornado de ofuda",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "name": "Messi",
+   "regular": 5300,
+   "price": 2800,
+   "save": 2500,
+   "pct": 47,
+   "count": 7,
+   "out": "2026-12-05",
+   "out_es": "5 de diciembre",
+   "new": true,
+   "img": "img/b08.png",
+   "outfits": [
+    "Lionel Messi",
+    "Messi casual electrificante"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Lionel Messi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Messi casual electrificante",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Fútbol de lujo",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Golpe del GOAT",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "Llama del campeón",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "El 10",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_6.png",
+     "name": "Messi portátil",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Pac-man",
+   "regular": 4500,
+   "price": 2200,
+   "save": 2300,
+   "pct": 51,
+   "count": 6,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": true,
+   "img": "img/b09.png",
+   "outfits": [],
+   "types": [
+    "calzado",
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Pacpasos",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Amor por Pac-Man",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Aperitivos de PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_5.png",
+     "name": "Guantes de PAC-MAN",
+     "rarity": "gaminglegends"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "A$AP Rocky",
+  "Ironmouse",
+  "Lil' Uzi Vert"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Asap Rocky. Son trece objetos en total, con Flacko Helicopter, Rocky Rugahand… y más. Por separado costaría ocho mil ochocientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras cinco mil seiscientas! O sea, el sesenta y cuatro por ciento. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Overwatch. Trae dieciocho objetos, con Mercy, D.Va… y más. Por separado costaría ocho mil ochocientas monedas… y el lote está en cuatro mil doscientas. ¡Te ahorras cuatro mil seiscientas! O sea, el cincuenta y dos por ciento. Está disponible hasta el cuatro de diciembre."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Iron Mouse. Trae once objetos, con Iron Mouse decora, Iron Mouse… y más. Por separado costaría siete mil seiscientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras cuatro mil doscientas! O sea, el cincuenta y cinco por ciento. Está disponible hasta el cinco de diciembre."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de One Piece. Trae quince objetos, con Monkey D. Luffy, Nami… y más. Por separado costaría ocho mil doscientas monedas… y el lote está en cuatro mil. ¡Te ahorras cuatro mil doscientas! O sea, el cincuenta y uno por ciento. Está disponible hasta el cinco de diciembre."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Lil' Uzi Vert. Trae doce objetos, con Lil Uzi Vert, Lil Uzi Vert de gira… y más. Por separado costaría siete mil cien monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil novecientas! O sea, el cincuenta y cinco por ciento. Está disponible hasta el doce de diciembre."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Scott Pilgrim. Son trece objetos en total, con Scott Pilgrim, Ramona Flowers… y más. Por separado costaría siete mil monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y cuatro por ciento. Está disponible hasta el ocho de diciembre."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Olivia Rodrigo. Trae diez objetos, con Olivia Rodrigo SOUR, Olivia Rodrigo enamorada… y más. Por separado costaría seis mil cien monedas… y el lote está en tres mil doscientas. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y ocho por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Widowmaker y Kiriko. Trae nueve objetos, con Widowmaker, Kiriko… y más. Por separado costaría cinco mil monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras dos mil seiscientas! O sea, el cincuenta y dos por ciento. Está disponible hasta el cuatro de diciembre."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Messi. Trae siete objetos, con Lionel Messi, Messi casual electrificante… y más. Por separado, todo junto costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras dos mil quinientas! O sea, el cuarenta y siete por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el cinco de diciembre."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Pac man. Trae seis objetos… y más. Por separado costaría cuatro mil quinientas monedas… y el lote está en dos mil doscientas. ¡Te ahorras dos mil trescientas! O sea, el cincuenta y uno por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Lil' Uzi Vert. En segundo, Iron Mouse. ¡Y en primer lugar, Asap Rocky, con el sesenta y cuatro por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD en la tienda. ¡Nos vemos!"
+  }
+ ]
+}
