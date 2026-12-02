@@ -118,7 +118,7 @@ def bundle_name(raw):
     """Official bundle name without its 'Lote (de)' prefix, any case; ALL-CAPS names in sentence case
     ('LOTE PUNTO EXTRA' -> 'Punto extra')."""
     n = raw.strip()
-    for pre in ("lote de ", "lote "):
+    for pre in ("lotes de ", "lote de ", "lotes ", "lote "):   # Epic also names some "Lotes X" ("Lotes Messi")
         if n.lower().startswith(pre):
             n = n[len(pre):].strip()
             break
