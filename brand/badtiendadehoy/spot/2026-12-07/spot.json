@@ -1,0 +1,46 @@
+{
+ "day": "2026-12-07",
+ "day_es": "7 de diciembre",
+ "name": "Doki Doki Literature Club!",
+ "regular": 3600,
+ "price": 1800,
+ "save": 1800,
+ "pct": 50,
+ "count": 3,
+ "out": "2026-12-09",
+ "out_es": "9 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Yuri",
+  "Sayori"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "gaminglegends"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Doki Doki Literature Club!? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae tres objetos, con Yuri, Sayori… y más. Por separado costaría tres mil seiscientas monedas… y el lote está en mil ochocientas. ¡Te ahorras el cincuenta por ciento! Está en la tienda hasta el nueve de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-02"
+}
