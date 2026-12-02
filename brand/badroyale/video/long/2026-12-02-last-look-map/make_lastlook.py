@@ -260,7 +260,7 @@ json.dump({"youtubeTitle": yt,
                       "Straight from Epic's official map data.\n\nWhich spot will you miss the most? 👇\n\n"
                       "Use code BAD in the Item Shop 💛\n\n{chapters}\n\n#Fortnite #FortniteMap #FortniteChapter7",
            "tags": ["fortnite", "fortnite map", "fortnite map tour", "fortnite chapter 7", "fortnite chapter end event", "fortnite december 5", "fortnite locations"],
-           "thumb": {"lines": ["LAST LOOK"], "big": "THE MAP", "chip": "BEFORE DEC 5",
+           "thumb": {"lines": ["LAST LOOK", "AT THE"], "big": "MAP", "chip": "BEFORE DEC 5",
                      "pins": [list(W.px(p)) for p in pick],
                      "focus": [sum(W.px(p)[0] for p in pick) / 3, sum(W.px(p)[1] for p in pick) / 3]}},
           open(os.path.join(HERE, "post.json"), "w"), indent=1, ensure_ascii=False)
