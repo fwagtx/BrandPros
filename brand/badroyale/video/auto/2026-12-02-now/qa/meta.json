@@ -1,0 +1,94 @@
+{
+ "duration": 19.1,
+ "caption": "#EpicPartner Just dropped in the Item Shop: Messi Bundle",
+ "claims": [
+  {
+   "text": "Messi Bundle is in the Item Shop for 2026-12-02",
+   "source": "shop.json",
+   "match": [
+    "Messi Bundle",
+    "\"date\": \"2026-12-02"
+   ]
+  },
+  {
+   "text": "Price 2,800 V-Bucks (listed regular price 5,300)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 5300, \"finalPrice\": 2800"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-02",
+   "source": "shop.json",
+   "match": [
+    "2026-12-02T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Lionel Messi is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Lionel Messi"
+   ]
+  },
+  {
+   "text": "Streetwear Spark Messi is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Streetwear Spark Messi"
+   ]
+  },
+  {
+   "text": "Number 10 is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Number 10"
+   ]
+  },
+  {
+   "text": "Portable Playmaker is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Portable Playmaker"
+   ]
+  }
+ ],
+ "text": [
+  "JUST DROPPED / IN THE ITEM SHOP",
+  "LIONEL MESSI",
+  "STREETWEAR SPARK MESSI",
+  "NUMBER 10",
+  "MESSI BUNDLE",
+  "LIONEL MESSI, STREETWEAR SPARK MESSI, NUMBER 10 AND 4 MORE ITEMS",
+  "2,800 V-BUCKS",
+  "IN THE SHOP UNTIL DEC 5",
+  "JUST DROPPED IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE MESSI BUNDLE.",
+  "LIONEL MESSI,",
+  "STREETWEAR SPARK MESSI,",
+  "NUMBER 10 AND",
+  "4 MORE ITEMS.",
+  "2,800 V-BUCKS,",
+  "INSTEAD OF 5,300.",
+  "IT'S IN THE",
+  "SHOP UNTIL DECEMBER",
+  "5TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
