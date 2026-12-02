@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-02",
+ "dateLabel": "dec 2",
+ "offers": 326,
+ "picks": [
+  {
+   "key": "Olivia_Rodrigo_Bundle",
+   "name": "Olivia Rodrigo Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 6100,
+   "in": "2026-12-02",
+   "out": "2026-12-06",
+   "c1": "b6cae5",
+   "c2": "8380a8",
+   "count": 10,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "2,900 V-Bucks below regular 🔥",
+    "from chapter 7, season 3"
+   ],
+   "claims": [
+    {
+     "text": "Olivia Rodrigo Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Olivia Rodrigo Bundle",
+      "\"inDate\": \"2026-12-02T"
+     ]
+    },
+    {
+     "text": "Olivia Rodrigo Bundle: 2,900 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Olivia Rodrigo Bundle",
+      "\"regularPrice\": 6100",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Olivia Rodrigo Bundle: from chapter 7, season 3",
+     "source": "shop.json",
+     "match": [
+      "Olivia Rodrigo Bundle",
+      "Introduced in Chapter 7, Season 3."
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_141_Athena_Commando_M_DarkEagle",
+   "name": "Omen",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-02",
+   "out": "2026-12-02",
+   "c1": "290f07",
+   "c2": "824100",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Omen: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Omen",
+      "\"inDate\": \"2026-12-02T"
+     ]
+    },
+    {
+     "text": "Omen: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Omen",
+      "\"outDate\": \"2026-12-02T23:59:59"
+     ]
+    },
+    {
+     "text": "Omen: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-02T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_FeatherMudLounge",
+   "name": "Lionel Messi",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-02",
+   "out": "2026-12-05",
+   "c1": "775b2b",
+   "c2": "bd9d4c",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 5 ⏰",
+    "from chapter 6, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Lionel Messi: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Lionel Messi",
+      "\"inDate\": \"2026-12-02T"
+     ]
+    },
+    {
+     "text": "Lionel Messi: in the shop until dec 5 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Lionel Messi",
+      "\"outDate\": \"2026-12-05T"
+     ]
+    },
+    {
+     "text": "Lionel Messi: from chapter 6, season 1",
+     "source": "shop.json",
+     "match": [
+      "Lionel Messi",
+      "Introduced in Chapter 6, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_PearlTaffyVista",
+   "name": "Lover Girl Olivia Rodrigo",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-02",
+   "out": "2026-12-06",
+   "c1": "b6cae5",
+   "c2": "8380a8",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 3",
+    "olivia rodrigo set"
+   ],
+   "claims": [
+    {
+     "text": "Lover Girl Olivia Rodrigo: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Lover Girl Olivia Rodrigo",
+      "\"inDate\": \"2026-12-02T"
+     ]
+    },
+    {
+     "text": "Lover Girl Olivia Rodrigo: from chapter 7, season 3",
+     "source": "shop.json",
+     "match": [
+      "Lover Girl Olivia Rodrigo",
+      "Introduced in Chapter 7, Season 3."
+     ]
+    },
+    {
+     "text": "Lover Girl Olivia Rodrigo: olivia rodrigo set",
+     "source": "shop.json",
+     "match": [
+      "Lover Girl Olivia Rodrigo",
+      "Olivia Rodrigo"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "AAP_Rocky_Bundle",
+   "name": "A$AP Rocky Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 8800,
+   "in": "2026-11-06",
+   "out": "2026-12-06",
+   "c1": "b93034",
+   "c2": "3c0002",
+   "count": 13,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "5,600 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "A$AP Rocky Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "\"regularPrice\": 8800",
+      "\"finalPrice\": 3200"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "A$AP Rocky Bundle: 5,600 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "\"regularPrice\": 8800",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "A$AP Rocky Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "A$AP Rocky Bundle",
+      "Introduced in Chapter 7, Season 5."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_321_Athena_Commando_M_MilitaryFashion1",
+   "name": "Verge",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-02",
+   "out": "2026-12-02",
+   "c1": "290f07",
+   "c2": "824100",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "new in today's shop 🆕",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Verge: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Verge",
+      "\"outDate\": \"2026-12-02T23:59:59"
+     ]
+    },
+    {
+     "text": "Verge: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Verge",
+      "\"inDate\": \"2026-12-02T"
+     ]
+    },
+    {
+     "text": "Verge: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-02T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Olivia_Rodrigo_Bundle",
+  "CID_141_Athena_Commando_M_DarkEagle",
+  "Character_FeatherMudLounge"
+ ],
+ "newCount": 49,
+ "music": {
+  "style": "phonk",
+  "bpm": 126,
+  "hook": "impact",
+  "seed": 59965,
+  "card": 8,
+  "variant": "phonk-a"
+ }
+}
