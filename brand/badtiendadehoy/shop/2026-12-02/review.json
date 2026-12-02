@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "First build failed speech_ok: line 6 'Dusa: llegó ayer' garbled, line 3 'Falsa medusa' heard 'Pásame, Dusa', line 9 'Tapitan… se voy'. Re-voiced 3/6/9 with new wording -> 0.88/1.00/1.00, AUTO CHECKS PASS. 7 leaving items (Límite, Falsa medusa, Divergencia, Dusa, Capa de combate, Sargento siesta, Capitán cansancio) all verified outDate 2026-12-02T23:59:59Z; Dusa inDate Dec 1 ('llegó ayer' true). Bundle Olivia Rodrigo 3200 vs regular 6100 (saves 2900), 10 objetos. Cover '7 se van hoy' matches. E2-time evening, hook stat."
+}

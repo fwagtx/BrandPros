@@ -554,5 +554,33 @@
   "match": "Pregunta para los de la vieja escuela",
   "topic": "capítulo desde que juegas",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-02",
+  "at": "2026-12-01T18:50:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 2 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Olivia Rodrigo",
+   "Límite",
+   "Falsa medusa",
+   "Patrullero espinoso",
+   "Divergencia",
+   "Dusa",
+   "Capa de combate",
+   "Sargento siesta",
+   "Capitán cansancio"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

@@ -18,12 +18,12 @@
   "duration_ok": true,
   "duration": 62.166667,
   "voice_fits": true,
-  "speech_ok": false,
+  "speech_ok": true,
   "weakest_line": {
-   "i": 6,
-   "said": "Dusa: llegó ayer… y ya se va hoy.",
-   "heard": "¡Dúsa Che Goye! ¡Hijase Boy!",
-   "match": 0.0
+   "i": 5,
+   "said": "¡Divergencia! Del capítulo uno… ochocientas.",
+   "heard": "¡Divergencia del capítulo 1, 800!",
+   "match": 0.6
   },
   "size_mb": 13.9
  },
@@ -48,9 +48,9 @@
   },
   {
    "i": 3,
-   "said": "Falsa medusa, otro clásico… y se va hoy.",
-   "heard": "¡Pásame, Dusa! ¡Otro clásico!  ¡Y se va hoy!",
-   "match": 0.75
+   "said": "¡Falsa medusa! Otro clásico… y se va hoy.",
+   "heard": "¡Palsa medusa!  ¡Otro clásico!  ¡Y se va hoy!",
+   "match": 0.88
   },
   {
    "i": 4,
@@ -66,9 +66,9 @@
   },
   {
    "i": 6,
-   "said": "Dusa: llegó ayer… y ya se va hoy.",
-   "heard": "¡Dúsa Che Goye! ¡Hijase Boy!",
-   "match": 0.0
+   "said": "Y Dusa llegó ayer… ¡y hoy ya se va!",
+   "heard": "Y Dusa llegó ayer, y hoy ya se va!",
+   "match": 1.0
   },
   {
    "i": 7,
@@ -84,9 +84,9 @@
   },
   {
    "i": 9,
-   "said": "Capitán cansancio, del capítulo dos… y se va hoy.",
-   "heard": "¡Tapitan cansancio del capítulo 2 y se voy!",
-   "match": 0.59
+   "said": "Y Capitán cansancio… también se va hoy.",
+   "heard": "¡Y capitán cansancio! ¡También se va hoy!",
+   "match": 1.0
   },
   {
    "i": 10,

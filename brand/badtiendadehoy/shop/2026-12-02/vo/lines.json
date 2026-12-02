@@ -28,8 +28,8 @@
   },
   {
    "i": 3,
-   "text": "Falsa medusa, otro clásico… y se va hoy.",
-   "seconds": 3.89,
+   "text": "¡Falsa medusa! Otro clásico… y se va hoy.",
+   "seconds": 3.41,
    "slot": 4.43,
    "speed": 1.0,
    "status": "OK"
@@ -52,8 +52,8 @@
   },
   {
    "i": 6,
-   "text": "Dusa: llegó ayer… y ya se va hoy.",
-   "seconds": 2.88,
+   "text": "Y Dusa llegó ayer… ¡y hoy ya se va!",
+   "seconds": 2.77,
    "slot": 4.46,
    "speed": 1.0,
    "status": "OK"
@@ -76,8 +76,8 @@
   },
   {
    "i": 9,
-   "text": "Capitán cansancio, del capítulo dos… y se va hoy.",
-   "seconds": 3.42,
+   "text": "Y Capitán cansancio… también se va hoy.",
+   "seconds": 3.07,
    "slot": 4.53,
    "speed": 1.0,
    "status": "OK"
