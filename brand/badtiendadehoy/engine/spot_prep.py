@@ -83,7 +83,8 @@ for k in range(DAYS):
             f"Por separado costaría {words_f(x['regularPrice'])} monedas… y el lote está en {words_f(x['finalPrice'])}.",
             f"¡Te ahorras el {words(pct)} por ciento!",
             f"Está en la tienda hasta el {words(c['out'].day)} de {MESES[c['out'].month - 1]}."])),
-        dict(scene="cta", text="¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD. ¡Gracias!"),
+        # the cloned voice's "BAD" is heard BUD/PAS/VAD: spell it like the shop video does ("be, a, de")
+        dict(scene="cta", text="¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"),
     ]
     json.dump(dict(day=d.isoformat(), day_es=fecha(d), name=c["name"], regular=x["regularPrice"], price=x["finalPrice"], save=c["save"],
                    pct=pct, count=len(x["brItems"]), out=c["out"].isoformat(), out_es=fecha(c["out"]), img="img/bundle.png",
