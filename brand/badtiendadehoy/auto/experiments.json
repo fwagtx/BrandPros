@@ -30,7 +30,7 @@
   {
    "id": "E2-time",
    "from": "2026-12-02",
-   "to": "2026-12-08",
+   "to": "2026-12-09",
    "question": "Right after the reset (6:40 PM CST) or later in the evening (8:15 PM CST)?",
    "measure": "Views and reach at 72 h per network; follows gained.",
    "variants": [
@@ -42,7 +42,10 @@
      "name": "late",
      "slot": "late"
     }
-   ]
+   ],
+   "excluded": {
+    "2026-12-03": "missed: the session was down at the 00:07/02:19 UTC runs; shop posted at 1:00 PM CST Dec 3 by the DAY run. Extended the test to Dec 9 so 'late' still gets 3 days."
+   }
   }
  ],
  "results": [

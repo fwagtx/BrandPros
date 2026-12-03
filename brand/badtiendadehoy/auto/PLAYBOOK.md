@@ -135,7 +135,8 @@ P = `TZ=America/Chicago date +%F` (the publish day; the video goes out at 4:00 P
    rate, IGRE24 avg watch time, IGRE09 interactions, IGRE11 reach), YouTube (YTEV02 views, YTEV05 subscribers gained,
    YTEV13 published-video views), Facebook reels (FBEV22 views), Threads posts (THPO08 views, THPO10 replies, THPO09 likes),
    followers (TKEV07, IGEV01, YTEV01, FBEV17, THEV01). Match posts to the ledger by caption start and date; write the numbers
-   into auto/metrics.json (one row per post per network, updated in place). Never invent a number: a metric Metricool
+   into auto/metrics.json (one row per post per network, updated in place) with `python3 brand/badtiendadehoy/auto/metrics_update.py
+   <rows.json> <as_of>` (paste the rows exactly as returned; see its docstring). Never invent a number: a metric Metricool
    doesn't return stays empty.
 2b. **Lote del día: keep up to 7 days of videos queued on every network (never fewer than 3)** (owner, 2026-11-25: "make sure you are scheduling
    videos for all platforms"). Check `getScheduledPosts` for the 11:30 AM slots of today+1 … today+7 (posts containing
