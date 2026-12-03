@@ -633,5 +633,34 @@
   "match": "Jueves de dilema 🤔",
   "topic": "comprar ya o esperar a mañana",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-03",
+  "at": "2026-12-03T13:00:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 3 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Hoshimachi Suisei",
+   "Vector",
+   "Ala escarchada",
+   "Patrullero espinoso",
+   "Alas de Valquiria",
+   "Especialista en reconocimiento",
+   "Conductor",
+   "Jefe Kōji",
+   "Transmisión"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "excluded": "late make-up post at 1:00 PM CST (session down at the 00:07/02:19 UTC runs); not an E2 data point"
  }
 ]
