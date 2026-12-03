@@ -1,0 +1,246 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 3): Hoshimachi Suisei for 3,000 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "274 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 274"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: 3000 V-Bucks, regular 5100",
+   "source": "shop.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"finalPrice\": 3000",
+    "\"regularPrice\": 5100"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"inDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: 2,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"regularPrice\": 5100",
+    "\"finalPrice\": 3000"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: in the shop until dec 6 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"outDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Dynamo Dancer: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Dynamo Dancer",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Dynamo Dancer: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Dynamo Dancer",
+    "\"inDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Dynamo Dancer: in the shop until dec 5 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Dynamo Dancer",
+    "\"outDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Dynamo Dancer: from chapter 2, season 4",
+   "source": "shop.json",
+   "match": [
+    "Dynamo Dancer",
+    "Introduced in Chapter 2, Season 4."
+   ]
+  },
+  {
+   "text": "Chaos Double Agent: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Chaos Double Agent",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Chaos Double Agent: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Chaos Double Agent",
+    "\"inDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Chaos Double Agent: in the shop until dec 5 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Chaos Double Agent",
+    "\"outDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Chaos Double Agent: from chapter 2, season 3",
+   "source": "shop.json",
+   "match": [
+    "Chaos Double Agent",
+    "Introduced in Chapter 2, Season 3."
+   ]
+  },
+  {
+   "text": "Recon Specialist: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Recon Specialist: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Recon Specialist: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "\"inDate\": \"2026-12-03T"
+   ]
+  },
+  {
+   "text": "Recon Specialist: in the shop until dec 5 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "\"outDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Valkyrie: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Valkyrie: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "\"outDate\": \"2026-12-03T23:59:59"
+   ]
+  },
+  {
+   "text": "Valkyrie: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-03T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Valkyrie: og · chapter 1, season 5 🔥",
+   "source": "shop.json",
+   "match": [
+    "Valkyrie",
+    "Introduced in Chapter 1, Season 5."
+   ]
+  },
+  {
+   "text": "Prickly Patroller: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Prickly Patroller",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Prickly Patroller: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Prickly Patroller",
+    "\"outDate\": \"2026-12-03T23:59:59"
+   ]
+  },
+  {
+   "text": "Prickly Patroller: added dec 2 🆕",
+   "source": "shop.json",
+   "match": [
+    "Prickly Patroller",
+    "\"inDate\": \"2026-12-02T"
+   ]
+  },
+  {
+   "text": "Prickly Patroller: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-03T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,000",
+  "1,800",
+  "1,200",
+  "274 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,100 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 6 ⏰",
+  "HOSHIMACHI SUISEI",
+  "IN THE SHOP UNTIL DEC 5 ⏰",
+  "FROM CHAPTER 2, SEASON 4",
+  "DYNAMO DANCER",
+  "FROM CHAPTER 2, SEASON 3",
+  "CHAOS DOUBLE AGENT",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "RECON SPECIALIST",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 5 🔥",
+  "VALKYRIE",
+  "ADDED DEC 2 🆕",
+  "PRICKLY PATROLLER",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 3",
+  " "
+ ]
+}
