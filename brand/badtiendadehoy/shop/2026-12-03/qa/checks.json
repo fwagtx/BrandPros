@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-03",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E2-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 4,
+   "said": "¡Patrullero espinoso! Del capítulo uno… ochocientas.",
+   "heard": "Patrullero Espinozo, del capítulo 1, 800.",
+   "match": 0.5
+  },
+  "size_mb": 14.0
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar dos mil cien monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar dos mil 100 monedas! ¡Mira esto!",
+   "match": 0.91
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Hoshimachi Suisei… ¡de cinco mil cien a tres mil! Una locura.",
+   "heard": "Y el loto de hoshimachi suicei de 5100 a 3000 una locura",
+   "match": 0.59
+  },
+  {
+   "i": 2,
+   "said": "¡Vector! Un clásico… y se va hoy.",
+   "heard": "¡Victor! ¡Un clásico! ¡Y se va hoy!",
+   "match": 0.86
+  },
+  {
+   "i": 3,
+   "said": "Ala escarchada, otro clásico… y se va hoy.",
+   "heard": "Al Escarchada otro clásico y se va hoy",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "said": "¡Patrullero espinoso! Del capítulo uno… ochocientas.",
+   "heard": "Patrullero Espinozo, del capítulo 1, 800.",
+   "match": 0.5
+  },
+  {
+   "i": 5,
+   "said": "Alas de Valquiria… de los clásicos, a ochocientas.",
+   "heard": "Alas de Valkiria, de los clásicos, a 800!",
+   "match": 0.75
+  },
+  {
+   "i": 6,
+   "said": "Y acaba de llegar Especialista en reconocimiento… mil doscientas.",
+   "heard": "Y acaba de llegar especialista en reconocimiento, 1200!",
+   "match": 0.82
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Conductor… quinientas.",
+   "heard": "¡Y acaba de llegar conductor! ¡Y mientas!",
+   "match": 0.77
+  },
+  {
+   "i": 8,
+   "said": "Jefe Kōji, del capítulo seis… y se va hoy.",
+   "heard": "Jefe Koji, del capítulo 6, y se va hoy!",
+   "match": 0.74
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Transmisión… por ochocientas.",
+   "heard": "Nuevo en la tienda. Transmisión por 800.",
+   "match": 0.86
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "¡Pones DEA de aceptar y listo! ¡Nos vemos mañana!",
+   "match": 0.84
+  }
+ ]
+}
