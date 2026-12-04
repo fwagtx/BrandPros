@@ -726,19 +726,19 @@
    "date": "2026-12-01",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 105
+   "views": 108
   },
   {
    "date": "2026-12-01",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 171
+   "views": 174
   },
   {
    "date": "2026-12-01",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 150
+   "views": 154
   },
   {
    "date": "2026-12-02",
@@ -751,29 +751,29 @@
    "date": "2026-12-02",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 118,
-   "reach": 94,
-   "retention": 60.8,
-   "avg_watch_s": 7.0,
+   "views": 124,
+   "reach": 98,
+   "retention": 59.4,
+   "avg_watch_s": 7.2,
    "interactions": 0
   },
   {
    "date": "2026-12-02",
    "series": "s1 voltou pra loja",
    "network": "instagram",
-   "views": 124,
-   "reach": 106,
-   "retention": 53.3,
-   "avg_watch_s": 11.4,
-   "interactions": 3
+   "views": 191,
+   "reach": 159,
+   "retention": 53.1,
+   "avg_watch_s": 12.8,
+   "interactions": 9
   },
   {
    "date": "2026-12-02",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 117,
-   "reach": 102,
-   "retention": 65.0,
+   "views": 121,
+   "reach": 104,
+   "retention": 65.1,
    "avg_watch_s": 6.2,
    "interactions": 0
   },
@@ -781,19 +781,67 @@
    "date": "2026-12-02",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 222
+   "views": 252
   },
   {
    "date": "2026-12-02",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 145
+   "views": 199
   },
   {
    "date": "2026-12-02",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 100
+   "views": 155
+  },
+  {
+   "date": "2026-12-03",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 126,
+   "reach": 107,
+   "retention": 54.1,
+   "avg_watch_s": 8.6,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-03",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 149,
+   "reach": 124,
+   "retention": 50.4,
+   "avg_watch_s": 11.8,
+   "interactions": 4
+  },
+  {
+   "date": "2026-12-03",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 105,
+   "reach": 86,
+   "retention": 64.8,
+   "avg_watch_s": 8.5,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-03",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 181
+  },
+  {
+   "date": "2026-12-03",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 90
+  },
+  {
+   "date": "2026-12-03",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 166
   }
  ],
  "notes": [
@@ -856,6 +904,26 @@
   {
    "date": "2026-12-03",
    "review": "All four 2 Dec posts published; the 1 Dec Meta failure did not repeat. TikTok back to normal: 1 Dec 105/171/150, 2 Dec 222/145/100 at 18 h. Test week 14:30 'voltou' on TikTok: 92, 171, 145 (rising). Instagram 117-243 per reel. YouTube 30 Nov 341 views and +2 subscribers (voice B long day). Keep all. Change none. Test: voice comparison Friday (A: 235, 206, 323, 312 channel views on its days; B: 463, 241, 341 so far, 2 Dec pending)."
+  },
+  {
+   "date": "2026-12-04",
+   "review": "All three 3 Dec posts published. Voice comparison due but YouTube data for 2-3 Dec has not synced; on the proxy (long-video day + next day channel views) A averages 536 over 4 videos, B 659 over 3 (+23%). Decision deferred until 2-3 Dec arrive; alternation continues (Saturday = A). Test week 14:30 'voltou' TikTok: 94, 174, 199, 90 (18 h) vs last week's 14:30 median 138 - inconclusive so far. Instagram 105-217 per reel; TikTok 90-252. Keep all. Change none. Test: decide the voice when the data lands; evaluate the 14:30 test on Monday."
   }
- ]
+ ],
+ "voice_test": {
+  "method": "YouTube channel daily views on the long-video day plus the next day (per-video YouTube views are not available in Metricool; includes that day's shorts)",
+  "A": {
+   "2026-11-17": 441,
+   "2026-11-18": 586,
+   "2026-11-23": 471,
+   "2026-11-28": 644
+  },
+  "B": {
+   "2026-11-21": 935,
+   "2026-11-25": 459,
+   "2026-11-30": 583,
+   "2026-12-02": null
+  },
+  "status": "pending: 2-3 Dec YouTube data not synced; B ahead ~23% on 3 of 4 (A mean 536, B mean 659)"
+ }
 }
