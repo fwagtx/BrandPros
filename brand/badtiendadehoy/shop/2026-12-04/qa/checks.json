@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-04",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "evening",
+  "experiment": "E2-time",
+  "variant": "evening"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Slim Shady… ¡de cuatro mil doscientas a dos mil quinientas! Una locura.",
+   "heard": "Y el lote de Slim Shady de 4.200 a 2.500, ¡una locura!",
+   "match": 0.67
+  },
+  "size_mb": 13.6
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar mil setecientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 1.700 monedas! ¡Mira esto!",
+   "match": 0.8
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Slim Shady… ¡de cuatro mil doscientas a dos mil quinientas! Una locura.",
+   "heard": "Y el lote de Slim Shady de 4.200 a 2.500, ¡una locura!",
+   "match": 0.67
+  },
+  {
+   "i": 2,
+   "said": "Luna exploradora, del capítulo seis… y se va hoy.",
+   "heard": "Luna Exploradora del capítulo 6  ¡Y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 3,
+   "said": "¡Golpeador estelar! Un clásico… y se va hoy.",
+   "heard": "¡Golpeador Estelar! ¡Un clásico! ¿Y se va hoy?",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Desde ayer en la tienda: Especialista en reconocimiento… mil doscientas.",
+   "heard": "Desde ayer en la tienda, especialista en reconocimiento, mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Desde ayer en la tienda: Conductor… por quinientas.",
+   "heard": "¡Desde ayer en la tienda! ¡Conductor, por 500!",
+   "match": 0.88
+  },
+  {
+   "i": 6,
+   "said": "Ágata: llegó ayer… y ya se va hoy.",
+   "heard": "¡Agata! ¡Llegó ayer y ya se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer en la tienda: Turbina tecnológica… por ochocientas.",
+   "heard": "Desde ayer en la tienda Turbina Tecnológica, por 800.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Desde ayer en la tienda: Transmisión… ochocientas.",
+   "heard": "¡Desde ayer en la tienda! ¡Transmisión 800!",
+   "match": 0.86
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Rapero… por mil quinientas.",
+   "heard": "¡Nuevo en la tienda! ¡Rapero por mil quinientas!",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones vea de aceptar y listo nos vemos mañana",
+   "match": 0.84
+  }
+ ]
+}

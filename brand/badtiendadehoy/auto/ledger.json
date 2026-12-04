@@ -662,5 +662,33 @@
    "threads"
   ],
   "excluded": "late make-up post at 1:00 PM CST (session down at the 00:07/02:19 UTC runs); not an E2 data point"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-04",
+  "at": "2026-12-03T18:45:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 4 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Slim Shady",
+   "Luna exploradora",
+   "Golpeador estelar",
+   "Especialista en reconocimiento",
+   "Conductor",
+   "Ágata",
+   "Turbina tecnológica",
+   "Transmisión",
+   "Rapero"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

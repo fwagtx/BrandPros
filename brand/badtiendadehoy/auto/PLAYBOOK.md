@@ -86,7 +86,10 @@ D = `date -u +%F` (the shop day).
    date, "LA TIENDA DE HOY", real art, sticker, nothing cut off. Read the printed cards and lines:
    names, prices and captions make sense in Spanish; every line's match ≥ 0.5. AUTO CHECKS must say PASS. Write
    `brand/badtiendadehoy/shop/D/review.json`: `{"status": "PASS", "notes": "<what you checked>"}` or `"FAIL"` with the reason
-   (then go to step 3b). One rebuild is allowed for a fixable problem (a bad line: rerun build).
+   (then go to step 3b). One rebuild is allowed for a fixable problem. A line Whisper heard wrong (a price like
+   "quinientas" heard "pimientas", a name garbled) even when AUTO CHECKS PASS: give it new wording and run
+   `python3 brand/badtiendadehoy/auto/shop.py fix D '{"5": "Desde ayer en la tienda: Conductor… por quinientas."}'`
+   (only those lines, ~1 min; same text = same take, so the wording must change; "por <precio>" usually fixes prices).
 3b. **Never skip a day.** If the build errors, or the review FAILs and one rebuild doesn't fix it, run
    `python3 brand/badtiendadehoy/auto/shop.py fallback D` (a 14 s short from the day's designed cover, real shop data,
    original music). Read `shop/D/cover.jpg`; if it is right, write review.json `{"status": "PASS", "notes": "fallback: <why>"}`

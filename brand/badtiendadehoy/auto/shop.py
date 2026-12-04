@@ -2,6 +2,7 @@
 
     python3 brand/badtiendadehoy/auto/shop.py build D    fetch shop D, pick, render, voice, mix, cover, QA sheet + checks
     python3 brand/badtiendadehoy/auto/shop.py check D    re-run only the QA sheet and checks (after a fix)
+    python3 brand/badtiendadehoy/auto/shop.py fix D '{"5": "new wording"}'   re-voice only those lines, re-mix, check (~1 min)
     python3 brand/badtiendadehoy/auto/shop.py ship D     needs shop/D/review.json PASS: upload to R2, write posts.json
     python3 brand/badtiendadehoy/auto/shop.py fallback D   when the full video fails: a 14 s short from the day's cover (never skip a day)
     python3 brand/badtiendadehoy/auto/shop.py done D     record the run in ledger.json (call after the posts are verified)
@@ -291,6 +292,17 @@ def done(D):
     print("ledger updated:", D)
 
 
+def fix(D, lines_json):
+    """A line Whisper heard wrong: re-voice just that line with new wording (fixed seeds: same text = same take)."""
+    shop = os.path.join(BRAND, "shop", D)
+    v = experiment(D)
+    sh("python3", os.path.join(ENGINE, "revoice_lines.py"), os.path.join(MODELS, "Base"), shop, lines_json)
+    spec = dict(v["music"]); spec["seed"] = int(D.replace("-", "")); spec["sections"] = __import__("timeline").SECTIONS
+    sh("python3", os.path.join(ENGINE, "mix_av.py"), os.path.join(shop, "silent.mp4"), os.path.join(shop, "vo", "voice.wav"),
+       os.path.join(shop, "video.mp4"), json.dumps(spec))
+    check(D)
+
+
 if __name__ == "__main__":
     cmd, D = sys.argv[1], sys.argv[2]
-    {"build": build, "check": check, "ship": ship, "done": done, "fallback": fallback}[cmd](D)
+    {"build": build, "check": check, "ship": ship, "done": done, "fallback": fallback, "fix": fix}[cmd](D, *sys.argv[3:])
