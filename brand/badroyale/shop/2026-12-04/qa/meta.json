@@ -1,0 +1,251 @@
+{
+ "duration": 36.19,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 4): The Clone Wars for 2,700 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "268 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 268"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "The Clone Wars Bundle: 2700 V-Bucks, regular 4300",
+   "source": "shop.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"finalPrice\": 2700",
+    "\"regularPrice\": 4300"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"inDate\": \"2026-12-04T"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: 1,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"regularPrice\": 4300",
+    "\"finalPrice\": 2700"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "\"inDate\": \"2026-12-04T"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: in the shop until dec 6 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "\"outDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Slim Shady: 1900 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Slim Shady",
+    "\"finalPrice\": 1900"
+   ]
+  },
+  {
+   "text": "Slim Shady: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Slim Shady",
+    "\"inDate\": \"2026-12-04T"
+   ]
+  },
+  {
+   "text": "Slim Shady: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Slim Shady",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Slim Shady: from chapter 4, season OG",
+   "source": "shop.json",
+   "match": [
+    "Slim Shady",
+    "Introduced in Chapter 4, Season OG."
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: 3200 V-Bucks, regular 8800",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8800"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "A$AP Rocky Bundle: 5,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: in the shop until dec 6 ⏰",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"outDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Beastmode: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Beastmode",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Beastmode: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Beastmode",
+    "\"outDate\": \"2026-12-04T23:59:59"
+   ]
+  },
+  {
+   "text": "Beastmode: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Beastmode",
+    "\"inDate\": \"2026-12-04T"
+   ]
+  },
+  {
+   "text": "Beastmode: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-04T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Snow Patroller: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Snow Patroller",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Snow Patroller: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Snow Patroller",
+    "\"outDate\": \"2026-12-04T23:59:59"
+   ]
+  },
+  {
+   "text": "Snow Patroller: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-04T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Snow Patroller: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Snow Patroller",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,700",
+  "2,000",
+  "1,900",
+  "268 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "1,600 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 7 ⏰",
+  "THE CLONE WARS",
+  "IN THE SHOP UNTIL DEC 6 ⏰",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "CUDDLE TEAM LEADER",
+  "FROM CHAPTER 4, SEASON OG",
+  "SLIM SHADY",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,600 V-BUCKS BELOW REGULAR 🔥",
+  "A$AP ROCKY",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "BEASTMODE",
+  "FROM CHAPTER 2, SEASON 1",
+  "SNOW PATROLLER",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "1,500",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 4",
+  " "
+ ]
+}

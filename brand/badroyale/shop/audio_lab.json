@@ -336,6 +336,13 @@
    "seed": 83744,
    "duration": 42.86,
    "metrics": null
+  },
+  {
+   "day": "2026-12-04",
+   "variant": "phonk-a",
+   "seed": 82120,
+   "duration": 36.19,
+   "metrics": null
   }
  ],
  "evolutions": []
