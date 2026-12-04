@@ -9,8 +9,8 @@ data.json holds the rows exactly as getAnalyticsDataByMetrics returned them:
   tk  [url, TKPO07 views, TKPO08 likes]            (published time comes from the video id)
   th  [url, text, THPO08 views, THPO10 replies, THPO09 likes]
   fol [TKEV07, IGEV01, YTEV01, FBEV17, THEV01, yyyymmdd]
-Rows are matched by URL; a new URL gets kind/day from its publish time (UTC hour < 6 -> shop of that UTC date,
-< 20 -> spot, else long) or, for Threads, from its text and auto/ledger.json.
+Rows are matched by URL; a new URL gets kind/day from the ledger post scheduled within 30 min of its publish time
+(else the UTC hour: < 6 -> shop of that UTC date, < 20 -> spot, else long) or, for Threads, from its text and the ledger.
 """
 import datetime, json, os, re, sys
 
@@ -30,7 +30,16 @@ def norm(u):
     return u.split("?")[0].rstrip("/")
 
 
-def kind_day(ts):
+def kind_day(ts, ledger=()):
+    """The ledger post scheduled within 30 min of the publish time decides (a make-up shop at 1 PM is still a shop);
+    otherwise fall back to the UTC hour (< 6 shop, < 20 spot, else long)."""
+    t = datetime.datetime.strptime(ts, "%Y%m%d%H%M%S").replace(tzinfo=datetime.UTC)
+    near = [(abs((datetime.datetime.fromisoformat(r["at"]) - t).total_seconds()), r) for r in ledger
+            if r.get("kind") in ("shop", "spot", "long") and r.get("at")]
+    near = [x for x in near if x[0] <= 1800]
+    if near:
+        r = min(near, key=lambda x: x[0])[1]
+        return r["kind"], r.get("D") or r.get("day") or r.get("P") or r["at"][:10]
     d = f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"
     h = int(ts[8:10])
     return ("shop" if h < 6 else "spot" if h < 20 else "long"), d
@@ -51,7 +60,7 @@ def main(data_path, as_of):
             r.update(vals); r["as_of"] = as_of; upd += 1
             return
         if not kind:
-            kind, day = kind_day(ts)
+            kind, day = kind_day(ts, L)
         r = dict(key=f"{kind}:{day}|{net}", kind=kind, day=day, network=net, url=norm(url), as_of=as_of, **vals)
         M.append(r); idx[norm(url)] = r; new.append(r["key"])
 
