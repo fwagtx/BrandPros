@@ -698,5 +698,33 @@
   "match": "Viernes de tienda 🛒",
   "topic": "te acuerdas de poner un código de creador",
   "mentions_code": true
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-05",
+  "at": "2026-12-04T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 5 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Factor filo",
+   "Juego de luces",
+   "Jinete brillante",
+   "Veracidad",
+   "Conductor",
+   "Especialista en reconocimiento",
+   "Turbina tecnológica",
+   "Transmisión",
+   "Mensajero ártico"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

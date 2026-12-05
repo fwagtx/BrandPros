@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-05",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E2-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Factor filo… ¡de cuatro mil seiscientas a dos mil trescientas! Una locura.",
+   "heard": "Y el lote de factor filo de 4.600 a 2.300 ¡Una locura!",
+   "match": 0.67
+  },
+  "size_mb": 14.5
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar dos mil trescientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 2.300 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Factor filo… ¡de cuatro mil seiscientas a dos mil trescientas! Una locura.",
+   "heard": "Y el lote de factor filo de 4.600 a 2.300 ¡Una locura!",
+   "match": 0.67
+  },
+  {
+   "i": 2,
+   "said": "Ojo con Juego de luces: un clásico que hoy se despide.",
+   "heard": "¡Ojo con juego de luces! ¡Un clásico que hoy se despide!",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Y el Jinete brillante… otro clásico que se va hoy.",
+   "heard": "Y el Ginete Brillante, otro clásico que se va hoy.",
+   "match": 0.9
+  },
+  {
+   "i": 4,
+   "said": "Veracidad: del capítulo cuatro, y se va hoy.",
+   "heard": "Veracidad del capítulo 4 y se va hoy.",
+   "match": 0.88
+  },
+  {
+   "i": 5,
+   "said": "Conductor, del capítulo uno… por quinientas.",
+   "heard": "Conductor del capítulo 1  por 500",
+   "match": 0.67
+  },
+  {
+   "i": 6,
+   "said": "Especialista en reconocimiento… de los clásicos, a mil doscientas.",
+   "heard": "Especialista en reconocimiento de los clásicos a 1200.",
+   "match": 0.82
+  },
+  {
+   "i": 7,
+   "said": "¡Turbina tecnológica! Un clásico… y se va hoy.",
+   "heard": "Turbina tecnológica, un clásico, y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "said": "Y Transmisión… otro clásico que se va hoy.",
+   "heard": "¡Y TRANSFINCIÓN! ¡Otro clásico que se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Mensajero ártico… por ochocientas.",
+   "heard": "Nuevo en la tienda, mensajero ártico por ochocientas.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAT.",
+   "match": 0.94
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "¡Pones vea de aceptar y listo! ¡Nos vemos mañana!",
+   "match": 0.84
+  }
+ ]
+}
