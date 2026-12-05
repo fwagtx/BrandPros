@@ -1,14 +1,15 @@
 # Pre-post check: badroyale-2026-12-05-week-news.mp4
 
-Checked 2026-12-05T11:44:55Z · **READY TO POST**
+Checked 2026-12-05T16:14:37Z · **READY TO POST**
 
 ## 1. Facts: PASS
-29/29 claims verified against saved official data
+30/30 claims verified against saved official data
 - Hook: Chapter 7 conclusion today, Battle Royale is evolving, collabs that went live this week · PASS · matched in week-news.json
 - Chapter End Event on Saturday, 12/5 tile, live 2026-11-29..2026-12-05 · PASS · matched in week-news.json
-- Final Treasure Hours This Saturday tile, live 2026-12-02..2026-12-05 · PASS · matched in week-news.json
+- Final Treasure Hours at 11:20 AM ET tile, live 2026-12-05..2026-12-05 · PASS · matched in week-news.json
+- Golden Community Day - Live Now tile, live 2026-12-05..2026-12-05 · PASS · matched in week-news.json
 - A New Era Begins tile, live 2026-11-30..2026-12-05 · PASS · matched in week-news.json
-- 8 tiles this week · PASS · matched in week-news.json
+- 10 tiles this week · PASS · matched in week-news.json
 - Unvaulted Loot Ahoy only on the first day · PASS · matched in week-news.json
 - Straw Hats tile until 12-01, Devil Fruits until 12-04 · PASS · matched in week-news.json
 - A$AP Rocky Outfits tile, live 2026-12-05..2026-12-05 · PASS · matched in week-news.json
@@ -35,22 +36,22 @@ Checked 2026-12-05T11:44:55Z · **READY TO POST**
 - Out after 2026-12-05: ['Scott Pilgrim Bundle', 'Olivia Rodrigo Bundle', 'Hoshimachi Suisei Bundle', 'The Mandalorian (Pen & Ink) Bundle', 'The Clone Wars Bundle', 'Slim Shady Bundle'] · PASS · matched in week-news.json
 
 ## 2. Spelling and grammar: PASS
-92 distinct words checked; code written as BAD in all 4 mentions
+87 distinct words checked; code written as BAD in all 4 mentions
 
 ## 3. Frames: PASS
 No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png
 
 ## 4. Audio: PASS
-Integrated -14.0 LUFS, true peak -1.9 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
+Integrated -14.0 LUFS, true peak -2.0 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
 
 ## 5. Specs and safe zones: PASS
-1920x1080 h264 30 fps, aac 48000 Hz, 313.1s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
+1920x1080 h264 30 fps, aac 48000 Hz, 320.0s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
 
 ## 6. Disclosure and wording: PASS
 #EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.
 
 ## 7. Would a fan stop scrolling? Made by a person?: PASS
-5:14. Title card, quote cards (Chapter End Event, Final Treasure Hours, A New Era Begins, A$AP Rocky) readable and word for word, stat cards, item cards with real art and names, nothing cut off; thumbnail CHAPTER 7 / FINALE / OUT OF TIME 12/5 with Hope and Scott Pilgrim readable at phone size, faces not covered.
+Rebuilt with the 15:41 UTC news: Final Treasure Hours at 11:20 AM ET and Golden Community Day tiles quoted word for word, A$AP Rocky tile described as up this morning and already gone. Quote cards readable, item cards with real art, nothing cut off; thumbnail CHAPTER 7 / FINALE / OUT OF TIME 12/5 readable, faces clear.
 
 ## 8. Owner approval: PASS
 Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.

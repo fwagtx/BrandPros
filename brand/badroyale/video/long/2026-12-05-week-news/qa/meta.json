@@ -1,5 +1,5 @@
 {
- "duration": 313.5,
+ "duration": 320.4,
  "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
  "claims": [
   {
@@ -26,13 +26,21 @@
    ]
   },
   {
-   "text": "Final Treasure Hours This Saturday tile, live 2026-12-02..2026-12-05",
+   "text": "Final Treasure Hours at 11:20 AM ET tile, live 2026-12-05..2026-12-05",
    "source": "week-news.json",
    "match": [
-    "Final Treasure Hours This Saturday",
-    "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale",
-    "the final Treasure Hours will have these boosted drop rates:",
-    "10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles"
+    "Final Treasure Hours at 11:20 AM ET",
+    "Hunt down unvaulted Treasure during the Final Treasure Hours",
+    "Treasure rates — including the Pirate Token —  are increased from 11:20 AM ET until 1:20 PM ET when doors open for the Out of Time Chapter End Event"
+   ]
+  },
+  {
+   "text": "Golden Community Day - Live Now tile, live 2026-12-05..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "Golden Community Day - Live Now",
+    "Golden Community Day begins now",
+    "Your Golden style for the Community ’Brella will be granted with the next Season"
    ]
   },
   {
@@ -45,7 +53,7 @@
    ]
   },
   {
-   "text": "8 tiles this week",
+   "text": "10 tiles this week",
    "source": "week-news.json",
    "match": [
     "Chapter End Event on Saturday, 12/5",
@@ -55,6 +63,8 @@
     "Monkey D. Luffy, Nami, and Usopp Outfits",
     "A New Era Begins",
     "Final Treasure Hours This Saturday",
+    "Golden Community Day - Live Now",
+    "Final Treasure Hours at 11:20 AM ET",
     "A$AP Rocky Outfits"
    ]
   },
@@ -339,14 +349,16 @@
   "THAT KICKS OFF WITH A PRE-SHOW ADVENTURE AT 1:20 PM ET.",
   "JOIN THE OUT OF TIME END EVENT BEFORE THE 2:00 PM ET START TIME TO BE GRANTED 1 OF 5 GOLDEN CAPTAIN'S OUTFITS YOU HAVEN'T YET COLLECTED.",
   "THE FINALE",
-  "IN-GAME NEWS / FINAL TREASURE HOURS THIS SATURDAY",
-  "FROM 11:20AM ET - 1:20PM ET, CULMINATING IN THE OUT OF TIME CHAPTER FINALE,",
-  "THE FINAL TREASURE HOURS WILL HAVE THESE BOOSTED DROP RATES:",
-  "10X PIRATE SHOP ACCESS, 20X GOLD OUTFITS (10X W/ 2X GOLDEN WEEK BOOST), AND 10X GOLD VEHICLES!",
+  "IN-GAME NEWS / FINAL TREASURE HOURS AT 11:20 AM ET",
+  "HUNT DOWN UNVAULTED TREASURE DURING THE FINAL TREASURE HOURS!",
+  "TREASURE RATES — INCLUDING THE PIRATE TOKEN —  ARE INCREASED FROM 11:20 AM ET UNTIL 1:20 PM ET WHEN DOORS OPEN FOR THE OUT OF TIME CHAPTER END EVENT,",
+  "IN-GAME NEWS / GOLDEN COMMUNITY DAY - LIVE NOW",
+  "GOLDEN COMMUNITY DAY BEGINS NOW!",
+  "YOUR GOLDEN STYLE FOR THE COMMUNITY ’BRELLA WILL BE GRANTED WITH THE NEXT SEASON.",
   "IN-GAME NEWS / A NEW ERA BEGINS",
   "BATTLE ROYALE IS EVOLVING!",
   "PREPARE FOR INFINITE, COMING DECEMBER 5.",
-  "8 / NEWS TILES THIS WEEK",
+  "10 / NEWS TILES THIS WEEK",
   "NEWS IN AND OUT",
   "IN-GAME NEWS / A$AP ROCKY OUTFITS",
   "DROP INTO LORD FLACKO JODYE'S DIMENSION WITH REACTIVE OUTFITS THAT REACT TO BEATS AND GET FLY.",
@@ -434,17 +446,21 @@
   "WHICH IS 1 PM CENTRAL.",
   "RIGHT BEFORE IT,",
   "ONE LAST ROUND OF TREASURE HOURS.",
-  "THIS TILE WENT UP ON DECEMBER",
-  "2ND.",
-  "FROM 11:20AM ET - 1:20PM ET,",
-  "CULMINATING IN THE OUT OF TIME",
-  "CHAPTER FINALE,",
-  "THE FINAL TREASURE HOURS WILL HAVE",
-  "THESE BOOSTED DROP RATES:",
-  "10X PIRATE SHOP ACCESS,",
-  "20X GOLD OUTFITS (10X W/ 2X",
-  "GOLDEN WEEK BOOST),",
-  "AND 10X GOLD VEHICLES!",
+  "EPIC POSTED THIS TILE THIS MORNING.",
+  "HUNT DOWN UNVAULTED TREASURE DURING THE",
+  "FINAL TREASURE HOURS!",
+  "TREASURE RATES — INCLUDING THE PIRATE",
+  "TOKEN — ARE INCREASED FROM 11:20",
+  "AM ET UNTIL 1:20 PM ET",
+  "WHEN DOORS OPEN FOR THE OUT",
+  "OF TIME CHAPTER END EVENT,",
+  "AND ONE MORE TILE WENT UP",
+  "TODAY:",
+  "GOLDEN COMMUNITY DAY,",
+  "LIVE NOW.",
+  "YOUR GOLDEN STYLE FOR THE COMMUNITY",
+  "’BRELLA WILL BE GRANTED WITH THE",
+  "NEXT SEASON.",
   "AND WHAT COMES NEXT?",
   "THIS TILE HAS BEEN UP SINCE",
   "NOVEMBER 30TH.",
@@ -455,7 +471,7 @@
   "THAT'S ALL EPIC'S NEWS SAYS ABOUT",
   "IT SO FAR,",
   "SO WE'LL FIND OUT TOGETHER.",
-  "8 DIFFERENT NEWS TILES WERE UP",
+  "10 DIFFERENT NEWS TILES WERE UP",
   "AT SOME POINT THIS WEEK.",
   "HERE'S WHAT CAME AND WENT.",
   "UNVAULTED LOOT AHOY WAS UP FOR",
@@ -475,7 +491,8 @@
   "FRUIT,",
   "WAS LAST UP YESTERDAY,",
   "DECEMBER 4TH.",
-  "ONE TILE IS BRAND NEW TODAY:",
+  "AND ONE TILE WAS UP THIS",
+  "MORNING AND IS ALREADY GONE:",
   "A$AP ROCKY OUTFITS.",
   "DROP INTO LORD FLACKO JODYE'S DIMENSION",
   "WITH REACTIVE OUTFITS THAT REACT TO",
