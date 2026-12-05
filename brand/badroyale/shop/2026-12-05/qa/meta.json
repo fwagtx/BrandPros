@@ -1,0 +1,244 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 5): Edge Factor for 2,300 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "265 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 265"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Edge Factor Bundle: 2300 V-Bucks, regular 4600",
+   "source": "shop.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"finalPrice\": 2300",
+    "\"regularPrice\": 4600"
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"inDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle: 2,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"regularPrice\": 4600",
+    "\"finalPrice\": 2300"
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Backlash: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Backlash",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Backlash: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Backlash",
+    "\"inDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Backlash: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Backlash",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Backlash: from chapter 2, season 4",
+   "source": "shop.json",
+   "match": [
+    "Backlash",
+    "Introduced in Chapter 2, Season 4."
+   ]
+  },
+  {
+   "text": "Blastoff: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Blastoff",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Blastoff: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Blastoff",
+    "\"inDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Blastoff: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Blastoff",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Blastoff: from chapter 2, season 4",
+   "source": "shop.json",
+   "match": [
+    "Blastoff",
+    "Introduced in Chapter 2, Season 4."
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: 2200 V-Bucks, regular 4500",
+   "source": "shop.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 4500"
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"inDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: 2,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"regularPrice\": 4500",
+    "\"finalPrice\": 2200"
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: in the shop until dec 7 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"outDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Recon Specialist: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Recon Specialist: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Recon Specialist: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Recon Specialist",
+    "\"outDate\": \"2026-12-05T23:59:59"
+   ]
+  },
+  {
+   "text": "Recon Specialist: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-05T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Liteshow: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Liteshow: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"outDate\": \"2026-12-05T23:59:59"
+   ]
+  },
+  {
+   "text": "Liteshow: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"inDate\": \"2026-12-05T"
+   ]
+  },
+  {
+   "text": "Liteshow: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-05T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,300",
+  "1,800",
+  "265 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,300 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 7 ⏰",
+  "EDGE FACTOR",
+  "FROM CHAPTER 2, SEASON 4",
+  "BACKLASH",
+  "BLASTOFF",
+  "ALPINE LEXA & CHILLY",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "RECON SPECIALIST",
+  "LITESHOW",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,200",
+  "1,200",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 5",
+  " "
+ ]
+}
