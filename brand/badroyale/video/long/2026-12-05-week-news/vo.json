@@ -35,22 +35,30 @@
    "pause": 0.4
   },
   {
-   "text": "Right before it, one last round of Treasure Hours. This tile went up on December 2nd.",
+   "text": "Right before it, one last round of Treasure Hours. Epic posted this tile this morning.",
    "pause": 0.3
   },
   {
-   "text": "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale,",
-   "pause": 0.3,
-   "say": "From 11:20 AM to 1:20 PM Eastern, culminating in the Out of Time chapter Finale,"
-  },
-  {
-   "text": "the final Treasure Hours will have these boosted drop rates:",
+   "text": "Hunt down unvaulted Treasure during the Final Treasure Hours!",
    "pause": 0.3
   },
   {
-   "text": "10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles!",
+   "text": "Treasure rates — including the Pirate Token —  are increased from 11:20 AM ET until 1:20 PM ET when doors open for the Out of Time Chapter End Event,",
    "pause": 0.3,
-   "say": "10 times Pirate Shop Access, 20 times Gold Outfits or 10 times with the double Golden Week Boost, and 10 times Gold Vehicles!"
+   "say": "Treasure rates, including the Pirate Token, are increased from 11:20 AM until 1:20 PM Eastern when doors open for the Out of Time Chapter End Event,"
+  },
+  {
+   "text": "And one more tile went up today: Golden Community Day, live now.",
+   "pause": 0.3
+  },
+  {
+   "text": "Golden Community Day begins now!",
+   "pause": 0.3
+  },
+  {
+   "text": "Your Golden style for the Community ’Brella will be granted with the next Season.",
+   "pause": 0.3,
+   "say": "Your Golden style for the Community Brella will be granted with the next Season."
   },
   {
    "text": "And what comes next? This tile has been up since November 30th. It's called A New Era Begins.",
@@ -69,7 +77,7 @@
    "pause": 0.4
   },
   {
-   "text": "8 different news tiles were up at some point this week. Here's what came and went.",
+   "text": "10 different news tiles were up at some point this week. Here's what came and went.",
    "pause": 0.35
   },
   {
@@ -85,9 +93,9 @@
    "pause": 0.35
   },
   {
-   "text": "One tile is brand new today: A$AP Rocky Outfits.",
+   "text": "And one tile was up this morning and is already gone: A$AP Rocky Outfits.",
    "pause": 0.3,
-   "say": "One tile is brand new today: A Sap Rocky Outfits."
+   "say": "And one tile was up this morning and is already gone: A Sap Rocky Outfits."
   },
   {
    "text": "Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly.",

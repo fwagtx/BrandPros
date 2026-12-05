@@ -1,0 +1,60 @@
+{
+ "duration": 18.1,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Golden Community Day - Live Now",
+ "claims": [
+  {
+   "text": "In-game news tile: Golden Community Day - Live Now",
+   "source": "news.json",
+   "match": [
+    "Golden Community Day - Live Now"
+   ]
+  },
+  {
+   "text": "The tile says: Golden Community Day begins now!",
+   "source": "news.json",
+   "match": [
+    "Golden Community Day begins now!"
+   ]
+  },
+  {
+   "text": "The tile says: Your Golden style for the Community ’Brella will be granted with the next Season.",
+   "source": "news.json",
+   "match": [
+    "Your Golden style for the Community ’Brella will be granted with the next Season."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / GOLDEN COMMUNITY DAY - LIVE NOW",
+  "GOLDEN COMMUNITY DAY BEGINS NOW!",
+  "YOUR GOLDEN STYLE FOR THE COMMUNITY ’BRELLA WILL BE GRANTED WITH THE NEXT SEASON.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "GOLDEN COMMUNITY DAY",
+  "- LIVE NOW.",
+  "BEGINS NOW!",
+  "YOUR GOLDEN STYLE",
+  "FOR THE COMMUNITY",
+  "’BRELLA WILL BE",
+  "GRANTED WITH THE",
+  "NEXT SEASON.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

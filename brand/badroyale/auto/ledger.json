@@ -609,6 +609,11 @@
    "date": "2026-12-05",
    "format": "Long: week news",
    "topic": "Fortnite This Week Nov 29 - Dec 5: Chapter 7 finale (Chapter End Event, Final Treasure Hours, A New Era Begins), news in and out, 16 collabs (video/long/2026-12-05-week-news)"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "Right now",
+   "topic": "News tile: Golden Community Day - Live Now (video/auto/2026-12-05-now)"
   }
  ]
 }

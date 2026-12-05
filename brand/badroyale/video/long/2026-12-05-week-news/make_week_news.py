@@ -27,9 +27,9 @@ PICKS = ["Scott Pilgrim Bundle", "Liv Morgan Bundle", "Undertaker & Cody Rhodes 
          "Nick Eh 30 Bundle", "Messi Bundle", "Olivia Rodrigo Bundle",
          "Hoshimachi Suisei Bundle",
          "The Mandalorian (Pen & Ink) Bundle", "The Clone Wars Bundle", "Slim Shady Bundle"]
-SAY = {"(10x w/ 2x Golden Week Boost)": "or 10 times with the double Golden Week Boost", "Anakin Skywalker (Clone Wars)": "Anakin Skywalker", "Ahsoka Tano (Clone Wars)": "Ahsoka Tano",
+SAY = {"Treasure rates — including the Pirate Token —  are increased": "Treasure rates, including the Pirate Token, are increased", "(10x w/ 2x Golden Week Boost)": "or 10 times with the double Golden Week Boost", "Anakin Skywalker (Clone Wars)": "Anakin Skywalker", "Ahsoka Tano (Clone Wars)": "Ahsoka Tano",
        "The Mandalorian (Pen & Ink)": "The Mandalorian Pen and Ink", " & ": " and ", "Ali-A": "Ali A", "Eh 30": "Eh Thirty",
-       "SOUR Olivia Rodrigo": "Sour Olivia Rodrigo", "A$AP": "A Sap", "1:20 PM ET": "1:20 PM Eastern", "2:00 PM ET": "2 PM Eastern",
+       "SOUR Olivia Rodrigo": "Sour Olivia Rodrigo", "A$AP": "A Sap", "11:20 AM ET until 1:20 PM ET": "11:20 AM until 1:20 PM Eastern", "1:20 PM ET": "1:20 PM Eastern", "’Brella": "Brella", "2:00 PM ET": "2 PM Eastern",
        "11:20am ET - 1:20pm ET": "11:20 AM to 1:20 PM Eastern", "10x": "10 times", "20x": "20 times",
        "12/5": "December 5th", "v43.11": "version 43 point 11", "43.11": "43 point 11"}
 
@@ -40,6 +40,11 @@ for f in sorted(glob.glob(os.path.join(HIST, "*-news.json"))):
     if FIRST <= d <= LAST:
         for t in json.load(open(f))["data"]["br"]["motds"]:
             tiles.setdefault(t["title"], {"title": t["title"], "body": t["body"], "days": []})["days"].append(d)
+AM = os.path.join(HERE, "sources", "news-1113utc.json")   # today's 11:13 UTC snapshot, saved before the 15:41 UTC fetch replaced it
+for t in json.load(open(AM))["data"]["br"]["motds"]:
+    e = tiles.setdefault(t["title"], {"title": t["title"], "body": t["body"], "days": []})
+    if LAST not in e["days"]:
+        e["days"].append(LAST)
 for f in sorted(glob.glob(os.path.join(HIST, "*-build.json"))):
     d = os.path.basename(f)[:10]
     if FIRST <= d <= LAST:
@@ -155,12 +160,15 @@ vs = {b.split("Release-")[1].split("-")[0] for b in builds.values()}
 assert len(vs) == 1 and len(days) == 7, (vs, days)
 v = vs.pop()
 assert len({tuple(p) for p in places.values()}) == 1
-END, FTH, NEW = "Chapter End Event on Saturday, 12/5", "Final Treasure Hours This Saturday", "A New Era Begins"
-assert tiles[END]["days"][-1] == LAST and tiles[FTH]["days"][-1] == LAST and tiles[NEW]["days"][-1] == LAST
+END, FTH, NEW, GCD = "Chapter End Event on Saturday, 12/5", "Final Treasure Hours at 11:20 AM ET", "A New Era Begins", "Golden Community Day - Live Now"
+NOW = {t["title"] for t in json.load(open(os.path.join(SRC, "news.json")))["data"]["br"]["motds"]}
+assert {END, FTH, NEW, GCD} <= NOW, NOW
+assert tiles[FTH]["days"] == [LAST] and tiles[GCD]["days"] == [LAST] and "A$AP Rocky Outfits" not in NOW
 assert tiles["Unvaulted Loot Ahoy"]["days"] == [FIRST]
 assert tiles["Monkey D. Luffy, Nami, and Usopp Outfits"]["days"][-1] == "2026-12-01"
 assert tiles["Devil Fruits Across the Island"]["days"][-1] == "2026-12-04"
 assert tiles["A$AP Rocky Outfits"]["days"] == [LAST]
+assert tiles["Final Treasure Hours This Saturday"]["days"][-1] == LAST
 assert tiles["TWINDRILL DIVA Music Pass"]["days"] == days
 for n in PICKS:
     assert len(outfits(n)) >= 1, n
@@ -182,10 +190,13 @@ quote("The finale", END,
       f"The biggest tile all week, up since {day(tiles[END]['days'][0])}: the Chapter End Event, on Saturday, December 5th. That's today.")
 ph("So the pre-show was set for 1:20 Eastern, and the event itself for 2 PM Eastern, which is 1 PM Central.", 0.3)
 quote(None, FTH,
-      ["From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale,",
-       "the final Treasure Hours will have these boosted drop rates:",
-       "10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles!"],
-      f"Right before it, one last round of Treasure Hours. This tile went up on {day(tiles[FTH]['days'][0])}.")
+      ["Hunt down unvaulted Treasure during the Final Treasure Hours!",
+       "Treasure rates — including the Pirate Token —  are increased from 11:20 AM ET until 1:20 PM ET when doors open for the Out of Time Chapter End Event,"],
+      "Right before it, one last round of Treasure Hours. Epic posted this tile this morning.")
+quote(None, GCD,
+      ["Golden Community Day begins now!",
+       "Your Golden style for the Community ’Brella will be granted with the next Season."],
+      "And one more tile went up today: Golden Community Day, live now.")
 quote(None, NEW, [tiles[NEW]["body"].split("! ")[0] + "!", tiles[NEW]["body"].split("! ")[1]],
       f"And what comes next? This tile has been up since {day(tiles[NEW]['days'][0])}. It's called A New Era Begins.")
 ph("December 5th is today. That's all Epic's news says about it so far, so we'll find out together.", 0.3)
@@ -202,7 +213,7 @@ ph("And Devil Fruits Across the Island, the Gum-Gum Fruit and the Flame-Flame Fr
 claims.append({"text": "Straw Hats tile until 12-01, Devil Fruits until 12-04", "source": "week-news.json",
                "match": ["Monkey D. Luffy, Nami, and Usopp Outfits", "Devil Fruits Across the Island", "Gum-Gum Fruit", "Flame-Flame Fruit"]})
 quote(None, "A$AP Rocky Outfits", ["Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly."],
-      "One tile is brand new today: A$AP Rocky Outfits.")
+      "And one tile was up this morning and is already gone: A$AP Rocky Outfits.")
 ph("And the TWINDRILL DIVA Music Pass, with Kasane Teto, stayed up every day of the week.", 0.3)
 claims.append({"text": "TWINDRILL DIVA all week", "source": "week-news.json", "match": ["TWINDRILL DIVA Music Pass", "Kasane Teto"]})
 
@@ -270,7 +281,7 @@ json.dump({"phrases": phrases}, open(os.path.join(HERE, "vo.json"), "w"), indent
 yt = "Fortnite This Week 🏆 Chapter 7 Finale, Scott Pilgrim, Messi & The Clone Wars (Nov 29 - Dec 5)"
 assert len(yt) <= 100, len(yt)
 json.dump({"youtubeTitle": yt,
-           "youtube": "#EpicPartner Everything that happened in Fortnite this week 🏆 the Chapter End Event and the final Treasure Hours on 12/5, "
+           "youtube": "#EpicPartner Everything that happened in Fortnite this week 🏆 the Chapter End Event, the final Treasure Hours and Golden Community Day on 12/5, "
                       "A New Era Begins (Battle Royale is evolving!), the news tiles that came and went, "
                       f"and {len(PICKS)} collabs in the Item Shop: " + ", ".join(n.replace(' Bundle', '') for n in PICKS) +
                       ", with every price and which ones are still in the shop. Straight from Epic's in-game news and Item Shop.\n\n"
