@@ -1,0 +1,642 @@
+{
+ "shop_date": "2026-12-05",
+ "publish": "2026-12-05",
+ "publish_es": "5 de diciembre",
+ "bundles": [
+  {
+   "name": "A$AP Rocky",
+   "regular": 8800,
+   "price": 3200,
+   "save": 5600,
+   "pct": 64,
+   "count": 13,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": false,
+   "img": "img/b00.png",
+   "outfits": [
+    "Flacko Helicopter",
+    "Rocky Rugahand"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Flacko Helicopter",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Rocky Rugahand",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Propulsores de alta fidelidad",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "A$AP ROCKY X PUMA Suede 94 \"Black/White\"",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Helicóptero de Flacko",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Guanteletes de A$AP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Cohetes de A$AP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Helicopter",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Lil' Uzi Vert",
+   "regular": 7100,
+   "price": 3200,
+   "save": 3900,
+   "pct": 55,
+   "count": 12,
+   "out": "2026-12-12",
+   "out_es": "12 de diciembre",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Lil Uzi Vert",
+    "Lil Uzi Vert de gira"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Lil Uzi Vert",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Lil Uzi Vert de gira",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Alas de Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Estrella de Lil Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Hacha de Picco",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "XO Tour Llif3",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "What You Saying",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Cuerdas de gira de Uzi",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Scott Pilgrim",
+   "regular": 7000,
+   "price": 3200,
+   "save": 3800,
+   "pct": 54,
+   "count": 13,
+   "out": "2026-12-08",
+   "out_es": "8 de diciembre",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Scott Pilgrim",
+    "Ramona Flowers"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "¡Vida extra para Scott!",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Bate de béisbol de titanio",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "El poder del amor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Portal del poder del amor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "Martillo enorme",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "Maleta subespacial",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Olivia Rodrigo",
+   "regular": 6100,
+   "price": 3200,
+   "save": 2900,
+   "pct": 48,
+   "count": 10,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Olivia Rodrigo SOUR",
+    "Olivia Rodrigo enamorada"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Olivia Rodrigo SOUR",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Olivia Rodrigo enamorada",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Bidón de pegatinas",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Alas de mariposa de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Guitarra de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "Guitarra de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "Voz de Olivia",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "Voz de Olivia",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Pac-man",
+   "regular": 4500,
+   "price": 2200,
+   "save": 2300,
+   "pct": 51,
+   "count": 6,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [],
+   "types": [
+    "calzado",
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Pacpasos",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Amor por Pac-Man",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Aperitivos de PAC-MAN",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Guantes de PAC-MAN",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "name": "Factor filo",
+   "regular": 4600,
+   "price": 2300,
+   "save": 2300,
+   "pct": 50,
+   "count": 6,
+   "out": "2026-12-07",
+   "out_es": "7 de diciembre",
+   "new": true,
+   "img": "img/b05.png",
+   "outfits": [
+    "Hedron",
+    "Iso"
+   ],
+   "types": [
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Hedron",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Iso",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Caso extremo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Eje explosivo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Pico axial",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Filo multipunta",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Lexa alpina y Hielín",
+   "regular": 4500,
+   "price": 2200,
+   "save": 2300,
+   "pct": 51,
+   "count": 7,
+   "out": "2026-12-07",
+   "out_es": "7 de diciembre",
+   "new": true,
+   "img": "img/b06.png",
+   "outfits": [
+    "Lexa alpina",
+    "Nievaldo"
+   ],
+   "types": [
+    "envoltorio",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Lexa alpina",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Nievaldo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Equipo de escalada",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Hojas heladas del Juramento",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Juramento helado",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Zanahoria de emergencia",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_6.png",
+     "name": "Maza festiva",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Hoshimachi Suisei",
+   "regular": 5100,
+   "price": 3000,
+   "save": 2100,
+   "pct": 41,
+   "count": 7,
+   "out": "2026-12-06",
+   "out_es": "6 de diciembre",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Hoshimachi Suisei"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Hoshimachi Suisei",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Mapa estelar de Suisei",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "Alabarda de Suisei",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Vara de Suisei",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Vara de Suisei",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "BIBBIDIBA",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "Guiño de Suisei",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Capitana Hatsune Miku",
+   "regular": 4100,
+   "price": 2200,
+   "save": 1900,
+   "pct": 46,
+   "count": 6,
+   "out": "2026-12-14",
+   "out_es": "14 de diciembre",
+   "new": false,
+   "img": "img/b08.png",
+   "outfits": [
+    "Capitana Hatsune Miku"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Tesoro de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Flotador de ancla de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Miku Miku ni Shite Ageru♪",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "Voz de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "Voz de Miku",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Doki Doki Literature Club!",
+   "regular": 3600,
+   "price": 1800,
+   "save": 1800,
+   "pct": 50,
+   "count": 3,
+   "out": "2026-12-09",
+   "out_es": "9 de diciembre",
+   "new": false,
+   "img": "img/b09.png",
+   "outfits": [
+    "Yuri",
+    "Sayori",
+    "Natsuki"
+   ],
+   "types": [
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Yuri",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Sayori",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Natsuki",
+     "rarity": "gaminglegends"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "A$AP Rocky",
+  "Lil' Uzi Vert",
+  "Scott Pilgrim"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Asap Rocky. Son trece objetos en total, con Flacko Helicopter, Rocky Rugahand… y más. Por separado costaría ocho mil ochocientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras cinco mil seiscientas! O sea, el sesenta y cuatro por ciento. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Lil' Uzi Vert. Trae doce objetos, con Lil Uzi Vert, Lil Uzi Vert de gira… y más. Por separado costaría siete mil cien monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil novecientas! O sea, el cincuenta y cinco por ciento. Está disponible hasta el doce de diciembre."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Scott Pilgrim. Son trece objetos en total, con Scott Pilgrim, Ramona Flowers… y más. Por separado costaría siete mil monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y cuatro por ciento. Está disponible hasta el ocho de diciembre."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de Olivia Rodrigo. Trae diez objetos, con Olivia Rodrigo SOUR, Olivia Rodrigo enamorada… y más. Por separado costaría seis mil cien monedas… y el lote está en tres mil doscientas. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y ocho por ciento. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Pac man. Trae seis objetos… y más. Por separado costaría cuatro mil quinientas monedas… y el lote está en dos mil doscientas. ¡Te ahorras dos mil trescientas! O sea, el cincuenta y uno por ciento. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Factor filo. Trae seis objetos, con Hedron, Iso… y más. Por separado costaría cuatro mil seiscientas monedas… y el lote está en dos mil trescientas. ¡Te ahorras dos mil trescientas! O sea, el cincuenta por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el siete de diciembre."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Lexa alpina y Hielín. Trae siete objetos, con Lexa alpina, Nievaldo… y más. Por separado costaría cuatro mil quinientas monedas… y el lote está en dos mil doscientas. ¡Te ahorras dos mil trescientas! O sea, el cincuenta y uno por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el siete de diciembre."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Hoshimachi Suisei. Trae siete objetos, con Hoshimachi Suisei… y más. Por separado costaría cinco mil cien monedas… y el lote está en tres mil. ¡Te ahorras dos mil cien! O sea, el cuarenta y uno por ciento. Está disponible hasta el seis de diciembre."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Capitana Hatsune Miku. Trae seis objetos, con Capitana Hatsune Miku… y más. Por separado costaría cuatro mil cien monedas… y el lote está en dos mil doscientas. ¡Te ahorras mil novecientas! O sea, el cuarenta y seis por ciento. Está disponible hasta el catorce de diciembre."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Doki Doki Literature Club!. Trae tres objetos, con Yuri, Sayori… y más. Por separado costaría tres mil seiscientas monedas… y el lote está en mil ochocientas. ¡Te ahorras mil ochocientas! O sea, el cincuenta por ciento. Está disponible hasta el nueve de diciembre."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Scott Pilgrim. En segundo, Lil' Uzi Vert. ¡Y en primer lugar, Asap Rocky, con el sesenta y cuatro por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD en la tienda. ¡Nos vemos!"
+  }
+ ]
+}
