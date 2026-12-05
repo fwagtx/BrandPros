@@ -46,7 +46,7 @@ def words_f(n):
     return w[:-3] + "una" if w.endswith("uno") else w
 
 
-SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Iron Mouse"), ("KizunaAI", "Kizuna AI"), ("-", " ")]
+SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Iron Mouse"), ("KizunaAI", "Kizuna AI"), ("PAC-MAN", "Pacman"), ("Pac-man", "Pacman"), ("Pac-Man", "Pacman"), ("-", " ")]
 LEET = str.maketrans("0134578", "OIEASTB")
 
 

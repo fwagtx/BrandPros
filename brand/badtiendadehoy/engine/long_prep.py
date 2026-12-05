@@ -77,10 +77,10 @@ lines = [dict(scene="intro", text=f"¡Qué onda, banda! Hoy te enseño los {word
 for k, b in enumerate(picks, 1):
     n = say(b["name"])
     who = (", ".join(say(o) for o in b["outfits"][:2]) if b["outfits"] else "")
-    t = [f"Número {words(k)}: {lote_de(n)}."]
+    t = [f"Número {words(k)}: {lote_de(n).rstrip('!?.')}."]   # "Doki Doki Literature Club!." was said badly
     # "Trae trece objetos" came out "trae tres" twice (Nov 25, Dec 2): say thirteen another way
     t.append((f"Son {words(b['count'])} objetos en total" if b["count"] == 13 else f"Trae {words(b['count'])} objetos")
-             + (f", con {who}" if who else "") + ("… y más." if b["count"] > 2 else "."))
+             + (f", con {who}" if who else "") + ("… y más." if who and b["count"] > 2 else "."))   # no "y más" without names
     t.append(f"Por separado costaría {words_f(b['regular'])} monedas… y el lote está en {words_f(b['price'])}.")
     t.append(f"¡Te ahorras {words_f(b['save'])}! O sea, el {words(b['pct'])} por ciento.")
     if b["new"]:
