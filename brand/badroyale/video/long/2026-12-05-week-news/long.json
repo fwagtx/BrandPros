@@ -1,0 +1,733 @@
+{
+ "title": "Fortnite This Week: the Chapter 7 Finale and 16 Collabs",
+ "map": "blank",
+ "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
+ "claims": [
+  {
+   "text": "Hook: Chapter 7 conclusion today, Battle Royale is evolving, collabs that went live this week",
+   "source": "week-news.json",
+   "match": [
+    "epic conclusion of Battle Royale Chapter 7",
+    "Battle Royale is evolving!",
+    "Scott Pilgrim Bundle",
+    "Black Clover Bundle",
+    "Messi Bundle",
+    "Olivia Rodrigo Bundle",
+    "The Clone Wars Bundle"
+   ]
+  },
+  {
+   "text": "Chapter End Event on Saturday, 12/5 tile, live 2026-11-29..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "Chapter End Event on Saturday, 12/5",
+    "Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7",
+    "that kicks off with a pre-show adventure at 1:20 PM ET",
+    "Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected"
+   ]
+  },
+  {
+   "text": "Final Treasure Hours This Saturday tile, live 2026-12-02..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "Final Treasure Hours This Saturday",
+    "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale",
+    "the final Treasure Hours will have these boosted drop rates:",
+    "10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles"
+   ]
+  },
+  {
+   "text": "A New Era Begins tile, live 2026-11-30..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins",
+    "Battle Royale is evolving",
+    "Prepare for Infinite, coming December 5"
+   ]
+  },
+  {
+   "text": "8 tiles this week",
+   "source": "week-news.json",
+   "match": [
+    "Chapter End Event on Saturday, 12/5",
+    "Devil Fruits Across the Island",
+    "Unvaulted Loot Ahoy",
+    "TWINDRILL DIVA Music Pass",
+    "Monkey D. Luffy, Nami, and Usopp Outfits",
+    "A New Era Begins",
+    "Final Treasure Hours This Saturday",
+    "A$AP Rocky Outfits"
+   ]
+  },
+  {
+   "text": "Unvaulted Loot Ahoy only on the first day",
+   "source": "week-news.json",
+   "match": [
+    "Unvaulted Loot Ahoy",
+    "Captain's Day has arrived!",
+    "Arc-Lightning Gun, Slapperoni Pizza, and Seven Sliders"
+   ]
+  },
+  {
+   "text": "Straw Hats tile until 12-01, Devil Fruits until 12-04",
+   "source": "week-news.json",
+   "match": [
+    "Monkey D. Luffy, Nami, and Usopp Outfits",
+    "Devil Fruits Across the Island",
+    "Gum-Gum Fruit",
+    "Flame-Flame Fruit"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Outfits tile, live 2026-12-05..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "A$AP Rocky Outfits",
+    "Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly"
+   ]
+  },
+  {
+   "text": "TWINDRILL DIVA all week",
+   "source": "week-news.json",
+   "match": [
+    "TWINDRILL DIVA Music Pass",
+    "Kasane Teto"
+   ]
+  },
+  {
+   "text": "Build 43.11 every day 2026-11-29..2026-12-05; 16 places unchanged",
+   "source": "week-news.json",
+   "match": [
+    "Release-43.11",
+    "\"2026-12-05\": 16",
+    "\"2026-11-29\": 16"
+   ]
+  },
+  {
+   "text": "16 picked collab bundles with an in-date 2026-11-29..2026-12-05",
+   "source": "week-news.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "Liv Morgan Bundle",
+    "Undertaker & Cody Rhodes Bundle",
+    "Stone Cold Steve Austin Bundle",
+    "Black Clover Bundle",
+    "Ali-A Bundle",
+    "Ironmouse Bundle",
+    "Ninja Bundle",
+    "Jellie Bundle",
+    "Nick Eh 30 Bundle",
+    "Messi Bundle",
+    "Olivia Rodrigo Bundle",
+    "Hoshimachi Suisei Bundle",
+    "The Mandalorian (Pen & Ink) Bundle",
+    "The Clone Wars Bundle",
+    "Slim Shady Bundle"
+   ]
+  },
+  {
+   "text": "Scott Pilgrim Bundle: in 2026-11-29, 3200 (listed 7000), 13 items, out 2026-12-08, in today's shop True; outfits ['Scott Pilgrim', 'Ramona Flowers']",
+   "source": "week-news.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 7000",
+    "2026-12-08",
+    "Scott Pilgrim",
+    "Ramona Flowers"
+   ]
+  },
+  {
+   "text": "Liv Morgan Bundle: in 2026-11-29, 1800 (listed 2300), 3 items, out 2026-12-01, in today's shop False; outfits ['Liv Morgan']",
+   "source": "week-news.json",
+   "match": [
+    "Liv Morgan Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2300",
+    "2026-12-01",
+    "Liv Morgan"
+   ]
+  },
+  {
+   "text": "Undertaker & Cody Rhodes Bundle: in 2026-11-29, 2800 (listed 6300), 9 items, out 2026-12-01, in today's shop False; outfits ['Cody Rhodes', 'Undertaker']",
+   "source": "week-news.json",
+   "match": [
+    "Undertaker & Cody Rhodes Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6300",
+    "2026-12-01",
+    "Cody Rhodes",
+    "Undertaker"
+   ]
+  },
+  {
+   "text": "Stone Cold Steve Austin Bundle: in 2026-11-29, 2000 (listed 2700), 4 items, out 2026-12-01, in today's shop False; outfits ['Stone Cold Steve Austin']",
+   "source": "week-news.json",
+   "match": [
+    "Stone Cold Steve Austin Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 2700",
+    "2026-12-01",
+    "Stone Cold Steve Austin"
+   ]
+  },
+  {
+   "text": "Black Clover Bundle: in 2026-11-30, 3800 (listed 5900), 11 items, out 2026-12-03, in today's shop False; outfits ['Asta', 'Noelle', 'Yuno']",
+   "source": "week-news.json",
+   "match": [
+    "Black Clover Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 5900",
+    "2026-12-03",
+    "Asta",
+    "Noelle",
+    "Yuno"
+   ]
+  },
+  {
+   "text": "Ali-A Bundle: in 2026-12-01, 2400 (listed 3600), 6 items, out 2026-12-03, in today's shop False; outfits ['Ali-A']",
+   "source": "week-news.json",
+   "match": [
+    "Ali-A Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 3600",
+    "2026-12-03",
+    "Ali-A"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: in 2026-12-01, 3400 (listed 7600), 11 items, out 2026-12-05, in today's shop True; outfits ['Decora Ironmouse', 'Ironmouse']",
+   "source": "week-news.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 7600",
+    "2026-12-05",
+    "Decora Ironmouse",
+    "Ironmouse"
+   ]
+  },
+  {
+   "text": "Ninja Bundle: in 2026-12-01, 2000 (listed 2600), 4 items, out 2026-12-03, in today's shop False; outfits ['Ninja']",
+   "source": "week-news.json",
+   "match": [
+    "Ninja Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 2600",
+    "2026-12-03",
+    "Ninja"
+   ]
+  },
+  {
+   "text": "Jellie Bundle: in 2026-12-01, 2000 (listed 3700), 5 items, out 2026-12-02, in today's shop False; outfits ['Jellie']",
+   "source": "week-news.json",
+   "match": [
+    "Jellie Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 3700",
+    "2026-12-02",
+    "Jellie"
+   ]
+  },
+  {
+   "text": "Nick Eh 30 Bundle: in 2026-12-02, 2400 (listed 3600), 5 items, out 2026-12-04, in today's shop False; outfits ['Nick Eh 30']",
+   "source": "week-news.json",
+   "match": [
+    "Nick Eh 30 Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 3600",
+    "2026-12-04",
+    "Nick Eh 30"
+   ]
+  },
+  {
+   "text": "Messi Bundle: in 2026-12-02, 2800 (listed 5300), 7 items, out 2026-12-05, in today's shop True; outfits ['Lionel Messi', 'Streetwear Spark Messi']",
+   "source": "week-news.json",
+   "match": [
+    "Messi Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 5300",
+    "2026-12-05",
+    "Lionel Messi",
+    "Streetwear Spark Messi"
+   ]
+  },
+  {
+   "text": "Olivia Rodrigo Bundle: in 2026-12-02, 3200 (listed 6100), 10 items, out 2026-12-06, in today's shop True; outfits ['SOUR Olivia Rodrigo', 'Lover Girl Olivia Rodrigo']",
+   "source": "week-news.json",
+   "match": [
+    "Olivia Rodrigo Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 6100",
+    "2026-12-06",
+    "SOUR Olivia Rodrigo",
+    "Lover Girl Olivia Rodrigo"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: in 2026-12-03, 3000 (listed 5100), 7 items, out 2026-12-06, in today's shop True; outfits ['Hoshimachi Suisei']",
+   "source": "week-news.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"finalPrice\": 3000",
+    "\"regularPrice\": 5100",
+    "2026-12-06",
+    "Hoshimachi Suisei"
+   ]
+  },
+  {
+   "text": "The Mandalorian (Pen & Ink) Bundle: in 2026-12-04, 2000 (listed 3600), 6 items, out 2026-12-07, in today's shop True; outfits ['The Mandalorian (Pen & Ink)']",
+   "source": "week-news.json",
+   "match": [
+    "The Mandalorian (Pen & Ink) Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 3600",
+    "2026-12-07",
+    "The Mandalorian (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: in 2026-12-04, 2700 (listed 4300), 6 items, out 2026-12-07, in today's shop True; outfits ['Anakin Skywalker (Clone Wars)', 'Ahsoka Tano (Clone Wars)']",
+   "source": "week-news.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"finalPrice\": 2700",
+    "\"regularPrice\": 4300",
+    "2026-12-07",
+    "Anakin Skywalker (Clone Wars)",
+    "Ahsoka Tano (Clone Wars)"
+   ]
+  },
+  {
+   "text": "Slim Shady Bundle: in 2026-12-04, 2500 (listed 4200), 4 items, out 2026-12-07, in today's shop True; outfits ['Rap Boy', 'Slim Shady']",
+   "source": "week-news.json",
+   "match": [
+    "Slim Shady Bundle",
+    "\"finalPrice\": 2500",
+    "\"regularPrice\": 4200",
+    "2026-12-07",
+    "Rap Boy",
+    "Slim Shady"
+   ]
+  },
+  {
+   "text": "Priciest ['Black Clover Bundle'], lowest ['Liv Morgan Bundle'], biggest gap ['Ironmouse Bundle'] (4200), most items 13 in ['Scott Pilgrim Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Black Clover Bundle",
+    "Liv Morgan Bundle",
+    "Ironmouse Bundle",
+    "Scott Pilgrim Bundle"
+   ]
+  },
+  {
+   "text": "Out after 2026-12-05: ['Scott Pilgrim Bundle', 'Olivia Rodrigo Bundle', 'Hoshimachi Suisei Bundle', 'The Mandalorian (Pen & Ink) Bundle', 'The Clone Wars Bundle', 'Slim Shady Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Scott Pilgrim Bundle",
+    "Olivia Rodrigo Bundle",
+    "Hoshimachi Suisei Bundle",
+    "The Mandalorian (Pen & Ink) Bundle",
+    "The Clone Wars Bundle",
+    "Slim Shady Bundle"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "FORTNITE THIS WEEK",
+   "lines": [
+    "The Chapter 7 finale",
+    "and 16 collabs"
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 3,
+   "kicker": "IN-GAME NEWS",
+   "title": "Chapter End Event on Saturday, 12/5",
+   "lines": [
+    {
+     "p": 4,
+     "text": "Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7"
+    },
+    {
+     "p": 5,
+     "text": "that kicks off with a pre-show adventure at 1:20 PM ET."
+    },
+    {
+     "p": 6,
+     "text": "Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected."
+    }
+   ],
+   "chapter": "The finale"
+  },
+  {
+   "type": "quote",
+   "p": 8,
+   "kicker": "IN-GAME NEWS",
+   "title": "Final Treasure Hours This Saturday",
+   "lines": [
+    {
+     "p": 9,
+     "text": "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale,"
+    },
+    {
+     "p": 10,
+     "text": "the final Treasure Hours will have these boosted drop rates:"
+    },
+    {
+     "p": 11,
+     "text": "10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles!"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 12,
+   "kicker": "IN-GAME NEWS",
+   "title": "A New Era Begins",
+   "lines": [
+    {
+     "p": 13,
+     "text": "Battle Royale is evolving!"
+    },
+    {
+     "p": 14,
+     "text": "Prepare for Infinite, coming December 5."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 16,
+   "chapter": "News in and out",
+   "big": "8",
+   "label": "news tiles this week"
+  },
+  {
+   "type": "quote",
+   "p": 20,
+   "kicker": "IN-GAME NEWS",
+   "title": "A$AP Rocky Outfits",
+   "lines": [
+    {
+     "p": 21,
+     "text": "Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 23,
+   "chapter": "The game",
+   "big": "v43.11",
+   "label": "all week"
+  },
+  {
+   "type": "stat",
+   "p": 24,
+   "chapter": "The shop",
+   "big": "16",
+   "label": "collab bundles this week"
+  },
+  {
+   "type": "items",
+   "p": 25,
+   "title": "Scott Pilgrim",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_cedarhaze.png",
+     "name": "Scott Pilgrim",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_heatervilla.png",
+     "name": "Ramona Flowers",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "November 29th"
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Liv Morgan",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_toothgreek.png",
+     "name": "Liv Morgan",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "Undertaker & Cody Rhodes",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_buttoncase.png",
+     "name": "Cody Rhodes",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_combcrater.png",
+     "name": "Undertaker",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "Stone Cold Steve Austin",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_crosswiper.png",
+     "name": "Stone Cold Steve Austin",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Black Clover",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_mimicglean.png",
+     "name": "Asta",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_slumpafter.png",
+     "name": "Noelle",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_swornsnout.png",
+     "name": "Yuno",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "November 30th"
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Ali-A",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/cid_a_415_athena_commando_m_alfredo.png",
+     "name": "Ali-A",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 1st"
+  },
+  {
+   "type": "code",
+   "p": 37
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Ironmouse",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_feelunionmoo.png",
+     "name": "Decora Ironmouse",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_feelunionski.png",
+     "name": "Ironmouse",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Ninja",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/cid_605_athena_commando_m_tourbus.png",
+     "name": "Ninja",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "Jellie",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/cid_664_athena_commando_m_gummi.png",
+     "name": "Jellie",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 44,
+   "title": "Nick Eh 30",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_weaveharbor.png",
+     "name": "Nick Eh 30",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 2nd"
+  },
+  {
+   "type": "items",
+   "p": 46,
+   "title": "Messi",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_feathermudlounge.png",
+     "name": "Lionel Messi",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_feathermudglance.png",
+     "name": "Streetwear Spark Messi",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 48,
+   "title": "Olivia Rodrigo",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_pearltaffyopera.png",
+     "name": "SOUR Olivia Rodrigo",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_pearltaffyvista.png",
+     "name": "Lover Girl Olivia Rodrigo",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 50,
+   "title": "Hoshimachi Suisei",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_flinttwirl.png",
+     "name": "Hoshimachi Suisei",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 3rd"
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "The Mandalorian (Pen & Ink)",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_chiliabide.png",
+     "name": "The Mandalorian (Pen & Ink)",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 4th"
+  },
+  {
+   "type": "items",
+   "p": 54,
+   "title": "The Clone Wars",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_maltburger.png",
+     "name": "Anakin Skywalker (Clone Wars)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_masalarail.png",
+     "name": "Ahsoka Tano (Clone Wars)",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 56,
+   "title": "Slim Shady",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_bravebuildsuper.png",
+     "name": "Rap Boy",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-05-week-news/img/character_heavyroar.png",
+     "name": "Slim Shady",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 58,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week's collabs",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 63,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Chapter 7 finale",
+    "16 collabs"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 66
+  }
+ ]
+}

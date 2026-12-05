@@ -1,0 +1,807 @@
+{
+ "note": "Daily snapshots 2026-11-29..2026-12-05: Epic's Battle Royale news tiles, build and map places (sources/history/), and the Item Shop bundles from the saved reset snapshots (shop/archive/). in/out = Epic's in-date and out-date for the listing.",
+ "tiles": [
+  {
+   "title": "Chapter End Event on Saturday, 12/5",
+   "body": "Time's almost up. Join Hope, Jonesy, and more of reality's heroes for the epic conclusion of Battle Royale Chapter 7 that kicks off with a pre-show adventure at 1:20 PM ET. Join the Out of Time End Event before the 2:00 PM ET start time to be granted 1 of 5 Golden Captain's Outfits you haven't yet collected.",
+   "days": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "title": "Devil Fruits Across the Island",
+   "body": "Rare Devil Fruits have dropped in across the map! Eat the Gum-Gum Fruit to stretch your skills as Luffy, or the Flame-Flame Fruit to come in hot as Ace... just stay away from water.",
+   "days": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ]
+  },
+  {
+   "title": "Unvaulted Loot Ahoy",
+   "body": "Captain's Day has arrived! Make the most of it by hunting down the unvaulted Arc-Lightning Gun, Slapperoni Pizza, and Seven Sliders across the Island.",
+   "days": [
+    "2026-11-29"
+   ]
+  },
+  {
+   "title": "TWINDRILL DIVA Music Pass",
+   "body": "Virtual Diva Kasane Teto takes the stage! TWINDRILL DIVA Music Pass holders get access to the Kasane Teto Outfit, Back Bling, Emote, and more. Dive into Festival to start unlocking rewards!",
+   "days": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "title": "Monkey D. Luffy, Nami, and Usopp Outfits",
+   "body": "When adventure calls, the Straw Hats answer! Set sail with Monkey D. Luffy, Nami, and Usopp Outfits and chart a course to uncharted waters.",
+   "days": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01"
+   ]
+  },
+  {
+   "title": "A New Era Begins",
+   "body": "Battle Royale is evolving! Prepare for Infinite, coming December 5.",
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "title": "Final Treasure Hours This Saturday",
+   "body": "From 11:20am ET - 1:20pm ET, culminating in the Out of Time chapter Finale, the final Treasure Hours will have these boosted drop rates: 10x Pirate Shop Access, 20x Gold Outfits (10x w/ 2x Golden Week Boost), and 10x Gold Vehicles!",
+   "days": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "title": "A$AP Rocky Outfits",
+   "body": "Don't Be Dumb. Drop into Lord Flacko Jodye's dimension with reactive Outfits that react to beats and get fly.",
+   "days": [
+    "2026-12-05"
+   ]
+  }
+ ],
+ "builds": {
+  "2026-11-29": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-11-30": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-01": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-02": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-03": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-04": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-05": "++Fortnite+Release-43.11-CL-60803671"
+ },
+ "place_counts": {
+  "2026-11-29": 16,
+  "2026-11-30": 16,
+  "2026-12-01": 16,
+  "2026-12-02": 16,
+  "2026-12-03": 16,
+  "2026-12-04": 16,
+  "2026-12-05": 16
+ },
+ "bundles": {
+  "Scott Pilgrim Bundle": {
+   "in": "2026-11-29",
+   "out": "2026-12-08",
+   "finalPrice": 3200,
+   "regularPrice": 7000,
+   "items": [
+    [
+     "Scott Pilgrim",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Scott's 1-UP!",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Ramona Flowers",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Titanium Baseball Bat",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "The Power of Love",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Power of Love Portal",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Large Hammer",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Subspace Suitcase",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Love's Level Up",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Scott's Bass",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Scott's Bass",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Ramona's Drumsticks",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Ramona's Drumsticks",
+     "backpack",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Liv Morgan Bundle": {
+   "in": "2026-11-29",
+   "out": "2026-12-01",
+   "finalPrice": 1800,
+   "regularPrice": 2300,
+   "items": [
+    [
+     "Liv Morgan",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Liv's Eye",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Watch Me Staff",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Undertaker & Cody Rhodes Bundle": {
+   "in": "2026-11-29",
+   "out": "2026-12-01",
+   "finalPrice": 2800,
+   "regularPrice": 6300,
+   "items": [
+    [
+     "Cody Rhodes",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Undertaker",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Cody's Cutlass",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Taker's Shovel",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Nightmare Mantle",
+     "backpack",
+     "rare"
+    ],
+    [
+     "The Urn",
+     "backpack",
+     "rare"
+    ],
+    [
+     "WOOOAAHH!",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Urn'd Respect",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "American Nightmare",
+     "wrap",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Stone Cold Steve Austin Bundle": {
+   "in": "2026-11-29",
+   "out": "2026-12-01",
+   "finalPrice": 2000,
+   "regularPrice": 2700,
+   "items": [
+    [
+     "Stone Cold Steve Austin",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Stone Cold Skull",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Stone Cold Celebration",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Skull Slurp Club",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Black Clover Bundle": {
+   "in": "2026-11-30",
+   "out": "2026-12-03",
+   "finalPrice": 3800,
+   "regularPrice": 5900,
+   "items": [
+    [
+     "Asta",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Asta's Demon-Slayer Sword",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Asta's Devil Wings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Asta's Grimoire",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Noelle",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Noelle's Wand",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Noelle's Grimoire",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Yuno",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Spirit of Boreas",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Yuno's Grimoire",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Anti-Magic",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Ali-A Bundle": {
+   "in": "2026-12-01",
+   "out": "2026-12-03",
+   "finalPrice": 2400,
+   "regularPrice": 3600,
+   "items": [
+    [
+     "Ali-A",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Ali-Tech Backplate",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Ali-Tech Plasmawings",
+     "glider",
+     "icon"
+    ],
+    [
+     "Ali-Tech Staff",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Lil' Diplodoculus",
+     "emote",
+     "icon"
+    ],
+    [
+     "The Blue A",
+     "wrap",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Ironmouse Bundle": {
+   "in": "2026-12-01",
+   "out": "2026-12-05",
+   "finalPrice": 3400,
+   "regularPrice": 7600,
+   "items": [
+    [
+     "Decora Ironmouse",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Ironmouse Worm",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Ironmouse",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Ironmouse's Blade of Love",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Bubi",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Cry For Me",
+     "emote",
+     "icon"
+    ],
+    [
+     "Hell Again",
+     "emote",
+     "icon"
+    ],
+    [
+     "Mouse Mode",
+     "wrap",
+     "icon"
+    ],
+    [
+     "Ironmouse's Bubi Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Ironmouse's Bubi Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Headstones and an Ironmouse",
+     "loadingscreen",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Ninja Bundle": {
+   "in": "2026-12-01",
+   "out": "2026-12-03",
+   "finalPrice": 2000,
+   "regularPrice": 2600,
+   "items": [
+    [
+     "Ninja",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Ninja's Edge",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Dual Katanas",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Ninja Style",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Jellie Bundle": {
+   "in": "2026-12-01",
+   "out": "2026-12-02",
+   "finalPrice": 2000,
+   "regularPrice": 3700,
+   "items": [
+    [
+     "Jellie",
+     "outfit",
+     "rare"
+    ],
+    [
+     "Shellie",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Scampi",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Man O' War",
+     "glider",
+     "epic"
+    ],
+    [
+     "Splatter Spectrum",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Nick Eh 30 Bundle": {
+   "in": "2026-12-02",
+   "out": "2026-12-04",
+   "finalPrice": 2400,
+   "regularPrice": 3600,
+   "items": [
+    [
+     "Nick Eh 30",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Never Back Down",
+     "backpack",
+     "icon"
+    ],
+    [
+     "You Think You're The King?",
+     "emote",
+     "icon"
+    ],
+    [
+     "Eh Crown",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Eh Theme",
+     "wrap",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Messi Bundle": {
+   "in": "2026-12-02",
+   "out": "2026-12-05",
+   "finalPrice": 2800,
+   "regularPrice": 5300,
+   "items": [
+    [
+     "Lionel Messi",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Streetwear Spark Messi",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Fancy Futbol",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "GOATed Glaive",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "#1 Fan Llama",
+     "emote",
+     "icon"
+    ],
+    [
+     "Number 10",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Portable Playmaker",
+     "backpack",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Olivia Rodrigo Bundle": {
+   "in": "2026-12-02",
+   "out": "2026-12-06",
+   "finalPrice": 3200,
+   "regularPrice": 6100,
+   "items": [
+    [
+     "SOUR Olivia Rodrigo",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Flammable Sticker Collection",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Lover Girl Olivia Rodrigo",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Olivia's Butterfly Wings",
+     "backpack",
+     "icon"
+    ],
+    [
+     "OR's Guitar",
+     "backpack",
+     "icon"
+    ],
+    [
+     "OR's Guitar",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Olivia's Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Olivia's Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "maggots for brains",
+     "emote",
+     "icon"
+    ],
+    [
+     "good 4 u",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Hoshimachi Suisei Bundle": {
+   "in": "2026-12-03",
+   "out": "2026-12-06",
+   "finalPrice": 3000,
+   "regularPrice": 5100,
+   "items": [
+    [
+     "Hoshimachi Suisei",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Suisei's Star Map",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Suisei's Halberd",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Suisei's Penlight Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Suisei's Penlight Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "BIBBIDIBA",
+     "emote",
+     "icon"
+    ],
+    [
+     "Suisei's Wink",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "The Mandalorian (Pen & Ink) Bundle": {
+   "in": "2026-12-04",
+   "out": "2026-12-07",
+   "finalPrice": 2000,
+   "regularPrice": 3600,
+   "items": [
+    [
+     "The Mandalorian (Pen & Ink)",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Beskar Spear",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "Beskar Mythosaur",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Modified Beskar Hallikset",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Modified Beskar Hallikset",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "TIE Fighter Tow",
+     "emote",
+     "starwars"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "The Clone Wars Bundle": {
+   "in": "2026-12-04",
+   "out": "2026-12-07",
+   "finalPrice": 2700,
+   "regularPrice": 4300,
+   "items": [
+    [
+     "Anakin Skywalker (Clone Wars)",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Model Delta-7B Aethersprite",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Ahsoka Tano (Clone Wars)",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Rotta the Huttlet",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Mortis Dagger",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "Improvised Battle Staff",
+     "pickaxe",
+     "starwars"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Slim Shady Bundle": {
+   "in": "2026-12-04",
+   "out": "2026-12-07",
+   "finalPrice": 2500,
+   "regularPrice": 4200,
+   "items": [
+    [
+     "Rap Boy",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Slim Shady",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Shady Boombox",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Shady Double Saw",
+     "pickaxe",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  }
+ }
+}
