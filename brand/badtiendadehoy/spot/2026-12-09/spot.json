@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-09",
+ "day_es": "9 de diciembre",
+ "name": "Aventura",
+ "regular": 4300,
+ "price": 2100,
+ "save": 2200,
+ "pct": 51,
+ "count": 6,
+ "out": "2026-12-10",
+ "out_es": "10 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Venturión",
+  "Ventura"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "uncommon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Aventura? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae seis objetos, con Venturión, Ventura… y más. Por separado costaría cuatro mil trescientas monedas… y el lote está en dos mil cien. ¡Te ahorras el cincuenta y uno por ciento! Está en la tienda hasta el diez de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-06"
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de LISA? ¡Mira!",
+  "seconds": 2.8
+ },
+ {
+  "scene": "detail",
+  "text": "Trae seis objetos, con LISA… y más. Por separado costaría tres mil quinientas monedas… y el lote está en dos mil quinientas. ¡Te ahorras el veintinueve por ciento! Está en la tienda hasta el nueve de diciembre.",
+  "seconds": 12.74
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

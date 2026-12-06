@@ -1,0 +1,26 @@
+{
+ "total": 30.869,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 3.404,
+   "voice_at": 0.25,
+   "voice_len": 2.804
+  },
+  {
+   "id": "detail",
+   "start": 3.404,
+   "dur": 13.742,
+   "voice_at": 3.604,
+   "voice_len": 12.742
+  },
+  {
+   "id": "cta",
+   "start": 17.146,
+   "dur": 13.723,
+   "voice_at": 17.346,
+   "voice_len": 8.323
+  }
+ ]
+}

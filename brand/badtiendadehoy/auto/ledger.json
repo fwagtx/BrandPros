@@ -790,5 +790,21 @@
   "match": "Domingo de casillero 🎒",
   "topic": "cuántas skins tienes",
   "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-08",
+  "at": "2026-12-08T11:30:00-06:00",
+  "match": "Lote del día: LISA",
+  "bundle": "LISA",
+  "out": "2026-12-09",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": "456584143"
  }
 ]

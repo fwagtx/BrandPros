@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-10",
+ "day_es": "10 de diciembre",
+ "name": "The Boy y Drizzy",
+ "regular": 5300,
+ "price": 2800,
+ "save": 2500,
+ "pct": 47,
+ "count": 8,
+ "out": "2026-12-26",
+ "out_es": "26 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "The Boy",
+  "Drizzy"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de The Boy y Drizzy? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae ocho objetos, con The Boy, Drizzy… y más. Por separado costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-06"
+}
