@@ -806,5 +806,21 @@
    "threads"
   ],
   "post_id": "456584143"
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-09",
+  "at": "2026-12-09T11:30:00-06:00",
+  "match": "Lote del día: Aventura",
+  "bundle": "Aventura",
+  "out": "2026-12-10",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": "456590496"
  }
 ]

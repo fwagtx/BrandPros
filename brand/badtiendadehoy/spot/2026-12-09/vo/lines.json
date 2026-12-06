@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Aventura? ¡Mira!",
+  "seconds": 3.03
+ },
+ {
+  "scene": "detail",
+  "text": "Trae seis objetos, con Venturión, Ventura… y más. Por separado costaría cuatro mil trescientas monedas… y el lote está en dos mil cien. ¡Te ahorras el cincuenta y uno por ciento! Está en la tienda hasta el diez de diciembre.",
+  "seconds": 13.81
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
