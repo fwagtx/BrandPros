@@ -68,10 +68,13 @@ fresh_back = [r for r in back if r["name"] not in used]
 back = fresh_back if len(fresh_back) >= 5 else back
 older_skipped = back[:5] and any(r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["intro"] < back[:5][-1]["intro"] and r not in back for r in new)
 BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if older_skipped else ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"]
+if back[:5] and back[0]["intro"][0] >= 3:  # nothing from chapters 1-2: do not call them OG
+    BACK_HOOK = ["voltou pra loja hoje 🔁", "5 trajes que voltaram hoje"]
+BACK_TEASER = "o mais antigo que voltou hoje 👀" if back[:5] and back[0]["intro"][0] >= 3 else "o mais OG que voltou hoje 👀"
 S1_DONE = len(back) >= 5
 if S1_DONE:
     k5 = list(reversed(back[:5]))
-    write("s1-pacotoes", BACK_HOOK, f"pelo capítulo e temporada de lançamento · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
+    write("s1-pacotoes", BACK_HOOK, f"pelo capítulo e temporada de lançamento · {dpt(day)}", BACK_TEASER, "vale",
           [(r, [f"traje · capítulo {r['intro'][0]}, temporada {r['intro'][1]}", f"{r['rarityLabel'].lower()}" + (f" · {r['setName'].lower()}" if r.get("setName") else ""), "voltou hoje 🔁"]) for r in k5], "qual você estava esperando? 👇")
 elif wd in (2, 6):
     o5 = list(reversed(oldest[:5]))

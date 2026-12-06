@@ -732,7 +732,7 @@
    "date": "2026-12-01",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 175
+   "views": 176
   },
   {
    "date": "2026-12-01",
@@ -782,19 +782,19 @@
    "date": "2026-12-02",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 257
+   "views": 262
   },
   {
    "date": "2026-12-02",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 200
+   "views": 203
   },
   {
    "date": "2026-12-02",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 157
+   "views": 159
   },
   {
    "date": "2026-12-03",
@@ -830,19 +830,19 @@
    "date": "2026-12-03",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 189
+   "views": 190
   },
   {
    "date": "2026-12-03",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 144
+   "views": 149
   },
   {
    "date": "2026-12-03",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 181
+   "views": 188
   },
   {
    "date": "2026-12-04",
@@ -858,19 +858,19 @@
    "date": "2026-12-04",
    "series": "s1 voltou pra loja",
    "network": "instagram",
-   "views": 122,
-   "reach": 113,
-   "retention": 57.3,
-   "avg_watch_s": 10.0,
+   "views": 124,
+   "reach": 116,
+   "retention": 57.1,
+   "avg_watch_s": 9.8,
    "interactions": 1
   },
   {
    "date": "2026-12-04",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 119,
-   "reach": 108,
-   "retention": 54.6,
+   "views": 122,
+   "reach": 110,
+   "retention": 53.6,
    "avg_watch_s": 8.3,
    "interactions": 3
   },
@@ -878,19 +878,19 @@
    "date": "2026-12-04",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 105
+   "views": 133
   },
   {
    "date": "2026-12-04",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 90
+   "views": 135
   },
   {
    "date": "2026-12-04",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 107
+   "views": 152
   },
   {
    "date": "2026-12-05",
@@ -898,6 +898,54 @@
    "network": "youtube",
    "views": null,
    "voice": "A"
+  },
+  {
+   "date": "2026-12-05",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 119,
+   "reach": 110,
+   "retention": 59.8,
+   "avg_watch_s": 8.6,
+   "interactions": 0
+  },
+  {
+   "date": "2026-12-05",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 119,
+   "reach": 112,
+   "retention": 59.5,
+   "avg_watch_s": 7.5,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-05",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 111,
+   "reach": 105,
+   "retention": 45.6,
+   "avg_watch_s": 9.9,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-05",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 59
+  },
+  {
+   "date": "2026-12-05",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 161
+  },
+  {
+   "date": "2026-12-05",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 248
   }
  ],
  "notes": [
@@ -968,6 +1016,10 @@
   {
    "date": "2026-12-05",
    "review": "Voice test closed: B +9% on mean (below 15%), medians tied -> voice A locked; daily instructions updated to stop alternating. All three 4 Dec posts published (YouTube thumbnail warning only). Instagram 119-192 per reel; TikTok 90-257. 14:30 test week on TikTok: 94, 175, 200, 144, 90 (18 h) - median 144 vs last week's 138; roughly equal so far. Keep all. Change: voice locked to A (the result of the test, not a new variable). Test next: Monday evaluates the 14:30 returning-outfits week."
+  },
+  {
+   "date": "2026-12-06",
+   "review": "3 Dec YouTube synced (209 views): voice B final mean 596 vs A 536 (+11%, below 15%), medians tied; voice A decision stands. All four 5 Dec posts published (YouTube thumbnail warning only). Instagram 111-124 per reel; TikTok 59-248. 14:30 test week TikTok so far: 94, 176, 203, 149, 135, 161 (18 h), median ~155 vs 138 last week (+12%), but 'sai hoje' also rose to ~155, so most of the gain looks like the general TikTok recovery; Monday decides. Accuracy fix: when no returning outfit is from chapters 1-2, the 14:30 hook says '5 trajes que voltaram hoje' and the teaser 'o mais antigo', not 'OG'. Keep all. Change none. Test: evaluate the 14:30 week on Monday."
   }
  ],
  "voice_test": {
@@ -982,8 +1034,8 @@
    "2026-11-21": 935,
    "2026-11-25": 459,
    "2026-11-30": 583,
-   "2026-12-02": 368
+   "2026-12-02": 407
   },
-  "status": "decided 2026-12-05: A mean 536 / median 529; B mean ~586 / median ~521 (2 Dec 198 + 3 Dec estimated ~170 from published-video views 162). B leads the mean by ~9%, below the 15% threshold, and only because of one 935 outlier; medians tied. Rule: keep A. Locked: pf_dora for all long videos."
+  "status": "decided 2026-12-05, confirmed 2026-12-06 with 3 Dec synced (209): A mean 536 / median 529; B mean 596 / median 521; B +11% on mean (below 15%), medians tied -> voice A locked."
  }
 }
