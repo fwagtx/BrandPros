@@ -614,6 +614,21 @@
    "date": "2026-12-05",
    "format": "Right now",
    "topic": "News tile: Golden Community Day - Live Now (video/auto/2026-12-05-now)"
+  },
+  {
+   "date": "2026-12-06",
+   "format": "Right now",
+   "topic": "News tile: A New Era Begins Now (video/auto/2026-12-06-now)"
+  },
+  {
+   "date": "2026-12-07",
+   "format": "Where Is",
+   "topic": "Where is Carl's Castle (v44.00 map) (video/auto/2026-12-07-where-carls-castle)"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "Where Is",
+   "topic": "Where is Sunsoak Power Facility (v44.00 map) (video/auto/2026-12-09-where-sunsoak)"
   }
  ]
 }

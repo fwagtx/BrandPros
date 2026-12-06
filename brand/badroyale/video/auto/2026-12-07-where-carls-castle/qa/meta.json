@@ -1,0 +1,46 @@
+{
+ "duration": 15.1,
+ "caption": "#EpicPartner Where is Carl's Castle in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Carl's Castle is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle"
+   ]
+  },
+  {
+   "text": "It is on the far south edge of the island, nearest named location Pitcher's Pit",
+   "source": "map-labels.png",
+   "visual": "map pixel (1012, 1553); nearest named POI by coordinates: Pitcher's Pit"
+  }
+ ],
+ "text": [
+  "CARL'S CASTLE",
+  "WHERE IS CARL'S CASTLE? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND CARL'S",
+  "CASTLE IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S ON THE",
+  "FAR SOUTH EDGE",
+  "OF THE ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO PITCHER'S",
+  "PIT.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

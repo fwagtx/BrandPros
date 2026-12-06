@@ -1,0 +1,68 @@
+{
+ "duration": 22.3,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 A New Era Begins Now",
+ "claims": [
+  {
+   "text": "In-game news tile: A New Era Begins Now",
+   "source": "news.json",
+   "match": [
+    "A New Era Begins Now"
+   ]
+  },
+  {
+   "text": "The tile says: Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!",
+   "source": "news.json",
+   "match": [
+    "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!"
+   ]
+  },
+  {
+   "text": "The tile says: Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "source": "news.json",
+   "match": [
+    "Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / A NEW ERA BEGINS NOW",
+  "EXPLORE AN UNCHARTED CONTINENT, WIN A MATCH TO BECOME AN INFINITE AND CARRY THE WINNING LOADOUT INTO AN ACTIVE MATCH!",
+  "WIELD POWERFUL NEW LOOT, TRY THE LIMITED-TIME BATTLE ROYALE FIRST-PERSON GAME MODE, AND MORE.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "A NEW ERA",
+  "BEGINS NOW.",
+  "EXPLORE AN UNCHARTED",
+  "CONTINENT,",
+  "WIN A MATCH",
+  "TO BECOME AN",
+  "INFINITE AND CARRY",
+  "THE WINNING LOADOUT",
+  "INTO AN ACTIVE",
+  "MATCH!",
+  "WIELD POWERFUL NEW",
+  "LOOT,",
+  "TRY THE LIMITED-TIME",
+  "BATTLE ROYALE FIRST-PERSON",
+  "GAME MODE,",
+  "AND MORE.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
