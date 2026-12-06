@@ -754,5 +754,33 @@
   "match": "Sábado de elegir 🎮",
   "topic": "skins de colaboración o originales",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-06",
+  "at": "2026-12-05T18:45:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 6 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "A$AP Rocky",
+   "Operaciones especiales níveas",
+   "Triunfo",
+   "Agente Blanc",
+   "Campo estelar",
+   "Agente Shay de R.X.O.",
+   "Filos nevados",
+   "Legionario pesado de élite",
+   "Alerón"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]
