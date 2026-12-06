@@ -1,0 +1,250 @@
+{
+ "duration": 36.77,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 6): LISA for 2,500 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "230 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 230"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "LISA: 2500 V-Bucks, regular 3500",
+   "source": "shop.json",
+   "match": [
+    "LISA",
+    "\"finalPrice\": 2500",
+    "\"regularPrice\": 3500"
+   ]
+  },
+  {
+   "text": "LISA: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "LISA",
+    "\"inDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "LISA: in the shop until dec 9 ⏰",
+   "source": "shop.json",
+   "match": [
+    "LISA",
+    "\"outDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "LISA: from chapter 7, season 1",
+   "source": "shop.json",
+   "match": [
+    "LISA",
+    "Introduced in Chapter 7, Season 1."
+   ]
+  },
+  {
+   "text": "Infinity: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Infinity",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Infinity: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Infinity",
+    "\"inDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Infinity: og · chapter 1, season X 🔥",
+   "source": "shop.json",
+   "match": [
+    "Infinity",
+    "Introduced in Chapter 1, Season X."
+   ]
+  },
+  {
+   "text": "Infinity: star walker set",
+   "source": "shop.json",
+   "match": [
+    "Infinity",
+    "Star Walker"
+   ]
+  },
+  {
+   "text": "Snowfoot: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Snowfoot: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "\"inDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Snowfoot: in the shop until dec 8 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "\"outDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Snowfoot: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: 3200 V-Bucks, regular 8800",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8800"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "A$AP Rocky Bundle: 5,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"regularPrice\": 8800",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "A$AP Rocky Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "A$AP Rocky Bundle",
+    "\"outDate\": \"2026-12-06T23:59:59"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Cuddle Team Leader",
+    "\"outDate\": \"2026-12-06T23:59:59"
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-06T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Sonor: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Sonor",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Sonor: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Sonor",
+    "\"outDate\": \"2026-12-06T23:59:59"
+   ]
+  },
+  {
+   "text": "Sonor: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-06T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Sonor: from chapter 5, season 1",
+   "source": "shop.json",
+   "match": [
+    "Sonor",
+    "Introduced in Chapter 5, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,500",
+  "1,500",
+  "230 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "IN THE SHOP UNTIL DEC 9 ⏰",
+  "FROM CHAPTER 7, SEASON 1",
+  "LISA",
+  "OG · CHAPTER 1, SEASON X 🔥",
+  "STAR WALKER SET",
+  "INFINITY",
+  "IN THE SHOP UNTIL DEC 8 ⏰",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "SNOWFOOT",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,600 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "A$AP ROCKY",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "CUDDLE TEAM LEADER",
+  "FROM CHAPTER 5, SEASON 1",
+  "SONOR",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "2,000",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 6",
+  " "
+ ]
+}
