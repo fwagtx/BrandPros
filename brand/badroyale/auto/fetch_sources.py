@@ -77,7 +77,9 @@ def main():
         "build": b1, "new_build": bool(b0 and b1 and b0 != b1),
         "news_tiles": list(t1),
         "news_added": [t for t in t1 if t not in t0], "news_removed": [t for t in t0 if t not in t1],
-        "places_added": sorted({p1[k] for k in p1 if k not in p0 and p1[k]}), "places_removed": sorted({p0[k] for k in p0 if k not in p1 and p0[k]}),
+        # by name, not id: a new season reuses ids for different places (v44.00 renamed every POI id's place)
+        "places_added": sorted({v for v in p1.values() if v} - {v for v in p0.values() if v}),
+        "places_removed": sorted({v for v in p0.values() if v} - {v for v in p1.values() if v}),
     }, indent=1, ensure_ascii=False))
 
 
