@@ -1,0 +1,98 @@
+{
+ "day": "2026-12-10",
+ "at": "2026-12-10T11:30:00-06:00",
+ "match": "Lote del día: The Boy y Drizzy",
+ "video": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-10.mp4",
+ "cover": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-10-cover.jpg",
+ "calls": [
+  {
+   "network": "all",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "facebook",
+    "youtube",
+    "threads"
+   ],
+   "blogId": "8343092",
+   "date": "2026-12-10T11:30:00-06:00",
+   "match": "Lote del día: The Boy y Drizzy",
+   "info": {
+    "autoPublish": true,
+    "draft": false,
+    "descendants": [],
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-10.mp4"
+    ],
+    "mediaAltText": [],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "publicationDate": {
+     "dateTime": "2026-12-10T11:30:00",
+     "timezone": "America/Chicago"
+    },
+    "text": "Lote del día: The Boy y Drizzy 🛒 ¿Vale la pena?\n🔥 De 5,300 a 2,800 monedas V: te ahorras el 47%\n🎁 8 objetos: The Boy, Drizzy y más\n⏰ En la tienda hasta el 26 de diciembre\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #lotesfortnite #fortnitemexico #skinsfortnite",
+    "providers": [
+     {
+      "network": "tiktok"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "youtube"
+     },
+     {
+      "network": "threads"
+     }
+    ],
+    "tiktokData": {
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false,
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "commercialContentThirdParty": true,
+     "commercialContentOwnBrand": false,
+     "title": "Lote del día: The Boy y Drizzy 🛒 ¿Vale la pena?\n🔥 De 5,300 a 2,800 monedas V: te ahorras el 47%\n🎁 8 objetos: The Boy, Drizzy y más\n⏰ En la tienda hasta el 26 de diciembre\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #lotesfortnite #fortnitemexico",
+     "autoAddMusic": false,
+     "isAigc": true
+    },
+    "instagramData": {
+     "type": "REEL",
+     "showReelOnFeed": true,
+     "isAiGenerated": true,
+     "collaborators": [],
+     "carouselTags": {}
+    },
+    "facebookData": {
+     "type": "REEL",
+     "title": ""
+    },
+    "youtubeData": {
+     "title": "¿Vale la pena el lote de The Boy y Drizzy? 🛒 Fortnite | código BAD #shorts",
+     "type": "short",
+     "privacy": "public",
+     "tags": [
+      "fortnite",
+      "lotes fortnite",
+      "tienda de fortnite",
+      "The Boy y Drizzy",
+      "codigo BAD"
+     ],
+     "category": "GAMING",
+     "madeForKids": false,
+     "isAiGeneratedContent": false
+    },
+    "threadsData": {},
+    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-10-cover.jpg"
+   }
+  }
+ ]
+}

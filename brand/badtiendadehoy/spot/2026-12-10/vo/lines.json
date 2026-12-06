@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de The Boy y Drizzy? ¡Mira!",
+  "seconds": 3.41
+ },
+ {
+  "scene": "detail",
+  "text": "Trae ocho objetos, con The Boy, Drizzy… y más. Por separado costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veintiséis de diciembre.",
+  "seconds": 15.43
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
