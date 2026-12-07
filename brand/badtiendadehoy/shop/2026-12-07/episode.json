@@ -1,0 +1,252 @@
+{
+ "date": "7 dic",
+ "offers": 230,
+ "strings": {
+  "use_code": "USA EL CÓDIGO:",
+  "code": "BAD",
+  "partner": "#EpicPartner",
+  "intro_title": "la tienda de hoy 🛒",
+  "offers": "230 ofertas en la tienda hoy",
+  "worth": "esto es lo que vale la pena 👀",
+  "vbucks": "monedas V",
+  "regular": "precio normal",
+  "vbucks_today": "monedas V hoy",
+  "buying": "¿qué vas a comprar? 👇",
+  "use_code_cta": "usa el código BAD en la tienda 💚",
+  "creator_code": "CÓDIGO DE CREADOR",
+  "accept": "Aceptar",
+  "sac": "APOYA A UN CREADOR: BAD"
+ },
+ "intro_cards": [
+  {
+   "img": "img/01.png",
+   "color": [
+    "#7ee83a",
+    "#2f9a1c"
+   ],
+   "price": 800
+  },
+  {
+   "img": "img/03.png",
+   "color": [
+    "#56dde3",
+    "#13868f"
+   ],
+   "price": 1500
+  },
+  {
+   "img": "img/05.png",
+   "color": [
+    "#c45cff",
+    "#6a1fc4"
+   ],
+   "price": 1200
+  }
+ ],
+ "segments": [
+  {
+   "kind": "bundle",
+   "name": "Usada Pekora y Shirakami Fubuki",
+   "img": "img/00.png",
+   "color": [
+    "#4fd9e3",
+    "#167f8c"
+   ],
+   "regular": 8200,
+   "price": 3400,
+   "captions": [
+    {
+     "text": "el lote con más ahorro hoy 🔥",
+     "style": "dark",
+     "at": 1.33
+    },
+    {
+     "text": "ahorra 4,800 monedas V 🔥",
+     "style": "yellow",
+     "at": 4.33
+    },
+    {
+     "text": "13 objetos: Usada Pekora, Shirakami Fubuki y más",
+     "style": "dark",
+     "at": 6.0
+    }
+   ],
+   "badge": {
+    "emoji": "🔥",
+    "at": 4.33
+   }
+  },
+  {
+   "kind": "item",
+   "name": "Peleador marcado",
+   "img": "img/01.png",
+   "color": [
+    "#7ee83a",
+    "#2f9a1c"
+   ],
+   "price": 800,
+   "captions": [
+    {
+     "text": "nuevo en la tienda de hoy 🆕",
+     "style": "yellow",
+     "at": 1.9
+    }
+   ],
+   "badge": null,
+   "rarity": "uncommon",
+   "type": "outfit"
+  },
+  {
+   "kind": "item",
+   "name": "Hueso de juguete",
+   "img": "img/02.png",
+   "color": [
+    "#7ee83a",
+    "#2f9a1c"
+   ],
+   "price": 500,
+   "captions": [
+    {
+     "text": "nuevo en la tienda de hoy 🆕",
+     "style": "yellow",
+     "at": 1.9
+    }
+   ],
+   "badge": null,
+   "rarity": "uncommon",
+   "type": "pickaxe"
+  },
+  {
+   "kind": "item",
+   "name": "Rapero",
+   "img": "img/03.png",
+   "color": [
+    "#56dde3",
+    "#13868f"
+   ],
+   "price": 1500,
+   "captions": [
+    {
+     "text": "del capítulo 4, temporada OG",
+     "style": "dark",
+     "at": 1.9
+    }
+   ],
+   "badge": {
+    "emoji": "⏰",
+    "at": 1.9
+   },
+   "rarity": "icon",
+   "type": "outfit"
+  },
+  {
+   "kind": "item",
+   "name": "Planeador polluno",
+   "img": "img/04.png",
+   "color": [
+    "#2fb3f0",
+    "#1d5fd6"
+   ],
+   "price": 800,
+   "captions": [
+    {
+     "text": "nuevo en la tienda de hoy 🆕",
+     "style": "yellow",
+     "at": 1.9
+    }
+   ],
+   "badge": null,
+   "rarity": "rare",
+   "type": "glider"
+  },
+  {
+   "kind": "item",
+   "name": "Kor mercenaria",
+   "img": "img/05.png",
+   "color": [
+    "#c45cff",
+    "#6a1fc4"
+   ],
+   "price": 1200,
+   "captions": [
+    {
+     "text": "del capítulo 6, temporada 4",
+     "style": "dark",
+     "at": 1.9
+    }
+   ],
+   "badge": {
+    "emoji": "⏰",
+    "at": 1.9
+   },
+   "rarity": "epic",
+   "type": "outfit"
+  },
+  {
+   "kind": "item",
+   "name": "Campo estelar",
+   "img": "img/06.png",
+   "color": [
+    "#c45cff",
+    "#6a1fc4"
+   ],
+   "price": 500,
+   "captions": [
+    {
+     "text": "llegó el 6 dic 🆕",
+     "style": "yellow",
+     "at": 1.9
+    }
+   ],
+   "badge": null,
+   "rarity": "epic",
+   "type": "backpack"
+  },
+  {
+   "kind": "item",
+   "name": "Mensajero ártico",
+   "img": "img/07.png",
+   "color": [
+    "#7ee83a",
+    "#2f9a1c"
+   ],
+   "price": 800,
+   "captions": [
+    {
+     "text": "del capítulo 2, temporada 1",
+     "style": "dark",
+     "at": 1.9
+    }
+   ],
+   "badge": {
+    "emoji": "⏰",
+    "at": 1.9
+   },
+   "rarity": "uncommon",
+   "type": "outfit"
+  },
+  {
+   "kind": "item",
+   "name": "Criogénica",
+   "img": "img/08.png",
+   "color": [
+    "#7ee83a",
+    "#2f9a1c"
+   ],
+   "price": 800,
+   "captions": [
+    {
+     "text": "del capítulo 2, temporada 1",
+     "style": "dark",
+     "at": 1.9
+    }
+   ],
+   "badge": {
+    "emoji": "⏰",
+    "at": 1.9
+   },
+   "rarity": "uncommon",
+   "type": "outfit"
+  }
+ ]
+}

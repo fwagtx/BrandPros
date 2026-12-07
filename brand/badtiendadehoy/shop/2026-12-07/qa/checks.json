@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-07",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E2-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Usada Pekora y Shirakami Fubuki… ¡de ocho mil doscientas a tres mil cuatrocientas! Una locura.",
+   "heard": "Quielote de Usada Pécora y Shirakami Fubuki  De 8.200 a 3.400  ¡Una locura!",
+   "match": 0.53
+  },
+  "size_mb": 13.3
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cuatro mil ochocientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 4.800 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Usada Pekora y Shirakami Fubuki… ¡de ocho mil doscientas a tres mil cuatrocientas! Una locura.",
+   "heard": "Quielote de Usada Pécora y Shirakami Fubuki  De 8.200 a 3.400  ¡Una locura!",
+   "match": 0.53
+  },
+  {
+   "i": 2,
+   "said": "Y acaba de llegar Peleador marcado… ochocientas.",
+   "heard": "Y acaba de llegar peleador marcado 800!",
+   "match": 0.86
+  },
+  {
+   "i": 3,
+   "said": "Nuevo en la tienda: Hueso de juguete… por quinientas.",
+   "heard": "Nuevo en la tienda, hueso de juguete por 500.",
+   "match": 0.89
+  },
+  {
+   "i": 4,
+   "said": "Rapero, del capítulo cuatro… y se va hoy.",
+   "heard": "¡Rapero del capítulo 4! ¿Y se va hoy?",
+   "match": 0.88
+  },
+  {
+   "i": 5,
+   "said": "Y acaba de llegar Planeador polluno… ochocientas.",
+   "heard": "Y acaba de llegar Planeador Poyuno 800",
+   "match": 0.71
+  },
+  {
+   "i": 6,
+   "said": "Se va hoy: Kor mercenaria… del capítulo seis.",
+   "heard": "Se va hoy Cormersenaria, del capítulo 6.",
+   "match": 0.67
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer en la tienda: Campo estelar… por quinientas.",
+   "heard": "Desde ayer en la tienda, campo estelar por 500.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Mensajero ártico, del capítulo dos… y se va hoy.",
+   "heard": "¡Mensajero Ártico del capítulo 2 y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 9,
+   "said": "Criogénica, del capítulo dos… y se va hoy.",
+   "heard": "Criogénica del capítulo 2 y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones B, A, D, ¿Le das a aceptar?  ¡Y listo! ¡Nos vemos mañana!",
+   "match": 0.8
+  }
+ ]
+}

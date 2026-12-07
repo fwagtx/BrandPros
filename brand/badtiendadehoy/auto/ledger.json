@@ -838,5 +838,33 @@
    "threads"
   ],
   "post_id": "456598242"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-07",
+  "at": "2026-12-06T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 7 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Usada Pekora y Shirakami Fubuki",
+   "Peleador marcado",
+   "Hueso de juguete",
+   "Rapero",
+   "Planeador polluno",
+   "Kor mercenaria",
+   "Campo estelar",
+   "Mensajero ártico",
+   "Criogénica"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]
