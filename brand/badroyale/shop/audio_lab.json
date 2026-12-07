@@ -445,6 +445,13 @@
    "seed": 72757,
    "duration": 36.77,
    "metrics": null
+  },
+  {
+   "day": "2026-12-07",
+   "variant": "bounce-a",
+   "seed": 44763,
+   "duration": 39.31,
+   "metrics": null
   }
  ],
  "evolutions": []

@@ -1,0 +1,249 @@
+{
+ "duration": 39.31,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 7): Usada Pekora & Shirakami Fubuki for 3,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "230 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 230"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 3400 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"inDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"regularPrice\": 8200",
+    "\"finalPrice\": 3400"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 4,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"regularPrice\": 8200",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Polar Patroller: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Polar Patroller: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "\"inDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Polar Patroller: in the shop until dec 9 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "\"outDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "Polar Patroller: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  },
+  {
+   "text": "Shirakami Fubuki: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Shirakami Fubuki",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Shirakami Fubuki: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Shirakami Fubuki",
+    "\"inDate\": \"2026-12-07T"
+   ]
+  },
+  {
+   "text": "Shirakami Fubuki: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Shirakami Fubuki",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Shirakami Fubuki: shirakami fubuki set",
+   "source": "shop.json",
+   "match": [
+    "Shirakami Fubuki",
+    "Shirakami Fubuki"
+   ]
+  },
+  {
+   "text": "Steelsight: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Steelsight: og · chapter 1, season 3 🔥",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "Introduced in Chapter 1, Season 3."
+   ]
+  },
+  {
+   "text": "Steelsight: added dec 6 🆕",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "\"inDate\": \"2026-12-06T"
+   ]
+  },
+  {
+   "text": "Steelsight: in the shop until dec 10 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "\"outDate\": \"2026-12-10T"
+   ]
+  },
+  {
+   "text": "Chopper: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Chopper: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "\"outDate\": \"2026-12-07T23:59:59"
+   ]
+  },
+  {
+   "text": "Chopper: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-07T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Chopper: og · chapter 1, season 5 🔥",
+   "source": "shop.json",
+   "match": [
+    "Chopper",
+    "Introduced in Chapter 1, Season 5."
+   ]
+  },
+  {
+   "text": "Swift: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Swift",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Swift: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Swift",
+    "\"outDate\": \"2026-12-07T23:59:59"
+   ]
+  },
+  {
+   "text": "Swift: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-07T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Swift: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Swift",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,400",
+  "1,500",
+  "230 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "4,800 V-BUCKS BELOW REGULAR 🔥",
+  "USADA PEKORA & SHIRAKAMI FUBUKI",
+  "IN THE SHOP UNTIL DEC 9 ⏰",
+  "FROM CHAPTER 2, SEASON 1",
+  "POLAR PATROLLER",
+  "BRAND NEW THIS SEASON ✨",
+  "SHIRAKAMI FUBUKI SET",
+  "SHIRAKAMI FUBUKI",
+  "OG · CHAPTER 1, SEASON 3 🔥",
+  "ADDED DEC 6 🆕",
+  "IN THE SHOP UNTIL DEC 10 ⏰",
+  "STEELSIGHT",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 5 🔥",
+  "CHOPPER",
+  "SWIFT",
+  "WHAT ARE YOU BUYING? 👇",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 7",
+  " "
+ ]
+}
