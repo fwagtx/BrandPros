@@ -1,0 +1,894 @@
+{
+ "duration": 245.1,
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "LISA Bundle",
+    "Messi Bundle",
+    "Olivia Rodrigo Bundle",
+    "The Clone Wars Bundle",
+    "Usada Pekora & Shirakami Fubuki Bundle"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 3400 (listed 8200), in 2026-12-07 out 2026-12-20",
+   "source": "week.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"final\": 3400, \"regular\": 8200, \"in\": \"2026-12-07\", \"out\": \"2026-12-20\"",
+    "Usada Pekora",
+    "Shirakami Fubuki"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: 3400 (listed 7600), in 2026-12-01 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"final\": 3400, \"regular\": 7600, \"in\": \"2026-12-01\", \"out\": \"2026-12-05\"",
+    "Ironmouse",
+    "Decora Ironmouse"
+   ]
+  },
+  {
+   "text": "Drake Bundle: 2400 (listed 3600), in 2026-12-05 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-05\", \"out\": \"2026-12-26\"",
+    "Drake"
+   ]
+  },
+  {
+   "text": "The Boy & Drizzy Bundle: 2800 (listed 5300), in 2026-12-05 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "The Boy & Drizzy Bundle",
+    "\"final\": 2800, \"regular\": 5300, \"in\": \"2026-12-05\", \"out\": \"2026-12-26\"",
+    "The Boy",
+    "Drizzy"
+   ]
+  },
+  {
+   "text": "Drake bundles have the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "The Boy & Drizzy Bundle",
+    "\"out\": \"2026-12-26\""
+   ]
+  },
+  {
+   "text": "LISA Bundle: 2500 (listed 3500), in 2026-12-06 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "LISA Bundle",
+    "\"final\": 2500, \"regular\": 3500, \"in\": \"2026-12-06\", \"out\": \"2026-12-09\"",
+    "LISA"
+   ]
+  },
+  {
+   "text": "VENTURE BUNDLE: 2100 (listed 4300), in 2026-12-06 out 2026-12-10",
+   "source": "week.json",
+   "match": [
+    "VENTURE BUNDLE",
+    "\"final\": 2100, \"regular\": 4300, \"in\": \"2026-12-06\", \"out\": \"2026-12-10\"",
+    "Venturion",
+    "Ventura"
+   ]
+  },
+  {
+   "text": "Snow Clan Bundle: 2300 (listed 4300), in 2026-12-06 out 2026-12-08",
+   "source": "week.json",
+   "match": [
+    "Snow Clan Bundle",
+    "\"final\": 2300, \"regular\": 4300, \"in\": \"2026-12-06\", \"out\": \"2026-12-08\"",
+    "Snowfoot",
+    "Snowstrike"
+   ]
+  },
+  {
+   "text": "Ali-A Bundle: 2400 (listed 3600), in 2026-12-01 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Ali-A Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-01\", \"out\": \"2026-12-03\"",
+    "Ali-A"
+   ]
+  },
+  {
+   "text": "Ninja Bundle: 2000 (listed 2600), in 2026-12-01 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Ninja Bundle",
+    "\"final\": 2000, \"regular\": 2600, \"in\": \"2026-12-01\", \"out\": \"2026-12-03\"",
+    "Ninja"
+   ]
+  },
+  {
+   "text": "Jellie Bundle: 2000 (listed 3700), in 2026-12-01 out 2026-12-02",
+   "source": "week.json",
+   "match": [
+    "Jellie Bundle",
+    "\"final\": 2000, \"regular\": 3700, \"in\": \"2026-12-01\", \"out\": \"2026-12-02\"",
+    "Jellie"
+   ]
+  },
+  {
+   "text": "Messi Bundle: 2800 (listed 5300), in 2026-12-02 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Messi Bundle",
+    "\"final\": 2800, \"regular\": 5300, \"in\": \"2026-12-02\", \"out\": \"2026-12-05\"",
+    "Lionel Messi",
+    "Streetwear Spark Messi"
+   ]
+  },
+  {
+   "text": "Olivia Rodrigo Bundle: 3200 (listed 6100), in 2026-12-02 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Olivia Rodrigo Bundle",
+    "\"final\": 3200, \"regular\": 6100, \"in\": \"2026-12-02\", \"out\": \"2026-12-06\"",
+    "SOUR Olivia Rodrigo",
+    "Lover Girl Olivia Rodrigo"
+   ]
+  },
+  {
+   "text": "Nick Eh 30 Bundle: 2400 (listed 3600), in 2026-12-02 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Nick Eh 30 Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-02\", \"out\": \"2026-12-04\"",
+    "Nick Eh 30"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: 3000 (listed 5100), in 2026-12-03 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"final\": 3000, \"regular\": 5100, \"in\": \"2026-12-03\", \"out\": \"2026-12-06\"",
+    "Hoshimachi Suisei"
+   ]
+  },
+  {
+   "text": "Double Agent Pack: 2500 (listed 3600), in 2026-12-03 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Double Agent Pack",
+    "\"final\": 2500, \"regular\": 3600, \"in\": \"2026-12-03\", \"out\": \"2026-12-05\"",
+    "Double Agent Hush",
+    "Double Agent Wildcard",
+    "Chaos Double Agent"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: 2700 (listed 4300), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"final\": 2700, \"regular\": 4300, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "Anakin Skywalker (Clone Wars)",
+    "Ahsoka Tano (Clone Wars)"
+   ]
+  },
+  {
+   "text": "The Mandalorian (Pen & Ink) Bundle: 2000 (listed 3600), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Mandalorian (Pen & Ink) Bundle",
+    "\"final\": 2000, \"regular\": 3600, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "The Mandalorian (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "Slim Shady Bundle: 2500 (listed 4200), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Slim Shady Bundle",
+    "\"final\": 2500, \"regular\": 4200, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "Rap Boy",
+    "Slim Shady"
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle: 2300 (listed 4600), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"final\": 2300, \"regular\": 4600, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Hedron",
+    "Iso"
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: 2200 (listed 4500), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"final\": 2200, \"regular\": 4500, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Alpine Lexa",
+    "Chilly"
+   ]
+  },
+  {
+   "text": "Hidden Hail Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Hidden Hail Bundle",
+    "\"final\": 2000, \"regular\": 3200, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Chillout",
+    "Arctic Intel",
+    "Ice Stalker",
+    "Snow Striker"
+   ]
+  },
+  {
+   "text": "Snowy Stealth Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Snowy Stealth Bundle",
+    "\"final\": 2000, \"regular\": 3200, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Chill Count",
+    "Ice Intercept",
+    "Hailstorm",
+    "Snow Sniper"
+   ]
+  },
+  {
+   "text": "Rizart's Locker Bundle: 2000 (listed 3300), in 2026-12-07 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "Rizart's Locker Bundle",
+    "\"final\": 2000, \"regular\": 3300, \"in\": \"2026-12-07\", \"out\": \"2026-12-09\"",
+    "Serenade"
+   ]
+  },
+  {
+   "text": "Sleetskull Bundle: 1100 (listed 1400), in 2026-12-04 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Sleetskull Bundle",
+    "\"final\": 1100, \"regular\": 1400, \"in\": \"2026-12-04\", \"out\": \"2026-12-06\"",
+    "Sleetskull"
+   ]
+  },
+  {
+   "text": "Gata Grappler Bundle: 1200 (listed 1700), in 2026-12-03 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Gata Grappler Bundle",
+    "\"final\": 1200, \"regular\": 1700, \"in\": \"2026-12-03\", \"out\": \"2026-12-04\"",
+    "Ágata"
+   ]
+  },
+  {
+   "text": "Stay Prickly Bundle: 1200 (listed 1400), in 2026-12-02 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Stay Prickly Bundle",
+    "\"final\": 1200, \"regular\": 1400, \"in\": \"2026-12-02\", \"out\": \"2026-12-03\"",
+    "Prickly Patroller"
+   ]
+  },
+  {
+   "text": "Shadow Pickaxe Pack 1200",
+   "source": "week.json",
+   "match": [
+    "Shadow Pickaxe Pack",
+    "\"final\": 1200, \"regular\": 2400, \"in\": \"2026-12-03\", \"out\": \"2026-12-05\""
+   ]
+  },
+  {
+   "text": "Punk is Dead Bundle: 1500 (listed 2000), in 2026-12-02 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Punk is Dead Bundle",
+    "\"final\": 1500, \"regular\": 2000, \"in\": \"2026-12-02\", \"out\": \"2026-12-03\"",
+    "Bonejamin"
+   ]
+  },
+  {
+   "text": "Busiest in-dates ['2026-12-02', '2026-12-04', '2026-12-05'] (6 each); sum of finals 71800",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "Darkest Circles Bundle",
+    "Drake Bundle",
+    "Edge Factor Bundle",
+    "Hidden Hail Bundle",
+    "Marshall Never More Bundle",
+    "Messi Bundle",
+    "Nick Eh 30 Bundle",
+    "Olivia Rodrigo Bundle",
+    "PAC-MAN Bundle",
+    "Punk is Dead Bundle",
+    "Sleetskull Bundle",
+    "Slim Shady Bundle",
+    "Snowy Stealth Bundle",
+    "Stay Prickly Bundle",
+    "The Boy & Drizzy Bundle",
+    "The Clone Wars Bundle",
+    "The Mandalorian (Pen & Ink) Bundle"
+   ]
+  },
+  {
+   "text": "32 bundles with an in date 2026-12-01..2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Ali-A Bundle",
+    "Alpine Lexa & Chilly Bundle",
+    "Bak's Locker Bundle",
+    "Darkest Circles Bundle",
+    "Double Agent Pack",
+    "Drake Bundle",
+    "Edge Factor Bundle",
+    "Gata Grappler Bundle",
+    "Hidden Hail Bundle",
+    "Hoshimachi Suisei Bundle",
+    "Ironmouse Bundle",
+    "Jellie Bundle",
+    "LISA Bundle",
+    "Marshall Never More Bundle",
+    "Messi Bundle",
+    "Nick Eh 30 Bundle",
+    "Ninja Bundle",
+    "Olivia Rodrigo Bundle",
+    "PAC-MAN Bundle",
+    "Punk is Dead Bundle",
+    "Rizart's Locker Bundle",
+    "Shadow Pickaxe Pack",
+    "Sleetskull Bundle",
+    "Slim Shady Bundle",
+    "Snow Clan Bundle",
+    "Snowy Stealth Bundle",
+    "Stay Prickly Bundle",
+    "The Boy & Drizzy Bundle",
+    "The Clone Wars Bundle",
+    "The Mandalorian (Pen & Ink) Bundle",
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "VENTURE BUNDLE"
+   ]
+  },
+  {
+   "text": "Recon Specialist: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Recon Specialist\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Cuddle Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Steelsight: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Steelsight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Liteshow: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Liteshow\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Venturion: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Venturion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Ventura: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ventura\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Omen: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Omen\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Chopper: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Chopper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Valkyrie: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Valkyrie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Snowfoot: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Beastmode: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Beastmode\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Verge: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Verge\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Snowstrike: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowstrike\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Prickly Patroller: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Prickly Patroller\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Relay: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Relay\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Branded Brawler: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Branded Brawler\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Vector: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Vector\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Mecha Team Leader: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mecha Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Infinity: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Infinity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Vulture: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Vulture\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Hidden Hail Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Hidden Hail Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Marshall Never More Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Marshall Never More Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Slim Shady Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Slim Shady Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Snowy Stealth Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Snowy Stealth Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "The Mandalorian (Pen & Ink) Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Mandalorian (Pen & Ink) Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  }
+ ],
+ "text": [
+  "DEC 1 - DEC 7 / THIS WEEK'S / ITEM SHOP",
+  "BIGGEST BUNDLE / USADA PEKORA / & SHIRAKAMI FUBUKI",
+  "BIGGEST BUNDLE OF THE WEEK",
+  "PEKORA + FUBUKI · 3,400 V-BUCKS",
+  "USADA PEKORA",
+  "SHIRAKAMI FUBUKI",
+  "PRICIEST / TIED AT / 3,400 V-BUCKS",
+  "PRICIEST BUNDLES",
+  "IRONMOUSE · 3,400 V-BUCKS",
+  "IRONMOUSE",
+  "DECORA IRONMOUSE",
+  "NEW SEASON / FRESH IN / THE SHOP",
+  "NEW THIS SEASON",
+  "DRAKE · 2,400 V-BUCKS",
+  "DRAKE",
+  "THE BOY + DRIZZY · 2,800 V-BUCKS",
+  "THE BOY",
+  "DRIZZY",
+  "LISA · 2,500 V-BUCKS",
+  "LISA",
+  "VENTURE · 2,100 V-BUCKS",
+  "VENTURION",
+  "VENTURA",
+  "SNOW CLAN · 2,300 V-BUCKS",
+  "SNOWFOOT",
+  "SNOWSTRIKE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "EARLIER THIS WEEK / DECEMBER 1ST / TO 5TH",
+  "EARLIER THIS WEEK",
+  "ALI-A · 2,400 V-BUCKS",
+  "ALI-A",
+  "NINJA · 2,000 V-BUCKS",
+  "NINJA",
+  "JELLIE · 2,000 V-BUCKS",
+  "JELLIE",
+  "MESSI · 2,800 V-BUCKS",
+  "LIONEL MESSI",
+  "STREETWEAR SPARK MESSI",
+  "OLIVIA RODRIGO · 3,200 V-BUCKS",
+  "SOUR OLIVIA RODRIGO",
+  "LOVER GIRL OLIVIA RODRIGO",
+  "NICK EH 30 · 2,400 V-BUCKS",
+  "NICK EH 30",
+  "HOSHIMACHI SUISEI · 3,000 V-BUCKS",
+  "HOSHIMACHI SUISEI",
+  "DOUBLE AGENT PACK · 2,500 V-BUCKS",
+  "DOUBLE AGENT HUSH",
+  "DOUBLE AGENT WILDCARD",
+  "CHAOS DOUBLE AGENT",
+  "THE CLONE WARS · 2,700 V-BUCKS",
+  "ANAKIN SKYWALKER (CLONE WARS)",
+  "AHSOKA TANO (CLONE WARS)",
+  "THE MANDALORIAN · 2,000",
+  "THE MANDALORIAN (PEN & INK)",
+  "SLIM SHADY · 2,500 V-BUCKS",
+  "RAP BOY",
+  "SLIM SHADY",
+  "EDGE FACTOR · 2,300 V-BUCKS",
+  "HEDRON",
+  "ISO",
+  "ALPINE LEXA + CHILLY · 2,200",
+  "ALPINE LEXA",
+  "CHILLY",
+  "HIDDEN HAIL · 2,000 V-BUCKS",
+  "CHILLOUT",
+  "ARCTIC INTEL",
+  "ICE STALKER",
+  "SNOW STRIKER",
+  "SNOWY STEALTH · 2,000 V-BUCKS",
+  "CHILL COUNT",
+  "ICE INTERCEPT",
+  "HAILSTORM",
+  "SNOW SNIPER",
+  "RIZART'S LOCKER · 2,000 V-BUCKS",
+  "SERENADE",
+  "BUDGET PICKS / 1,500 V-BUCKS / OR LESS",
+  "BUDGET PICKS",
+  "SLEETSKULL · 1,100 V-BUCKS",
+  "SLEETSKULL",
+  "GATA GRAPPLER · 1,200 V-BUCKS",
+  "ÁGATA",
+  "STAY PRICKLY · 1,200 V-BUCKS",
+  "PRICKLY PATROLLER",
+  "PUNK IS DEAD · 1,500 V-BUCKS",
+  "BONEJAMIN",
+  "BY THE NUMBERS / THE WEEK / IN NUMBERS",
+  "BY THE NUMBERS",
+  "32 / NEW BUNDLES THIS WEEK",
+  "OG CHECK / CHAPTER 1 / RETURNS",
+  "OG CHECK",
+  "CHAPTER 1 OGS THIS WEEK",
+  "RECON SPECIALIST",
+  "CUDDLE TEAM LEADER",
+  "STEELSIGHT",
+  "LITESHOW",
+  "OMEN",
+  "CHOPPER",
+  "VALKYRIE",
+  "VERGE",
+  "BEASTMODE",
+  "RELAY",
+  "BRANDED BRAWLER",
+  "VECTOR",
+  "MECHA TEAM LEADER",
+  "INFINITY",
+  "VULTURE",
+  "LAST DAY / IN THE SHOP / UNTIL DEC 7",
+  "LAST DAY",
+  "UNTIL DEC 7",
+  "QUICK RECAP / PEKORA & FUBUKI · DRAKE / LISA · CLONE WARS",
+  "RECAP",
+  "THIS IS THIS WEEK'S FORTNITE ITEM",
+  "SHOP!",
+  "A BRAND NEW SEASON,",
+  "DRAKE,",
+  "LISA,",
+  "MESSI,",
+  "OLIVIA RODRIGO,",
+  "THE CLONE WARS,",
+  "AND A GIANT NEW BUNDLE TODAY.",
+  "SEVEN DAYS OF THE SHOP,",
+  "FROM DECEMBER 1ST TO DECEMBER 7TH,",
+  "WITH EVERY PRICE,",
+  "STRAIGHT FROM EPIC'S OWN ITEM SHOP",
+  "DATA.",
+  "LET'S GET INTO IT!",
+  "FIRST,",
+  "THE BIGGEST NEW BUNDLE OF THE",
+  "WEEK.",
+  "IT JUST DROPPED TODAY.",
+  "THE USADA PEKORA AND SHIRAKAMI FUBUKI",
+  "BUNDLE,",
+  "WITH 13 ITEMS.",
+  "THAT'S THE MOST IN ANY NEW",
+  "BUNDLE THIS WEEK.",
+  "LISTED AT 8,200 V-BUCKS,",
+  "IT'S 3,400.",
+  "THAT'S 4,800 UNDER THE LISTED PRICE,",
+  "THE BIGGEST GAP OF THE WEEK.",
+  "AND IT'S IN THE SHOP UNTIL",
+  "DECEMBER 20TH.",
+  "AT 3,400 V-BUCKS,",
+  "IT TIES FOR THE PRICIEST NEW",
+  "BUNDLE OF THE WEEK WITH ONE",
+  "MORE.",
+  "THE IRONMOUSE BUNDLE,",
+  "WITH IRONMOUSE AND DECORA IRONMOUSE,",
+  "ALSO 3,400,",
+  "LISTED AT 7,600.",
+  "IT WENT LIVE ON DECEMBER 1ST,",
+  "AND IT WAS IN THE SHOP",
+  "UNTIL DECEMBER 5TH.",
+  "NEXT,",
+  "THE BIG NEW NAMES THAT SHOWED",
+  "UP AROUND THE NEW SEASON.",
+  "DRAKE ARRIVED ON DECEMBER 5TH.",
+  "THE DRAKE BUNDLE,",
+  "FOR 2,400 V-BUCKS,",
+  "AND THE BOY AND DRIZZY BUNDLE,",
+  "FOR 2,800,",
+  "LISTED AT 5,300.",
+  "BOTH ARE IN THE SHOP UNTIL",
+  "DECEMBER 26TH,",
+  "THE LONGEST OF ANYTHING NEW THIS",
+  "ON DECEMBER 6TH,",
+  "THE LISA BUNDLE,",
+  "FOR 2,500,",
+  "LISTED AT 3,500,",
+  "DECEMBER 9TH.",
+  "SAME DAY,",
+  "THE VENTURE BUNDLE,",
+  "WITH VENTURION AND VENTURA,",
+  "FOR 2,100,",
+  "UNTIL DECEMBER 10TH.",
+  "AND THE SNOW CLAN BUNDLE,",
+  "WITH SNOWFOOT AND SNOWSTRIKE,",
+  "FOR 2,300,",
+  "UNTIL DECEMBER 8TH.",
+  "IF YOU'RE GRABBING ANY OF THESE,",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "BEFORE THE NEW SEASON,",
+  "THE SHOP WAS PACKED TOO.",
+  "ON DECEMBER 1ST,",
+  "CREATORS TOOK OVER:",
+  "ALI-A FOR 2,400,",
+  "NINJA FOR 2,000 AND JELLIE FOR",
+  "2,000,",
+  "NEXT TO IRONMOUSE.",
+  "ON DECEMBER 2ND,",
+  "THE MESSI BUNDLE FOR 2,800,",
+  "THE OLIVIA RODRIGO BUNDLE FOR 3,200,",
+  "AND NICK EH 30 FOR 2,400.",
+  "ON DECEMBER 3RD,",
+  "HOSHIMACHI SUISEI FOR 3,000,",
+  "AND THE DOUBLE AGENT PACK FOR",
+  "2,500.",
+  "ON DECEMBER 4TH,",
+  "THE CLONE WARS BUNDLE FOR 2,700,",
+  "THE MANDALORIAN (PEN & INK) FOR",
+  "AND THE SLIM SHADY BUNDLE FOR",
+  "AND ON DECEMBER 5TH,",
+  "THE EDGE FACTOR BUNDLE FOR 2,300,",
+  "AND ALPINE LEXA AND CHILLY FOR",
+  "2,200.",
+  "TWO WINTER SQUADS:",
+  "THE HIDDEN HAIL BUNDLE AND THE",
+  "SNOWY STEALTH BUNDLE,",
+  "FOUR OUTFITS EACH,",
+  "2,000 V-BUCKS APIECE,",
+  "LISTED AT 3,200.",
+  "AND TODAY,",
+  "NEXT TO PEKORA AND FUBUKI,",
+  "RIZART'S LOCKER BUNDLE,",
+  "WITH SERENADE,",
+  "FOR 2,000,",
+  "UNTIL DECEMBER 9TH.",
+  "ON A BUDGET?",
+  "THESE WERE THE CHEAPEST NEW BUNDLES",
+  "OF THE WEEK.",
+  "THE CHEAPEST:",
+  "THE SLEETSKULL BUNDLE,",
+  "FOR 1,100 V-BUCKS,",
+  "LISTED AT 1,400.",
+  "THEN THREE AT 1,200:",
+  "THE GATA GRAPPLER BUNDLE,",
+  "THE STAY PRICKLY BUNDLE WITH PRICKLY",
+  "PATROLLER,",
+  "AND THE SHADOW PICKAXE PACK.",
+  "AND THE PUNK IS DEAD BUNDLE,",
+  "WITH BONEJAMIN,",
+  "FOR 1,500.",
+  "A FEW MORE NUMBERS FROM THE",
+  "THREE DAYS TIED AS THE BUSIEST:",
+  "DECEMBER 2ND,",
+  "DECEMBER 4TH AND DECEMBER 5TH,",
+  "WITH 6 NEW BUNDLES EACH.",
+  "BUYING EVERY NEW BUNDLE ONCE WOULD",
+  "COST 71,800 V-BUCKS.",
+  "THAT'S ABOUT 2,200 A BUNDLE ON",
+  "AVERAGE.",
+  "ADD IT ALL UP,",
+  "AND 32 NEW BUNDLES WENT LIVE",
+  "THIS WEEK.",
+  "NOW,",
+  "THE OG CHECK.",
+  "20 CHAPTER 1 OUTFITS WERE IN",
+  "THE SHOP THIS WEEK.",
+  "RECON SPECIALIST,",
+  "FROM CHAPTER 1,",
+  "SEASON 1.",
+  "CUDDLE TEAM LEADER,",
+  "FROM SEASON 2.",
+  "STEELSIGHT,",
+  "FROM SEASON 3.",
+  "AND LITESHOW AND OMEN,",
+  "FROM SEASON 4.",
+  "VENTURION AND VENTURA,",
+  "ALSO FROM SEASON 4.",
+  "CHOPPER AND VALKYRIE,",
+  "FROM SEASON 5.",
+  "SNOWFOOT,",
+  "SNOWSTRIKE AND VERGE,",
+  "FROM SEASON 7.",
+  "BEASTMODE AND PRICKLY PATROLLER,",
+  "FROM SEASON 8.",
+  "RELAY,",
+  "BRANDED BRAWLER,",
+  "VECTOR AND MECHA TEAM LEADER,",
+  "FROM SEASON 9.",
+  "AND FROM SEASON X,",
+  "INFINITY AND VULTURE.",
+  "ONLY CHOPPER WAS IN THE SHOP",
+  "ALL SEVEN DAYS.",
+  "LAST THING:",
+  "A LOT OF THIS WEEK'S BUNDLES",
+  "ARE IN THE SHOP ONLY UNTIL",
+  "TODAY.",
+  "SLIM SHADY,",
+  "THE MANDALORIAN (PEN & INK),",
+  "MARSHALL NEVER MORE,",
+  "EDGE FACTOR,",
+  "ALPINE LEXA AND CHILLY,",
+  "AND THE HIDDEN HAIL AND SNOWY",
+  "STEALTH BUNDLES.",
+  "QUICK RECAP.",
+  "BIGGEST BUNDLE:",
+  "USADA PEKORA AND SHIRAKAMI FUBUKI,",
+  "NEW TODAY.",
+  "DRAKE IS HERE UNTIL DECEMBER 26TH.",
+  "32 NEW BUNDLES IN SEVEN DAYS,",
+  "AND 20 CHAPTER 1 OGS IN",
+  "THE SHOP.",
+  "WHICH BUNDLE DID YOU GRAB THIS",
+  "WEEK?",
+  "TELL ME IN THE COMMENTS!",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}

@@ -1,0 +1,362 @@
+{
+  "video": "badroyale-2026-12-07-week-item-shop.mp4",
+  "checked_utc": "2026-12-07T11:38:45Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "61/61 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Hook names are bundles with an in-date this week",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: 3400 (listed 8200), in 2026-12-07 out 2026-12-20",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Ironmouse Bundle: 3400 (listed 7600), in 2026-12-01 out 2026-12-05",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Drake Bundle: 2400 (listed 3600), in 2026-12-05 out 2026-12-26",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Boy & Drizzy Bundle: 2800 (listed 5300), in 2026-12-05 out 2026-12-26",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Drake bundles have the latest out date of the week's new bundles",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "LISA Bundle: 2500 (listed 3500), in 2026-12-06 out 2026-12-09",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "VENTURE BUNDLE: 2100 (listed 4300), in 2026-12-06 out 2026-12-10",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Snow Clan Bundle: 2300 (listed 4300), in 2026-12-06 out 2026-12-08",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Ali-A Bundle: 2400 (listed 3600), in 2026-12-01 out 2026-12-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Ninja Bundle: 2000 (listed 2600), in 2026-12-01 out 2026-12-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Jellie Bundle: 2000 (listed 3700), in 2026-12-01 out 2026-12-02",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Messi Bundle: 2800 (listed 5300), in 2026-12-02 out 2026-12-05",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Olivia Rodrigo Bundle: 3200 (listed 6100), in 2026-12-02 out 2026-12-06",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Nick Eh 30 Bundle: 2400 (listed 3600), in 2026-12-02 out 2026-12-04",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hoshimachi Suisei Bundle: 3000 (listed 5100), in 2026-12-03 out 2026-12-06",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Double Agent Pack: 2500 (listed 3600), in 2026-12-03 out 2026-12-05",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Clone Wars Bundle: 2700 (listed 4300), in 2026-12-04 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Mandalorian (Pen & Ink) Bundle: 2000 (listed 3600), in 2026-12-04 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Slim Shady Bundle: 2500 (listed 4200), in 2026-12-04 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Edge Factor Bundle: 2300 (listed 4600), in 2026-12-05 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Alpine Lexa & Chilly Bundle: 2200 (listed 4500), in 2026-12-05 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hidden Hail Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Snowy Stealth Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Rizart's Locker Bundle: 2000 (listed 3300), in 2026-12-07 out 2026-12-09",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Sleetskull Bundle: 1100 (listed 1400), in 2026-12-04 out 2026-12-06",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Gata Grappler Bundle: 1200 (listed 1700), in 2026-12-03 out 2026-12-04",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Stay Prickly Bundle: 1200 (listed 1400), in 2026-12-02 out 2026-12-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Shadow Pickaxe Pack 1200",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Punk is Dead Bundle: 1500 (listed 2000), in 2026-12-02 out 2026-12-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Busiest in-dates ['2026-12-02', '2026-12-04', '2026-12-05'] (6 each); sum of finals 71800",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "32 bundles with an in date 2026-12-01..2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Recon Specialist: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Cuddle Team Leader: Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Steelsight: Introduced in Chapter 1, Season 3.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Liteshow: Introduced in Chapter 1, Season 4.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Venturion: Introduced in Chapter 1, Season 4.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Ventura: Introduced in Chapter 1, Season 4.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Omen: Introduced in Chapter 1, Season 4.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Chopper: Introduced in Chapter 1, Season 5.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Valkyrie: Introduced in Chapter 1, Season 5.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Snowfoot: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Beastmode: Introduced in Chapter 1, Season 8.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Verge: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Snowstrike: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Prickly Patroller: Introduced in Chapter 1, Season 8.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Relay: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Branded Brawler: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Vector: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mecha Team Leader: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Infinity: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Vulture: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Lexa & Chilly Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Edge Factor Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hidden Hail Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Marshall Never More Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Slim Shady Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Snowy Stealth Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Clone Wars Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Mandalorian (Pen & Ink) Bundle out 2026-12-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "75 distinct words checked; code written as BAD in all 3 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.6 LUFS, true peak -2.1 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 244.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "4:05. Title, stat and item cards readable with real outfit art and names; prices match the archive; code card mid-video and at the end; thumbnail THIS WEEK / ITEM SHOP / DEC 1 - DEC 7 with Drake and Shirakami Fubuki readable at phone size, faces clear.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop"
+}
