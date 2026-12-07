@@ -1,0 +1,46 @@
+{
+ "duration": 14.6,
+ "caption": "#EpicPartner Where is The Bad Turn in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "The Bad Turn is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn"
+   ]
+  },
+  {
+   "text": "It is in the south-east of the island, nearest named location Burdies",
+   "source": "map-labels.png",
+   "visual": "map pixel (1387, 1113); nearest named POI by coordinates: Burdies"
+  }
+ ],
+ "text": [
+  "THE BAD TURN",
+  "WHERE IS THE BAD TURN? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND THE",
+  "BAD TURN IN",
+  "FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "SOUTH-EAST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO BURDIES.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
