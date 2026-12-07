@@ -27,6 +27,10 @@ def num(x):
 
 
 def norm(u):
+    # YouTube's video id lives in the query (watch?v=ID): keep it, or every YouTube row collapses into one.
+    m = re.search(r"youtube\.com/(?:watch\?(?:.*&)?v=|shorts/)([\w-]{11})", u)
+    if m:
+        return "https://www.youtube.com/watch?v=" + m.group(1)
     return u.split("?")[0].rstrip("/")
 
 

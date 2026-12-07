@@ -70,3 +70,45 @@ had < 72 h.
   weekly review: test a shorter long video (8 bundles, ~3 min) or a Shorts-style title.
 - Lote del día queue: most bundles last 4-5 days, so a 7-day queue keeps running out; the target is now "up to 7, never
   fewer than 3" (PLAYBOOK 2b).
+
+## Week 2 · 2026-12-01 → 2026-12-07 (WEEKLY review 2026-12-07)
+Numbers: Metricool, read 2026-12-07 09:30 CT. Posts from Dec 5-7 are under 72 h; YouTube per-video data stops at Dec 4.
+
+**Experiment E2-time (6:40 PM vs 8:15 PM CST) → no decision yet.** The rule needs 3 videos per variant; "late" has 2
+(Dec 3 was excluded, the make-up post went out at 1 PM). Instagram so far: evening Dec 2/4/6 = 108/118/136 views, skip
+44.1/43.9/42.6%; late Dec 5/7 = 18 and 130 views, skip 75.0% and 37.6% (Dec 7 only ~13 h old). Facebook evening 13/21/58,
+late 16/22. The two late videos are the week's worst and almost its best shop reel, so time alone doesn't explain the Dec 5
+flop (see "stuck reels" below). Dec 8 (evening) and Dec 9 (late) finish the test; decide at the Dec 14 review. If the slot
+changes, it starts Dec 17 so it doesn't land in the middle of E3.
+
+**What the week showed (observations, not tests):**
+- The `stat` hook is holding: shop reels that got distribution had 37.6-57.0% skip (week 1: 52-71%). Dec 7's 37.6% is the
+  lowest shop skip so far, Dec 7 also has the most interactions on a shop reel (5).
+- Lote del día is still the strongest format on Instagram: 115-159 views, skip 36.0-43.2% (best: Sombrero de paja, 159;
+  lowest skip: Lil' Uzi Vert, 36.0%). On YouTube it out-does the shop short too (spots 805-1,155 vs shop 150-900; the best
+  is the Dec 1 spot with 1,155 views and 15 likes, the most likes on the channel).
+- "Stuck" Instagram shop reels: 4 of 14 shop reels stopped at 16-29 reach (Nov 25, Nov 26, Dec 1, Dec 5), all with skip
+  >= 51.7%. They happen on both hooks and both post times, so it looks like Instagram's first test audience swiping early,
+  not the slot. Worth watching whether the opening frame (3 small cards) is the common factor → E4 candidate below.
+- Facebook is spiky: 2 posts above 180 (Dec 1 and Dec 6 spots), the rest 3-58. Both big ones are 11:30 AM spots again.
+- Threads: shop posts get 5-12 views, conversation questions 1-2 views and 0 replies all week (0 followers). Keep them
+  short and easy; no change until the account has followers.
+- TikTok: every video since Nov 26 has 0-2 plays (only the first ever video got 60). Still waiting on the owner's TikTok
+  Account status check.
+- Long YouTube videos: Dec 2 has 2 views, Nov 25 13, Nov 28 1. Shorts bring the subscribers.
+- Followers (Metricool evolution values): YouTube 12 → 20 (+8), Instagram 1 (+0), TikTok 0, Threads 0, Facebook not returned.
+- Broken and fixed: `metrics_update.py` cut the `?v=ID` off YouTube URLs, so every YouTube row matched the same record:
+  rows after Dec 1 were never written and shop Nov 30 held another video's numbers (1,084 instead of 650). Fixed today;
+  all 22 YouTube rows re-read.
+- Production: 4 of 4 shop builds (Dec 4-7) needed one or more lines re-voiced (names and "quinientas"); `shop.py fix`
+  makes this a ~1 min step. The Lote del día CTA now spells the code ("be, a, de") and Whisper hears BAD in it.
+
+**Next tests (queue, one variable per week):**
+- E2-time: finishes Dec 9, decision Dec 14.
+- E3-music (Dec 10-16, scheduled in experiments.json): shop short with the house beat vs the current bounce beat, same
+  bpm 116, same voice and cards. Measure: IG skip rate and avg watch at 72 h, views not worse.
+- E4 candidate (Dec 17-23): shop opening frame, the big bundle "hero" card first (like Lote del día) vs the 3-card intro,
+  aimed at the stuck reels. Needs a template variant before it can run.
+- Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
+- Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
+  shows nothing; the disclosure stays in the caption (#EpicPartner).

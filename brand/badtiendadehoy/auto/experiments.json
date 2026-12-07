@@ -45,7 +45,42 @@
    ],
    "excluded": {
     "2026-12-03": "missed: the session was down at the 00:07/02:19 UTC runs; shop posted at 1:00 PM CST Dec 3 by the DAY run. Extended the test to Dec 9 so 'late' still gets 3 days."
+   },
+   "interim": {
+    "read": "2026-12-07 09:30 CT (WEEKLY), Metricool IGRE23/IGRE30/IGRE11, FBRE06, THPO08",
+    "status": "no decision yet: 'late' has 2 videos (Dec 5, Dec 7), the rule needs 3 each; Dec 8 (evening) and Dec 9 (late) still to run",
+    "instagram": "evening Dec 2/4/6: 108/118/136 views, skip 44.1/43.9/42.6%, reach 104/114/115; late Dec 5/7: 18/130 views, skip 75.0/37.6%, reach 16/114 (Dec 7 only ~13 h old)",
+    "facebook": "evening 13/21/58; late 16/22 (Dec 7 ~13 h)",
+    "threads": "evening 5/1/7; late none returned/12",
+    "youtube": "Metricool per-video data stops at Dec 4 (evening Dec 2: 606, Dec 4: 150); no late data yet",
+    "decide": "WEEKLY 2026-12-14 (Dec 9 post >72 h). A slot change, if any, starts 2026-12-17 so it does not land in the middle of E3."
    }
+  },
+  {
+   "id": "E3-music",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "question": "Does a house beat hold viewers better than the current bounce beat under the shop video (same voice, same bpm 116, same cards)?",
+   "measure": "Instagram skip rate (IGRE30, lower is better) and avg watch time (IGRE24) at 72 h; views and reach at 72 h on all networks (not worse).",
+   "variants": [
+    {
+     "name": "bounce",
+     "music": {
+      "style": "bounce",
+      "bpm": 116,
+      "hook": "impact"
+     }
+    },
+    {
+     "name": "house",
+     "music": {
+      "style": "house",
+      "bpm": 116,
+      "hook": "impact"
+     }
+    }
+   ],
+   "notes": "Alternates by day from Dec 10: bounce Dec 10/12/14/16, house Dec 11/13/15. Slot stays 'evening' (6:40 PM CST) for the whole test. House render checked 2026-12-07 on the Dec 7 shop audio: mixes at -14.0 LUFS."
   }
  ],
  "results": [
