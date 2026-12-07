@@ -1,0 +1,170 @@
+{
+ "note": "Outfits in the Item Shop 2026-12-01..2026-12-07 (shop/archive) whose Epic cosmetics data says 'Introduced in Chapter 1'.",
+ "outfits": [
+  {
+   "name": "Recon Specialist",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "name": "Cuddle Team Leader",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ]
+  },
+  {
+   "name": "Steelsight",
+   "introduction": "Introduced in Chapter 1, Season 3.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Liteshow",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-05"
+   ]
+  },
+  {
+   "name": "Venturion",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Ventura",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Omen",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-02"
+   ]
+  },
+  {
+   "name": "Chopper",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Valkyrie",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "name": "Snowfoot",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Beastmode",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-04"
+   ]
+  },
+  {
+   "name": "Verge",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-02"
+   ]
+  },
+  {
+   "name": "Snowstrike",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Prickly Patroller",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "name": "Relay",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
+   "name": "Branded Brawler",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Vector",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "name": "Mecha Team Leader",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "name": "Infinity",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "name": "Vulture",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ]
+  }
+ ]
+}

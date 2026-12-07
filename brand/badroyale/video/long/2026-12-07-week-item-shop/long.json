@@ -1,0 +1,1284 @@
+{
+ "title": "This Week's Fortnite Item Shop",
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "LISA Bundle",
+    "Messi Bundle",
+    "Olivia Rodrigo Bundle",
+    "The Clone Wars Bundle",
+    "Usada Pekora & Shirakami Fubuki Bundle"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 3400 (listed 8200), in 2026-12-07 out 2026-12-20",
+   "source": "week.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"final\": 3400, \"regular\": 8200, \"in\": \"2026-12-07\", \"out\": \"2026-12-20\"",
+    "Usada Pekora",
+    "Shirakami Fubuki"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle"
+   ]
+  },
+  {
+   "text": "Ironmouse Bundle: 3400 (listed 7600), in 2026-12-01 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Ironmouse Bundle",
+    "\"final\": 3400, \"regular\": 7600, \"in\": \"2026-12-01\", \"out\": \"2026-12-05\"",
+    "Ironmouse",
+    "Decora Ironmouse"
+   ]
+  },
+  {
+   "text": "Drake Bundle: 2400 (listed 3600), in 2026-12-05 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-05\", \"out\": \"2026-12-26\"",
+    "Drake"
+   ]
+  },
+  {
+   "text": "The Boy & Drizzy Bundle: 2800 (listed 5300), in 2026-12-05 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "The Boy & Drizzy Bundle",
+    "\"final\": 2800, \"regular\": 5300, \"in\": \"2026-12-05\", \"out\": \"2026-12-26\"",
+    "The Boy",
+    "Drizzy"
+   ]
+  },
+  {
+   "text": "Drake bundles have the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Drake Bundle",
+    "The Boy & Drizzy Bundle",
+    "\"out\": \"2026-12-26\""
+   ]
+  },
+  {
+   "text": "LISA Bundle: 2500 (listed 3500), in 2026-12-06 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "LISA Bundle",
+    "\"final\": 2500, \"regular\": 3500, \"in\": \"2026-12-06\", \"out\": \"2026-12-09\"",
+    "LISA"
+   ]
+  },
+  {
+   "text": "VENTURE BUNDLE: 2100 (listed 4300), in 2026-12-06 out 2026-12-10",
+   "source": "week.json",
+   "match": [
+    "VENTURE BUNDLE",
+    "\"final\": 2100, \"regular\": 4300, \"in\": \"2026-12-06\", \"out\": \"2026-12-10\"",
+    "Venturion",
+    "Ventura"
+   ]
+  },
+  {
+   "text": "Snow Clan Bundle: 2300 (listed 4300), in 2026-12-06 out 2026-12-08",
+   "source": "week.json",
+   "match": [
+    "Snow Clan Bundle",
+    "\"final\": 2300, \"regular\": 4300, \"in\": \"2026-12-06\", \"out\": \"2026-12-08\"",
+    "Snowfoot",
+    "Snowstrike"
+   ]
+  },
+  {
+   "text": "Ali-A Bundle: 2400 (listed 3600), in 2026-12-01 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Ali-A Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-01\", \"out\": \"2026-12-03\"",
+    "Ali-A"
+   ]
+  },
+  {
+   "text": "Ninja Bundle: 2000 (listed 2600), in 2026-12-01 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Ninja Bundle",
+    "\"final\": 2000, \"regular\": 2600, \"in\": \"2026-12-01\", \"out\": \"2026-12-03\"",
+    "Ninja"
+   ]
+  },
+  {
+   "text": "Jellie Bundle: 2000 (listed 3700), in 2026-12-01 out 2026-12-02",
+   "source": "week.json",
+   "match": [
+    "Jellie Bundle",
+    "\"final\": 2000, \"regular\": 3700, \"in\": \"2026-12-01\", \"out\": \"2026-12-02\"",
+    "Jellie"
+   ]
+  },
+  {
+   "text": "Messi Bundle: 2800 (listed 5300), in 2026-12-02 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Messi Bundle",
+    "\"final\": 2800, \"regular\": 5300, \"in\": \"2026-12-02\", \"out\": \"2026-12-05\"",
+    "Lionel Messi",
+    "Streetwear Spark Messi"
+   ]
+  },
+  {
+   "text": "Olivia Rodrigo Bundle: 3200 (listed 6100), in 2026-12-02 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Olivia Rodrigo Bundle",
+    "\"final\": 3200, \"regular\": 6100, \"in\": \"2026-12-02\", \"out\": \"2026-12-06\"",
+    "SOUR Olivia Rodrigo",
+    "Lover Girl Olivia Rodrigo"
+   ]
+  },
+  {
+   "text": "Nick Eh 30 Bundle: 2400 (listed 3600), in 2026-12-02 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Nick Eh 30 Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-02\", \"out\": \"2026-12-04\"",
+    "Nick Eh 30"
+   ]
+  },
+  {
+   "text": "Hoshimachi Suisei Bundle: 3000 (listed 5100), in 2026-12-03 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Hoshimachi Suisei Bundle",
+    "\"final\": 3000, \"regular\": 5100, \"in\": \"2026-12-03\", \"out\": \"2026-12-06\"",
+    "Hoshimachi Suisei"
+   ]
+  },
+  {
+   "text": "Double Agent Pack: 2500 (listed 3600), in 2026-12-03 out 2026-12-05",
+   "source": "week.json",
+   "match": [
+    "Double Agent Pack",
+    "\"final\": 2500, \"regular\": 3600, \"in\": \"2026-12-03\", \"out\": \"2026-12-05\"",
+    "Double Agent Hush",
+    "Double Agent Wildcard",
+    "Chaos Double Agent"
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle: 2700 (listed 4300), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"final\": 2700, \"regular\": 4300, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "Anakin Skywalker (Clone Wars)",
+    "Ahsoka Tano (Clone Wars)"
+   ]
+  },
+  {
+   "text": "The Mandalorian (Pen & Ink) Bundle: 2000 (listed 3600), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Mandalorian (Pen & Ink) Bundle",
+    "\"final\": 2000, \"regular\": 3600, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "The Mandalorian (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "Slim Shady Bundle: 2500 (listed 4200), in 2026-12-04 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Slim Shady Bundle",
+    "\"final\": 2500, \"regular\": 4200, \"in\": \"2026-12-04\", \"out\": \"2026-12-07\"",
+    "Rap Boy",
+    "Slim Shady"
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle: 2300 (listed 4600), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"final\": 2300, \"regular\": 4600, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Hedron",
+    "Iso"
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle: 2200 (listed 4500), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"final\": 2200, \"regular\": 4500, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Alpine Lexa",
+    "Chilly"
+   ]
+  },
+  {
+   "text": "Hidden Hail Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Hidden Hail Bundle",
+    "\"final\": 2000, \"regular\": 3200, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Chillout",
+    "Arctic Intel",
+    "Ice Stalker",
+    "Snow Striker"
+   ]
+  },
+  {
+   "text": "Snowy Stealth Bundle: 2000 (listed 3200), in 2026-12-05 out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Snowy Stealth Bundle",
+    "\"final\": 2000, \"regular\": 3200, \"in\": \"2026-12-05\", \"out\": \"2026-12-07\"",
+    "Chill Count",
+    "Ice Intercept",
+    "Hailstorm",
+    "Snow Sniper"
+   ]
+  },
+  {
+   "text": "Rizart's Locker Bundle: 2000 (listed 3300), in 2026-12-07 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "Rizart's Locker Bundle",
+    "\"final\": 2000, \"regular\": 3300, \"in\": \"2026-12-07\", \"out\": \"2026-12-09\"",
+    "Serenade"
+   ]
+  },
+  {
+   "text": "Sleetskull Bundle: 1100 (listed 1400), in 2026-12-04 out 2026-12-06",
+   "source": "week.json",
+   "match": [
+    "Sleetskull Bundle",
+    "\"final\": 1100, \"regular\": 1400, \"in\": \"2026-12-04\", \"out\": \"2026-12-06\"",
+    "Sleetskull"
+   ]
+  },
+  {
+   "text": "Gata Grappler Bundle: 1200 (listed 1700), in 2026-12-03 out 2026-12-04",
+   "source": "week.json",
+   "match": [
+    "Gata Grappler Bundle",
+    "\"final\": 1200, \"regular\": 1700, \"in\": \"2026-12-03\", \"out\": \"2026-12-04\"",
+    "Ágata"
+   ]
+  },
+  {
+   "text": "Stay Prickly Bundle: 1200 (listed 1400), in 2026-12-02 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Stay Prickly Bundle",
+    "\"final\": 1200, \"regular\": 1400, \"in\": \"2026-12-02\", \"out\": \"2026-12-03\"",
+    "Prickly Patroller"
+   ]
+  },
+  {
+   "text": "Shadow Pickaxe Pack 1200",
+   "source": "week.json",
+   "match": [
+    "Shadow Pickaxe Pack",
+    "\"final\": 1200, \"regular\": 2400, \"in\": \"2026-12-03\", \"out\": \"2026-12-05\""
+   ]
+  },
+  {
+   "text": "Punk is Dead Bundle: 1500 (listed 2000), in 2026-12-02 out 2026-12-03",
+   "source": "week.json",
+   "match": [
+    "Punk is Dead Bundle",
+    "\"final\": 1500, \"regular\": 2000, \"in\": \"2026-12-02\", \"out\": \"2026-12-03\"",
+    "Bonejamin"
+   ]
+  },
+  {
+   "text": "Busiest in-dates ['2026-12-02', '2026-12-04', '2026-12-05'] (6 each); sum of finals 71800",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "Darkest Circles Bundle",
+    "Drake Bundle",
+    "Edge Factor Bundle",
+    "Hidden Hail Bundle",
+    "Marshall Never More Bundle",
+    "Messi Bundle",
+    "Nick Eh 30 Bundle",
+    "Olivia Rodrigo Bundle",
+    "PAC-MAN Bundle",
+    "Punk is Dead Bundle",
+    "Sleetskull Bundle",
+    "Slim Shady Bundle",
+    "Snowy Stealth Bundle",
+    "Stay Prickly Bundle",
+    "The Boy & Drizzy Bundle",
+    "The Clone Wars Bundle",
+    "The Mandalorian (Pen & Ink) Bundle"
+   ]
+  },
+  {
+   "text": "32 bundles with an in date 2026-12-01..2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Ali-A Bundle",
+    "Alpine Lexa & Chilly Bundle",
+    "Bak's Locker Bundle",
+    "Darkest Circles Bundle",
+    "Double Agent Pack",
+    "Drake Bundle",
+    "Edge Factor Bundle",
+    "Gata Grappler Bundle",
+    "Hidden Hail Bundle",
+    "Hoshimachi Suisei Bundle",
+    "Ironmouse Bundle",
+    "Jellie Bundle",
+    "LISA Bundle",
+    "Marshall Never More Bundle",
+    "Messi Bundle",
+    "Nick Eh 30 Bundle",
+    "Ninja Bundle",
+    "Olivia Rodrigo Bundle",
+    "PAC-MAN Bundle",
+    "Punk is Dead Bundle",
+    "Rizart's Locker Bundle",
+    "Shadow Pickaxe Pack",
+    "Sleetskull Bundle",
+    "Slim Shady Bundle",
+    "Snow Clan Bundle",
+    "Snowy Stealth Bundle",
+    "Stay Prickly Bundle",
+    "The Boy & Drizzy Bundle",
+    "The Clone Wars Bundle",
+    "The Mandalorian (Pen & Ink) Bundle",
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "VENTURE BUNDLE"
+   ]
+  },
+  {
+   "text": "Recon Specialist: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Recon Specialist\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Cuddle Team Leader: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Cuddle Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Steelsight: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Steelsight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Liteshow: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Liteshow\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Venturion: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Venturion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Ventura: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ventura\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Omen: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Omen\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Chopper: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Chopper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Valkyrie: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Valkyrie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Snowfoot: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Beastmode: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Beastmode\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Verge: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Verge\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Snowstrike: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowstrike\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Prickly Patroller: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Prickly Patroller\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Relay: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Relay\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Branded Brawler: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Branded Brawler\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Vector: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Vector\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Mecha Team Leader: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mecha Team Leader\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Infinity: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Infinity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Vulture: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Vulture\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Alpine Lexa & Chilly Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Alpine Lexa & Chilly Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Edge Factor Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Edge Factor Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Hidden Hail Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Hidden Hail Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Marshall Never More Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Marshall Never More Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Slim Shady Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Slim Shady Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "Snowy Stealth Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "Snowy Stealth Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "The Clone Wars Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Clone Wars Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  },
+  {
+   "text": "The Mandalorian (Pen & Ink) Bundle out 2026-12-07",
+   "source": "week.json",
+   "match": [
+    "The Mandalorian (Pen & Ink) Bundle",
+    "\"out\": \"2026-12-07\""
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "DEC 1 - DEC 7",
+   "lines": [
+    "This Week's",
+    "Item Shop"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 3,
+   "chapter": "Biggest bundle of the week",
+   "kicker": "BIGGEST BUNDLE",
+   "lines": [
+    "Usada Pekora",
+    "& Shirakami Fubuki"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 4,
+   "title": "Pekora + Fubuki · 3,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_dryerpawn.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_swansmog.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 7,
+   "chapter": "Priciest bundles",
+   "kicker": "PRICIEST",
+   "lines": [
+    "Tied at",
+    "3,400 V-Bucks"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Ironmouse · 3,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_feelunionski.png",
+     "name": "Ironmouse",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_feelunionmoo.png",
+     "name": "Decora Ironmouse",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 9,
+   "chapter": "New this season",
+   "kicker": "NEW SEASON",
+   "lines": [
+    "Fresh in",
+    "the shop"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 10,
+   "title": "Drake · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_mowerseemride.png",
+     "name": "Drake",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 10,
+   "title": "The Boy + Drizzy · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_mowerseemsoot.png",
+     "name": "The Boy",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_mowerseemtile.png",
+     "name": "Drizzy",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "LISA · 2,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_chimecurlcorn.png",
+     "name": "LISA",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "VENTURE · 2,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_129_athena_commando_m_deco.png",
+     "name": "Venturion",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_133_athena_commando_f_deco.png",
+     "name": "Ventura",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "Snow Clan · 2,300 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_299_athena_commando_m_snowninja.png",
+     "name": "Snowfoot",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_329_athena_commando_f_snowninja.png",
+     "name": "Snowstrike",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 15
+  },
+  {
+   "type": "title",
+   "p": 16,
+   "chapter": "Earlier this week",
+   "kicker": "EARLIER THIS WEEK",
+   "lines": [
+    "December 1st",
+    "to 5th"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Ali-A · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_a_415_athena_commando_m_alfredo.png",
+     "name": "Ali-A",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Ninja · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_605_athena_commando_m_tourbus.png",
+     "name": "Ninja",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Jellie · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_664_athena_commando_m_gummi.png",
+     "name": "Jellie",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Messi · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_feathermudlounge.png",
+     "name": "Lionel Messi",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_feathermudglance.png",
+     "name": "Streetwear Spark Messi",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Olivia Rodrigo · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_pearltaffyopera.png",
+     "name": "SOUR Olivia Rodrigo",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_pearltaffyvista.png",
+     "name": "Lover Girl Olivia Rodrigo",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Nick Eh 30 · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_weaveharbor.png",
+     "name": "Nick Eh 30",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Hoshimachi Suisei · 3,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_flinttwirl.png",
+     "name": "Hoshimachi Suisei",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Double Agent Pack · 2,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_786_athena_commando_f_cavalrybandit_ghost.png",
+     "name": "Double Agent Hush",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_787_athena_commando_m_heist_ghost.png",
+     "name": "Double Agent Wildcard",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_788_athena_commando_m_mastermind_ghost.png",
+     "name": "Chaos Double Agent",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 20,
+   "title": "The Clone Wars · 2,700 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_maltburger.png",
+     "name": "Anakin Skywalker (Clone Wars)",
+     "rarity": "starwars"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_masalarail.png",
+     "name": "Ahsoka Tano (Clone Wars)",
+     "rarity": "starwars"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 20,
+   "title": "The Mandalorian · 2,000",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_chiliabide.png",
+     "name": "The Mandalorian (Pen & Ink)",
+     "rarity": "starwars"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 20,
+   "title": "Slim Shady · 2,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_bravebuildsuper.png",
+     "name": "Rap Boy",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_heavyroar.png",
+     "name": "Slim Shady",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "Edge Factor · 2,300 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_730_athena_commando_m_stars.png",
+     "name": "Hedron",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_732_athena_commando_f_stars.png",
+     "name": "Iso",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "Alpine Lexa + Chilly · 2,200",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_frigidpoppet.png",
+     "name": "Alpine Lexa",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_snowypeas.png",
+     "name": "Chilly",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "Hidden Hail · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_669_athena_commando_m_arcticcamo_slate.png",
+     "name": "Chillout",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_668_athena_commando_m_arcticcamo_gray.png",
+     "name": "Arctic Intel",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_667_athena_commando_m_arcticcamo_dark.png",
+     "name": "Ice Stalker",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_666_athena_commando_m_arcticcamo.png",
+     "name": "Snow Striker",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "Snowy Stealth · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_673_athena_commando_f_arcticcamo_slate.png",
+     "name": "Chill Count",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_671_athena_commando_f_arcticcamo_dark.png",
+     "name": "Ice Intercept",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_672_athena_commando_f_arcticcamo_gray.png",
+     "name": "Hailstorm",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_670_athena_commando_f_arcticcamo.png",
+     "name": "Snow Sniper",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "Rizart's Locker · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_miragehike.png",
+     "name": "Serenade",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 24,
+   "chapter": "Budget picks",
+   "kicker": "BUDGET PICKS",
+   "lines": [
+    "1,500 V-Bucks",
+    "or less"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 25,
+   "title": "Sleetskull · 1,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_cashmerescarf.png",
+     "name": "Sleetskull",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "Gata Grappler · 1,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_dodgyoven.png",
+     "name": "Ágata",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 26,
+   "title": "Stay Prickly · 1,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_383_athena_commando_f_cacti.png",
+     "name": "Prickly Patroller",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Punk is Dead · 1,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_humanbeing.png",
+     "name": "Bonejamin",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 28,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week",
+    "in numbers"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "big": "32",
+   "label": "new bundles this week"
+  },
+  {
+   "type": "title",
+   "p": 32,
+   "chapter": "OG check",
+   "kicker": "OG CHECK",
+   "lines": [
+    "Chapter 1",
+    "returns"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_024_athena_commando_f.png",
+     "name": "Recon Specialist",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_069_athena_commando_f_pinkbear.png",
+     "name": "Cuddle Team Leader",
+     "rarity": "legendary"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_111_athena_commando_f_robo.png",
+     "name": "Steelsight",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_126_athena_commando_m_auroraglow.png",
+     "name": "Liteshow",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_141_athena_commando_m_darkeagle.png",
+     "name": "Omen",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_129_athena_commando_m_deco.png",
+     "name": "Venturion",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_133_athena_commando_f_deco.png",
+     "name": "Ventura",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_197_athena_commando_f_biker.png",
+     "name": "Chopper",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_222_athena_commando_f_darkviking.png",
+     "name": "Valkyrie",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_299_athena_commando_m_snowninja.png",
+     "name": "Snowfoot",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_329_athena_commando_f_snowninja.png",
+     "name": "Snowstrike",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_321_athena_commando_m_militaryfashion1.png",
+     "name": "Verge",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_301_athena_commando_m_rhino.png",
+     "name": "Beastmode",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_383_athena_commando_f_cacti.png",
+     "name": "Prickly Patroller",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 36,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_436_athena_commando_m_reconspecialist.png",
+     "name": "Relay",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_448_athena_commando_m_bannerc.png",
+     "name": "Branded Brawler",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_458_athena_commando_m_techmage.png",
+     "name": "Vector",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_475_athena_commando_m_multibot.png",
+     "name": "Mecha Team Leader",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_507_athena_commando_m_starwalker.png",
+     "name": "Infinity",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_519_athena_commando_m_raptorblackops.png",
+     "name": "Vulture",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 38,
+   "chapter": "Last day",
+   "kicker": "LAST DAY",
+   "lines": [
+    "In the shop",
+    "until Dec 7"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "Until Dec 7",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_maltburger.png",
+     "name": "Anakin Skywalker (Clone Wars)",
+     "rarity": "starwars"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_heavyroar.png",
+     "name": "Slim Shady",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_chiliabide.png",
+     "name": "The Mandalorian (Pen & Ink)",
+     "rarity": "starwars"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/cid_730_athena_commando_m_stars.png",
+     "name": "Hedron",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-07-week-item-shop/img/character_frigidpoppet.png",
+     "name": "Alpine Lexa",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 40,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Pekora & Fubuki · Drake",
+    "LISA · Clone Wars"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 44
+  }
+ ]
+}
