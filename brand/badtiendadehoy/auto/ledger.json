@@ -874,5 +874,21 @@
   "match": "Lunes de bailes 💃",
   "topic": "gesto que más usas",
   "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-11",
+  "at": "2026-12-11T11:30:00-06:00",
+  "match": "Lote del día: Usada Pekora y Shirakami Fubuki",
+  "bundle": "Usada Pekora y Shirakami Fubuki",
+  "out": "2026-12-20",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": "458064185"
  }
 ]
