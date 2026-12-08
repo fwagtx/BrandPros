@@ -15,17 +15,18 @@ def intro(it):
     t = (it.get("introduction") or {}).get("text", "") or ""; m = re.search(r"(\d+).*?(\d+)", t); return (int(m.group(1)), int(m.group(2))) if m else None
 def img(it): im = it.get("images") or {}; return im.get("featured") or im.get("icon")
 SMALL = {"e", "de", "da", "do", "das", "dos", "o", "a", "os", "as", "em", "no", "na", "com", "por"}
-def fixcase(n):
+def fixcase(n, ref=None):
     if not n or n != n.upper() or not any(c.isalpha() for c in n): return n
+    known = {x.lower(): x for x in re.findall(r"[\w$'.-]+", ref or "")}  # keep the shop tab's own casing (SypherPK)
     w = n.lower().split(" ")
-    return " ".join(x if (i and x in SMALL) else x[:1].upper() + x[1:] for i, x in enumerate(w))
+    return " ".join(known.get(x) or (x if (i and x in SMALL) else x[:1].upper() + x[1:]) for i, x in enumerate(w))
 bid = lambda name: "bundle_" + re.sub(r"\W", "_", name)
 rows = []
 for e in s["entries"]:
     items = e.get("brItems") or []; b = e.get("bundle")
     if not items and not b: continue
     m = items[0] if items else None
-    rows.append(dict(id=(bid(b["name"]) if b and b.get("image") else (m["id"] if m else e.get("offerId"))), name=fixcase(b["name"] if b else m["name"]), bundle=bool(b) or len(items) >= 3, n=len(items),
+    rows.append(dict(id=(bid(b["name"]) if b and b.get("image") else (m["id"] if m else e.get("offerId"))), name=fixcase(b["name"] if b else m["name"], (e.get("layout") or {}).get("name")), bundle=bool(b) or len(items) >= 3, n=len(items),
         type=(m["type"]["value"] if m else "bundle"), typeLabel=(("Traje" if m["type"]["value"] == "outfit" else m["type"]["displayValue"]) if m else "Pacote"), rarity=("bundle" if (b or len(items) >= 3) else m["rarity"]["value"]), rarityLabel=(m["rarity"]["displayValue"] if m else ""),
         final=e["finalPrice"], regular=e["regularPrice"], inDate=e.get("inDate", "")[:10], outDate=e.get("outDate", "")[:10], intro=intro(m) if m else None,
         img=(b["image"] if b and b.get("image") else (img(m) if m else None)), setName=((m.get("set") or {}).get("value") if m else None)))
@@ -61,7 +62,9 @@ back = strict if len(strict) >= 5 else back
 # if an older returning outfit was skipped (it is already in the 12:30 short), "the 5 most OG" would be false
 older_skipped = back[:5] and any(r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["intro"] < back[:5][-1]["intro"] and r not in back for r in new)
 BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if older_skipped else ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"]
-c5 = list(reversed(sorted(outfits, key=lambda r: (-r["final"], r["name"]))[:5]))
+# outfits leaving tonight belong to the 16:30 short; keep them out of the 14:30 one when 5 others exist
+c5src = [r for r in outfits if r["outDate"] != day]; c5src = c5src if len(c5src) >= 5 else outfits
+c5 = list(reversed(sorted(c5src, key=lambda r: (-r["final"], r["name"]))[:5]))
 stale = sum(1 for r in (oldest[:5] if wd in (2, 6) else c5) if r["name"] in used or r["outDate"] == day)
 # Test week of 30 Nov 2026 (one variable): returning-outfits angle is the default 14:30 short every day
 fresh_back = [r for r in back if r["name"] not in used]
@@ -71,7 +74,8 @@ BACK_HOOK = ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram"] if ol
 if back[:5] and back[0]["intro"][0] >= 3:  # nothing from chapters 1-2: do not call them OG
     BACK_HOOK = ["voltou pra loja hoje 🔁", "5 trajes que voltaram hoje"]
 BACK_TEASER = "o mais antigo que voltou hoje 👀" if back[:5] and back[0]["intro"][0] >= 3 else "o mais OG que voltou hoje 👀"
-S1_DONE = len(back) >= 5
+# Test week 30 Nov-6 Dec ended 7 Dec: returning angle lagged the channel lift (+11% vs +34-42%), back to weekday rotation
+S1_DONE = False
 if S1_DONE:
     k5 = list(reversed(back[:5]))
     write("s1-pacotoes", BACK_HOOK, f"pelo capítulo e temporada de lançamento · {dpt(day)}", BACK_TEASER, "vale",
