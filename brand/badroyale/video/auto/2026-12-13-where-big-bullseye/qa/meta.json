@@ -1,0 +1,46 @@
+{
+ "duration": 14.7,
+ "caption": "#EpicPartner Where is Big Bullseye in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Big Bullseye is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye"
+   ]
+  },
+  {
+   "text": "It is near the center of the island, nearest named location Peely's Point",
+   "source": "map-labels.png",
+   "visual": "map pixel (895, 916); nearest named POI by coordinates: Peely's Point"
+  }
+ ],
+ "text": [
+  "BIG BULLSEYE",
+  "WHERE IS BIG BULLSEYE? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND BIG",
+  "BULLSEYE IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S NEAR THE",
+  "CENTER OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO PEELY'S",
+  "POINT.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

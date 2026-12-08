@@ -1,0 +1,46 @@
+{
+ "duration": 14.9,
+ "caption": "#EpicPartner Where is Butter Barn in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Butter Barn is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Butter Barn"
+   ]
+  },
+  {
+   "text": "It is in the south-west of the island, nearest named location Hungry Heights",
+   "source": "map-labels.png",
+   "visual": "map pixel (509, 1163); nearest named POI by coordinates: Hungry Heights"
+  }
+ ],
+ "text": [
+  "BUTTER BARN",
+  "WHERE IS BUTTER BARN? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND BUTTER",
+  "BARN IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "SOUTH-WEST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO HUNGRY",
+  "HEIGHTS.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

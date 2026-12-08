@@ -1,0 +1,95 @@
+{
+ "duration": 19.8,
+ "caption": "#EpicPartner Just dropped in the Item Shop: The Incredible Bundle",
+ "claims": [
+  {
+   "text": "The Incredible Bundle is in the Item Shop for 2026-12-08",
+   "source": "shop.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"date\": \"2026-12-08"
+   ]
+  },
+  {
+   "text": "Price 3,500 V-Bucks (listed regular price 7,200)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 7200, \"finalPrice\": 3500"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-08",
+   "source": "shop.json",
+   "match": [
+    "2026-12-08T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Mr. Incredible is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Mr. Incredible"
+   ]
+  },
+  {
+   "text": "Mrs. Incredible is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Mrs. Incredible"
+   ]
+  },
+  {
+   "text": "Frozone is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Frozone"
+   ]
+  },
+  {
+   "text": "Omni-Head is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Omni-Head"
+   ]
+  }
+ ],
+ "text": [
+  "JUST DROPPED / IN THE ITEM SHOP",
+  "MR. INCREDIBLE",
+  "MRS. INCREDIBLE",
+  "FROZONE",
+  "THE INCREDIBLE BUNDLE",
+  "MR. INCREDIBLE, MRS. INCREDIBLE, FROZONE AND 7 MORE ITEMS",
+  "3,500 V-BUCKS",
+  "IN THE SHOP UNTIL DEC 11",
+  "JUST DROPPED IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE INCREDIBLE BUNDLE.",
+  "MR.",
+  "INCREDIBLE,",
+  "MRS.",
+  "FROZONE AND 7",
+  "MORE ITEMS.",
+  "3,500 V-BUCKS,",
+  "INSTEAD OF 7,200.",
+  "IT'S IN THE",
+  "SHOP UNTIL DECEMBER",
+  "11TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
