@@ -918,5 +918,12 @@
    "youtube",
    "threads"
   ]
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-15T12:15:00-06:00",
+  "post_id": 459582149,
+  "match": "Martes de estilo 🎨",
+  "mentions_code": false
  }
 ]
