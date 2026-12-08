@@ -1,0 +1,250 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 8): Gonna Have Myself A Time for 4,000 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "224 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 224"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 V-Bucks, regular 10800",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Deadfire: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Deadfire: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Deadfire: in the shop until dec 9 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"outDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "Deadfire: og · chapter 1, season 6 🔥",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "Introduced in Chapter 1, Season 6."
+   ]
+  },
+  {
+   "text": "Red Knight: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Red Knight: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Red Knight: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Red Knight: fort knights set",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Fort Knights"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: 3500 V-Bucks, regular 7200",
+   "source": "shop.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 7200"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: 3,700 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"regularPrice\": 7200",
+    "\"finalPrice\": 3500"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: in the shop until dec 11 ⏰",
+   "source": "shop.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"outDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Snowstrike: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Snowstrike",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Snowstrike: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Snowstrike",
+    "\"outDate\": \"2026-12-08T23:59:59"
+   ]
+  },
+  {
+   "text": "Snowstrike: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-08T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Snowstrike: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Snowstrike",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "Snowfoot: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Snowfoot: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "\"outDate\": \"2026-12-08T23:59:59"
+   ]
+  },
+  {
+   "text": "Snowfoot: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-08T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Snowfoot: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Snowfoot",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "4,000",
+  "2,000",
+  "224 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "6,800 V-BUCKS BELOW REGULAR 🔥",
+  "GONNA HAVE MYSELF A TIME",
+  "IN THE SHOP UNTIL DEC 9 ⏰",
+  "OG · CHAPTER 1, SEASON 6 🔥",
+  "DEADFIRE",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "FORT KNIGHTS SET",
+  "RED KNIGHT",
+  "3,700 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 11 ⏰",
+  "THE INCREDIBLE",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "SNOWSTRIKE",
+  "SNOWFOOT",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,500",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 8",
+  " "
+ ]
+}
