@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-08",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "evening",
+  "experiment": "E2-time",
+  "variant": "evening"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 8,
+   "said": "Y acaba de llegar Ione punk lunar… ochocientas.",
+   "heard": "Y acaba de llegar Ionepong Lunar 800!",
+   "match": 0.67
+  },
+  "size_mb": 13.4
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar seis mil ochocientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 6.800 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Voy a pasármelo bomba… ¡de diez mil ochocientas a cuatro mil monedas! Una locura.",
+   "heard": "Y el lote de voy a pasármelo bomba  De 10.800 a 4.000 monelas  ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "Nuevo en la tienda: Renegada… por ochocientas.",
+   "heard": "Nuevo en la tienda, renegada por ochocientas.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Y acaba de llegar Aerotransporte… mil doscientas.",
+   "heard": "Y acaba de llegar a Aerotransporte!  1200!",
+   "match": 0.71
+  },
+  {
+   "i": 4,
+   "said": "Desde ayer en la tienda: Peleador marcado… ochocientas.",
+   "heard": "Desde ayer en la tienda  peleador marcado  800",
+   "match": 0.88
+  },
+  {
+   "i": 5,
+   "said": "Nuevo en la tienda: Fragmento oscuro… por mil doscientas.",
+   "heard": "Nuevo en la tienda, fragmento oscuro, por mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Nuevo en la tienda: Barricada… por mil doscientas.",
+   "heard": "Nuevo en la tienda, barricada, por mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Cubo encadenado… ochocientas.",
+   "heard": "¡Y acaba de llegar Cubo encadenado! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Ione punk lunar… ochocientas.",
+   "heard": "Y acaba de llegar Ionepong Lunar 800!",
+   "match": 0.67
+  },
+  {
+   "i": 9,
+   "said": "Filos nevados, un clásico… y se va hoy.",
+   "heard": "¡Pilos nevados, un clásico! ¡Y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código VAT.",
+   "match": 0.94
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune, ve, ade, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.67
+  }
+ ]
+}

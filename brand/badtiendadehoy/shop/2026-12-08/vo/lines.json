@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te puedes ahorrar seis mil ochocientas monedas… mira esto.",
+   "seconds": 4.77,
+   "slot": 4.5,
+   "speed": 1.061,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Voy a pasármelo bomba… ¡de diez mil ochocientas a cuatro mil monedas! Una locura.",
+   "seconds": 6.77,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Nuevo en la tienda: Renegada… por ochocientas.",
+   "seconds": 3.36,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "Y acaba de llegar Aerotransporte… mil doscientas.",
+   "seconds": 3.55,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Desde ayer en la tienda: Peleador marcado… ochocientas.",
+   "seconds": 4.56,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Nuevo en la tienda: Fragmento oscuro… por mil doscientas.",
+   "seconds": 3.84,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Nuevo en la tienda: Barricada… por mil doscientas.",
+   "seconds": 3.36,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Y acaba de llegar Cubo encadenado… ochocientas.",
+   "seconds": 3.31,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Y acaba de llegar Ione punk lunar… ochocientas.",
+   "seconds": 3.59,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Filos nevados, un clásico… y se va hoy.",
+   "seconds": 3.12,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}

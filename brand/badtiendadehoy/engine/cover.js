@@ -29,7 +29,7 @@ background:radial-gradient(ellipse 75% 75% at 50% 45%,#7ee83a 0%,#2f9a1c 100%)}
 <div style="position:absolute;left:0;right:0;top:560px;text-align:center">${stack('LA TIENDA', 150, 26, '#fff')}</div>
 <div style="position:absolute;left:0;right:0;top:700px;text-align:center"><span style="display:inline-block;background:#fff;color:#111;font-weight:900;font-size:64px;padding:12px 28px 16px;border-radius:18px;transform:rotate(-2deg);box-shadow:0 8px 0 rgba(0,0,0,.3)">DE HOY 🛒</span></div>
 ${hero}
-${leaving ? `<div style="position:absolute;left:0;right:0;top:1540px;text-align:center"><span style="display:inline-block;background:rgba(10,20,10,.82);color:#fff;font-weight:800;font-size:44px;padding:10px 24px 14px;border-radius:14px">⏰ ${leaving} se van hoy</span></div>` : ''}
+${leaving ? `<div style="position:absolute;left:0;right:0;top:1540px;text-align:center"><span style="display:inline-block;background:rgba(10,20,10,.82);color:#fff;font-weight:800;font-size:44px;padding:10px 24px 14px;border-radius:14px">⏰ ${leaving} ${leaving === 1 ? "se va" : "se van"} hoy</span></div>` : ''}
 </body></html>`;
 const page = path.join(dir, 'cover.html');
 fs.writeFileSync(page, html);

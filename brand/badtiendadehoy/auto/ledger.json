@@ -890,5 +890,33 @@
    "threads"
   ],
   "post_id": "458064185"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-08",
+  "at": "2026-12-07T18:45:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 8 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Voy a pasármelo bomba",
+   "Renegada",
+   "Aerotransporte",
+   "Peleador marcado",
+   "Fragmento oscuro",
+   "Barricada",
+   "Cubo encadenado",
+   "Ione punk lunar",
+   "Filos nevados"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

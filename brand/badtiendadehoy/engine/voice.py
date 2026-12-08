@@ -184,7 +184,7 @@ def auto_lines(ep, seed, hook="greet"):
         else:
             lines.append(dict(text=f"{n}… {p}."))
     lines.append(dict(text="¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD."))
-    lines.append(dict(text="Pones be, a, de… aceptar… ¡y listo! ¡Nos vemos mañana!"))
+    lines.append(dict(text="Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!"))   # "be, a, de… aceptar" was heard "DEA"/"vea"
     return lines
 
 
