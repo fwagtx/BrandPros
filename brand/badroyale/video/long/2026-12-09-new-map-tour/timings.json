@@ -1,0 +1,7784 @@
+{
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "mode": "flow",
+ "duration": 386.074,
+ "phrases": [
+  {
+   "text": "There's a brand new Fortnite map, and this is every place on it: 14 named locations, 14 landmarks, 8 Infinite Ruins and 6 Infinity Vaults.",
+   "t0": 0.2,
+   "t1": 7.815
+  },
+  {
+   "text": "That's 42 spots on the official map, with 30 different names.",
+   "t0": 8.115,
+   "t1": 11.04
+  },
+  {
+   "text": "Everything here comes straight from Epic's official map data and in-game news. Let's go!",
+   "t0": 11.34,
+   "t1": 15.618
+  },
+  {
+   "text": "First, what changed. Our daily snapshots of the official map show it: on December 6th, the game went from version 43.11 to version 44.00.",
+   "t0": 16.018,
+   "t1": 24.538
+  },
+  {
+   "text": "All 16 old places were gone, and 42 new spots took their place.",
+   "t0": 24.788,
+   "t1": 28.213
+  },
+  {
+   "text": "And here's how Epic's in-game news puts it.",
+   "t0": 28.563,
+   "t1": 30.389
+  },
+  {
+   "text": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!",
+   "t0": 30.589,
+   "t1": 35.724
+  },
+  {
+   "text": "Uncharted, so let's chart it.",
+   "t0": 35.974,
+   "t1": 37.164
+  },
+  {
+   "text": "Part one: the 14 named locations, clockwise from the north.",
+   "t0": 37.614,
+   "t1": 40.814
+  },
+  {
+   "text": "First up, Signal Summit, in the north of the island.",
+   "t0": 41.164,
+   "t1": 43.324
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Ripe Retreat.",
+   "t0": 43.574,
+   "t1": 46.22
+  },
+  {
+   "text": "Next stop: Weeping Waters, about 440 meters to the south.",
+   "t0": 46.47,
+   "t1": 49.57
+  },
+  {
+   "text": "Next, Weeping Waters, in the north-east of the island.",
+   "t0": 49.92,
+   "t1": 52.145
+  },
+  {
+   "text": "Its closest neighbors are Slurp Station and Signal Summit.",
+   "t0": 52.395,
+   "t1": 55.085
+  },
+  {
+   "text": "Next stop: Slurp Station, about 400 meters to the east.",
+   "t0": 55.385,
+   "t1": 58.49
+  },
+  {
+   "text": "Slurp Station is in the north-east of the island.",
+   "t0": 58.84,
+   "t1": 60.94
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Signal Summit.",
+   "t0": 61.14,
+   "t1": 63.79
+  },
+  {
+   "text": "Landmark nearby: Snow Abode, about 310 meters away.",
+   "t0": 64.09,
+   "t1": 67.38
+  },
+  {
+   "text": "Landmark nearby: Immobile Home, about 260 meters away.",
+   "t0": 67.68,
+   "t1": 71.115
+  },
+  {
+   "text": "Next stop: Wallside Watch, about 680 meters to the south.",
+   "t0": 71.415,
+   "t1": 74.63
+  },
+  {
+   "text": "Then Wallside Watch, in the east of the island.",
+   "t0": 74.98,
+   "t1": 77.008
+  },
+  {
+   "text": "Its closest neighbors are Rifted Relics and Burdies.",
+   "t0": 77.209,
+   "t1": 79.649
+  },
+  {
+   "text": "Landmark nearby: Wally's Repairs, about 340 meters away.",
+   "t0": 79.949,
+   "t1": 83.549
+  },
+  {
+   "text": "Next stop: Rifted Relics, about 490 meters to the west.",
+   "t0": 83.849,
+   "t1": 87.134
+  },
+  {
+   "text": "After that, Rifted Relics, in the east of the island.",
+   "t0": 87.484,
+   "t1": 89.784
+  },
+  {
+   "text": "Its closest neighbors are Wallside Watch and Pitcher's Pit.",
+   "t0": 90.034,
+   "t1": 92.81
+  },
+  {
+   "text": "Next stop: Burdies, about 590 meters to the south-east.",
+   "t0": 93.06,
+   "t1": 95.945
+  },
+  {
+   "text": "Keep going and you hit Burdies, on the far south-east edge of the island.",
+   "t0": 96.285,
+   "t1": 99.17
+  },
+  {
+   "text": "Its closest neighbors are Pitcher's Pit and Wallside Watch.",
+   "t0": 99.42,
+   "t1": 101.995
+  },
+  {
+   "text": "Landmark nearby: The Bad Turn, about 210 meters away.",
+   "t0": 102.295,
+   "t1": 105.44
+  },
+  {
+   "text": "Next stop: Pitcher's Pit, about 420 meters to the west.",
+   "t0": 105.74,
+   "t1": 108.909
+  },
+  {
+   "text": "Next, Pitcher's Pit, in the south-east of the island.",
+   "t0": 109.209,
+   "t1": 111.289
+  },
+  {
+   "text": "Its closest neighbors are Burdies and Rifted Relics.",
+   "t0": 111.539,
+   "t1": 113.914
+  },
+  {
+   "text": "Landmark nearby: Carl's Castle, about 410 meters away.",
+   "t0": 114.214,
+   "t1": 117.449
+  },
+  {
+   "text": "Landmark nearby: Smol Beans, about 320 meters away.",
+   "t0": 117.749,
+   "t1": 120.909
+  },
+  {
+   "text": "Next stop: Bluebell Bluffs, about 760 meters to the south-west.",
+   "t0": 121.209,
+   "t1": 124.798
+  },
+  {
+   "text": "Bluebell Bluffs is on the far south edge of the island.",
+   "t0": 125.099,
+   "t1": 127.489
+  },
+  {
+   "text": "Its closest neighbors are Hungry Heights and Pitcher's Pit.",
+   "t0": 127.739,
+   "t1": 130.254
+  },
+  {
+   "text": "Landmark nearby: Bluebell Cape, about 350 meters away.",
+   "t0": 130.554,
+   "t1": 134.139
+  },
+  {
+   "text": "Next stop: Hungry Heights, about 610 meters to the north.",
+   "t0": 134.439,
+   "t1": 137.459
+  },
+  {
+   "text": "Then Hungry Heights, in the south-west of the island.",
+   "t0": 137.809,
+   "t1": 139.938
+  },
+  {
+   "text": "Its closest neighbors are Flaming Fields and Bluebell Bluffs.",
+   "t0": 140.139,
+   "t1": 143.009
+  },
+  {
+   "text": "Landmark nearby: The Hideaway, about 200 meters away.",
+   "t0": 143.309,
+   "t1": 146.339
+  },
+  {
+   "text": "Landmark nearby: Butter Barn, about 280 meters away.",
+   "t0": 146.639,
+   "t1": 149.699
+  },
+  {
+   "text": "Next stop: Flaming Fields, about 560 meters to the west.",
+   "t0": 149.999,
+   "t1": 153.374
+  },
+  {
+   "text": "After that, Flaming Fields, in the west of the island.",
+   "t0": 153.724,
+   "t1": 156.032
+  },
+  {
+   "text": "Its closest neighbors are Ruins Reef and Hungry Heights.",
+   "t0": 156.232,
+   "t1": 158.827
+  },
+  {
+   "text": "Next stop: Ruins Reef, about 450 meters to the north.",
+   "t0": 159.127,
+   "t1": 162.367
+  },
+  {
+   "text": "Keep going and you hit Ruins Reef, in the west of the island.",
+   "t0": 162.717,
+   "t1": 165.262
+  },
+  {
+   "text": "Its closest neighbors are Biters Bay and Flaming Fields.",
+   "t0": 165.512,
+   "t1": 168.197
+  },
+  {
+   "text": "Landmark nearby: Last Point, about 260 meters away.",
+   "t0": 168.497,
+   "t1": 171.843
+  },
+  {
+   "text": "Next stop: Peely's Point, about 570 meters to the east.",
+   "t0": 172.093,
+   "t1": 175.123
+  },
+  {
+   "text": "Next, Peely's Point, in the north-west of the island.",
+   "t0": 175.448,
+   "t1": 177.653
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Ruins Reef.",
+   "t0": 177.903,
+   "t1": 180.523
+  },
+  {
+   "text": "Landmark nearby: Big Bullseye, about 330 meters away.",
+   "t0": 180.823,
+   "t1": 184.058
+  },
+  {
+   "text": "Landmark nearby: Terra-Bull Tractors, about 330 meters away.",
+   "t0": 184.358,
+   "t1": 187.769
+  },
+  {
+   "text": "Next stop: Biters Bay, about 610 meters to the north-west.",
+   "t0": 188.02,
+   "t1": 191.15
+  },
+  {
+   "text": "Biters Bay is in the north-west of the island.",
+   "t0": 191.5,
+   "t1": 193.405
+  },
+  {
+   "text": "Its closest neighbors are Ruins Reef and Ripe Retreat.",
+   "t0": 193.655,
+   "t1": 196.135
+  },
+  {
+   "text": "Landmark nearby: Banana Sands, about 330 meters away.",
+   "t0": 196.435,
+   "t1": 199.905
+  },
+  {
+   "text": "Next stop: Ripe Retreat, about 470 meters to the north-east.",
+   "t0": 200.205,
+   "t1": 203.671
+  },
+  {
+   "text": "Then Ripe Retreat, in the north-west of the island.",
+   "t0": 203.971,
+   "t1": 206.031
+  },
+  {
+   "text": "Its closest neighbors are Biters Bay and Signal Summit.",
+   "t0": 206.281,
+   "t1": 208.886
+  },
+  {
+   "text": "Landmark nearby: Sunsoak Power Facility, about 280 meters away.",
+   "t0": 209.186,
+   "t1": 213.076
+  },
+  {
+   "text": "Quick one: if you're grabbing anything from the Item Shop, use code BAD. It really helps the channel.",
+   "t0": 213.376,
+   "t1": 217.756
+  },
+  {
+   "text": "Part two: the 14 landmarks.",
+   "t0": 218.156,
+   "t1": 219.804
+  },
+  {
+   "text": "First up, Snow Abode, in the north-east of the island.",
+   "t0": 220.104,
+   "t1": 222.464
+  },
+  {
+   "text": "It's about 310 meters from Slurp Station, the closest named location.",
+   "t0": 222.714,
+   "t1": 226.674
+  },
+  {
+   "text": "Immobile Home is in the north-east of the island.",
+   "t0": 226.974,
+   "t1": 229.174
+  },
+  {
+   "text": "It's about 260 meters from Slurp Station, the closest named location.",
+   "t0": 229.424,
+   "t1": 233.339
+  },
+  {
+   "text": "Then Wally's Repairs, in the east of the island.",
+   "t0": 233.639,
+   "t1": 235.761
+  },
+  {
+   "text": "It's about 340 meters from Wallside Watch, the closest named location.",
+   "t0": 235.962,
+   "t1": 240.192
+  },
+  {
+   "text": "After that, The Bad Turn, in the south-east of the island.",
+   "t0": 240.492,
+   "t1": 242.982
+  },
+  {
+   "text": "It's about 210 meters from Burdies, the closest named location.",
+   "t0": 243.232,
+   "t1": 246.667
+  },
+  {
+   "text": "Keep going and you hit Carl's Castle, on the far south edge of the island.",
+   "t0": 246.967,
+   "t1": 250.314
+  },
+  {
+   "text": "It's about 410 meters from Pitcher's Pit, the closest named location.",
+   "t0": 250.514,
+   "t1": 254.294
+  },
+  {
+   "text": "Next, Big Bullseye, near the center of the island.",
+   "t0": 254.594,
+   "t1": 256.704
+  },
+  {
+   "text": "It's about 330 meters from Peely's Point, the closest named location.",
+   "t0": 256.954,
+   "t1": 260.784
+  },
+  {
+   "text": "Smol Beans is in the south of the island.",
+   "t0": 261.084,
+   "t1": 262.934
+  },
+  {
+   "text": "It's about 320 meters from Pitcher's Pit, the closest named location.",
+   "t0": 263.184,
+   "t1": 267.007
+  },
+  {
+   "text": "Then The Hideaway, in the south of the island.",
+   "t0": 267.257,
+   "t1": 268.967
+  },
+  {
+   "text": "It's about 200 meters from Hungry Heights, the closest named location.",
+   "t0": 269.217,
+   "t1": 272.662
+  },
+  {
+   "text": "After that, Bluebell Cape, on the far south-west edge of the island.",
+   "t0": 272.962,
+   "t1": 275.902
+  },
+  {
+   "text": "It's about 350 meters from Bluebell Bluffs, the closest named location.",
+   "t0": 276.152,
+   "t1": 280.002
+  },
+  {
+   "text": "Keep going and you hit Butter Barn, in the south-west of the island.",
+   "t0": 280.302,
+   "t1": 283.099
+  },
+  {
+   "text": "It's about 280 meters from Hungry Heights, the closest named location.",
+   "t0": 283.299,
+   "t1": 286.864
+  },
+  {
+   "text": "Next, Terra-Bull Tractors, in the west of the island.",
+   "t0": 287.164,
+   "t1": 289.434
+  },
+  {
+   "text": "It's about 330 meters from Peely's Point, the closest named location.",
+   "t0": 289.684,
+   "t1": 293.434
+  },
+  {
+   "text": "Last Point is on the far west edge of the island.",
+   "t0": 293.734,
+   "t1": 295.899
+  },
+  {
+   "text": "It's about 260 meters from Ruins Reef, the closest named location.",
+   "t0": 296.149,
+   "t1": 299.836
+  },
+  {
+   "text": "Then Banana Sands, on the far north-west edge of the island.",
+   "t0": 300.086,
+   "t1": 302.941
+  },
+  {
+   "text": "It's about 330 meters from Biters Bay, the closest named location.",
+   "t0": 303.191,
+   "t1": 307.251
+  },
+  {
+   "text": "After that, Sunsoak Power Facility, in the north of the island.",
+   "t0": 307.551,
+   "t1": 310.391
+  },
+  {
+   "text": "It's about 280 meters from Ripe Retreat, the closest named location.",
+   "t0": 310.641,
+   "t1": 314.497
+  },
+  {
+   "text": "Part three: two names that show up again and again across the island.",
+   "t0": 314.748,
+   "t1": 317.703
+  },
+  {
+   "text": "There are 8 Infinite Ruins on the map, all pinned here.",
+   "t0": 318.053,
+   "t1": 320.553
+  },
+  {
+   "text": "The one closest to the middle of the island is about 230 meters from Peely's Point.",
+   "t0": 320.803,
+   "t1": 324.928
+  },
+  {
+   "text": "There are 6 Infinity Vaults on the map, all pinned here.",
+   "t0": 325.278,
+   "t1": 327.78
+  },
+  {
+   "text": "The one closest to the middle of the island is about 180 meters from Flaming Fields.",
+   "t0": 327.981,
+   "t1": 332.196
+  },
+  {
+   "text": "Part four: a quick drop guide, from the same map data.",
+   "t0": 332.546,
+   "t1": 335.361
+  },
+  {
+   "text": "The two named locations closest together are Biters Bay and Ruins Reef, about 390 meters apart.",
+   "t0": 335.711,
+   "t1": 340.971
+  },
+  {
+   "text": "Land at one, and you can rotate into the other fast.",
+   "t0": 341.221,
+   "t1": 343.458
+  },
+  {
+   "text": "The most isolated named location is Bluebell Bluffs. Its closest neighbor is about 610 meters away.",
+   "t0": 343.758,
+   "t1": 349.713
+  },
+  {
+   "text": "More room to loot before anyone shows up.",
+   "t0": 349.963,
+   "t1": 351.988
+  },
+  {
+   "text": "The two named locations farthest apart are Bluebell Bluffs and Signal Summit, about 2030 meters across the island.",
+   "t0": 352.338,
+   "t1": 358.39
+  },
+  {
+   "text": "And the named location closest to the middle of the island is Peely's Point.",
+   "t0": 358.69,
+   "t1": 361.725
+  },
+  {
+   "text": "Quick recap of all the named locations, clockwise from the north.",
+   "t0": 362.075,
+   "t1": 364.97
+  },
+  {
+   "text": "Signal Summit, Weeping Waters, Slurp Station,",
+   "t0": 365.27,
+   "t1": 367.399
+  },
+  {
+   "text": "Wallside Watch, Rifted Relics, Burdies,",
+   "t0": 367.399,
+   "t1": 369.35
+  },
+  {
+   "text": "Pitcher's Pit, Bluebell Bluffs, Hungry Heights,",
+   "t0": 369.55,
+   "t1": 371.385
+  },
+  {
+   "text": "Flaming Fields, Ruins Reef, Peely's Point,",
+   "t0": 371.585,
+   "t1": 373.495
+  },
+  {
+   "text": "Biters Bay, and Ripe Retreat.",
+   "t0": 373.695,
+   "t1": 375.401
+  },
+  {
+   "text": "That's every place on the new map.",
+   "t0": 375.601,
+   "t1": 377.061
+  },
+  {
+   "text": "Where are you dropping first? Tell me in the comments!",
+   "t0": 377.286,
+   "t1": 379.446
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "t0": 379.846,
+   "t1": 382.741
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "t0": 383.041,
+   "t1": 385.474
+  }
+ ],
+ "words": [
+  {
+   "w": "There's",
+   "t0": 0.2,
+   "t1": 0.447,
+   "p": 0
+  },
+  {
+   "w": "a",
+   "t0": 0.447,
+   "t1": 0.595,
+   "p": 0
+  },
+  {
+   "w": "brand",
+   "t0": 0.595,
+   "t1": 0.891,
+   "p": 0
+  },
+  {
+   "w": "new",
+   "t0": 0.891,
+   "t1": 1.089,
+   "p": 0
+  },
+  {
+   "w": "Fortnite",
+   "t0": 1.089,
+   "t1": 1.582,
+   "p": 0
+  },
+  {
+   "w": "map,",
+   "t0": 1.582,
+   "t1": 1.78,
+   "p": 0
+  },
+  {
+   "w": "and",
+   "t0": 1.78,
+   "t1": 1.928,
+   "p": 0
+  },
+  {
+   "w": "this",
+   "t0": 1.928,
+   "t1": 2.125,
+   "p": 0
+  },
+  {
+   "w": "is",
+   "t0": 2.125,
+   "t1": 2.224,
+   "p": 0
+  },
+  {
+   "w": "every",
+   "t0": 2.224,
+   "t1": 2.471,
+   "p": 0
+  },
+  {
+   "w": "place",
+   "t0": 2.471,
+   "t1": 2.767,
+   "p": 0
+  },
+  {
+   "w": "on",
+   "t0": 2.767,
+   "t1": 2.915,
+   "p": 0
+  },
+  {
+   "w": "it:",
+   "t0": 2.915,
+   "t1": 3.014,
+   "p": 0
+  },
+  {
+   "w": "14",
+   "t0": 3.014,
+   "t1": 3.458,
+   "p": 0
+  },
+  {
+   "w": "named",
+   "t0": 3.458,
+   "t1": 3.754,
+   "p": 0
+  },
+  {
+   "w": "locations,",
+   "t0": 3.754,
+   "t1": 4.297,
+   "p": 0
+  },
+  {
+   "w": "14",
+   "t0": 4.297,
+   "t1": 4.742,
+   "p": 0
+  },
+  {
+   "w": "landmarks,",
+   "t0": 4.742,
+   "t1": 5.285,
+   "p": 0
+  },
+  {
+   "w": "8",
+   "t0": 5.285,
+   "t1": 5.482,
+   "p": 0
+  },
+  {
+   "w": "Infinite",
+   "t0": 5.482,
+   "t1": 5.877,
+   "p": 0
+  },
+  {
+   "w": "Ruins",
+   "t0": 5.877,
+   "t1": 6.223,
+   "p": 0
+  },
+  {
+   "w": "and",
+   "t0": 6.223,
+   "t1": 6.371,
+   "p": 0
+  },
+  {
+   "w": "6",
+   "t0": 6.371,
+   "t1": 6.618,
+   "p": 0
+  },
+  {
+   "w": "Infinity",
+   "t0": 6.618,
+   "t1": 7.062,
+   "p": 0
+  },
+  {
+   "w": "Vaults.",
+   "t0": 7.062,
+   "t1": 7.358,
+   "p": 0
+  },
+  {
+   "w": "That's",
+   "t0": 8.115,
+   "t1": 8.333,
+   "p": 1
+  },
+  {
+   "w": "42",
+   "t0": 8.333,
+   "t1": 8.857,
+   "p": 1
+  },
+  {
+   "w": "spots",
+   "t0": 8.857,
+   "t1": 9.162,
+   "p": 1
+  },
+  {
+   "w": "on",
+   "t0": 9.162,
+   "t1": 9.293,
+   "p": 1
+  },
+  {
+   "w": "the",
+   "t0": 9.293,
+   "t1": 9.381,
+   "p": 1
+  },
+  {
+   "w": "official",
+   "t0": 9.381,
+   "t1": 9.686,
+   "p": 1
+  },
+  {
+   "w": "map,",
+   "t0": 9.686,
+   "t1": 9.861,
+   "p": 1
+  },
+  {
+   "w": "with",
+   "t0": 9.861,
+   "t1": 9.992,
+   "p": 1
+  },
+  {
+   "w": "30",
+   "t0": 9.992,
+   "t1": 10.253,
+   "p": 1
+  },
+  {
+   "w": "different",
+   "t0": 10.253,
+   "t1": 10.603,
+   "p": 1
+  },
+  {
+   "w": "names.",
+   "t0": 10.603,
+   "t1": 10.864,
+   "p": 1
+  },
+  {
+   "w": "Everything",
+   "t0": 11.34,
+   "t1": 11.816,
+   "p": 2
+  },
+  {
+   "w": "here",
+   "t0": 11.816,
+   "t1": 12.028,
+   "p": 2
+  },
+  {
+   "w": "comes",
+   "t0": 12.028,
+   "t1": 12.292,
+   "p": 2
+  },
+  {
+   "w": "straight",
+   "t0": 12.292,
+   "t1": 12.663,
+   "p": 2
+  },
+  {
+   "w": "from",
+   "t0": 12.663,
+   "t1": 12.875,
+   "p": 2
+  },
+  {
+   "w": "Epic's",
+   "t0": 12.875,
+   "t1": 13.192,
+   "p": 2
+  },
+  {
+   "w": "official",
+   "t0": 13.192,
+   "t1": 13.562,
+   "p": 2
+  },
+  {
+   "w": "map",
+   "t0": 13.562,
+   "t1": 13.774,
+   "p": 2
+  },
+  {
+   "w": "data",
+   "t0": 13.774,
+   "t1": 14.092,
+   "p": 2
+  },
+  {
+   "w": "and",
+   "t0": 14.092,
+   "t1": 14.25,
+   "p": 2
+  },
+  {
+   "w": "in-game",
+   "t0": 14.25,
+   "t1": 14.621,
+   "p": 2
+  },
+  {
+   "w": "news.",
+   "t0": 14.621,
+   "t1": 14.885,
+   "p": 2
+  },
+  {
+   "w": "Let's",
+   "t0": 14.885,
+   "t1": 15.15,
+   "p": 2
+  },
+  {
+   "w": "go!",
+   "t0": 15.15,
+   "t1": 15.362,
+   "p": 2
+  },
+  {
+   "w": "First,",
+   "t0": 16.018,
+   "t1": 16.294,
+   "p": 3
+  },
+  {
+   "w": "what",
+   "t0": 16.294,
+   "t1": 16.478,
+   "p": 3
+  },
+  {
+   "w": "changed.",
+   "t0": 16.478,
+   "t1": 16.893,
+   "p": 3
+  },
+  {
+   "w": "Our",
+   "t0": 16.893,
+   "t1": 17.077,
+   "p": 3
+  },
+  {
+   "w": "daily",
+   "t0": 17.077,
+   "t1": 17.353,
+   "p": 3
+  },
+  {
+   "w": "snapshots",
+   "t0": 17.353,
+   "t1": 17.813,
+   "p": 3
+  },
+  {
+   "w": "of",
+   "t0": 17.813,
+   "t1": 17.905,
+   "p": 3
+  },
+  {
+   "w": "the",
+   "t0": 17.905,
+   "t1": 17.997,
+   "p": 3
+  },
+  {
+   "w": "official",
+   "t0": 17.997,
+   "t1": 18.32,
+   "p": 3
+  },
+  {
+   "w": "map",
+   "t0": 18.32,
+   "t1": 18.504,
+   "p": 3
+  },
+  {
+   "w": "show",
+   "t0": 18.504,
+   "t1": 18.688,
+   "p": 3
+  },
+  {
+   "w": "it:",
+   "t0": 18.688,
+   "t1": 18.78,
+   "p": 3
+  },
+  {
+   "w": "on",
+   "t0": 18.78,
+   "t1": 18.918,
+   "p": 3
+  },
+  {
+   "w": "December",
+   "t0": 18.918,
+   "t1": 19.286,
+   "p": 3
+  },
+  {
+   "w": "6th,",
+   "t0": 19.286,
+   "t1": 19.562,
+   "p": 3
+  },
+  {
+   "w": "the",
+   "t0": 19.562,
+   "t1": 19.654,
+   "p": 3
+  },
+  {
+   "w": "game",
+   "t0": 19.654,
+   "t1": 19.885,
+   "p": 3
+  },
+  {
+   "w": "went",
+   "t0": 19.885,
+   "t1": 20.115,
+   "p": 3
+  },
+  {
+   "w": "from",
+   "t0": 20.115,
+   "t1": 20.299,
+   "p": 3
+  },
+  {
+   "w": "version",
+   "t0": 20.299,
+   "t1": 20.621,
+   "p": 3
+  },
+  {
+   "w": "43.11",
+   "t0": 20.621,
+   "t1": 22.278,
+   "p": 3
+  },
+  {
+   "w": "to",
+   "t0": 22.278,
+   "t1": 22.416,
+   "p": 3
+  },
+  {
+   "w": "version",
+   "t0": 22.416,
+   "t1": 22.738,
+   "p": 3
+  },
+  {
+   "w": "44.00.",
+   "t0": 22.738,
+   "t1": 24.027,
+   "p": 3
+  },
+  {
+   "w": "All",
+   "t0": 24.788,
+   "t1": 24.967,
+   "p": 4
+  },
+  {
+   "w": "16",
+   "t0": 24.967,
+   "t1": 25.37,
+   "p": 4
+  },
+  {
+   "w": "old",
+   "t0": 25.37,
+   "t1": 25.593,
+   "p": 4
+  },
+  {
+   "w": "places",
+   "t0": 25.593,
+   "t1": 25.951,
+   "p": 4
+  },
+  {
+   "w": "were",
+   "t0": 25.951,
+   "t1": 26.085,
+   "p": 4
+  },
+  {
+   "w": "gone,",
+   "t0": 26.085,
+   "t1": 26.264,
+   "p": 4
+  },
+  {
+   "w": "and",
+   "t0": 26.264,
+   "t1": 26.398,
+   "p": 4
+  },
+  {
+   "w": "42",
+   "t0": 26.398,
+   "t1": 26.935,
+   "p": 4
+  },
+  {
+   "w": "new",
+   "t0": 26.935,
+   "t1": 27.113,
+   "p": 4
+  },
+  {
+   "w": "spots",
+   "t0": 27.113,
+   "t1": 27.426,
+   "p": 4
+  },
+  {
+   "w": "took",
+   "t0": 27.426,
+   "t1": 27.605,
+   "p": 4
+  },
+  {
+   "w": "their",
+   "t0": 27.605,
+   "t1": 27.739,
+   "p": 4
+  },
+  {
+   "w": "place.",
+   "t0": 27.739,
+   "t1": 28.008,
+   "p": 4
+  },
+  {
+   "w": "And",
+   "t0": 28.563,
+   "t1": 28.702,
+   "p": 5
+  },
+  {
+   "w": "here's",
+   "t0": 28.702,
+   "t1": 28.934,
+   "p": 5
+  },
+  {
+   "w": "how",
+   "t0": 28.934,
+   "t1": 29.12,
+   "p": 5
+  },
+  {
+   "w": "Epic's",
+   "t0": 29.12,
+   "t1": 29.398,
+   "p": 5
+  },
+  {
+   "w": "in-game",
+   "t0": 29.398,
+   "t1": 29.723,
+   "p": 5
+  },
+  {
+   "w": "news",
+   "t0": 29.723,
+   "t1": 29.955,
+   "p": 5
+  },
+  {
+   "w": "puts",
+   "t0": 29.955,
+   "t1": 30.187,
+   "p": 5
+  },
+  {
+   "w": "it.",
+   "t0": 30.187,
+   "t1": 30.279,
+   "p": 5
+  },
+  {
+   "w": "Explore",
+   "t0": 30.589,
+   "t1": 30.999,
+   "p": 6
+  },
+  {
+   "w": "an",
+   "t0": 30.999,
+   "t1": 31.09,
+   "p": 6
+  },
+  {
+   "w": "uncharted",
+   "t0": 31.09,
+   "t1": 31.591,
+   "p": 6
+  },
+  {
+   "w": "Continent,",
+   "t0": 31.591,
+   "t1": 32.092,
+   "p": 6
+  },
+  {
+   "w": "win",
+   "t0": 32.092,
+   "t1": 32.274,
+   "p": 6
+  },
+  {
+   "w": "a",
+   "t0": 32.274,
+   "t1": 32.41,
+   "p": 6
+  },
+  {
+   "w": "match",
+   "t0": 32.41,
+   "t1": 32.638,
+   "p": 6
+  },
+  {
+   "w": "to",
+   "t0": 32.638,
+   "t1": 32.775,
+   "p": 6
+  },
+  {
+   "w": "become",
+   "t0": 32.775,
+   "t1": 33.048,
+   "p": 6
+  },
+  {
+   "w": "an",
+   "t0": 33.048,
+   "t1": 33.139,
+   "p": 6
+  },
+  {
+   "w": "Infinite",
+   "t0": 33.139,
+   "t1": 33.503,
+   "p": 6
+  },
+  {
+   "w": "and",
+   "t0": 33.503,
+   "t1": 33.64,
+   "p": 6
+  },
+  {
+   "w": "carry",
+   "t0": 33.64,
+   "t1": 33.867,
+   "p": 6
+  },
+  {
+   "w": "the",
+   "t0": 33.867,
+   "t1": 33.959,
+   "p": 6
+  },
+  {
+   "w": "winning",
+   "t0": 33.959,
+   "t1": 34.232,
+   "p": 6
+  },
+  {
+   "w": "loadout",
+   "t0": 34.232,
+   "t1": 34.596,
+   "p": 6
+  },
+  {
+   "w": "into",
+   "t0": 34.596,
+   "t1": 34.824,
+   "p": 6
+  },
+  {
+   "w": "an",
+   "t0": 34.824,
+   "t1": 34.915,
+   "p": 6
+  },
+  {
+   "w": "active",
+   "t0": 34.915,
+   "t1": 35.188,
+   "p": 6
+  },
+  {
+   "w": "match!",
+   "t0": 35.188,
+   "t1": 35.416,
+   "p": 6
+  },
+  {
+   "w": "Uncharted,",
+   "t0": 35.974,
+   "t1": 36.398,
+   "p": 7
+  },
+  {
+   "w": "so",
+   "t0": 36.398,
+   "t1": 36.552,
+   "p": 7
+  },
+  {
+   "w": "let's",
+   "t0": 36.552,
+   "t1": 36.745,
+   "p": 7
+  },
+  {
+   "w": "chart",
+   "t0": 36.745,
+   "t1": 37.015,
+   "p": 7
+  },
+  {
+   "w": "it.",
+   "t0": 37.015,
+   "t1": 37.092,
+   "p": 7
+  },
+  {
+   "w": "Part",
+   "t0": 37.614,
+   "t1": 37.915,
+   "p": 8
+  },
+  {
+   "w": "one:",
+   "t0": 37.915,
+   "t1": 38.115,
+   "p": 8
+  },
+  {
+   "w": "the",
+   "t0": 38.115,
+   "t1": 38.215,
+   "p": 8
+  },
+  {
+   "w": "14",
+   "t0": 38.215,
+   "t1": 38.667,
+   "p": 8
+  },
+  {
+   "w": "named",
+   "t0": 38.667,
+   "t1": 38.967,
+   "p": 8
+  },
+  {
+   "w": "locations,",
+   "t0": 38.967,
+   "t1": 39.519,
+   "p": 8
+  },
+  {
+   "w": "clockwise",
+   "t0": 39.519,
+   "t1": 40.02,
+   "p": 8
+  },
+  {
+   "w": "from",
+   "t0": 40.02,
+   "t1": 40.221,
+   "p": 8
+  },
+  {
+   "w": "the",
+   "t0": 40.221,
+   "t1": 40.321,
+   "p": 8
+  },
+  {
+   "w": "north.",
+   "t0": 40.321,
+   "t1": 40.622,
+   "p": 8
+  },
+  {
+   "w": "First",
+   "t0": 41.164,
+   "t1": 41.441,
+   "p": 9
+  },
+  {
+   "w": "up,",
+   "t0": 41.441,
+   "t1": 41.579,
+   "p": 9
+  },
+  {
+   "w": "Signal",
+   "t0": 41.579,
+   "t1": 41.902,
+   "p": 9
+  },
+  {
+   "w": "Summit,",
+   "t0": 41.902,
+   "t1": 42.179,
+   "p": 9
+  },
+  {
+   "w": "in",
+   "t0": 42.179,
+   "t1": 42.317,
+   "p": 9
+  },
+  {
+   "w": "the",
+   "t0": 42.317,
+   "t1": 42.41,
+   "p": 9
+  },
+  {
+   "w": "north",
+   "t0": 42.41,
+   "t1": 42.687,
+   "p": 9
+  },
+  {
+   "w": "of",
+   "t0": 42.687,
+   "t1": 42.779,
+   "p": 9
+  },
+  {
+   "w": "the",
+   "t0": 42.779,
+   "t1": 42.871,
+   "p": 9
+  },
+  {
+   "w": "island.",
+   "t0": 42.871,
+   "t1": 43.194,
+   "p": 9
+  },
+  {
+   "w": "Its",
+   "t0": 43.574,
+   "t1": 43.717,
+   "p": 10
+  },
+  {
+   "w": "closest",
+   "t0": 43.717,
+   "t1": 44.148,
+   "p": 10
+  },
+  {
+   "w": "neighbors",
+   "t0": 44.148,
+   "t1": 44.483,
+   "p": 10
+  },
+  {
+   "w": "are",
+   "t0": 44.483,
+   "t1": 44.626,
+   "p": 10
+  },
+  {
+   "w": "Weeping",
+   "t0": 44.626,
+   "t1": 44.961,
+   "p": 10
+  },
+  {
+   "w": "Waters",
+   "t0": 44.961,
+   "t1": 45.296,
+   "p": 10
+  },
+  {
+   "w": "and",
+   "t0": 45.296,
+   "t1": 45.44,
+   "p": 10
+  },
+  {
+   "w": "Ripe",
+   "t0": 45.44,
+   "t1": 45.679,
+   "p": 10
+  },
+  {
+   "w": "Retreat.",
+   "t0": 45.679,
+   "t1": 46.062,
+   "p": 10
+  },
+  {
+   "w": "Next",
+   "t0": 46.47,
+   "t1": 46.72,
+   "p": 11
+  },
+  {
+   "w": "stop:",
+   "t0": 46.72,
+   "t1": 46.97,
+   "p": 11
+  },
+  {
+   "w": "Weeping",
+   "t0": 46.97,
+   "t1": 47.261,
+   "p": 11
+  },
+  {
+   "w": "Waters,",
+   "t0": 47.261,
+   "t1": 47.553,
+   "p": 11
+  },
+  {
+   "w": "about",
+   "t0": 47.553,
+   "t1": 47.802,
+   "p": 11
+  },
+  {
+   "w": "440",
+   "t0": 47.802,
+   "t1": 48.677,
+   "p": 11
+  },
+  {
+   "w": "meters",
+   "t0": 48.677,
+   "t1": 48.968,
+   "p": 11
+  },
+  {
+   "w": "to",
+   "t0": 48.968,
+   "t1": 49.093,
+   "p": 11
+  },
+  {
+   "w": "the",
+   "t0": 49.093,
+   "t1": 49.176,
+   "p": 11
+  },
+  {
+   "w": "south.",
+   "t0": 49.176,
+   "t1": 49.384,
+   "p": 11
+  },
+  {
+   "w": "Next,",
+   "t0": 49.92,
+   "t1": 50.187,
+   "p": 12
+  },
+  {
+   "w": "Weeping",
+   "t0": 50.187,
+   "t1": 50.499,
+   "p": 12
+  },
+  {
+   "w": "Waters,",
+   "t0": 50.499,
+   "t1": 50.81,
+   "p": 12
+  },
+  {
+   "w": "in",
+   "t0": 50.81,
+   "t1": 50.944,
+   "p": 12
+  },
+  {
+   "w": "the",
+   "t0": 50.944,
+   "t1": 51.033,
+   "p": 12
+  },
+  {
+   "w": "north-east",
+   "t0": 51.033,
+   "t1": 51.522,
+   "p": 12
+  },
+  {
+   "w": "of",
+   "t0": 51.522,
+   "t1": 51.611,
+   "p": 12
+  },
+  {
+   "w": "the",
+   "t0": 51.611,
+   "t1": 51.7,
+   "p": 12
+  },
+  {
+   "w": "island.",
+   "t0": 51.7,
+   "t1": 52.012,
+   "p": 12
+  },
+  {
+   "w": "Its",
+   "t0": 52.395,
+   "t1": 52.541,
+   "p": 13
+  },
+  {
+   "w": "closest",
+   "t0": 52.541,
+   "t1": 52.979,
+   "p": 13
+  },
+  {
+   "w": "neighbors",
+   "t0": 52.979,
+   "t1": 53.319,
+   "p": 13
+  },
+  {
+   "w": "are",
+   "t0": 53.319,
+   "t1": 53.465,
+   "p": 13
+  },
+  {
+   "w": "Slurp",
+   "t0": 53.465,
+   "t1": 53.757,
+   "p": 13
+  },
+  {
+   "w": "Station",
+   "t0": 53.757,
+   "t1": 54.146,
+   "p": 13
+  },
+  {
+   "w": "and",
+   "t0": 54.146,
+   "t1": 54.292,
+   "p": 13
+  },
+  {
+   "w": "Signal",
+   "t0": 54.292,
+   "t1": 54.632,
+   "p": 13
+  },
+  {
+   "w": "Summit.",
+   "t0": 54.632,
+   "t1": 54.924,
+   "p": 13
+  },
+  {
+   "w": "Next",
+   "t0": 55.385,
+   "t1": 55.668,
+   "p": 14
+  },
+  {
+   "w": "stop:",
+   "t0": 55.668,
+   "t1": 55.95,
+   "p": 14
+  },
+  {
+   "w": "Slurp",
+   "t0": 55.95,
+   "t1": 56.233,
+   "p": 14
+  },
+  {
+   "w": "Station,",
+   "t0": 56.233,
+   "t1": 56.609,
+   "p": 14
+  },
+  {
+   "w": "about",
+   "t0": 56.609,
+   "t1": 56.892,
+   "p": 14
+  },
+  {
+   "w": "400",
+   "t0": 56.892,
+   "t1": 57.504,
+   "p": 14
+  },
+  {
+   "w": "meters",
+   "t0": 57.504,
+   "t1": 57.833,
+   "p": 14
+  },
+  {
+   "w": "to",
+   "t0": 57.833,
+   "t1": 57.975,
+   "p": 14
+  },
+  {
+   "w": "the",
+   "t0": 57.975,
+   "t1": 58.069,
+   "p": 14
+  },
+  {
+   "w": "east.",
+   "t0": 58.069,
+   "t1": 58.304,
+   "p": 14
+  },
+  {
+   "w": "Slurp",
+   "t0": 58.84,
+   "t1": 59.116,
+   "p": 15
+  },
+  {
+   "w": "Station",
+   "t0": 59.116,
+   "t1": 59.483,
+   "p": 15
+  },
+  {
+   "w": "is",
+   "t0": 59.483,
+   "t1": 59.575,
+   "p": 15
+  },
+  {
+   "w": "in",
+   "t0": 59.575,
+   "t1": 59.712,
+   "p": 15
+  },
+  {
+   "w": "the",
+   "t0": 59.712,
+   "t1": 59.804,
+   "p": 15
+  },
+  {
+   "w": "north-east",
+   "t0": 59.804,
+   "t1": 60.309,
+   "p": 15
+  },
+  {
+   "w": "of",
+   "t0": 60.309,
+   "t1": 60.401,
+   "p": 15
+  },
+  {
+   "w": "the",
+   "t0": 60.401,
+   "t1": 60.493,
+   "p": 15
+  },
+  {
+   "w": "island.",
+   "t0": 60.493,
+   "t1": 60.814,
+   "p": 15
+  },
+  {
+   "w": "Its",
+   "t0": 61.14,
+   "t1": 61.284,
+   "p": 16
+  },
+  {
+   "w": "closest",
+   "t0": 61.284,
+   "t1": 61.715,
+   "p": 16
+  },
+  {
+   "w": "neighbors",
+   "t0": 61.715,
+   "t1": 62.05,
+   "p": 16
+  },
+  {
+   "w": "are",
+   "t0": 62.05,
+   "t1": 62.194,
+   "p": 16
+  },
+  {
+   "w": "Weeping",
+   "t0": 62.194,
+   "t1": 62.529,
+   "p": 16
+  },
+  {
+   "w": "Waters",
+   "t0": 62.529,
+   "t1": 62.865,
+   "p": 16
+  },
+  {
+   "w": "and",
+   "t0": 62.865,
+   "t1": 63.008,
+   "p": 16
+  },
+  {
+   "w": "Signal",
+   "t0": 63.008,
+   "t1": 63.344,
+   "p": 16
+  },
+  {
+   "w": "Summit.",
+   "t0": 63.344,
+   "t1": 63.631,
+   "p": 16
+  },
+  {
+   "w": "Landmark",
+   "t0": 64.09,
+   "t1": 64.573,
+   "p": 17
+  },
+  {
+   "w": "nearby:",
+   "t0": 64.573,
+   "t1": 64.912,
+   "p": 17
+  },
+  {
+   "w": "Snow",
+   "t0": 64.912,
+   "t1": 65.153,
+   "p": 17
+  },
+  {
+   "w": "Abode,",
+   "t0": 65.153,
+   "t1": 65.443,
+   "p": 17
+  },
+  {
+   "w": "about",
+   "t0": 65.443,
+   "t1": 65.733,
+   "p": 17
+  },
+  {
+   "w": "310",
+   "t0": 65.733,
+   "t1": 66.603,
+   "p": 17
+  },
+  {
+   "w": "meters",
+   "t0": 66.603,
+   "t1": 66.941,
+   "p": 17
+  },
+  {
+   "w": "away.",
+   "t0": 66.941,
+   "t1": 67.183,
+   "p": 17
+  },
+  {
+   "w": "Landmark",
+   "t0": 67.68,
+   "t1": 68.148,
+   "p": 18
+  },
+  {
+   "w": "nearby:",
+   "t0": 68.148,
+   "t1": 68.476,
+   "p": 18
+  },
+  {
+   "w": "Immobile",
+   "t0": 68.476,
+   "t1": 68.897,
+   "p": 18
+  },
+  {
+   "w": "Home,",
+   "t0": 68.897,
+   "t1": 69.131,
+   "p": 18
+  },
+  {
+   "w": "about",
+   "t0": 69.131,
+   "t1": 69.412,
+   "p": 18
+  },
+  {
+   "w": "260",
+   "t0": 69.412,
+   "t1": 70.347,
+   "p": 18
+  },
+  {
+   "w": "meters",
+   "t0": 70.347,
+   "t1": 70.675,
+   "p": 18
+  },
+  {
+   "w": "away.",
+   "t0": 70.675,
+   "t1": 70.909,
+   "p": 18
+  },
+  {
+   "w": "Next",
+   "t0": 71.415,
+   "t1": 71.678,
+   "p": 19
+  },
+  {
+   "w": "stop:",
+   "t0": 71.678,
+   "t1": 71.941,
+   "p": 19
+  },
+  {
+   "w": "Wallside",
+   "t0": 71.941,
+   "t1": 72.335,
+   "p": 19
+  },
+  {
+   "w": "Watch,",
+   "t0": 72.335,
+   "t1": 72.598,
+   "p": 19
+  },
+  {
+   "w": "about",
+   "t0": 72.598,
+   "t1": 72.86,
+   "p": 19
+  },
+  {
+   "w": "680",
+   "t0": 72.86,
+   "t1": 73.693,
+   "p": 19
+  },
+  {
+   "w": "meters",
+   "t0": 73.693,
+   "t1": 73.999,
+   "p": 19
+  },
+  {
+   "w": "to",
+   "t0": 73.999,
+   "t1": 74.131,
+   "p": 19
+  },
+  {
+   "w": "the",
+   "t0": 74.131,
+   "t1": 74.218,
+   "p": 19
+  },
+  {
+   "w": "south.",
+   "t0": 74.218,
+   "t1": 74.437,
+   "p": 19
+  },
+  {
+   "w": "Then",
+   "t0": 74.98,
+   "t1": 75.171,
+   "p": 20
+  },
+  {
+   "w": "Wallside",
+   "t0": 75.171,
+   "t1": 75.6,
+   "p": 20
+  },
+  {
+   "w": "Watch,",
+   "t0": 75.6,
+   "t1": 75.886,
+   "p": 20
+  },
+  {
+   "w": "in",
+   "t0": 75.886,
+   "t1": 76.029,
+   "p": 20
+  },
+  {
+   "w": "the",
+   "t0": 76.029,
+   "t1": 76.124,
+   "p": 20
+  },
+  {
+   "w": "east",
+   "t0": 76.124,
+   "t1": 76.362,
+   "p": 20
+  },
+  {
+   "w": "of",
+   "t0": 76.362,
+   "t1": 76.458,
+   "p": 20
+  },
+  {
+   "w": "the",
+   "t0": 76.458,
+   "t1": 76.553,
+   "p": 20
+  },
+  {
+   "w": "island.",
+   "t0": 76.553,
+   "t1": 76.887,
+   "p": 20
+  },
+  {
+   "w": "Its",
+   "t0": 77.209,
+   "t1": 77.358,
+   "p": 21
+  },
+  {
+   "w": "closest",
+   "t0": 77.358,
+   "t1": 77.807,
+   "p": 21
+  },
+  {
+   "w": "neighbors",
+   "t0": 77.807,
+   "t1": 78.156,
+   "p": 21
+  },
+  {
+   "w": "are",
+   "t0": 78.156,
+   "t1": 78.305,
+   "p": 21
+  },
+  {
+   "w": "Rifted",
+   "t0": 78.305,
+   "t1": 78.655,
+   "p": 21
+  },
+  {
+   "w": "Relics",
+   "t0": 78.655,
+   "t1": 79.004,
+   "p": 21
+  },
+  {
+   "w": "and",
+   "t0": 79.004,
+   "t1": 79.153,
+   "p": 21
+  },
+  {
+   "w": "Burdies.",
+   "t0": 79.153,
+   "t1": 79.502,
+   "p": 21
+  },
+  {
+   "w": "Landmark",
+   "t0": 79.949,
+   "t1": 80.432,
+   "p": 22
+  },
+  {
+   "w": "nearby:",
+   "t0": 80.432,
+   "t1": 80.77,
+   "p": 22
+  },
+  {
+   "w": "Wally's",
+   "t0": 80.77,
+   "t1": 81.109,
+   "p": 22
+  },
+  {
+   "w": "Repairs,",
+   "t0": 81.109,
+   "t1": 81.447,
+   "p": 22
+  },
+  {
+   "w": "about",
+   "t0": 81.447,
+   "t1": 81.737,
+   "p": 22
+  },
+  {
+   "w": "340",
+   "t0": 81.737,
+   "t1": 82.752,
+   "p": 22
+  },
+  {
+   "w": "meters",
+   "t0": 82.752,
+   "t1": 83.091,
+   "p": 22
+  },
+  {
+   "w": "away.",
+   "t0": 83.091,
+   "t1": 83.333,
+   "p": 22
+  },
+  {
+   "w": "Next",
+   "t0": 83.849,
+   "t1": 84.113,
+   "p": 23
+  },
+  {
+   "w": "stop:",
+   "t0": 84.113,
+   "t1": 84.378,
+   "p": 23
+  },
+  {
+   "w": "Rifted",
+   "t0": 84.378,
+   "t1": 84.687,
+   "p": 23
+  },
+  {
+   "w": "Relics,",
+   "t0": 84.687,
+   "t1": 84.995,
+   "p": 23
+  },
+  {
+   "w": "about",
+   "t0": 84.995,
+   "t1": 85.26,
+   "p": 23
+  },
+  {
+   "w": "490",
+   "t0": 85.26,
+   "t1": 86.187,
+   "p": 23
+  },
+  {
+   "w": "meters",
+   "t0": 86.187,
+   "t1": 86.495,
+   "p": 23
+  },
+  {
+   "w": "to",
+   "t0": 86.495,
+   "t1": 86.628,
+   "p": 23
+  },
+  {
+   "w": "the",
+   "t0": 86.628,
+   "t1": 86.716,
+   "p": 23
+  },
+  {
+   "w": "west.",
+   "t0": 86.716,
+   "t1": 86.936,
+   "p": 23
+  },
+  {
+   "w": "After",
+   "t0": 87.484,
+   "t1": 87.729,
+   "p": 24
+  },
+  {
+   "w": "that,",
+   "t0": 87.729,
+   "t1": 87.926,
+   "p": 24
+  },
+  {
+   "w": "Rifted",
+   "t0": 87.926,
+   "t1": 88.27,
+   "p": 24
+  },
+  {
+   "w": "Relics,",
+   "t0": 88.27,
+   "t1": 88.614,
+   "p": 24
+  },
+  {
+   "w": "in",
+   "t0": 88.614,
+   "t1": 88.761,
+   "p": 24
+  },
+  {
+   "w": "the",
+   "t0": 88.761,
+   "t1": 88.859,
+   "p": 24
+  },
+  {
+   "w": "east",
+   "t0": 88.859,
+   "t1": 89.105,
+   "p": 24
+  },
+  {
+   "w": "of",
+   "t0": 89.105,
+   "t1": 89.203,
+   "p": 24
+  },
+  {
+   "w": "the",
+   "t0": 89.203,
+   "t1": 89.302,
+   "p": 24
+  },
+  {
+   "w": "island.",
+   "t0": 89.302,
+   "t1": 89.646,
+   "p": 24
+  },
+  {
+   "w": "Its",
+   "t0": 90.034,
+   "t1": 90.187,
+   "p": 25
+  },
+  {
+   "w": "closest",
+   "t0": 90.187,
+   "t1": 90.648,
+   "p": 25
+  },
+  {
+   "w": "neighbors",
+   "t0": 90.648,
+   "t1": 91.006,
+   "p": 25
+  },
+  {
+   "w": "are",
+   "t0": 91.006,
+   "t1": 91.159,
+   "p": 25
+  },
+  {
+   "w": "Wallside",
+   "t0": 91.159,
+   "t1": 91.62,
+   "p": 25
+  },
+  {
+   "w": "Watch",
+   "t0": 91.62,
+   "t1": 91.927,
+   "p": 25
+  },
+  {
+   "w": "and",
+   "t0": 91.927,
+   "t1": 92.081,
+   "p": 25
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 92.081,
+   "t1": 92.439,
+   "p": 25
+  },
+  {
+   "w": "Pit.",
+   "t0": 92.439,
+   "t1": 92.644,
+   "p": 25
+  },
+  {
+   "w": "Next",
+   "t0": 93.06,
+   "t1": 93.3,
+   "p": 26
+  },
+  {
+   "w": "stop:",
+   "t0": 93.3,
+   "t1": 93.539,
+   "p": 26
+  },
+  {
+   "w": "Burdies,",
+   "t0": 93.539,
+   "t1": 93.818,
+   "p": 26
+  },
+  {
+   "w": "about",
+   "t0": 93.818,
+   "t1": 94.057,
+   "p": 26
+  },
+  {
+   "w": "590",
+   "t0": 94.057,
+   "t1": 94.895,
+   "p": 26
+  },
+  {
+   "w": "meters",
+   "t0": 94.895,
+   "t1": 95.174,
+   "p": 26
+  },
+  {
+   "w": "to",
+   "t0": 95.174,
+   "t1": 95.294,
+   "p": 26
+  },
+  {
+   "w": "the",
+   "t0": 95.294,
+   "t1": 95.373,
+   "p": 26
+  },
+  {
+   "w": "south-east.",
+   "t0": 95.373,
+   "t1": 95.772,
+   "p": 26
+  },
+  {
+   "w": "Keep",
+   "t0": 96.285,
+   "t1": 96.501,
+   "p": 27
+  },
+  {
+   "w": "going",
+   "t0": 96.501,
+   "t1": 96.759,
+   "p": 27
+  },
+  {
+   "w": "and",
+   "t0": 96.759,
+   "t1": 96.888,
+   "p": 27
+  },
+  {
+   "w": "you",
+   "t0": 96.888,
+   "t1": 97.017,
+   "p": 27
+  },
+  {
+   "w": "hit",
+   "t0": 97.017,
+   "t1": 97.189,
+   "p": 27
+  },
+  {
+   "w": "Burdies,",
+   "t0": 97.189,
+   "t1": 97.491,
+   "p": 27
+  },
+  {
+   "w": "on",
+   "t0": 97.491,
+   "t1": 97.62,
+   "p": 27
+  },
+  {
+   "w": "the",
+   "t0": 97.62,
+   "t1": 97.706,
+   "p": 27
+  },
+  {
+   "w": "far",
+   "t0": 97.706,
+   "t1": 97.921,
+   "p": 27
+  },
+  {
+   "w": "south-east",
+   "t0": 97.921,
+   "t1": 98.352,
+   "p": 27
+  },
+  {
+   "w": "edge",
+   "t0": 98.352,
+   "t1": 98.524,
+   "p": 27
+  },
+  {
+   "w": "of",
+   "t0": 98.524,
+   "t1": 98.61,
+   "p": 27
+  },
+  {
+   "w": "the",
+   "t0": 98.61,
+   "t1": 98.696,
+   "p": 27
+  },
+  {
+   "w": "island.",
+   "t0": 98.696,
+   "t1": 98.997,
+   "p": 27
+  },
+  {
+   "w": "Its",
+   "t0": 99.42,
+   "t1": 99.563,
+   "p": 28
+  },
+  {
+   "w": "closest",
+   "t0": 99.563,
+   "t1": 99.99,
+   "p": 28
+  },
+  {
+   "w": "neighbors",
+   "t0": 99.99,
+   "t1": 100.322,
+   "p": 28
+  },
+  {
+   "w": "are",
+   "t0": 100.322,
+   "t1": 100.464,
+   "p": 28
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 100.464,
+   "t1": 100.797,
+   "p": 28
+  },
+  {
+   "w": "Pit",
+   "t0": 100.797,
+   "t1": 100.986,
+   "p": 28
+  },
+  {
+   "w": "and",
+   "t0": 100.986,
+   "t1": 101.129,
+   "p": 28
+  },
+  {
+   "w": "Wallside",
+   "t0": 101.129,
+   "t1": 101.556,
+   "p": 28
+  },
+  {
+   "w": "Watch.",
+   "t0": 101.556,
+   "t1": 101.841,
+   "p": 28
+  },
+  {
+   "w": "Landmark",
+   "t0": 102.295,
+   "t1": 102.765,
+   "p": 29
+  },
+  {
+   "w": "nearby:",
+   "t0": 102.765,
+   "t1": 103.093,
+   "p": 29
+  },
+  {
+   "w": "The",
+   "t0": 103.093,
+   "t1": 103.187,
+   "p": 29
+  },
+  {
+   "w": "Bad",
+   "t0": 103.187,
+   "t1": 103.375,
+   "p": 29
+  },
+  {
+   "w": "Turn,",
+   "t0": 103.375,
+   "t1": 103.609,
+   "p": 29
+  },
+  {
+   "w": "about",
+   "t0": 103.609,
+   "t1": 103.891,
+   "p": 29
+  },
+  {
+   "w": "210",
+   "t0": 103.891,
+   "t1": 104.688,
+   "p": 29
+  },
+  {
+   "w": "meters",
+   "t0": 104.688,
+   "t1": 105.017,
+   "p": 29
+  },
+  {
+   "w": "away.",
+   "t0": 105.017,
+   "t1": 105.252,
+   "p": 29
+  },
+  {
+   "w": "Next",
+   "t0": 105.74,
+   "t1": 106.007,
+   "p": 30
+  },
+  {
+   "w": "stop:",
+   "t0": 106.007,
+   "t1": 106.274,
+   "p": 30
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 106.274,
+   "t1": 106.585,
+   "p": 30
+  },
+  {
+   "w": "Pit,",
+   "t0": 106.585,
+   "t1": 106.763,
+   "p": 30
+  },
+  {
+   "w": "about",
+   "t0": 106.763,
+   "t1": 107.03,
+   "p": 30
+  },
+  {
+   "w": "420",
+   "t0": 107.03,
+   "t1": 107.963,
+   "p": 30
+  },
+  {
+   "w": "meters",
+   "t0": 107.963,
+   "t1": 108.274,
+   "p": 30
+  },
+  {
+   "w": "to",
+   "t0": 108.274,
+   "t1": 108.408,
+   "p": 30
+  },
+  {
+   "w": "the",
+   "t0": 108.408,
+   "t1": 108.497,
+   "p": 30
+  },
+  {
+   "w": "west.",
+   "t0": 108.497,
+   "t1": 108.719,
+   "p": 30
+  },
+  {
+   "w": "Next,",
+   "t0": 109.209,
+   "t1": 109.482,
+   "p": 31
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 109.482,
+   "t1": 109.8,
+   "p": 31
+  },
+  {
+   "w": "Pit,",
+   "t0": 109.8,
+   "t1": 109.982,
+   "p": 31
+  },
+  {
+   "w": "in",
+   "t0": 109.982,
+   "t1": 110.119,
+   "p": 31
+  },
+  {
+   "w": "the",
+   "t0": 110.119,
+   "t1": 110.21,
+   "p": 31
+  },
+  {
+   "w": "south-east",
+   "t0": 110.21,
+   "t1": 110.664,
+   "p": 31
+  },
+  {
+   "w": "of",
+   "t0": 110.664,
+   "t1": 110.755,
+   "p": 31
+  },
+  {
+   "w": "the",
+   "t0": 110.755,
+   "t1": 110.846,
+   "p": 31
+  },
+  {
+   "w": "island.",
+   "t0": 110.846,
+   "t1": 111.165,
+   "p": 31
+  },
+  {
+   "w": "Its",
+   "t0": 111.539,
+   "t1": 111.685,
+   "p": 32
+  },
+  {
+   "w": "closest",
+   "t0": 111.685,
+   "t1": 112.122,
+   "p": 32
+  },
+  {
+   "w": "neighbors",
+   "t0": 112.122,
+   "t1": 112.461,
+   "p": 32
+  },
+  {
+   "w": "are",
+   "t0": 112.461,
+   "t1": 112.607,
+   "p": 32
+  },
+  {
+   "w": "Burdies",
+   "t0": 112.607,
+   "t1": 112.947,
+   "p": 32
+  },
+  {
+   "w": "and",
+   "t0": 112.947,
+   "t1": 113.092,
+   "p": 32
+  },
+  {
+   "w": "Rifted",
+   "t0": 113.092,
+   "t1": 113.432,
+   "p": 32
+  },
+  {
+   "w": "Relics.",
+   "t0": 113.432,
+   "t1": 113.772,
+   "p": 32
+  },
+  {
+   "w": "Landmark",
+   "t0": 114.214,
+   "t1": 114.675,
+   "p": 33
+  },
+  {
+   "w": "nearby:",
+   "t0": 114.675,
+   "t1": 114.998,
+   "p": 33
+  },
+  {
+   "w": "Carl's",
+   "t0": 114.998,
+   "t1": 115.32,
+   "p": 33
+  },
+  {
+   "w": "Castle,",
+   "t0": 115.32,
+   "t1": 115.597,
+   "p": 33
+  },
+  {
+   "w": "about",
+   "t0": 115.597,
+   "t1": 115.873,
+   "p": 33
+  },
+  {
+   "w": "410",
+   "t0": 115.873,
+   "t1": 116.702,
+   "p": 33
+  },
+  {
+   "w": "meters",
+   "t0": 116.702,
+   "t1": 117.025,
+   "p": 33
+  },
+  {
+   "w": "away.",
+   "t0": 117.025,
+   "t1": 117.255,
+   "p": 33
+  },
+  {
+   "w": "Landmark",
+   "t0": 117.749,
+   "t1": 118.186,
+   "p": 34
+  },
+  {
+   "w": "nearby:",
+   "t0": 118.186,
+   "t1": 118.492,
+   "p": 34
+  },
+  {
+   "w": "Smol",
+   "t0": 118.492,
+   "t1": 118.754,
+   "p": 34
+  },
+  {
+   "w": "Beans,",
+   "t0": 118.754,
+   "t1": 119.016,
+   "p": 34
+  },
+  {
+   "w": "about",
+   "t0": 119.016,
+   "t1": 119.278,
+   "p": 34
+  },
+  {
+   "w": "320",
+   "t0": 119.278,
+   "t1": 120.196,
+   "p": 34
+  },
+  {
+   "w": "meters",
+   "t0": 120.196,
+   "t1": 120.501,
+   "p": 34
+  },
+  {
+   "w": "away.",
+   "t0": 120.501,
+   "t1": 120.72,
+   "p": 34
+  },
+  {
+   "w": "Next",
+   "t0": 121.209,
+   "t1": 121.476,
+   "p": 35
+  },
+  {
+   "w": "stop:",
+   "t0": 121.476,
+   "t1": 121.742,
+   "p": 35
+  },
+  {
+   "w": "Bluebell",
+   "t0": 121.742,
+   "t1": 122.097,
+   "p": 35
+  },
+  {
+   "w": "Bluffs,",
+   "t0": 122.097,
+   "t1": 122.364,
+   "p": 35
+  },
+  {
+   "w": "about",
+   "t0": 122.364,
+   "t1": 122.63,
+   "p": 35
+  },
+  {
+   "w": "760",
+   "t0": 122.63,
+   "t1": 123.606,
+   "p": 35
+  },
+  {
+   "w": "meters",
+   "t0": 123.606,
+   "t1": 123.917,
+   "p": 35
+  },
+  {
+   "w": "to",
+   "t0": 123.917,
+   "t1": 124.05,
+   "p": 35
+  },
+  {
+   "w": "the",
+   "t0": 124.05,
+   "t1": 124.139,
+   "p": 35
+  },
+  {
+   "w": "south-west.",
+   "t0": 124.139,
+   "t1": 124.583,
+   "p": 35
+  },
+  {
+   "w": "Bluebell",
+   "t0": 125.099,
+   "t1": 125.489,
+   "p": 36
+  },
+  {
+   "w": "Bluffs",
+   "t0": 125.489,
+   "t1": 125.782,
+   "p": 36
+  },
+  {
+   "w": "is",
+   "t0": 125.782,
+   "t1": 125.88,
+   "p": 36
+  },
+  {
+   "w": "on",
+   "t0": 125.88,
+   "t1": 126.027,
+   "p": 36
+  },
+  {
+   "w": "the",
+   "t0": 126.027,
+   "t1": 126.124,
+   "p": 36
+  },
+  {
+   "w": "far",
+   "t0": 126.124,
+   "t1": 126.368,
+   "p": 36
+  },
+  {
+   "w": "south",
+   "t0": 126.368,
+   "t1": 126.613,
+   "p": 36
+  },
+  {
+   "w": "edge",
+   "t0": 126.613,
+   "t1": 126.808,
+   "p": 36
+  },
+  {
+   "w": "of",
+   "t0": 126.808,
+   "t1": 126.906,
+   "p": 36
+  },
+  {
+   "w": "the",
+   "t0": 126.906,
+   "t1": 127.003,
+   "p": 36
+  },
+  {
+   "w": "island.",
+   "t0": 127.003,
+   "t1": 127.345,
+   "p": 36
+  },
+  {
+   "w": "Its",
+   "t0": 127.739,
+   "t1": 127.883,
+   "p": 37
+  },
+  {
+   "w": "closest",
+   "t0": 127.883,
+   "t1": 128.318,
+   "p": 37
+  },
+  {
+   "w": "neighbors",
+   "t0": 128.318,
+   "t1": 128.655,
+   "p": 37
+  },
+  {
+   "w": "are",
+   "t0": 128.655,
+   "t1": 128.8,
+   "p": 37
+  },
+  {
+   "w": "Hungry",
+   "t0": 128.8,
+   "t1": 129.138,
+   "p": 37
+  },
+  {
+   "w": "Heights",
+   "t0": 129.138,
+   "t1": 129.427,
+   "p": 37
+  },
+  {
+   "w": "and",
+   "t0": 129.427,
+   "t1": 129.572,
+   "p": 37
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 129.572,
+   "t1": 129.91,
+   "p": 37
+  },
+  {
+   "w": "Pit.",
+   "t0": 129.91,
+   "t1": 130.103,
+   "p": 37
+  },
+  {
+   "w": "Landmark",
+   "t0": 130.554,
+   "t1": 131.049,
+   "p": 38
+  },
+  {
+   "w": "nearby:",
+   "t0": 131.049,
+   "t1": 131.396,
+   "p": 38
+  },
+  {
+   "w": "Bluebell",
+   "t0": 131.396,
+   "t1": 131.793,
+   "p": 38
+  },
+  {
+   "w": "Cape,",
+   "t0": 131.793,
+   "t1": 132.04,
+   "p": 38
+  },
+  {
+   "w": "about",
+   "t0": 132.04,
+   "t1": 132.338,
+   "p": 38
+  },
+  {
+   "w": "350",
+   "t0": 132.338,
+   "t1": 133.329,
+   "p": 38
+  },
+  {
+   "w": "meters",
+   "t0": 133.329,
+   "t1": 133.676,
+   "p": 38
+  },
+  {
+   "w": "away.",
+   "t0": 133.676,
+   "t1": 133.924,
+   "p": 38
+  },
+  {
+   "w": "Next",
+   "t0": 134.439,
+   "t1": 134.693,
+   "p": 39
+  },
+  {
+   "w": "stop:",
+   "t0": 134.693,
+   "t1": 134.947,
+   "p": 39
+  },
+  {
+   "w": "Hungry",
+   "t0": 134.947,
+   "t1": 135.244,
+   "p": 39
+  },
+  {
+   "w": "Heights,",
+   "t0": 135.244,
+   "t1": 135.498,
+   "p": 39
+  },
+  {
+   "w": "about",
+   "t0": 135.498,
+   "t1": 135.752,
+   "p": 39
+  },
+  {
+   "w": "610",
+   "t0": 135.752,
+   "t1": 136.515,
+   "p": 39
+  },
+  {
+   "w": "meters",
+   "t0": 136.515,
+   "t1": 136.811,
+   "p": 39
+  },
+  {
+   "w": "to",
+   "t0": 136.811,
+   "t1": 136.938,
+   "p": 39
+  },
+  {
+   "w": "the",
+   "t0": 136.938,
+   "t1": 137.023,
+   "p": 39
+  },
+  {
+   "w": "north.",
+   "t0": 137.023,
+   "t1": 137.277,
+   "p": 39
+  },
+  {
+   "w": "Then",
+   "t0": 137.809,
+   "t1": 137.995,
+   "p": 40
+  },
+  {
+   "w": "Hungry",
+   "t0": 137.995,
+   "t1": 138.321,
+   "p": 40
+  },
+  {
+   "w": "Heights,",
+   "t0": 138.321,
+   "t1": 138.6,
+   "p": 40
+  },
+  {
+   "w": "in",
+   "t0": 138.6,
+   "t1": 138.74,
+   "p": 40
+  },
+  {
+   "w": "the",
+   "t0": 138.74,
+   "t1": 138.833,
+   "p": 40
+  },
+  {
+   "w": "south-west",
+   "t0": 138.833,
+   "t1": 139.299,
+   "p": 40
+  },
+  {
+   "w": "of",
+   "t0": 139.299,
+   "t1": 139.392,
+   "p": 40
+  },
+  {
+   "w": "the",
+   "t0": 139.392,
+   "t1": 139.485,
+   "p": 40
+  },
+  {
+   "w": "island.",
+   "t0": 139.485,
+   "t1": 139.811,
+   "p": 40
+  },
+  {
+   "w": "Its",
+   "t0": 140.139,
+   "t1": 140.289,
+   "p": 41
+  },
+  {
+   "w": "closest",
+   "t0": 140.289,
+   "t1": 140.738,
+   "p": 41
+  },
+  {
+   "w": "neighbors",
+   "t0": 140.738,
+   "t1": 141.088,
+   "p": 41
+  },
+  {
+   "w": "are",
+   "t0": 141.088,
+   "t1": 141.238,
+   "p": 41
+  },
+  {
+   "w": "Flaming",
+   "t0": 141.238,
+   "t1": 141.637,
+   "p": 41
+  },
+  {
+   "w": "Fields",
+   "t0": 141.637,
+   "t1": 141.987,
+   "p": 41
+  },
+  {
+   "w": "and",
+   "t0": 141.987,
+   "t1": 142.137,
+   "p": 41
+  },
+  {
+   "w": "Bluebell",
+   "t0": 142.137,
+   "t1": 142.537,
+   "p": 41
+  },
+  {
+   "w": "Bluffs.",
+   "t0": 142.537,
+   "t1": 142.836,
+   "p": 41
+  },
+  {
+   "w": "Landmark",
+   "t0": 143.309,
+   "t1": 143.791,
+   "p": 42
+  },
+  {
+   "w": "nearby:",
+   "t0": 143.791,
+   "t1": 144.129,
+   "p": 42
+  },
+  {
+   "w": "The",
+   "t0": 144.129,
+   "t1": 144.226,
+   "p": 42
+  },
+  {
+   "w": "Hideaway,",
+   "t0": 144.226,
+   "t1": 144.709,
+   "p": 42
+  },
+  {
+   "w": "about",
+   "t0": 144.709,
+   "t1": 144.998,
+   "p": 42
+  },
+  {
+   "w": "200",
+   "t0": 144.998,
+   "t1": 145.578,
+   "p": 42
+  },
+  {
+   "w": "meters",
+   "t0": 145.578,
+   "t1": 145.915,
+   "p": 42
+  },
+  {
+   "w": "away.",
+   "t0": 145.915,
+   "t1": 146.157,
+   "p": 42
+  },
+  {
+   "w": "Landmark",
+   "t0": 146.639,
+   "t1": 147.088,
+   "p": 43
+  },
+  {
+   "w": "nearby:",
+   "t0": 147.088,
+   "t1": 147.403,
+   "p": 43
+  },
+  {
+   "w": "Butter",
+   "t0": 147.403,
+   "t1": 147.627,
+   "p": 43
+  },
+  {
+   "w": "Barn,",
+   "t0": 147.627,
+   "t1": 147.897,
+   "p": 43
+  },
+  {
+   "w": "about",
+   "t0": 147.897,
+   "t1": 148.167,
+   "p": 43
+  },
+  {
+   "w": "280",
+   "t0": 148.167,
+   "t1": 148.976,
+   "p": 43
+  },
+  {
+   "w": "meters",
+   "t0": 148.976,
+   "t1": 149.29,
+   "p": 43
+  },
+  {
+   "w": "away.",
+   "t0": 149.29,
+   "t1": 149.515,
+   "p": 43
+  },
+  {
+   "w": "Next",
+   "t0": 149.999,
+   "t1": 150.267,
+   "p": 44
+  },
+  {
+   "w": "stop:",
+   "t0": 150.267,
+   "t1": 150.535,
+   "p": 44
+  },
+  {
+   "w": "Flaming",
+   "t0": 150.535,
+   "t1": 150.892,
+   "p": 44
+  },
+  {
+   "w": "Fields,",
+   "t0": 150.892,
+   "t1": 151.205,
+   "p": 44
+  },
+  {
+   "w": "about",
+   "t0": 151.205,
+   "t1": 151.473,
+   "p": 44
+  },
+  {
+   "w": "560",
+   "t0": 151.473,
+   "t1": 152.412,
+   "p": 44
+  },
+  {
+   "w": "meters",
+   "t0": 152.412,
+   "t1": 152.724,
+   "p": 44
+  },
+  {
+   "w": "to",
+   "t0": 152.724,
+   "t1": 152.858,
+   "p": 44
+  },
+  {
+   "w": "the",
+   "t0": 152.858,
+   "t1": 152.948,
+   "p": 44
+  },
+  {
+   "w": "west.",
+   "t0": 152.948,
+   "t1": 153.171,
+   "p": 44
+  },
+  {
+   "w": "After",
+   "t0": 153.724,
+   "t1": 153.965,
+   "p": 45
+  },
+  {
+   "w": "that,",
+   "t0": 153.965,
+   "t1": 154.158,
+   "p": 45
+  },
+  {
+   "w": "Flaming",
+   "t0": 154.158,
+   "t1": 154.543,
+   "p": 45
+  },
+  {
+   "w": "Fields,",
+   "t0": 154.543,
+   "t1": 154.881,
+   "p": 45
+  },
+  {
+   "w": "in",
+   "t0": 154.881,
+   "t1": 155.026,
+   "p": 45
+  },
+  {
+   "w": "the",
+   "t0": 155.026,
+   "t1": 155.122,
+   "p": 45
+  },
+  {
+   "w": "west",
+   "t0": 155.122,
+   "t1": 155.363,
+   "p": 45
+  },
+  {
+   "w": "of",
+   "t0": 155.363,
+   "t1": 155.459,
+   "p": 45
+  },
+  {
+   "w": "the",
+   "t0": 155.459,
+   "t1": 155.556,
+   "p": 45
+  },
+  {
+   "w": "island.",
+   "t0": 155.556,
+   "t1": 155.893,
+   "p": 45
+  },
+  {
+   "w": "Its",
+   "t0": 156.232,
+   "t1": 156.378,
+   "p": 46
+  },
+  {
+   "w": "closest",
+   "t0": 156.378,
+   "t1": 156.818,
+   "p": 46
+  },
+  {
+   "w": "neighbors",
+   "t0": 156.818,
+   "t1": 157.159,
+   "p": 46
+  },
+  {
+   "w": "are",
+   "t0": 157.159,
+   "t1": 157.305,
+   "p": 46
+  },
+  {
+   "w": "Ruins",
+   "t0": 157.305,
+   "t1": 157.647,
+   "p": 46
+  },
+  {
+   "w": "Reef",
+   "t0": 157.647,
+   "t1": 157.891,
+   "p": 46
+  },
+  {
+   "w": "and",
+   "t0": 157.891,
+   "t1": 158.037,
+   "p": 46
+  },
+  {
+   "w": "Hungry",
+   "t0": 158.037,
+   "t1": 158.379,
+   "p": 46
+  },
+  {
+   "w": "Heights.",
+   "t0": 158.379,
+   "t1": 158.671,
+   "p": 46
+  },
+  {
+   "w": "Next",
+   "t0": 159.127,
+   "t1": 159.396,
+   "p": 47
+  },
+  {
+   "w": "stop:",
+   "t0": 159.396,
+   "t1": 159.665,
+   "p": 47
+  },
+  {
+   "w": "Ruins",
+   "t0": 159.665,
+   "t1": 159.978,
+   "p": 47
+  },
+  {
+   "w": "Reef,",
+   "t0": 159.978,
+   "t1": 160.202,
+   "p": 47
+  },
+  {
+   "w": "about",
+   "t0": 160.202,
+   "t1": 160.471,
+   "p": 47
+  },
+  {
+   "w": "450",
+   "t0": 160.471,
+   "t1": 161.366,
+   "p": 47
+  },
+  {
+   "w": "meters",
+   "t0": 161.366,
+   "t1": 161.68,
+   "p": 47
+  },
+  {
+   "w": "to",
+   "t0": 161.68,
+   "t1": 161.814,
+   "p": 47
+  },
+  {
+   "w": "the",
+   "t0": 161.814,
+   "t1": 161.904,
+   "p": 47
+  },
+  {
+   "w": "north.",
+   "t0": 161.904,
+   "t1": 162.173,
+   "p": 47
+  },
+  {
+   "w": "Keep",
+   "t0": 162.717,
+   "t1": 162.939,
+   "p": 48
+  },
+  {
+   "w": "going",
+   "t0": 162.939,
+   "t1": 163.204,
+   "p": 48
+  },
+  {
+   "w": "and",
+   "t0": 163.204,
+   "t1": 163.337,
+   "p": 48
+  },
+  {
+   "w": "you",
+   "t0": 163.337,
+   "t1": 163.47,
+   "p": 48
+  },
+  {
+   "w": "hit",
+   "t0": 163.47,
+   "t1": 163.647,
+   "p": 48
+  },
+  {
+   "w": "Ruins",
+   "t0": 163.647,
+   "t1": 163.958,
+   "p": 48
+  },
+  {
+   "w": "Reef,",
+   "t0": 163.958,
+   "t1": 164.179,
+   "p": 48
+  },
+  {
+   "w": "in",
+   "t0": 164.179,
+   "t1": 164.312,
+   "p": 48
+  },
+  {
+   "w": "the",
+   "t0": 164.312,
+   "t1": 164.401,
+   "p": 48
+  },
+  {
+   "w": "west",
+   "t0": 164.401,
+   "t1": 164.622,
+   "p": 48
+  },
+  {
+   "w": "of",
+   "t0": 164.622,
+   "t1": 164.711,
+   "p": 48
+  },
+  {
+   "w": "the",
+   "t0": 164.711,
+   "t1": 164.799,
+   "p": 48
+  },
+  {
+   "w": "island.",
+   "t0": 164.799,
+   "t1": 165.109,
+   "p": 48
+  },
+  {
+   "w": "Its",
+   "t0": 165.512,
+   "t1": 165.661,
+   "p": 49
+  },
+  {
+   "w": "closest",
+   "t0": 165.661,
+   "t1": 166.106,
+   "p": 49
+  },
+  {
+   "w": "neighbors",
+   "t0": 166.106,
+   "t1": 166.452,
+   "p": 49
+  },
+  {
+   "w": "are",
+   "t0": 166.452,
+   "t1": 166.601,
+   "p": 49
+  },
+  {
+   "w": "Biters",
+   "t0": 166.601,
+   "t1": 166.947,
+   "p": 49
+  },
+  {
+   "w": "Bay",
+   "t0": 166.947,
+   "t1": 167.145,
+   "p": 49
+  },
+  {
+   "w": "and",
+   "t0": 167.145,
+   "t1": 167.294,
+   "p": 49
+  },
+  {
+   "w": "Flaming",
+   "t0": 167.294,
+   "t1": 167.69,
+   "p": 49
+  },
+  {
+   "w": "Fields.",
+   "t0": 167.69,
+   "t1": 168.036,
+   "p": 49
+  },
+  {
+   "w": "Landmark",
+   "t0": 168.497,
+   "t1": 168.974,
+   "p": 50
+  },
+  {
+   "w": "nearby:",
+   "t0": 168.974,
+   "t1": 169.307,
+   "p": 50
+  },
+  {
+   "w": "Last",
+   "t0": 169.307,
+   "t1": 169.545,
+   "p": 50
+  },
+  {
+   "w": "Point,",
+   "t0": 169.545,
+   "t1": 169.831,
+   "p": 50
+  },
+  {
+   "w": "about",
+   "t0": 169.831,
+   "t1": 170.117,
+   "p": 50
+  },
+  {
+   "w": "260",
+   "t0": 170.117,
+   "t1": 171.07,
+   "p": 50
+  },
+  {
+   "w": "meters",
+   "t0": 171.07,
+   "t1": 171.404,
+   "p": 50
+  },
+  {
+   "w": "away.",
+   "t0": 171.404,
+   "t1": 171.642,
+   "p": 50
+  },
+  {
+   "w": "Next",
+   "t0": 172.093,
+   "t1": 172.337,
+   "p": 51
+  },
+  {
+   "w": "stop:",
+   "t0": 172.337,
+   "t1": 172.581,
+   "p": 51
+  },
+  {
+   "w": "Peely's",
+   "t0": 172.581,
+   "t1": 172.866,
+   "p": 51
+  },
+  {
+   "w": "Point,",
+   "t0": 172.866,
+   "t1": 173.11,
+   "p": 51
+  },
+  {
+   "w": "about",
+   "t0": 173.11,
+   "t1": 173.354,
+   "p": 51
+  },
+  {
+   "w": "570",
+   "t0": 173.354,
+   "t1": 174.249,
+   "p": 51
+  },
+  {
+   "w": "meters",
+   "t0": 174.249,
+   "t1": 174.534,
+   "p": 51
+  },
+  {
+   "w": "to",
+   "t0": 174.534,
+   "t1": 174.656,
+   "p": 51
+  },
+  {
+   "w": "the",
+   "t0": 174.656,
+   "t1": 174.738,
+   "p": 51
+  },
+  {
+   "w": "east.",
+   "t0": 174.738,
+   "t1": 174.941,
+   "p": 51
+  },
+  {
+   "w": "Next,",
+   "t0": 175.448,
+   "t1": 175.718,
+   "p": 52
+  },
+  {
+   "w": "Peely's",
+   "t0": 175.718,
+   "t1": 176.034,
+   "p": 52
+  },
+  {
+   "w": "Point,",
+   "t0": 176.034,
+   "t1": 176.304,
+   "p": 52
+  },
+  {
+   "w": "in",
+   "t0": 176.304,
+   "t1": 176.439,
+   "p": 52
+  },
+  {
+   "w": "the",
+   "t0": 176.439,
+   "t1": 176.529,
+   "p": 52
+  },
+  {
+   "w": "north-west",
+   "t0": 176.529,
+   "t1": 177.025,
+   "p": 52
+  },
+  {
+   "w": "of",
+   "t0": 177.025,
+   "t1": 177.115,
+   "p": 52
+  },
+  {
+   "w": "the",
+   "t0": 177.115,
+   "t1": 177.205,
+   "p": 52
+  },
+  {
+   "w": "island.",
+   "t0": 177.205,
+   "t1": 177.521,
+   "p": 52
+  },
+  {
+   "w": "Its",
+   "t0": 177.903,
+   "t1": 178.048,
+   "p": 53
+  },
+  {
+   "w": "closest",
+   "t0": 178.048,
+   "t1": 178.482,
+   "p": 53
+  },
+  {
+   "w": "neighbors",
+   "t0": 178.482,
+   "t1": 178.82,
+   "p": 53
+  },
+  {
+   "w": "are",
+   "t0": 178.82,
+   "t1": 178.965,
+   "p": 53
+  },
+  {
+   "w": "Weeping",
+   "t0": 178.965,
+   "t1": 179.303,
+   "p": 53
+  },
+  {
+   "w": "Waters",
+   "t0": 179.303,
+   "t1": 179.641,
+   "p": 53
+  },
+  {
+   "w": "and",
+   "t0": 179.641,
+   "t1": 179.786,
+   "p": 53
+  },
+  {
+   "w": "Ruins",
+   "t0": 179.786,
+   "t1": 180.124,
+   "p": 53
+  },
+  {
+   "w": "Reef.",
+   "t0": 180.124,
+   "t1": 180.366,
+   "p": 53
+  },
+  {
+   "w": "Landmark",
+   "t0": 180.823,
+   "t1": 181.284,
+   "p": 54
+  },
+  {
+   "w": "nearby:",
+   "t0": 181.284,
+   "t1": 181.606,
+   "p": 54
+  },
+  {
+   "w": "Big",
+   "t0": 181.606,
+   "t1": 181.79,
+   "p": 54
+  },
+  {
+   "w": "Bullseye,",
+   "t0": 181.79,
+   "t1": 182.113,
+   "p": 54
+  },
+  {
+   "w": "about",
+   "t0": 182.113,
+   "t1": 182.389,
+   "p": 54
+  },
+  {
+   "w": "330",
+   "t0": 182.389,
+   "t1": 183.311,
+   "p": 54
+  },
+  {
+   "w": "meters",
+   "t0": 183.311,
+   "t1": 183.633,
+   "p": 54
+  },
+  {
+   "w": "away.",
+   "t0": 183.633,
+   "t1": 183.864,
+   "p": 54
+  },
+  {
+   "w": "Landmark",
+   "t0": 184.358,
+   "t1": 184.803,
+   "p": 55
+  },
+  {
+   "w": "nearby:",
+   "t0": 184.803,
+   "t1": 185.115,
+   "p": 55
+  },
+  {
+   "w": "Terra-Bull",
+   "t0": 185.115,
+   "t1": 185.516,
+   "p": 55
+  },
+  {
+   "w": "Tractors,",
+   "t0": 185.516,
+   "t1": 185.872,
+   "p": 55
+  },
+  {
+   "w": "about",
+   "t0": 185.872,
+   "t1": 186.139,
+   "p": 55
+  },
+  {
+   "w": "330",
+   "t0": 186.139,
+   "t1": 187.03,
+   "p": 55
+  },
+  {
+   "w": "meters",
+   "t0": 187.03,
+   "t1": 187.342,
+   "p": 55
+  },
+  {
+   "w": "away.",
+   "t0": 187.342,
+   "t1": 187.565,
+   "p": 55
+  },
+  {
+   "w": "Next",
+   "t0": 188.02,
+   "t1": 188.272,
+   "p": 56
+  },
+  {
+   "w": "stop:",
+   "t0": 188.272,
+   "t1": 188.524,
+   "p": 56
+  },
+  {
+   "w": "Biters",
+   "t0": 188.524,
+   "t1": 188.818,
+   "p": 56
+  },
+  {
+   "w": "Bay,",
+   "t0": 188.818,
+   "t1": 188.986,
+   "p": 56
+  },
+  {
+   "w": "about",
+   "t0": 188.986,
+   "t1": 189.238,
+   "p": 56
+  },
+  {
+   "w": "610",
+   "t0": 189.238,
+   "t1": 189.995,
+   "p": 56
+  },
+  {
+   "w": "meters",
+   "t0": 189.995,
+   "t1": 190.289,
+   "p": 56
+  },
+  {
+   "w": "to",
+   "t0": 190.289,
+   "t1": 190.415,
+   "p": 56
+  },
+  {
+   "w": "the",
+   "t0": 190.415,
+   "t1": 190.499,
+   "p": 56
+  },
+  {
+   "w": "north-west.",
+   "t0": 190.499,
+   "t1": 190.962,
+   "p": 56
+  },
+  {
+   "w": "Biters",
+   "t0": 191.5,
+   "t1": 191.813,
+   "p": 57
+  },
+  {
+   "w": "Bay",
+   "t0": 191.813,
+   "t1": 191.992,
+   "p": 57
+  },
+  {
+   "w": "is",
+   "t0": 191.992,
+   "t1": 192.082,
+   "p": 57
+  },
+  {
+   "w": "in",
+   "t0": 192.082,
+   "t1": 192.216,
+   "p": 57
+  },
+  {
+   "w": "the",
+   "t0": 192.216,
+   "t1": 192.305,
+   "p": 57
+  },
+  {
+   "w": "north-west",
+   "t0": 192.305,
+   "t1": 192.798,
+   "p": 57
+  },
+  {
+   "w": "of",
+   "t0": 192.798,
+   "t1": 192.887,
+   "p": 57
+  },
+  {
+   "w": "the",
+   "t0": 192.887,
+   "t1": 192.977,
+   "p": 57
+  },
+  {
+   "w": "island.",
+   "t0": 192.977,
+   "t1": 193.29,
+   "p": 57
+  },
+  {
+   "w": "Its",
+   "t0": 193.655,
+   "t1": 193.794,
+   "p": 58
+  },
+  {
+   "w": "closest",
+   "t0": 193.794,
+   "t1": 194.214,
+   "p": 58
+  },
+  {
+   "w": "neighbors",
+   "t0": 194.214,
+   "t1": 194.54,
+   "p": 58
+  },
+  {
+   "w": "are",
+   "t0": 194.54,
+   "t1": 194.68,
+   "p": 58
+  },
+  {
+   "w": "Ruins",
+   "t0": 194.68,
+   "t1": 195.007,
+   "p": 58
+  },
+  {
+   "w": "Reef",
+   "t0": 195.007,
+   "t1": 195.24,
+   "p": 58
+  },
+  {
+   "w": "and",
+   "t0": 195.24,
+   "t1": 195.38,
+   "p": 58
+  },
+  {
+   "w": "Ripe",
+   "t0": 195.38,
+   "t1": 195.613,
+   "p": 58
+  },
+  {
+   "w": "Retreat.",
+   "t0": 195.613,
+   "t1": 195.986,
+   "p": 58
+  },
+  {
+   "w": "Landmark",
+   "t0": 196.435,
+   "t1": 196.914,
+   "p": 59
+  },
+  {
+   "w": "nearby:",
+   "t0": 196.914,
+   "t1": 197.25,
+   "p": 59
+  },
+  {
+   "w": "Banana",
+   "t0": 197.25,
+   "t1": 197.586,
+   "p": 59
+  },
+  {
+   "w": "Sands,",
+   "t0": 197.586,
+   "t1": 197.874,
+   "p": 59
+  },
+  {
+   "w": "about",
+   "t0": 197.874,
+   "t1": 198.161,
+   "p": 59
+  },
+  {
+   "w": "330",
+   "t0": 198.161,
+   "t1": 199.121,
+   "p": 59
+  },
+  {
+   "w": "meters",
+   "t0": 199.121,
+   "t1": 199.457,
+   "p": 59
+  },
+  {
+   "w": "away.",
+   "t0": 199.457,
+   "t1": 199.696,
+   "p": 59
+  },
+  {
+   "w": "Next",
+   "t0": 200.205,
+   "t1": 200.462,
+   "p": 60
+  },
+  {
+   "w": "stop:",
+   "t0": 200.462,
+   "t1": 200.719,
+   "p": 60
+  },
+  {
+   "w": "Ripe",
+   "t0": 200.719,
+   "t1": 200.933,
+   "p": 60
+  },
+  {
+   "w": "Retreat,",
+   "t0": 200.933,
+   "t1": 201.276,
+   "p": 60
+  },
+  {
+   "w": "about",
+   "t0": 201.276,
+   "t1": 201.534,
+   "p": 60
+  },
+  {
+   "w": "470",
+   "t0": 201.534,
+   "t1": 202.477,
+   "p": 60
+  },
+  {
+   "w": "meters",
+   "t0": 202.477,
+   "t1": 202.777,
+   "p": 60
+  },
+  {
+   "w": "to",
+   "t0": 202.777,
+   "t1": 202.906,
+   "p": 60
+  },
+  {
+   "w": "the",
+   "t0": 202.906,
+   "t1": 202.992,
+   "p": 60
+  },
+  {
+   "w": "north-east.",
+   "t0": 202.992,
+   "t1": 203.463,
+   "p": 60
+  },
+  {
+   "w": "Then",
+   "t0": 203.971,
+   "t1": 204.147,
+   "p": 61
+  },
+  {
+   "w": "Ripe",
+   "t0": 204.147,
+   "t1": 204.367,
+   "p": 61
+  },
+  {
+   "w": "Retreat,",
+   "t0": 204.367,
+   "t1": 204.72,
+   "p": 61
+  },
+  {
+   "w": "in",
+   "t0": 204.72,
+   "t1": 204.852,
+   "p": 61
+  },
+  {
+   "w": "the",
+   "t0": 204.852,
+   "t1": 204.94,
+   "p": 61
+  },
+  {
+   "w": "north-west",
+   "t0": 204.94,
+   "t1": 205.424,
+   "p": 61
+  },
+  {
+   "w": "of",
+   "t0": 205.424,
+   "t1": 205.512,
+   "p": 61
+  },
+  {
+   "w": "the",
+   "t0": 205.512,
+   "t1": 205.6,
+   "p": 61
+  },
+  {
+   "w": "island.",
+   "t0": 205.6,
+   "t1": 205.908,
+   "p": 61
+  },
+  {
+   "w": "Its",
+   "t0": 206.281,
+   "t1": 206.431,
+   "p": 62
+  },
+  {
+   "w": "closest",
+   "t0": 206.431,
+   "t1": 206.881,
+   "p": 62
+  },
+  {
+   "w": "neighbors",
+   "t0": 206.881,
+   "t1": 207.231,
+   "p": 62
+  },
+  {
+   "w": "are",
+   "t0": 207.231,
+   "t1": 207.381,
+   "p": 62
+  },
+  {
+   "w": "Biters",
+   "t0": 207.381,
+   "t1": 207.731,
+   "p": 62
+  },
+  {
+   "w": "Bay",
+   "t0": 207.731,
+   "t1": 207.931,
+   "p": 62
+  },
+  {
+   "w": "and",
+   "t0": 207.931,
+   "t1": 208.08,
+   "p": 62
+  },
+  {
+   "w": "Signal",
+   "t0": 208.08,
+   "t1": 208.43,
+   "p": 62
+  },
+  {
+   "w": "Summit.",
+   "t0": 208.43,
+   "t1": 208.73,
+   "p": 62
+  },
+  {
+   "w": "Landmark",
+   "t0": 209.186,
+   "t1": 209.674,
+   "p": 63
+  },
+  {
+   "w": "nearby:",
+   "t0": 209.674,
+   "t1": 210.015,
+   "p": 63
+  },
+  {
+   "w": "Sunsoak",
+   "t0": 210.015,
+   "t1": 210.405,
+   "p": 63
+  },
+  {
+   "w": "Power",
+   "t0": 210.405,
+   "t1": 210.649,
+   "p": 63
+  },
+  {
+   "w": "Facility,",
+   "t0": 210.649,
+   "t1": 211.088,
+   "p": 63
+  },
+  {
+   "w": "about",
+   "t0": 211.088,
+   "t1": 211.38,
+   "p": 63
+  },
+  {
+   "w": "280",
+   "t0": 211.38,
+   "t1": 212.258,
+   "p": 63
+  },
+  {
+   "w": "meters",
+   "t0": 212.258,
+   "t1": 212.599,
+   "p": 63
+  },
+  {
+   "w": "away.",
+   "t0": 212.599,
+   "t1": 212.843,
+   "p": 63
+  },
+  {
+   "w": "Quick",
+   "t0": 213.376,
+   "t1": 213.624,
+   "p": 64
+  },
+  {
+   "w": "one:",
+   "t0": 213.624,
+   "t1": 213.823,
+   "p": 64
+  },
+  {
+   "w": "if",
+   "t0": 213.823,
+   "t1": 213.922,
+   "p": 64
+  },
+  {
+   "w": "you're",
+   "t0": 213.922,
+   "t1": 214.071,
+   "p": 64
+  },
+  {
+   "w": "grabbing",
+   "t0": 214.071,
+   "t1": 214.418,
+   "p": 64
+  },
+  {
+   "w": "anything",
+   "t0": 214.418,
+   "t1": 214.815,
+   "p": 64
+  },
+  {
+   "w": "from",
+   "t0": 214.815,
+   "t1": 215.013,
+   "p": 64
+  },
+  {
+   "w": "the",
+   "t0": 215.013,
+   "t1": 215.113,
+   "p": 64
+  },
+  {
+   "w": "Item",
+   "t0": 215.113,
+   "t1": 215.41,
+   "p": 64
+  },
+  {
+   "w": "Shop,",
+   "t0": 215.41,
+   "t1": 215.658,
+   "p": 64
+  },
+  {
+   "w": "use",
+   "t0": 215.658,
+   "t1": 215.906,
+   "p": 64
+  },
+  {
+   "w": "code",
+   "t0": 215.906,
+   "t1": 216.154,
+   "p": 64
+  },
+  {
+   "w": "BAD.",
+   "t0": 216.154,
+   "t1": 216.353,
+   "p": 64
+  },
+  {
+   "w": "It",
+   "t0": 216.353,
+   "t1": 216.452,
+   "p": 64
+  },
+  {
+   "w": "really",
+   "t0": 216.452,
+   "t1": 216.75,
+   "p": 64
+  },
+  {
+   "w": "helps",
+   "t0": 216.75,
+   "t1": 217.047,
+   "p": 64
+  },
+  {
+   "w": "the",
+   "t0": 217.047,
+   "t1": 217.146,
+   "p": 64
+  },
+  {
+   "w": "channel.",
+   "t0": 217.146,
+   "t1": 217.494,
+   "p": 64
+  },
+  {
+   "w": "Part",
+   "t0": 218.156,
+   "t1": 218.447,
+   "p": 65
+  },
+  {
+   "w": "two:",
+   "t0": 218.447,
+   "t1": 218.64,
+   "p": 65
+  },
+  {
+   "w": "the",
+   "t0": 218.64,
+   "t1": 218.737,
+   "p": 65
+  },
+  {
+   "w": "14",
+   "t0": 218.737,
+   "t1": 219.173,
+   "p": 65
+  },
+  {
+   "w": "landmarks.",
+   "t0": 219.173,
+   "t1": 219.705,
+   "p": 65
+  },
+  {
+   "w": "First",
+   "t0": 220.104,
+   "t1": 220.388,
+   "p": 66
+  },
+  {
+   "w": "up,",
+   "t0": 220.388,
+   "t1": 220.529,
+   "p": 66
+  },
+  {
+   "w": "Snow",
+   "t0": 220.529,
+   "t1": 220.765,
+   "p": 66
+  },
+  {
+   "w": "Abode,",
+   "t0": 220.765,
+   "t1": 221.048,
+   "p": 66
+  },
+  {
+   "w": "in",
+   "t0": 221.048,
+   "t1": 221.19,
+   "p": 66
+  },
+  {
+   "w": "the",
+   "t0": 221.19,
+   "t1": 221.284,
+   "p": 66
+  },
+  {
+   "w": "north-east",
+   "t0": 221.284,
+   "t1": 221.804,
+   "p": 66
+  },
+  {
+   "w": "of",
+   "t0": 221.804,
+   "t1": 221.898,
+   "p": 66
+  },
+  {
+   "w": "the",
+   "t0": 221.898,
+   "t1": 221.992,
+   "p": 66
+  },
+  {
+   "w": "island.",
+   "t0": 221.992,
+   "t1": 222.323,
+   "p": 66
+  },
+  {
+   "w": "It's",
+   "t0": 222.714,
+   "t1": 222.856,
+   "p": 67
+  },
+  {
+   "w": "about",
+   "t0": 222.856,
+   "t1": 223.138,
+   "p": 67
+  },
+  {
+   "w": "310",
+   "t0": 223.138,
+   "t1": 223.987,
+   "p": 67
+  },
+  {
+   "w": "meters",
+   "t0": 223.987,
+   "t1": 224.316,
+   "p": 67
+  },
+  {
+   "w": "from",
+   "t0": 224.316,
+   "t1": 224.505,
+   "p": 67
+  },
+  {
+   "w": "Slurp",
+   "t0": 224.505,
+   "t1": 224.788,
+   "p": 67
+  },
+  {
+   "w": "Station,",
+   "t0": 224.788,
+   "t1": 225.165,
+   "p": 67
+  },
+  {
+   "w": "the",
+   "t0": 225.165,
+   "t1": 225.259,
+   "p": 67
+  },
+  {
+   "w": "closest",
+   "t0": 225.259,
+   "t1": 225.683,
+   "p": 67
+  },
+  {
+   "w": "named",
+   "t0": 225.683,
+   "t1": 225.966,
+   "p": 67
+  },
+  {
+   "w": "location.",
+   "t0": 225.966,
+   "t1": 226.437,
+   "p": 67
+  },
+  {
+   "w": "Immobile",
+   "t0": 226.974,
+   "t1": 227.407,
+   "p": 68
+  },
+  {
+   "w": "Home",
+   "t0": 227.407,
+   "t1": 227.648,
+   "p": 68
+  },
+  {
+   "w": "is",
+   "t0": 227.648,
+   "t1": 227.744,
+   "p": 68
+  },
+  {
+   "w": "in",
+   "t0": 227.744,
+   "t1": 227.888,
+   "p": 68
+  },
+  {
+   "w": "the",
+   "t0": 227.888,
+   "t1": 227.984,
+   "p": 68
+  },
+  {
+   "w": "north-east",
+   "t0": 227.984,
+   "t1": 228.513,
+   "p": 68
+  },
+  {
+   "w": "of",
+   "t0": 228.513,
+   "t1": 228.609,
+   "p": 68
+  },
+  {
+   "w": "the",
+   "t0": 228.609,
+   "t1": 228.706,
+   "p": 68
+  },
+  {
+   "w": "island.",
+   "t0": 228.706,
+   "t1": 229.042,
+   "p": 68
+  },
+  {
+   "w": "It's",
+   "t0": 229.424,
+   "t1": 229.561,
+   "p": 69
+  },
+  {
+   "w": "about",
+   "t0": 229.561,
+   "t1": 229.833,
+   "p": 69
+  },
+  {
+   "w": "260",
+   "t0": 229.833,
+   "t1": 230.742,
+   "p": 69
+  },
+  {
+   "w": "meters",
+   "t0": 230.742,
+   "t1": 231.06,
+   "p": 69
+  },
+  {
+   "w": "from",
+   "t0": 231.06,
+   "t1": 231.242,
+   "p": 69
+  },
+  {
+   "w": "Slurp",
+   "t0": 231.242,
+   "t1": 231.514,
+   "p": 69
+  },
+  {
+   "w": "Station,",
+   "t0": 231.514,
+   "t1": 231.878,
+   "p": 69
+  },
+  {
+   "w": "the",
+   "t0": 231.878,
+   "t1": 231.969,
+   "p": 69
+  },
+  {
+   "w": "closest",
+   "t0": 231.969,
+   "t1": 232.377,
+   "p": 69
+  },
+  {
+   "w": "named",
+   "t0": 232.377,
+   "t1": 232.65,
+   "p": 69
+  },
+  {
+   "w": "location.",
+   "t0": 232.65,
+   "t1": 233.104,
+   "p": 69
+  },
+  {
+   "w": "Then",
+   "t0": 233.639,
+   "t1": 233.844,
+   "p": 70
+  },
+  {
+   "w": "Wally's",
+   "t0": 233.844,
+   "t1": 234.202,
+   "p": 70
+  },
+  {
+   "w": "Repairs,",
+   "t0": 234.202,
+   "t1": 234.56,
+   "p": 70
+  },
+  {
+   "w": "in",
+   "t0": 234.56,
+   "t1": 234.713,
+   "p": 70
+  },
+  {
+   "w": "the",
+   "t0": 234.713,
+   "t1": 234.816,
+   "p": 70
+  },
+  {
+   "w": "east",
+   "t0": 234.816,
+   "t1": 235.071,
+   "p": 70
+  },
+  {
+   "w": "of",
+   "t0": 235.071,
+   "t1": 235.174,
+   "p": 70
+  },
+  {
+   "w": "the",
+   "t0": 235.174,
+   "t1": 235.276,
+   "p": 70
+  },
+  {
+   "w": "island.",
+   "t0": 235.276,
+   "t1": 235.634,
+   "p": 70
+  },
+  {
+   "w": "It's",
+   "t0": 235.962,
+   "t1": 236.105,
+   "p": 71
+  },
+  {
+   "w": "about",
+   "t0": 236.105,
+   "t1": 236.393,
+   "p": 71
+  },
+  {
+   "w": "340",
+   "t0": 236.393,
+   "t1": 237.399,
+   "p": 71
+  },
+  {
+   "w": "meters",
+   "t0": 237.399,
+   "t1": 237.734,
+   "p": 71
+  },
+  {
+   "w": "from",
+   "t0": 237.734,
+   "t1": 237.926,
+   "p": 71
+  },
+  {
+   "w": "Wallside",
+   "t0": 237.926,
+   "t1": 238.357,
+   "p": 71
+  },
+  {
+   "w": "Watch,",
+   "t0": 238.357,
+   "t1": 238.644,
+   "p": 71
+  },
+  {
+   "w": "the",
+   "t0": 238.644,
+   "t1": 238.74,
+   "p": 71
+  },
+  {
+   "w": "closest",
+   "t0": 238.74,
+   "t1": 239.171,
+   "p": 71
+  },
+  {
+   "w": "named",
+   "t0": 239.171,
+   "t1": 239.459,
+   "p": 71
+  },
+  {
+   "w": "location.",
+   "t0": 239.459,
+   "t1": 239.938,
+   "p": 71
+  },
+  {
+   "w": "After",
+   "t0": 240.492,
+   "t1": 240.746,
+   "p": 72
+  },
+  {
+   "w": "that,",
+   "t0": 240.746,
+   "t1": 240.95,
+   "p": 72
+  },
+  {
+   "w": "The",
+   "t0": 240.95,
+   "t1": 241.051,
+   "p": 72
+  },
+  {
+   "w": "Bad",
+   "t0": 241.051,
+   "t1": 241.255,
+   "p": 72
+  },
+  {
+   "w": "Turn,",
+   "t0": 241.255,
+   "t1": 241.509,
+   "p": 72
+  },
+  {
+   "w": "in",
+   "t0": 241.509,
+   "t1": 241.662,
+   "p": 72
+  },
+  {
+   "w": "the",
+   "t0": 241.662,
+   "t1": 241.764,
+   "p": 72
+  },
+  {
+   "w": "south-east",
+   "t0": 241.764,
+   "t1": 242.272,
+   "p": 72
+  },
+  {
+   "w": "of",
+   "t0": 242.272,
+   "t1": 242.374,
+   "p": 72
+  },
+  {
+   "w": "the",
+   "t0": 242.374,
+   "t1": 242.476,
+   "p": 72
+  },
+  {
+   "w": "island.",
+   "t0": 242.476,
+   "t1": 242.832,
+   "p": 72
+  },
+  {
+   "w": "It's",
+   "t0": 243.232,
+   "t1": 243.368,
+   "p": 73
+  },
+  {
+   "w": "about",
+   "t0": 243.368,
+   "t1": 243.641,
+   "p": 73
+  },
+  {
+   "w": "210",
+   "t0": 243.641,
+   "t1": 244.414,
+   "p": 73
+  },
+  {
+   "w": "meters",
+   "t0": 244.414,
+   "t1": 244.732,
+   "p": 73
+  },
+  {
+   "w": "from",
+   "t0": 244.732,
+   "t1": 244.914,
+   "p": 73
+  },
+  {
+   "w": "Burdies,",
+   "t0": 244.914,
+   "t1": 245.233,
+   "p": 73
+  },
+  {
+   "w": "the",
+   "t0": 245.233,
+   "t1": 245.324,
+   "p": 73
+  },
+  {
+   "w": "closest",
+   "t0": 245.324,
+   "t1": 245.733,
+   "p": 73
+  },
+  {
+   "w": "named",
+   "t0": 245.733,
+   "t1": 246.006,
+   "p": 73
+  },
+  {
+   "w": "location.",
+   "t0": 246.006,
+   "t1": 246.46,
+   "p": 73
+  },
+  {
+   "w": "Keep",
+   "t0": 246.967,
+   "t1": 247.212,
+   "p": 74
+  },
+  {
+   "w": "going",
+   "t0": 247.212,
+   "t1": 247.507,
+   "p": 74
+  },
+  {
+   "w": "and",
+   "t0": 247.507,
+   "t1": 247.655,
+   "p": 74
+  },
+  {
+   "w": "you",
+   "t0": 247.655,
+   "t1": 247.802,
+   "p": 74
+  },
+  {
+   "w": "hit",
+   "t0": 247.802,
+   "t1": 247.999,
+   "p": 74
+  },
+  {
+   "w": "Carl's",
+   "t0": 247.999,
+   "t1": 248.343,
+   "p": 74
+  },
+  {
+   "w": "Castle,",
+   "t0": 248.343,
+   "t1": 248.638,
+   "p": 74
+  },
+  {
+   "w": "on",
+   "t0": 248.638,
+   "t1": 248.786,
+   "p": 74
+  },
+  {
+   "w": "the",
+   "t0": 248.786,
+   "t1": 248.884,
+   "p": 74
+  },
+  {
+   "w": "far",
+   "t0": 248.884,
+   "t1": 249.13,
+   "p": 74
+  },
+  {
+   "w": "south",
+   "t0": 249.13,
+   "t1": 249.376,
+   "p": 74
+  },
+  {
+   "w": "edge",
+   "t0": 249.376,
+   "t1": 249.572,
+   "p": 74
+  },
+  {
+   "w": "of",
+   "t0": 249.572,
+   "t1": 249.671,
+   "p": 74
+  },
+  {
+   "w": "the",
+   "t0": 249.671,
+   "t1": 249.769,
+   "p": 74
+  },
+  {
+   "w": "island.",
+   "t0": 249.769,
+   "t1": 250.113,
+   "p": 74
+  },
+  {
+   "w": "It's",
+   "t0": 250.514,
+   "t1": 250.654,
+   "p": 75
+  },
+  {
+   "w": "about",
+   "t0": 250.654,
+   "t1": 250.935,
+   "p": 75
+  },
+  {
+   "w": "410",
+   "t0": 250.935,
+   "t1": 251.777,
+   "p": 75
+  },
+  {
+   "w": "meters",
+   "t0": 251.777,
+   "t1": 252.104,
+   "p": 75
+  },
+  {
+   "w": "from",
+   "t0": 252.104,
+   "t1": 252.291,
+   "p": 75
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 252.291,
+   "t1": 252.618,
+   "p": 75
+  },
+  {
+   "w": "Pit,",
+   "t0": 252.618,
+   "t1": 252.805,
+   "p": 75
+  },
+  {
+   "w": "the",
+   "t0": 252.805,
+   "t1": 252.899,
+   "p": 75
+  },
+  {
+   "w": "closest",
+   "t0": 252.899,
+   "t1": 253.319,
+   "p": 75
+  },
+  {
+   "w": "named",
+   "t0": 253.319,
+   "t1": 253.6,
+   "p": 75
+  },
+  {
+   "w": "location.",
+   "t0": 253.6,
+   "t1": 254.067,
+   "p": 75
+  },
+  {
+   "w": "Next,",
+   "t0": 254.594,
+   "t1": 254.892,
+   "p": 76
+  },
+  {
+   "w": "Big",
+   "t0": 254.892,
+   "t1": 255.09,
+   "p": 76
+  },
+  {
+   "w": "Bullseye,",
+   "t0": 255.09,
+   "t1": 255.437,
+   "p": 76
+  },
+  {
+   "w": "near",
+   "t0": 255.437,
+   "t1": 255.635,
+   "p": 76
+  },
+  {
+   "w": "the",
+   "t0": 255.635,
+   "t1": 255.735,
+   "p": 76
+  },
+  {
+   "w": "center",
+   "t0": 255.735,
+   "t1": 256.032,
+   "p": 76
+  },
+  {
+   "w": "of",
+   "t0": 256.032,
+   "t1": 256.131,
+   "p": 76
+  },
+  {
+   "w": "the",
+   "t0": 256.131,
+   "t1": 256.231,
+   "p": 76
+  },
+  {
+   "w": "island.",
+   "t0": 256.231,
+   "t1": 256.578,
+   "p": 76
+  },
+  {
+   "w": "It's",
+   "t0": 256.954,
+   "t1": 257.089,
+   "p": 77
+  },
+  {
+   "w": "about",
+   "t0": 257.089,
+   "t1": 257.359,
+   "p": 77
+  },
+  {
+   "w": "330",
+   "t0": 257.359,
+   "t1": 258.259,
+   "p": 77
+  },
+  {
+   "w": "meters",
+   "t0": 258.259,
+   "t1": 258.574,
+   "p": 77
+  },
+  {
+   "w": "from",
+   "t0": 258.574,
+   "t1": 258.754,
+   "p": 77
+  },
+  {
+   "w": "Peely's",
+   "t0": 258.754,
+   "t1": 259.069,
+   "p": 77
+  },
+  {
+   "w": "Point,",
+   "t0": 259.069,
+   "t1": 259.339,
+   "p": 77
+  },
+  {
+   "w": "the",
+   "t0": 259.339,
+   "t1": 259.429,
+   "p": 77
+  },
+  {
+   "w": "closest",
+   "t0": 259.429,
+   "t1": 259.834,
+   "p": 77
+  },
+  {
+   "w": "named",
+   "t0": 259.834,
+   "t1": 260.104,
+   "p": 77
+  },
+  {
+   "w": "location.",
+   "t0": 260.104,
+   "t1": 260.554,
+   "p": 77
+  },
+  {
+   "w": "Smol",
+   "t0": 261.084,
+   "t1": 261.382,
+   "p": 78
+  },
+  {
+   "w": "Beans",
+   "t0": 261.382,
+   "t1": 261.68,
+   "p": 78
+  },
+  {
+   "w": "is",
+   "t0": 261.68,
+   "t1": 261.78,
+   "p": 78
+  },
+  {
+   "w": "in",
+   "t0": 261.78,
+   "t1": 261.929,
+   "p": 78
+  },
+  {
+   "w": "the",
+   "t0": 261.929,
+   "t1": 262.028,
+   "p": 78
+  },
+  {
+   "w": "south",
+   "t0": 262.028,
+   "t1": 262.277,
+   "p": 78
+  },
+  {
+   "w": "of",
+   "t0": 262.277,
+   "t1": 262.376,
+   "p": 78
+  },
+  {
+   "w": "the",
+   "t0": 262.376,
+   "t1": 262.475,
+   "p": 78
+  },
+  {
+   "w": "island.",
+   "t0": 262.475,
+   "t1": 262.823,
+   "p": 78
+  },
+  {
+   "w": "It's",
+   "t0": 263.184,
+   "t1": 263.321,
+   "p": 79
+  },
+  {
+   "w": "about",
+   "t0": 263.321,
+   "t1": 263.594,
+   "p": 79
+  },
+  {
+   "w": "320",
+   "t0": 263.594,
+   "t1": 264.549,
+   "p": 79
+  },
+  {
+   "w": "meters",
+   "t0": 264.549,
+   "t1": 264.867,
+   "p": 79
+  },
+  {
+   "w": "from",
+   "t0": 264.867,
+   "t1": 265.049,
+   "p": 79
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 265.049,
+   "t1": 265.367,
+   "p": 79
+  },
+  {
+   "w": "Pit,",
+   "t0": 265.367,
+   "t1": 265.549,
+   "p": 79
+  },
+  {
+   "w": "the",
+   "t0": 265.549,
+   "t1": 265.64,
+   "p": 79
+  },
+  {
+   "w": "closest",
+   "t0": 265.64,
+   "t1": 266.05,
+   "p": 79
+  },
+  {
+   "w": "named",
+   "t0": 266.05,
+   "t1": 266.322,
+   "p": 79
+  },
+  {
+   "w": "location.",
+   "t0": 266.322,
+   "t1": 266.777,
+   "p": 79
+  },
+  {
+   "w": "Then",
+   "t0": 267.257,
+   "t1": 267.431,
+   "p": 80
+  },
+  {
+   "w": "The",
+   "t0": 267.431,
+   "t1": 267.517,
+   "p": 80
+  },
+  {
+   "w": "Hideaway,",
+   "t0": 267.517,
+   "t1": 267.952,
+   "p": 80
+  },
+  {
+   "w": "in",
+   "t0": 267.952,
+   "t1": 268.082,
+   "p": 80
+  },
+  {
+   "w": "the",
+   "t0": 268.082,
+   "t1": 268.169,
+   "p": 80
+  },
+  {
+   "w": "south",
+   "t0": 268.169,
+   "t1": 268.386,
+   "p": 80
+  },
+  {
+   "w": "of",
+   "t0": 268.386,
+   "t1": 268.473,
+   "p": 80
+  },
+  {
+   "w": "the",
+   "t0": 268.473,
+   "t1": 268.56,
+   "p": 80
+  },
+  {
+   "w": "island.",
+   "t0": 268.56,
+   "t1": 268.864,
+   "p": 80
+  },
+  {
+   "w": "It's",
+   "t0": 269.217,
+   "t1": 269.352,
+   "p": 81
+  },
+  {
+   "w": "about",
+   "t0": 269.352,
+   "t1": 269.622,
+   "p": 81
+  },
+  {
+   "w": "200",
+   "t0": 269.622,
+   "t1": 270.161,
+   "p": 81
+  },
+  {
+   "w": "meters",
+   "t0": 270.161,
+   "t1": 270.476,
+   "p": 81
+  },
+  {
+   "w": "from",
+   "t0": 270.476,
+   "t1": 270.656,
+   "p": 81
+  },
+  {
+   "w": "Hungry",
+   "t0": 270.656,
+   "t1": 270.971,
+   "p": 81
+  },
+  {
+   "w": "Heights,",
+   "t0": 270.971,
+   "t1": 271.241,
+   "p": 81
+  },
+  {
+   "w": "the",
+   "t0": 271.241,
+   "t1": 271.331,
+   "p": 81
+  },
+  {
+   "w": "closest",
+   "t0": 271.331,
+   "t1": 271.736,
+   "p": 81
+  },
+  {
+   "w": "named",
+   "t0": 271.736,
+   "t1": 272.005,
+   "p": 81
+  },
+  {
+   "w": "location.",
+   "t0": 272.005,
+   "t1": 272.455,
+   "p": 81
+  },
+  {
+   "w": "After",
+   "t0": 272.962,
+   "t1": 273.204,
+   "p": 82
+  },
+  {
+   "w": "that,",
+   "t0": 273.204,
+   "t1": 273.398,
+   "p": 82
+  },
+  {
+   "w": "Bluebell",
+   "t0": 273.398,
+   "t1": 273.786,
+   "p": 82
+  },
+  {
+   "w": "Cape,",
+   "t0": 273.786,
+   "t1": 274.028,
+   "p": 82
+  },
+  {
+   "w": "on",
+   "t0": 274.028,
+   "t1": 274.174,
+   "p": 82
+  },
+  {
+   "w": "the",
+   "t0": 274.174,
+   "t1": 274.271,
+   "p": 82
+  },
+  {
+   "w": "far",
+   "t0": 274.271,
+   "t1": 274.513,
+   "p": 82
+  },
+  {
+   "w": "south-west",
+   "t0": 274.513,
+   "t1": 274.998,
+   "p": 82
+  },
+  {
+   "w": "edge",
+   "t0": 274.998,
+   "t1": 275.192,
+   "p": 82
+  },
+  {
+   "w": "of",
+   "t0": 275.192,
+   "t1": 275.289,
+   "p": 82
+  },
+  {
+   "w": "the",
+   "t0": 275.289,
+   "t1": 275.386,
+   "p": 82
+  },
+  {
+   "w": "island.",
+   "t0": 275.386,
+   "t1": 275.725,
+   "p": 82
+  },
+  {
+   "w": "It's",
+   "t0": 276.152,
+   "t1": 276.286,
+   "p": 83
+  },
+  {
+   "w": "about",
+   "t0": 276.286,
+   "t1": 276.554,
+   "p": 83
+  },
+  {
+   "w": "350",
+   "t0": 276.554,
+   "t1": 277.448,
+   "p": 83
+  },
+  {
+   "w": "meters",
+   "t0": 277.448,
+   "t1": 277.76,
+   "p": 83
+  },
+  {
+   "w": "from",
+   "t0": 277.76,
+   "t1": 277.939,
+   "p": 83
+  },
+  {
+   "w": "Bluebell",
+   "t0": 277.939,
+   "t1": 278.296,
+   "p": 83
+  },
+  {
+   "w": "Bluffs,",
+   "t0": 278.296,
+   "t1": 278.564,
+   "p": 83
+  },
+  {
+   "w": "the",
+   "t0": 278.564,
+   "t1": 278.654,
+   "p": 83
+  },
+  {
+   "w": "closest",
+   "t0": 278.654,
+   "t1": 279.056,
+   "p": 83
+  },
+  {
+   "w": "named",
+   "t0": 279.056,
+   "t1": 279.324,
+   "p": 83
+  },
+  {
+   "w": "location.",
+   "t0": 279.324,
+   "t1": 279.771,
+   "p": 83
+  },
+  {
+   "w": "Keep",
+   "t0": 280.302,
+   "t1": 280.529,
+   "p": 84
+  },
+  {
+   "w": "going",
+   "t0": 280.529,
+   "t1": 280.801,
+   "p": 84
+  },
+  {
+   "w": "and",
+   "t0": 280.801,
+   "t1": 280.937,
+   "p": 84
+  },
+  {
+   "w": "you",
+   "t0": 280.937,
+   "t1": 281.073,
+   "p": 84
+  },
+  {
+   "w": "hit",
+   "t0": 281.073,
+   "t1": 281.254,
+   "p": 84
+  },
+  {
+   "w": "Butter",
+   "t0": 281.254,
+   "t1": 281.481,
+   "p": 84
+  },
+  {
+   "w": "Barn,",
+   "t0": 281.481,
+   "t1": 281.753,
+   "p": 84
+  },
+  {
+   "w": "in",
+   "t0": 281.753,
+   "t1": 281.889,
+   "p": 84
+  },
+  {
+   "w": "the",
+   "t0": 281.889,
+   "t1": 281.979,
+   "p": 84
+  },
+  {
+   "w": "south-west",
+   "t0": 281.979,
+   "t1": 282.433,
+   "p": 84
+  },
+  {
+   "w": "of",
+   "t0": 282.433,
+   "t1": 282.523,
+   "p": 84
+  },
+  {
+   "w": "the",
+   "t0": 282.523,
+   "t1": 282.614,
+   "p": 84
+  },
+  {
+   "w": "island.",
+   "t0": 282.614,
+   "t1": 282.931,
+   "p": 84
+  },
+  {
+   "w": "It's",
+   "t0": 283.299,
+   "t1": 283.428,
+   "p": 85
+  },
+  {
+   "w": "about",
+   "t0": 283.428,
+   "t1": 283.686,
+   "p": 85
+  },
+  {
+   "w": "280",
+   "t0": 283.686,
+   "t1": 284.459,
+   "p": 85
+  },
+  {
+   "w": "meters",
+   "t0": 284.459,
+   "t1": 284.76,
+   "p": 85
+  },
+  {
+   "w": "from",
+   "t0": 284.76,
+   "t1": 284.932,
+   "p": 85
+  },
+  {
+   "w": "Hungry",
+   "t0": 284.932,
+   "t1": 285.233,
+   "p": 85
+  },
+  {
+   "w": "Heights,",
+   "t0": 285.233,
+   "t1": 285.491,
+   "p": 85
+  },
+  {
+   "w": "the",
+   "t0": 285.491,
+   "t1": 285.576,
+   "p": 85
+  },
+  {
+   "w": "closest",
+   "t0": 285.576,
+   "t1": 285.963,
+   "p": 85
+  },
+  {
+   "w": "named",
+   "t0": 285.963,
+   "t1": 286.221,
+   "p": 85
+  },
+  {
+   "w": "location.",
+   "t0": 286.221,
+   "t1": 286.651,
+   "p": 85
+  },
+  {
+   "w": "Next,",
+   "t0": 287.164,
+   "t1": 287.455,
+   "p": 86
+  },
+  {
+   "w": "Terra-Bull",
+   "t0": 287.455,
+   "t1": 287.892,
+   "p": 86
+  },
+  {
+   "w": "Tractors,",
+   "t0": 287.892,
+   "t1": 288.28,
+   "p": 86
+  },
+  {
+   "w": "in",
+   "t0": 288.28,
+   "t1": 288.425,
+   "p": 86
+  },
+  {
+   "w": "the",
+   "t0": 288.425,
+   "t1": 288.522,
+   "p": 86
+  },
+  {
+   "w": "west",
+   "t0": 288.522,
+   "t1": 288.765,
+   "p": 86
+  },
+  {
+   "w": "of",
+   "t0": 288.765,
+   "t1": 288.862,
+   "p": 86
+  },
+  {
+   "w": "the",
+   "t0": 288.862,
+   "t1": 288.959,
+   "p": 86
+  },
+  {
+   "w": "island.",
+   "t0": 288.959,
+   "t1": 289.298,
+   "p": 86
+  },
+  {
+   "w": "It's",
+   "t0": 289.684,
+   "t1": 289.817,
+   "p": 87
+  },
+  {
+   "w": "about",
+   "t0": 289.817,
+   "t1": 290.081,
+   "p": 87
+  },
+  {
+   "w": "330",
+   "t0": 290.081,
+   "t1": 290.962,
+   "p": 87
+  },
+  {
+   "w": "meters",
+   "t0": 290.962,
+   "t1": 291.271,
+   "p": 87
+  },
+  {
+   "w": "from",
+   "t0": 291.271,
+   "t1": 291.447,
+   "p": 87
+  },
+  {
+   "w": "Peely's",
+   "t0": 291.447,
+   "t1": 291.755,
+   "p": 87
+  },
+  {
+   "w": "Point,",
+   "t0": 291.755,
+   "t1": 292.02,
+   "p": 87
+  },
+  {
+   "w": "the",
+   "t0": 292.02,
+   "t1": 292.108,
+   "p": 87
+  },
+  {
+   "w": "closest",
+   "t0": 292.108,
+   "t1": 292.504,
+   "p": 87
+  },
+  {
+   "w": "named",
+   "t0": 292.504,
+   "t1": 292.769,
+   "p": 87
+  },
+  {
+   "w": "location.",
+   "t0": 292.769,
+   "t1": 293.209,
+   "p": 87
+  },
+  {
+   "w": "Last",
+   "t0": 293.734,
+   "t1": 293.971,
+   "p": 88
+  },
+  {
+   "w": "Point",
+   "t0": 293.971,
+   "t1": 294.255,
+   "p": 88
+  },
+  {
+   "w": "is",
+   "t0": 294.255,
+   "t1": 294.35,
+   "p": 88
+  },
+  {
+   "w": "on",
+   "t0": 294.35,
+   "t1": 294.492,
+   "p": 88
+  },
+  {
+   "w": "the",
+   "t0": 294.492,
+   "t1": 294.586,
+   "p": 88
+  },
+  {
+   "w": "far",
+   "t0": 294.586,
+   "t1": 294.823,
+   "p": 88
+  },
+  {
+   "w": "west",
+   "t0": 294.823,
+   "t1": 295.06,
+   "p": 88
+  },
+  {
+   "w": "edge",
+   "t0": 295.06,
+   "t1": 295.249,
+   "p": 88
+  },
+  {
+   "w": "of",
+   "t0": 295.249,
+   "t1": 295.344,
+   "p": 88
+  },
+  {
+   "w": "the",
+   "t0": 295.344,
+   "t1": 295.438,
+   "p": 88
+  },
+  {
+   "w": "island.",
+   "t0": 295.438,
+   "t1": 295.77,
+   "p": 88
+  },
+  {
+   "w": "It's",
+   "t0": 296.149,
+   "t1": 296.281,
+   "p": 89
+  },
+  {
+   "w": "about",
+   "t0": 296.281,
+   "t1": 296.544,
+   "p": 89
+  },
+  {
+   "w": "260",
+   "t0": 296.544,
+   "t1": 297.422,
+   "p": 89
+  },
+  {
+   "w": "meters",
+   "t0": 297.422,
+   "t1": 297.729,
+   "p": 89
+  },
+  {
+   "w": "from",
+   "t0": 297.729,
+   "t1": 297.904,
+   "p": 89
+  },
+  {
+   "w": "Ruins",
+   "t0": 297.904,
+   "t1": 298.211,
+   "p": 89
+  },
+  {
+   "w": "Reef,",
+   "t0": 298.211,
+   "t1": 298.431,
+   "p": 89
+  },
+  {
+   "w": "the",
+   "t0": 298.431,
+   "t1": 298.518,
+   "p": 89
+  },
+  {
+   "w": "closest",
+   "t0": 298.518,
+   "t1": 298.913,
+   "p": 89
+  },
+  {
+   "w": "named",
+   "t0": 298.913,
+   "t1": 299.176,
+   "p": 89
+  },
+  {
+   "w": "location.",
+   "t0": 299.176,
+   "t1": 299.615,
+   "p": 89
+  },
+  {
+   "w": "Then",
+   "t0": 300.086,
+   "t1": 300.289,
+   "p": 90
+  },
+  {
+   "w": "Banana",
+   "t0": 300.289,
+   "t1": 300.643,
+   "p": 90
+  },
+  {
+   "w": "Sands,",
+   "t0": 300.643,
+   "t1": 300.947,
+   "p": 90
+  },
+  {
+   "w": "on",
+   "t0": 300.947,
+   "t1": 301.099,
+   "p": 90
+  },
+  {
+   "w": "the",
+   "t0": 301.099,
+   "t1": 301.2,
+   "p": 90
+  },
+  {
+   "w": "far",
+   "t0": 301.2,
+   "t1": 301.454,
+   "p": 90
+  },
+  {
+   "w": "north-west",
+   "t0": 301.454,
+   "t1": 302.011,
+   "p": 90
+  },
+  {
+   "w": "edge",
+   "t0": 302.011,
+   "t1": 302.213,
+   "p": 90
+  },
+  {
+   "w": "of",
+   "t0": 302.213,
+   "t1": 302.314,
+   "p": 90
+  },
+  {
+   "w": "the",
+   "t0": 302.314,
+   "t1": 302.416,
+   "p": 90
+  },
+  {
+   "w": "island.",
+   "t0": 302.416,
+   "t1": 302.77,
+   "p": 90
+  },
+  {
+   "w": "It's",
+   "t0": 303.191,
+   "t1": 303.338,
+   "p": 91
+  },
+  {
+   "w": "about",
+   "t0": 303.338,
+   "t1": 303.632,
+   "p": 91
+  },
+  {
+   "w": "330",
+   "t0": 303.632,
+   "t1": 304.61,
+   "p": 91
+  },
+  {
+   "w": "meters",
+   "t0": 304.61,
+   "t1": 304.953,
+   "p": 91
+  },
+  {
+   "w": "from",
+   "t0": 304.953,
+   "t1": 305.149,
+   "p": 91
+  },
+  {
+   "w": "Biters",
+   "t0": 305.149,
+   "t1": 305.491,
+   "p": 91
+  },
+  {
+   "w": "Bay,",
+   "t0": 305.491,
+   "t1": 305.687,
+   "p": 91
+  },
+  {
+   "w": "the",
+   "t0": 305.687,
+   "t1": 305.785,
+   "p": 91
+  },
+  {
+   "w": "closest",
+   "t0": 305.785,
+   "t1": 306.225,
+   "p": 91
+  },
+  {
+   "w": "named",
+   "t0": 306.225,
+   "t1": 306.519,
+   "p": 91
+  },
+  {
+   "w": "location.",
+   "t0": 306.519,
+   "t1": 307.008,
+   "p": 91
+  },
+  {
+   "w": "After",
+   "t0": 307.551,
+   "t1": 307.803,
+   "p": 92
+  },
+  {
+   "w": "that,",
+   "t0": 307.803,
+   "t1": 308.005,
+   "p": 92
+  },
+  {
+   "w": "Sunsoak",
+   "t0": 308.005,
+   "t1": 308.408,
+   "p": 92
+  },
+  {
+   "w": "Power",
+   "t0": 308.408,
+   "t1": 308.66,
+   "p": 92
+  },
+  {
+   "w": "Facility,",
+   "t0": 308.66,
+   "t1": 309.113,
+   "p": 92
+  },
+  {
+   "w": "in",
+   "t0": 309.113,
+   "t1": 309.264,
+   "p": 92
+  },
+  {
+   "w": "the",
+   "t0": 309.264,
+   "t1": 309.365,
+   "p": 92
+  },
+  {
+   "w": "north",
+   "t0": 309.365,
+   "t1": 309.667,
+   "p": 92
+  },
+  {
+   "w": "of",
+   "t0": 309.667,
+   "t1": 309.768,
+   "p": 92
+  },
+  {
+   "w": "the",
+   "t0": 309.768,
+   "t1": 309.869,
+   "p": 92
+  },
+  {
+   "w": "island.",
+   "t0": 309.869,
+   "t1": 310.221,
+   "p": 92
+  },
+  {
+   "w": "It's",
+   "t0": 310.641,
+   "t1": 310.781,
+   "p": 93
+  },
+  {
+   "w": "about",
+   "t0": 310.781,
+   "t1": 311.06,
+   "p": 93
+  },
+  {
+   "w": "280",
+   "t0": 311.06,
+   "t1": 311.896,
+   "p": 93
+  },
+  {
+   "w": "meters",
+   "t0": 311.896,
+   "t1": 312.221,
+   "p": 93
+  },
+  {
+   "w": "from",
+   "t0": 312.221,
+   "t1": 312.407,
+   "p": 93
+  },
+  {
+   "w": "Ripe",
+   "t0": 312.407,
+   "t1": 312.64,
+   "p": 93
+  },
+  {
+   "w": "Retreat,",
+   "t0": 312.64,
+   "t1": 313.011,
+   "p": 93
+  },
+  {
+   "w": "the",
+   "t0": 313.011,
+   "t1": 313.104,
+   "p": 93
+  },
+  {
+   "w": "closest",
+   "t0": 313.104,
+   "t1": 313.523,
+   "p": 93
+  },
+  {
+   "w": "named",
+   "t0": 313.523,
+   "t1": 313.801,
+   "p": 93
+  },
+  {
+   "w": "location.",
+   "t0": 313.801,
+   "t1": 314.266,
+   "p": 93
+  },
+  {
+   "w": "Part",
+   "t0": 314.748,
+   "t1": 315.021,
+   "p": 94
+  },
+  {
+   "w": "three:",
+   "t0": 315.021,
+   "t1": 315.248,
+   "p": 94
+  },
+  {
+   "w": "two",
+   "t0": 315.248,
+   "t1": 315.431,
+   "p": 94
+  },
+  {
+   "w": "names",
+   "t0": 315.431,
+   "t1": 315.704,
+   "p": 94
+  },
+  {
+   "w": "that",
+   "t0": 315.704,
+   "t1": 315.886,
+   "p": 94
+  },
+  {
+   "w": "show",
+   "t0": 315.886,
+   "t1": 316.068,
+   "p": 94
+  },
+  {
+   "w": "up",
+   "t0": 316.068,
+   "t1": 316.205,
+   "p": 94
+  },
+  {
+   "w": "again",
+   "t0": 316.205,
+   "t1": 316.432,
+   "p": 94
+  },
+  {
+   "w": "and",
+   "t0": 316.432,
+   "t1": 316.569,
+   "p": 94
+  },
+  {
+   "w": "again",
+   "t0": 316.569,
+   "t1": 316.797,
+   "p": 94
+  },
+  {
+   "w": "across",
+   "t0": 316.797,
+   "t1": 317.115,
+   "p": 94
+  },
+  {
+   "w": "the",
+   "t0": 317.115,
+   "t1": 317.207,
+   "p": 94
+  },
+  {
+   "w": "island.",
+   "t0": 317.207,
+   "t1": 317.525,
+   "p": 94
+  },
+  {
+   "w": "There",
+   "t0": 318.053,
+   "t1": 318.248,
+   "p": 95
+  },
+  {
+   "w": "are",
+   "t0": 318.248,
+   "t1": 318.395,
+   "p": 95
+  },
+  {
+   "w": "8",
+   "t0": 318.395,
+   "t1": 318.591,
+   "p": 95
+  },
+  {
+   "w": "Infinite",
+   "t0": 318.591,
+   "t1": 318.983,
+   "p": 95
+  },
+  {
+   "w": "Ruins",
+   "t0": 318.983,
+   "t1": 319.325,
+   "p": 95
+  },
+  {
+   "w": "on",
+   "t0": 319.325,
+   "t1": 319.472,
+   "p": 95
+  },
+  {
+   "w": "the",
+   "t0": 319.472,
+   "t1": 319.57,
+   "p": 95
+  },
+  {
+   "w": "map,",
+   "t0": 319.57,
+   "t1": 319.766,
+   "p": 95
+  },
+  {
+   "w": "all",
+   "t0": 319.766,
+   "t1": 319.962,
+   "p": 95
+  },
+  {
+   "w": "pinned",
+   "t0": 319.962,
+   "t1": 320.207,
+   "p": 95
+  },
+  {
+   "w": "here.",
+   "t0": 320.207,
+   "t1": 320.403,
+   "p": 95
+  },
+  {
+   "w": "The",
+   "t0": 320.803,
+   "t1": 320.891,
+   "p": 96
+  },
+  {
+   "w": "one",
+   "t0": 320.891,
+   "t1": 321.067,
+   "p": 96
+  },
+  {
+   "w": "closest",
+   "t0": 321.067,
+   "t1": 321.464,
+   "p": 96
+  },
+  {
+   "w": "to",
+   "t0": 321.464,
+   "t1": 321.596,
+   "p": 96
+  },
+  {
+   "w": "the",
+   "t0": 321.596,
+   "t1": 321.684,
+   "p": 96
+  },
+  {
+   "w": "middle",
+   "t0": 321.684,
+   "t1": 321.948,
+   "p": 96
+  },
+  {
+   "w": "of",
+   "t0": 321.948,
+   "t1": 322.036,
+   "p": 96
+  },
+  {
+   "w": "the",
+   "t0": 322.036,
+   "t1": 322.124,
+   "p": 96
+  },
+  {
+   "w": "island",
+   "t0": 322.124,
+   "t1": 322.433,
+   "p": 96
+  },
+  {
+   "w": "is",
+   "t0": 322.433,
+   "t1": 322.521,
+   "p": 96
+  },
+  {
+   "w": "about",
+   "t0": 322.521,
+   "t1": 322.785,
+   "p": 96
+  },
+  {
+   "w": "230",
+   "t0": 322.785,
+   "t1": 323.623,
+   "p": 96
+  },
+  {
+   "w": "meters",
+   "t0": 323.623,
+   "t1": 323.931,
+   "p": 96
+  },
+  {
+   "w": "from",
+   "t0": 323.931,
+   "t1": 324.107,
+   "p": 96
+  },
+  {
+   "w": "Peely's",
+   "t0": 324.107,
+   "t1": 324.416,
+   "p": 96
+  },
+  {
+   "w": "Point.",
+   "t0": 324.416,
+   "t1": 324.68,
+   "p": 96
+  },
+  {
+   "w": "There",
+   "t0": 325.278,
+   "t1": 325.47,
+   "p": 97
+  },
+  {
+   "w": "are",
+   "t0": 325.47,
+   "t1": 325.614,
+   "p": 97
+  },
+  {
+   "w": "6",
+   "t0": 325.614,
+   "t1": 325.854,
+   "p": 97
+  },
+  {
+   "w": "Infinity",
+   "t0": 325.854,
+   "t1": 326.286,
+   "p": 97
+  },
+  {
+   "w": "Vaults",
+   "t0": 326.286,
+   "t1": 326.574,
+   "p": 97
+  },
+  {
+   "w": "on",
+   "t0": 326.574,
+   "t1": 326.718,
+   "p": 97
+  },
+  {
+   "w": "the",
+   "t0": 326.718,
+   "t1": 326.814,
+   "p": 97
+  },
+  {
+   "w": "map,",
+   "t0": 326.814,
+   "t1": 327.006,
+   "p": 97
+  },
+  {
+   "w": "all",
+   "t0": 327.006,
+   "t1": 327.198,
+   "p": 97
+  },
+  {
+   "w": "pinned",
+   "t0": 327.198,
+   "t1": 327.438,
+   "p": 97
+  },
+  {
+   "w": "here.",
+   "t0": 327.438,
+   "t1": 327.63,
+   "p": 97
+  },
+  {
+   "w": "The",
+   "t0": 327.981,
+   "t1": 328.07,
+   "p": 98
+  },
+  {
+   "w": "one",
+   "t0": 328.07,
+   "t1": 328.248,
+   "p": 98
+  },
+  {
+   "w": "closest",
+   "t0": 328.248,
+   "t1": 328.648,
+   "p": 98
+  },
+  {
+   "w": "to",
+   "t0": 328.648,
+   "t1": 328.782,
+   "p": 98
+  },
+  {
+   "w": "the",
+   "t0": 328.782,
+   "t1": 328.871,
+   "p": 98
+  },
+  {
+   "w": "middle",
+   "t0": 328.871,
+   "t1": 329.138,
+   "p": 98
+  },
+  {
+   "w": "of",
+   "t0": 329.138,
+   "t1": 329.227,
+   "p": 98
+  },
+  {
+   "w": "the",
+   "t0": 329.227,
+   "t1": 329.316,
+   "p": 98
+  },
+  {
+   "w": "island",
+   "t0": 329.316,
+   "t1": 329.628,
+   "p": 98
+  },
+  {
+   "w": "is",
+   "t0": 329.628,
+   "t1": 329.717,
+   "p": 98
+  },
+  {
+   "w": "about",
+   "t0": 329.717,
+   "t1": 329.984,
+   "p": 98
+  },
+  {
+   "w": "180",
+   "t0": 329.984,
+   "t1": 330.785,
+   "p": 98
+  },
+  {
+   "w": "meters",
+   "t0": 330.785,
+   "t1": 331.097,
+   "p": 98
+  },
+  {
+   "w": "from",
+   "t0": 331.097,
+   "t1": 331.275,
+   "p": 98
+  },
+  {
+   "w": "Flaming",
+   "t0": 331.275,
+   "t1": 331.631,
+   "p": 98
+  },
+  {
+   "w": "Fields.",
+   "t0": 331.631,
+   "t1": 331.943,
+   "p": 98
+  },
+  {
+   "w": "Part",
+   "t0": 332.546,
+   "t1": 332.857,
+   "p": 99
+  },
+  {
+   "w": "four:",
+   "t0": 332.857,
+   "t1": 333.116,
+   "p": 99
+  },
+  {
+   "w": "a",
+   "t0": 333.116,
+   "t1": 333.272,
+   "p": 99
+  },
+  {
+   "w": "quick",
+   "t0": 333.272,
+   "t1": 333.531,
+   "p": 99
+  },
+  {
+   "w": "drop",
+   "t0": 333.531,
+   "t1": 333.843,
+   "p": 99
+  },
+  {
+   "w": "guide,",
+   "t0": 333.843,
+   "t1": 334.102,
+   "p": 99
+  },
+  {
+   "w": "from",
+   "t0": 334.102,
+   "t1": 334.31,
+   "p": 99
+  },
+  {
+   "w": "the",
+   "t0": 334.31,
+   "t1": 334.413,
+   "p": 99
+  },
+  {
+   "w": "same",
+   "t0": 334.413,
+   "t1": 334.673,
+   "p": 99
+  },
+  {
+   "w": "map",
+   "t0": 334.673,
+   "t1": 334.88,
+   "p": 99
+  },
+  {
+   "w": "data.",
+   "t0": 334.88,
+   "t1": 335.192,
+   "p": 99
+  },
+  {
+   "w": "The",
+   "t0": 335.711,
+   "t1": 335.801,
+   "p": 100
+  },
+  {
+   "w": "two",
+   "t0": 335.801,
+   "t1": 335.983,
+   "p": 100
+  },
+  {
+   "w": "named",
+   "t0": 335.983,
+   "t1": 336.255,
+   "p": 100
+  },
+  {
+   "w": "locations",
+   "t0": 336.255,
+   "t1": 336.754,
+   "p": 100
+  },
+  {
+   "w": "closest",
+   "t0": 336.754,
+   "t1": 337.162,
+   "p": 100
+  },
+  {
+   "w": "together",
+   "t0": 337.162,
+   "t1": 337.48,
+   "p": 100
+  },
+  {
+   "w": "are",
+   "t0": 337.48,
+   "t1": 337.616,
+   "p": 100
+  },
+  {
+   "w": "Biters",
+   "t0": 337.616,
+   "t1": 337.933,
+   "p": 100
+  },
+  {
+   "w": "Bay",
+   "t0": 337.933,
+   "t1": 338.115,
+   "p": 100
+  },
+  {
+   "w": "and",
+   "t0": 338.115,
+   "t1": 338.251,
+   "p": 100
+  },
+  {
+   "w": "Ruins",
+   "t0": 338.251,
+   "t1": 338.568,
+   "p": 100
+  },
+  {
+   "w": "Reef,",
+   "t0": 338.568,
+   "t1": 338.795,
+   "p": 100
+  },
+  {
+   "w": "about",
+   "t0": 338.795,
+   "t1": 339.067,
+   "p": 100
+  },
+  {
+   "w": "390",
+   "t0": 339.067,
+   "t1": 340.02,
+   "p": 100
+  },
+  {
+   "w": "meters",
+   "t0": 340.02,
+   "t1": 340.337,
+   "p": 100
+  },
+  {
+   "w": "apart.",
+   "t0": 340.337,
+   "t1": 340.655,
+   "p": 100
+  },
+  {
+   "w": "Land",
+   "t0": 341.221,
+   "t1": 341.454,
+   "p": 101
+  },
+  {
+   "w": "at",
+   "t0": 341.454,
+   "t1": 341.548,
+   "p": 101
+  },
+  {
+   "w": "one,",
+   "t0": 341.548,
+   "t1": 341.735,
+   "p": 101
+  },
+  {
+   "w": "and",
+   "t0": 341.735,
+   "t1": 341.875,
+   "p": 101
+  },
+  {
+   "w": "you",
+   "t0": 341.875,
+   "t1": 342.015,
+   "p": 101
+  },
+  {
+   "w": "can",
+   "t0": 342.015,
+   "t1": 342.202,
+   "p": 101
+  },
+  {
+   "w": "rotate",
+   "t0": 342.202,
+   "t1": 342.576,
+   "p": 101
+  },
+  {
+   "w": "into",
+   "t0": 342.576,
+   "t1": 342.81,
+   "p": 101
+  },
+  {
+   "w": "the",
+   "t0": 342.81,
+   "t1": 342.903,
+   "p": 101
+  },
+  {
+   "w": "other",
+   "t0": 342.903,
+   "t1": 343.09,
+   "p": 101
+  },
+  {
+   "w": "fast.",
+   "t0": 343.09,
+   "t1": 343.324,
+   "p": 101
+  },
+  {
+   "w": "The",
+   "t0": 343.758,
+   "t1": 343.862,
+   "p": 102
+  },
+  {
+   "w": "most",
+   "t0": 343.862,
+   "t1": 344.173,
+   "p": 102
+  },
+  {
+   "w": "isolated",
+   "t0": 344.173,
+   "t1": 344.795,
+   "p": 102
+  },
+  {
+   "w": "named",
+   "t0": 344.795,
+   "t1": 345.106,
+   "p": 102
+  },
+  {
+   "w": "location",
+   "t0": 345.106,
+   "t1": 345.624,
+   "p": 102
+  },
+  {
+   "w": "is",
+   "t0": 345.624,
+   "t1": 345.728,
+   "p": 102
+  },
+  {
+   "w": "Bluebell",
+   "t0": 345.728,
+   "t1": 346.142,
+   "p": 102
+  },
+  {
+   "w": "Bluffs.",
+   "t0": 346.142,
+   "t1": 346.453,
+   "p": 102
+  },
+  {
+   "w": "Its",
+   "t0": 346.453,
+   "t1": 346.609,
+   "p": 102
+  },
+  {
+   "w": "closest",
+   "t0": 346.609,
+   "t1": 347.075,
+   "p": 102
+  },
+  {
+   "w": "neighbor",
+   "t0": 347.075,
+   "t1": 347.386,
+   "p": 102
+  },
+  {
+   "w": "is",
+   "t0": 347.386,
+   "t1": 347.49,
+   "p": 102
+  },
+  {
+   "w": "about",
+   "t0": 347.49,
+   "t1": 347.801,
+   "p": 102
+  },
+  {
+   "w": "610",
+   "t0": 347.801,
+   "t1": 348.734,
+   "p": 102
+  },
+  {
+   "w": "meters",
+   "t0": 348.734,
+   "t1": 349.097,
+   "p": 102
+  },
+  {
+   "w": "away.",
+   "t0": 349.097,
+   "t1": 349.356,
+   "p": 102
+  },
+  {
+   "w": "More",
+   "t0": 349.963,
+   "t1": 350.195,
+   "p": 103
+  },
+  {
+   "w": "room",
+   "t0": 350.195,
+   "t1": 350.427,
+   "p": 103
+  },
+  {
+   "w": "to",
+   "t0": 350.427,
+   "t1": 350.567,
+   "p": 103
+  },
+  {
+   "w": "loot",
+   "t0": 350.567,
+   "t1": 350.799,
+   "p": 103
+  },
+  {
+   "w": "before",
+   "t0": 350.799,
+   "t1": 351.124,
+   "p": 103
+  },
+  {
+   "w": "anyone",
+   "t0": 351.124,
+   "t1": 351.495,
+   "p": 103
+  },
+  {
+   "w": "shows",
+   "t0": 351.495,
+   "t1": 351.727,
+   "p": 103
+  },
+  {
+   "w": "up.",
+   "t0": 351.727,
+   "t1": 351.866,
+   "p": 103
+  },
+  {
+   "w": "The",
+   "t0": 352.338,
+   "t1": 352.432,
+   "p": 104
+  },
+  {
+   "w": "two",
+   "t0": 352.432,
+   "t1": 352.62,
+   "p": 104
+  },
+  {
+   "w": "named",
+   "t0": 352.62,
+   "t1": 352.902,
+   "p": 104
+  },
+  {
+   "w": "locations",
+   "t0": 352.902,
+   "t1": 353.419,
+   "p": 104
+  },
+  {
+   "w": "farthest",
+   "t0": 353.419,
+   "t1": 353.843,
+   "p": 104
+  },
+  {
+   "w": "apart",
+   "t0": 353.843,
+   "t1": 354.172,
+   "p": 104
+  },
+  {
+   "w": "are",
+   "t0": 354.172,
+   "t1": 354.313,
+   "p": 104
+  },
+  {
+   "w": "Bluebell",
+   "t0": 354.313,
+   "t1": 354.689,
+   "p": 104
+  },
+  {
+   "w": "Bluffs",
+   "t0": 354.689,
+   "t1": 354.971,
+   "p": 104
+  },
+  {
+   "w": "and",
+   "t0": 354.971,
+   "t1": 355.112,
+   "p": 104
+  },
+  {
+   "w": "Signal",
+   "t0": 355.112,
+   "t1": 355.441,
+   "p": 104
+  },
+  {
+   "w": "Summit,",
+   "t0": 355.441,
+   "t1": 355.723,
+   "p": 104
+  },
+  {
+   "w": "about",
+   "t0": 355.723,
+   "t1": 356.005,
+   "p": 104
+  },
+  {
+   "w": "2030",
+   "t0": 356.005,
+   "t1": 356.946,
+   "p": 104
+  },
+  {
+   "w": "meters",
+   "t0": 356.946,
+   "t1": 357.275,
+   "p": 104
+  },
+  {
+   "w": "across",
+   "t0": 357.275,
+   "t1": 357.604,
+   "p": 104
+  },
+  {
+   "w": "the",
+   "t0": 357.604,
+   "t1": 357.698,
+   "p": 104
+  },
+  {
+   "w": "island.",
+   "t0": 357.698,
+   "t1": 358.027,
+   "p": 104
+  },
+  {
+   "w": "And",
+   "t0": 358.69,
+   "t1": 358.818,
+   "p": 105
+  },
+  {
+   "w": "the",
+   "t0": 358.818,
+   "t1": 358.903,
+   "p": 105
+  },
+  {
+   "w": "named",
+   "t0": 358.903,
+   "t1": 359.159,
+   "p": 105
+  },
+  {
+   "w": "location",
+   "t0": 359.159,
+   "t1": 359.585,
+   "p": 105
+  },
+  {
+   "w": "closest",
+   "t0": 359.585,
+   "t1": 359.968,
+   "p": 105
+  },
+  {
+   "w": "to",
+   "t0": 359.968,
+   "t1": 360.096,
+   "p": 105
+  },
+  {
+   "w": "the",
+   "t0": 360.096,
+   "t1": 360.181,
+   "p": 105
+  },
+  {
+   "w": "middle",
+   "t0": 360.181,
+   "t1": 360.436,
+   "p": 105
+  },
+  {
+   "w": "of",
+   "t0": 360.436,
+   "t1": 360.521,
+   "p": 105
+  },
+  {
+   "w": "the",
+   "t0": 360.521,
+   "t1": 360.607,
+   "p": 105
+  },
+  {
+   "w": "island",
+   "t0": 360.607,
+   "t1": 360.905,
+   "p": 105
+  },
+  {
+   "w": "is",
+   "t0": 360.905,
+   "t1": 360.99,
+   "p": 105
+  },
+  {
+   "w": "Peely's",
+   "t0": 360.99,
+   "t1": 361.288,
+   "p": 105
+  },
+  {
+   "w": "Point.",
+   "t0": 361.288,
+   "t1": 361.543,
+   "p": 105
+  },
+  {
+   "w": "Quick",
+   "t0": 362.075,
+   "t1": 362.31,
+   "p": 106
+  },
+  {
+   "w": "recap",
+   "t0": 362.31,
+   "t1": 362.591,
+   "p": 106
+  },
+  {
+   "w": "of",
+   "t0": 362.591,
+   "t1": 362.685,
+   "p": 106
+  },
+  {
+   "w": "all",
+   "t0": 362.685,
+   "t1": 362.873,
+   "p": 106
+  },
+  {
+   "w": "the",
+   "t0": 362.873,
+   "t1": 362.967,
+   "p": 106
+  },
+  {
+   "w": "named",
+   "t0": 362.967,
+   "t1": 363.248,
+   "p": 106
+  },
+  {
+   "w": "locations,",
+   "t0": 363.248,
+   "t1": 363.764,
+   "p": 106
+  },
+  {
+   "w": "clockwise",
+   "t0": 363.764,
+   "t1": 364.234,
+   "p": 106
+  },
+  {
+   "w": "from",
+   "t0": 364.234,
+   "t1": 364.421,
+   "p": 106
+  },
+  {
+   "w": "the",
+   "t0": 364.421,
+   "t1": 364.515,
+   "p": 106
+  },
+  {
+   "w": "north.",
+   "t0": 364.515,
+   "t1": 364.797,
+   "p": 106
+  },
+  {
+   "w": "Signal",
+   "t0": 365.27,
+   "t1": 365.612,
+   "p": 107
+  },
+  {
+   "w": "Summit,",
+   "t0": 365.612,
+   "t1": 365.905,
+   "p": 107
+  },
+  {
+   "w": "Weeping",
+   "t0": 365.905,
+   "t1": 366.246,
+   "p": 107
+  },
+  {
+   "w": "Waters,",
+   "t0": 366.246,
+   "t1": 366.588,
+   "p": 107
+  },
+  {
+   "w": "Slurp",
+   "t0": 366.588,
+   "t1": 366.881,
+   "p": 107
+  },
+  {
+   "w": "Station,",
+   "t0": 366.881,
+   "t1": 367.271,
+   "p": 107
+  },
+  {
+   "w": "Wallside",
+   "t0": 367.399,
+   "t1": 367.858,
+   "p": 108
+  },
+  {
+   "w": "Watch,",
+   "t0": 367.858,
+   "t1": 368.163,
+   "p": 108
+  },
+  {
+   "w": "Rifted",
+   "t0": 368.163,
+   "t1": 368.52,
+   "p": 108
+  },
+  {
+   "w": "Relics,",
+   "t0": 368.52,
+   "t1": 368.877,
+   "p": 108
+  },
+  {
+   "w": "Burdies,",
+   "t0": 368.877,
+   "t1": 369.233,
+   "p": 108
+  },
+  {
+   "w": "Pitcher's",
+   "t0": 369.55,
+   "t1": 369.868,
+   "p": 109
+  },
+  {
+   "w": "Pit,",
+   "t0": 369.868,
+   "t1": 370.05,
+   "p": 109
+  },
+  {
+   "w": "Bluebell",
+   "t0": 370.05,
+   "t1": 370.413,
+   "p": 109
+  },
+  {
+   "w": "Bluffs,",
+   "t0": 370.413,
+   "t1": 370.685,
+   "p": 109
+  },
+  {
+   "w": "Hungry",
+   "t0": 370.685,
+   "t1": 371.003,
+   "p": 109
+  },
+  {
+   "w": "Heights,",
+   "t0": 371.003,
+   "t1": 371.275,
+   "p": 109
+  },
+  {
+   "w": "Flaming",
+   "t0": 371.585,
+   "t1": 371.944,
+   "p": 110
+  },
+  {
+   "w": "Fields,",
+   "t0": 371.944,
+   "t1": 372.259,
+   "p": 110
+  },
+  {
+   "w": "Ruins",
+   "t0": 372.259,
+   "t1": 372.573,
+   "p": 110
+  },
+  {
+   "w": "Reef,",
+   "t0": 372.573,
+   "t1": 372.797,
+   "p": 110
+  },
+  {
+   "w": "Peely's",
+   "t0": 372.797,
+   "t1": 373.111,
+   "p": 110
+  },
+  {
+   "w": "Point,",
+   "t0": 373.111,
+   "t1": 373.381,
+   "p": 110
+  },
+  {
+   "w": "Biters",
+   "t0": 373.695,
+   "t1": 374.111,
+   "p": 111
+  },
+  {
+   "w": "Bay,",
+   "t0": 374.111,
+   "t1": 374.349,
+   "p": 111
+  },
+  {
+   "w": "and",
+   "t0": 374.349,
+   "t1": 374.527,
+   "p": 111
+  },
+  {
+   "w": "Ripe",
+   "t0": 374.527,
+   "t1": 374.824,
+   "p": 111
+  },
+  {
+   "w": "Retreat.",
+   "t0": 374.824,
+   "t1": 375.299,
+   "p": 111
+  },
+  {
+   "w": "That's",
+   "t0": 375.601,
+   "t1": 375.838,
+   "p": 112
+  },
+  {
+   "w": "every",
+   "t0": 375.838,
+   "t1": 376.074,
+   "p": 112
+  },
+  {
+   "w": "place",
+   "t0": 376.074,
+   "t1": 376.358,
+   "p": 112
+  },
+  {
+   "w": "on",
+   "t0": 376.358,
+   "t1": 376.5,
+   "p": 112
+  },
+  {
+   "w": "the",
+   "t0": 376.5,
+   "t1": 376.595,
+   "p": 112
+  },
+  {
+   "w": "new",
+   "t0": 376.595,
+   "t1": 376.784,
+   "p": 112
+  },
+  {
+   "w": "map.",
+   "t0": 376.784,
+   "t1": 376.973,
+   "p": 112
+  },
+  {
+   "w": "Where",
+   "t0": 377.286,
+   "t1": 377.463,
+   "p": 113
+  },
+  {
+   "w": "are",
+   "t0": 377.463,
+   "t1": 377.595,
+   "p": 113
+  },
+  {
+   "w": "you",
+   "t0": 377.595,
+   "t1": 377.727,
+   "p": 113
+  },
+  {
+   "w": "dropping",
+   "t0": 377.727,
+   "t1": 378.08,
+   "p": 113
+  },
+  {
+   "w": "first?",
+   "t0": 378.08,
+   "t1": 378.345,
+   "p": 113
+  },
+  {
+   "w": "Tell",
+   "t0": 378.345,
+   "t1": 378.522,
+   "p": 113
+  },
+  {
+   "w": "me",
+   "t0": 378.522,
+   "t1": 378.698,
+   "p": 113
+  },
+  {
+   "w": "in",
+   "t0": 378.698,
+   "t1": 378.831,
+   "p": 113
+  },
+  {
+   "w": "the",
+   "t0": 378.831,
+   "t1": 378.919,
+   "p": 113
+  },
+  {
+   "w": "comments!",
+   "t0": 378.919,
+   "t1": 379.316,
+   "p": 113
+  },
+  {
+   "w": "Use",
+   "t0": 379.846,
+   "t1": 380.103,
+   "p": 114
+  },
+  {
+   "w": "code",
+   "t0": 380.103,
+   "t1": 380.359,
+   "p": 114
+  },
+  {
+   "w": "BAD",
+   "t0": 380.359,
+   "t1": 380.565,
+   "p": 114
+  },
+  {
+   "w": "in",
+   "t0": 380.565,
+   "t1": 380.719,
+   "p": 114
+  },
+  {
+   "w": "the",
+   "t0": 380.719,
+   "t1": 380.822,
+   "p": 114
+  },
+  {
+   "w": "Item",
+   "t0": 380.822,
+   "t1": 381.13,
+   "p": 114
+  },
+  {
+   "w": "Shop.",
+   "t0": 381.13,
+   "t1": 381.386,
+   "p": 114
+  },
+  {
+   "w": "It",
+   "t0": 381.386,
+   "t1": 381.489,
+   "p": 114
+  },
+  {
+   "w": "really",
+   "t0": 381.489,
+   "t1": 381.797,
+   "p": 114
+  },
+  {
+   "w": "helps",
+   "t0": 381.797,
+   "t1": 382.105,
+   "p": 114
+  },
+  {
+   "w": "the",
+   "t0": 382.105,
+   "t1": 382.208,
+   "p": 114
+  },
+  {
+   "w": "channel.",
+   "t0": 382.208,
+   "t1": 382.567,
+   "p": 114
+  },
+  {
+   "w": "Thank",
+   "t0": 383.041,
+   "t1": 383.265,
+   "p": 115
+  },
+  {
+   "w": "you",
+   "t0": 383.265,
+   "t1": 383.4,
+   "p": 115
+  },
+  {
+   "w": "for",
+   "t0": 383.4,
+   "t1": 383.579,
+   "p": 115
+  },
+  {
+   "w": "watching!",
+   "t0": 383.579,
+   "t1": 383.938,
+   "p": 115
+  },
+  {
+   "w": "Follow",
+   "t0": 383.938,
+   "t1": 384.252,
+   "p": 115
+  },
+  {
+   "w": "for",
+   "t0": 384.252,
+   "t1": 384.431,
+   "p": 115
+  },
+  {
+   "w": "more",
+   "t0": 384.431,
+   "t1": 384.655,
+   "p": 115
+  },
+  {
+   "w": "daily",
+   "t0": 384.655,
+   "t1": 384.924,
+   "p": 115
+  },
+  {
+   "w": "content.",
+   "t0": 384.924,
+   "t1": 385.328,
+   "p": 115
+  }
+ ]
+}
