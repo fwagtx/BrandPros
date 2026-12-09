@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-09",
+ "dateLabel": "dec 9",
+ "offers": 260,
+ "picks": [
+  {
+   "key": "Ice_and_Fire_Bundle",
+   "name": "Ice and Fire Bundle",
+   "kind": "bundle",
+   "final": 4000,
+   "regular": 7200,
+   "in": "2026-12-09",
+   "out": "2026-12-13",
+   "c1": "cecdcd",
+   "c2": "979797",
+   "count": 12,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "3,200 V-Bucks below regular 🔥",
+    "from chapter 7, season 2"
+   ],
+   "claims": [
+    {
+     "text": "Ice and Fire Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Ice and Fire Bundle",
+      "\"inDate\": \"2026-12-09T"
+     ]
+    },
+    {
+     "text": "Ice and Fire Bundle: 3,200 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Ice and Fire Bundle",
+      "\"regularPrice\": 7200",
+      "\"finalPrice\": 4000"
+     ]
+    },
+    {
+     "text": "Ice and Fire Bundle: from chapter 7, season 2",
+     "source": "shop.json",
+     "match": [
+      "Ice and Fire Bundle",
+      "Introduced in Chapter 7, Season 2."
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_EssayViewPier",
+   "name": "AMP KAI",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-09",
+   "out": "2026-12-12",
+   "c1": "adbcd7",
+   "c2": "2d374c",
+   "count": 1,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 12 ⏰",
+    "from chapter 6, season 5"
+   ],
+   "claims": [
+    {
+     "text": "AMP KAI: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "AMP KAI",
+      "\"inDate\": \"2026-12-09T"
+     ]
+    },
+    {
+     "text": "AMP KAI: in the shop until dec 12 ⏰",
+     "source": "shop.json",
+     "match": [
+      "AMP KAI",
+      "\"outDate\": \"2026-12-12T"
+     ]
+    },
+    {
+     "text": "AMP KAI: from chapter 6, season 5",
+     "source": "shop.json",
+     "match": [
+      "AMP KAI",
+      "Introduced in Chapter 6, Season 5."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_803_Athena_Commando_F_SharkSuit",
+   "name": "Cozy Chomps",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-09",
+   "out": "2026-12-11",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 11 ⏰",
+    "from chapter 2, season 3"
+   ],
+   "claims": [
+    {
+     "text": "Cozy Chomps: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Cozy Chomps",
+      "\"inDate\": \"2026-12-09T"
+     ]
+    },
+    {
+     "text": "Cozy Chomps: in the shop until dec 11 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Cozy Chomps",
+      "\"outDate\": \"2026-12-11T"
+     ]
+    },
+    {
+     "text": "Cozy Chomps: from chapter 2, season 3",
+     "source": "shop.json",
+     "match": [
+      "Cozy Chomps",
+      "Introduced in Chapter 2, Season 3."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Gonna_Have_Myself_A_Time_Bundle",
+   "name": "Gonna Have Myself A Time Bundle",
+   "kind": "bundle",
+   "final": 4000,
+   "regular": 10800,
+   "in": "2026-12-08",
+   "out": "2026-12-12",
+   "c1": "a0efaf",
+   "c2": "8bdccf",
+   "count": 17,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "6,800 V-Bucks below regular 🔥",
+    "added dec 8 🆕"
+   ],
+   "claims": [
+    {
+     "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"regularPrice\": 10800",
+      "\"finalPrice\": 4000"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"regularPrice\": 10800",
+      "\"finalPrice\": 4000"
+     ]
+    },
+    {
+     "text": "Gonna Have Myself A Time Bundle: added dec 8 🆕",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"inDate\": \"2026-12-08T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_250_Athena_Commando_M_EvilCowboy",
+   "name": "Deadfire",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-08",
+   "out": "2026-12-09",
+   "c1": "247566",
+   "c2": "042e1c",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "added dec 8 🆕",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Deadfire: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Deadfire",
+      "\"outDate\": \"2026-12-09T23:59:59"
+     ]
+    },
+    {
+     "text": "Deadfire: added dec 8 🆕",
+     "source": "shop.json",
+     "match": [
+      "Deadfire",
+      "\"inDate\": \"2026-12-08T"
+     ]
+    },
+    {
+     "text": "Deadfire: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-09T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_640_Athena_Commando_M_TacticalBear",
+   "name": "Polar Patroller",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-07",
+   "out": "2026-12-09",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Polar Patroller: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Polar Patroller",
+      "\"outDate\": \"2026-12-09T23:59:59"
+     ]
+    },
+    {
+     "text": "Polar Patroller: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-09T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Polar Patroller: from chapter 2, season 1",
+     "source": "shop.json",
+     "match": [
+      "Polar Patroller",
+      "Introduced in Chapter 2, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Ice_and_Fire_Bundle",
+  "Character_EssayViewPier",
+  "CID_803_Athena_Commando_F_SharkSuit"
+ ],
+ "newCount": 61,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "seed": 2956,
+  "card": 12,
+  "variant": "trap-a"
+ }
+}

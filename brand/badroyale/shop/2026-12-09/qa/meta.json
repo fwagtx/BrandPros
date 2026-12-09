@@ -1,0 +1,252 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 9): Ice and Fire for 4,000 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "260 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 260"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Ice and Fire Bundle: 4000 V-Bucks, regular 7200",
+   "source": "shop.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7200"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"inDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: 3,200 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"regularPrice\": 7200",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: from chapter 7, season 2",
+   "source": "shop.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "Introduced in Chapter 7, Season 2."
+   ]
+  },
+  {
+   "text": "AMP KAI: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "AMP KAI",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "AMP KAI: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "AMP KAI",
+    "\"inDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "AMP KAI: in the shop until dec 12 ⏰",
+   "source": "shop.json",
+   "match": [
+    "AMP KAI",
+    "\"outDate\": \"2026-12-12T"
+   ]
+  },
+  {
+   "text": "AMP KAI: from chapter 6, season 5",
+   "source": "shop.json",
+   "match": [
+    "AMP KAI",
+    "Introduced in Chapter 6, Season 5."
+   ]
+  },
+  {
+   "text": "Cozy Chomps: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Cozy Chomps: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "\"inDate\": \"2026-12-09T"
+   ]
+  },
+  {
+   "text": "Cozy Chomps: in the shop until dec 11 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "\"outDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Cozy Chomps: from chapter 2, season 3",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "Introduced in Chapter 2, Season 3."
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 V-Bucks, regular 10800",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: added dec 8 🆕",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Deadfire: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Deadfire: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"outDate\": \"2026-12-09T23:59:59"
+   ]
+  },
+  {
+   "text": "Deadfire: added dec 8 🆕",
+   "source": "shop.json",
+   "match": [
+    "Deadfire",
+    "\"inDate\": \"2026-12-08T"
+   ]
+  },
+  {
+   "text": "Deadfire: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-09T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Polar Patroller: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Polar Patroller: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "\"outDate\": \"2026-12-09T23:59:59"
+   ]
+  },
+  {
+   "text": "Polar Patroller: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-09T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Polar Patroller: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Polar Patroller",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "4,000",
+  "1,800",
+  "1,200",
+  "260 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,200 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 7, SEASON 2",
+  "ICE AND FIRE",
+  "IN THE SHOP UNTIL DEC 12 ⏰",
+  "FROM CHAPTER 6, SEASON 5",
+  "AMP KAI",
+  "IN THE SHOP UNTIL DEC 11 ⏰",
+  "FROM CHAPTER 2, SEASON 3",
+  "COZY CHOMPS",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "6,800 V-BUCKS BELOW REGULAR 🔥",
+  "ADDED DEC 8 🆕",
+  "GONNA HAVE MYSELF A TIME",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "DEADFIRE",
+  "FROM CHAPTER 2, SEASON 1",
+  "POLAR PATROLLER",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 9",
+  " "
+ ]
+}
