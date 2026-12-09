@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-09",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E2-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 8,
+   "said": "Y acaba de llegar Kai de amp… por mil ochocientas.",
+   "heard": "¡Y acaba de llegar Kaiden por 1.800!",
+   "match": 0.56
+  },
+  "size_mb": 13.4
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cuatro mil setecientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 4.700 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Kai Cenat… ¡de ocho mil doscientas a tres mil quinientas! Una locura.",
+   "heard": "Y el lote de Kaisenath de 8200 a 3500, una locura!",
+   "match": 0.59
+  },
+  {
+   "i": 2,
+   "said": "Ione, punk lunar… por ochocientas: llegó ayer y ya se va hoy.",
+   "heard": "Yone, Pank Lunar, por 800. Llegó ayer y ya se va hoy.",
+   "match": 0.75
+  },
+  {
+   "i": 3,
+   "said": "¡Fragmento oscuro! Un clásico… y se va hoy.",
+   "heard": "Pragmento oscuro, un clásico, y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "said": "Desde ayer en la tienda: Renegada… ochocientas.",
+   "heard": "Desde ayer en la tienda, renegada, ochocientas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Cubo encadenado, otro clásico… y se va hoy.",
+   "heard": "Cubo encadenado, otro clásico y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Monika, del capítulo siete… y se va hoy.",
+   "heard": "Mónica, del capítulo 7, y se va hoy!",
+   "match": 0.75
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer: el planeador Aerotransporte… mil doscientas.",
+   "heard": "Desde ayer el planeador aerotransporte, 1200!",
+   "match": 0.77
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Kai de amp… por mil ochocientas.",
+   "heard": "¡Y acaba de llegar Kaiden por 1.800!",
+   "match": 0.56
+  },
+  {
+   "i": 9,
+   "said": "Yuri, del capítulo siete… y se va hoy.",
+   "heard": "Yuri, del capítulo 7, y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Púnelme a te, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.75
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te puedes ahorrar cuatro mil setecientas monedas… mira esto.",
+   "seconds": 4.96,
+   "slot": 4.5,
+   "speed": 1.103,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Kai Cenat… ¡de ocho mil doscientas a tres mil quinientas! Una locura.",
+   "seconds": 5.4,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Ione, punk lunar… por ochocientas: llegó ayer y ya se va hoy.",
+   "seconds": 4.49,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "¡Fragmento oscuro! Un clásico… y se va hoy.",
+   "seconds": 3.56,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Desde ayer en la tienda: Renegada… ochocientas.",
+   "seconds": 3.84,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Cubo encadenado, otro clásico… y se va hoy.",
+   "seconds": 3.29,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Monika, del capítulo siete… y se va hoy.",
+   "seconds": 3.06,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Desde ayer: el planeador Aerotransporte… mil doscientas.",
+   "seconds": 4.32,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Y acaba de llegar Kai de amp… por mil ochocientas.",
+   "seconds": 2.95,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Yuri, del capítulo siete… y se va hoy.",
+   "seconds": 2.71,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}

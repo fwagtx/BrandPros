@@ -925,5 +925,34 @@
   "post_id": 459582149,
   "match": "Martes de estilo 🎨",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-09",
+  "at": "2026-12-08T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 9 de diciembre 🛒",
+  "experiment": "E2-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Kai Cenat",
+   "Ione punk lunar",
+   "Fragmento oscuro",
+   "Renegada",
+   "Cubo encadenado",
+   "Monika",
+   "Aerotransporte",
+   "KAI DE AMP",
+   "Yuri"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 460138649
  }
 ]
