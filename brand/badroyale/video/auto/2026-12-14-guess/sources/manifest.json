@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_126_Athena_Commando_M_AuroraGlow.json",
+   "source": "Epic cosmetics data for Liteshow",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Liteshow",
+   "fetched_utc": "2026-12-09T15:41:54Z"
+  },
+  {
+   "file": "CID_222_Athena_Commando_F_DarkViking.json",
+   "source": "Epic cosmetics data for Valkyrie",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Valkyrie",
+   "fetched_utc": "2026-12-09T15:41:54Z"
+  },
+  {
+   "file": "CID_250_Athena_Commando_M_EvilCowboy.json",
+   "source": "Epic cosmetics data for Deadfire",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Deadfire",
+   "fetched_utc": "2026-12-09T15:41:54Z"
+  }
+ ]
+}

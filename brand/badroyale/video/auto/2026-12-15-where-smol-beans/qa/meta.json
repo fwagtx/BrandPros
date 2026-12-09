@@ -1,0 +1,46 @@
+{
+ "duration": 14.7,
+ "caption": "#EpicPartner Where is Smol Beans in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Smol Beans is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Smol Beans"
+   ]
+  },
+  {
+   "text": "It is in the south of the island, nearest named location Pitcher's Pit",
+   "source": "map-labels.png",
+   "visual": "map pixel (923, 1217); nearest named POI by coordinates: Pitcher's Pit"
+  }
+ ],
+ "text": [
+  "SMOL BEANS",
+  "WHERE IS SMOL BEANS? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND SMOL",
+  "BEANS IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "SOUTH OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO PITCHER'S",
+  "PIT.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
