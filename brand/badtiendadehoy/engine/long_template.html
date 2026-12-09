@@ -116,12 +116,12 @@ if (MODE === 'thumb') {
   const order = [...B].map((b,i)=>({b,i})).sort((x,y)=>y.b.pct-x.b.pct).slice(0,3);
   const top = add(`<div class="abs" style="inset:0"></div>`);
   top.innerHTML = `<div class="abs" style="left:0;width:1920px;top:170px;text-align:center">${stack('MAYOR AHORRO', 110, 22, 'lime')}</div>` +
-    [1,0,2].map((r,j)=>{ const o=order[r]; if(!o) return ''; const w=[460,540,460][j], x=[180,690,1280][j], y=[400,340,440][j];
+    [1,0,2].map((r,j)=>{ const o=order[r]; if(!o) return ''; const w=[440,520,440][j], x=[190,700,1290][j], y=[390,330,420][j];
       return `<div class="abs pod" data-r="${r}" style="left:${x}px;top:${y}px;width:${w}px">
         <div class="card" style="position:relative;width:${w}px;height:${w}px"><img src="${o.b.img}"></div>
         <div class="num" style="position:absolute;left:-30px;top:-30px">${r+1}</div>
         <div style="margin-top:18px;text-align:center;width:${w}px"><div class="pill plime" style="font-size:46px;padding:8px 22px 12px">${o.b.pct}%</div>
-          <div style="margin-top:12px;color:#fff;font-weight:800;font-size:36px;line-height:1.1;text-shadow:0 3px 10px rgba(0,0,0,.6);overflow-wrap:anywhere">${o.b.name}</div></div></div>`; }).join('');
+          <div style="margin-top:12px;color:#fff;font-weight:800;font-size:${o.b.name.length>24?30:36}px;line-height:1.1;text-shadow:0 3px 10px rgba(0,0,0,.6);overflow-wrap:anywhere">${o.b.name}</div></div></div>`; }).join('');
 
   // ---------- outro
   const outro = add(`<div class="abs" style="inset:0"></div>`);

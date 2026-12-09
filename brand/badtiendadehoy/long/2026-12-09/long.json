@@ -1,0 +1,686 @@
+{
+ "shop_date": "2026-12-09",
+ "publish": "2026-12-09",
+ "publish_es": "9 de diciembre",
+ "bundles": [
+  {
+   "name": "Voy a pasármelo bomba",
+   "regular": 10800,
+   "price": 4000,
+   "save": 6800,
+   "pct": 63,
+   "count": 17,
+   "out": "2026-12-12",
+   "out_es": "12 de diciembre",
+   "new": false,
+   "img": "img/b00.png",
+   "outfits": [
+    "Eric Cartman",
+    "Butters Stotch",
+    "Kenny McCormick"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Eric Cartman",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Butters Stotch",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Kenny McCormick",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "Kyle Broflovski",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Stan Marsh",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Rana de Cartman",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Capa del Profesor Caos",
+     "rarity": "legendary"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Osocornio de la princesa Kenny",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Usada Pekora y Shirakami Fubuki",
+   "regular": 8200,
+   "price": 3400,
+   "save": 4800,
+   "pct": 59,
+   "count": 13,
+   "out": "2026-12-20",
+   "out_es": "20 de diciembre",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Usada Pekora",
+    "Shirakami Fubuki"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Conejito Nousagi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Cortazanahorias",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Pekoratuflas",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Voz de Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "Voz de Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Peko Rap",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Kai Cenat",
+   "regular": 8200,
+   "price": 3500,
+   "save": 4700,
+   "pct": 57,
+   "count": 10,
+   "out": "2026-12-12",
+   "out_es": "12 de diciembre",
+   "new": true,
+   "img": "img/b02.png",
+   "outfits": [
+    "Kai Cenat",
+    "KAI DE AMP"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Kai Cenat",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "KAI DE AMP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Air Jordan 4 Retro OG \"Bred\"",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Lil Cenat",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "Peligro de incendio",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Electrocutador de AMP",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "Pirocohete",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "AMP",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Lil' Uzi Vert",
+   "regular": 7100,
+   "price": 3200,
+   "save": 3900,
+   "pct": 55,
+   "count": 12,
+   "out": "2026-12-12",
+   "out_es": "12 de diciembre",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Lil Uzi Vert",
+    "Lil Uzi Vert de gira"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Lil Uzi Vert",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Lil Uzi Vert de gira",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Alas de Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Estrella de Lil Uzi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Hacha de Picco",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "XO Tour Llif3",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "What You Saying",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "Cuerdas de gira de Uzi",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Los Increíbles",
+   "regular": 7200,
+   "price": 3500,
+   "save": 3700,
+   "pct": 51,
+   "count": 11,
+   "out": "2026-12-11",
+   "out_es": "11 de diciembre",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Mr. Increíble",
+    "Mrs. Increíble",
+    "Frozono"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Mr. Increíble",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Mrs. Increíble",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Frozono",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Cabeza de omnidroide",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Recuerdo de taladro",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Escudo de Frozono",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "Omnigarra",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_7.png",
+     "name": "Taladro destructor",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Hielo y fuego",
+   "regular": 7200,
+   "price": 4000,
+   "save": 3200,
+   "pct": 44,
+   "count": 12,
+   "out": "2026-12-13",
+   "out_es": "13 de diciembre",
+   "new": true,
+   "img": "img/b05.png",
+   "outfits": [
+    "Daenerys Targaryen",
+    "Jon Snow",
+    "Rey de la noche"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Daenerys Targaryen",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Jon Snow",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Rey de la noche",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Huevos de dragón",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Espada de vidriagón",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Escudo de la casa Stark",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Garra",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Falx del Rey de la noche",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Escuadrón de emergencia",
+   "regular": 5000,
+   "price": 2000,
+   "save": 3000,
+   "pct": 60,
+   "count": 6,
+   "out": "2026-12-10",
+   "out_es": "10 de diciembre",
+   "new": false,
+   "img": "img/b06.png",
+   "outfits": [
+    "Cirujana de campo",
+    "Soldado salvavidas"
+   ],
+   "types": [
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Cirujana de campo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Soldado salvavidas",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Equipo de camilla",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Paquete de cuidados",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Línea de la muerte",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Aerotransporte",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "name": "The Boy y Drizzy",
+   "regular": 5300,
+   "price": 2800,
+   "save": 2500,
+   "pct": 47,
+   "count": 8,
+   "out": "2026-12-26",
+   "out_es": "26 de diciembre",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "The Boy",
+    "Drizzy"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "The Boy",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Drizzy",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "SINODA",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Daddy GOAT",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Burning Bridges",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "Cadena de búho",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "The 6",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_7.png",
+     "name": "The 6",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Aventura",
+   "regular": 4300,
+   "price": 2100,
+   "save": 2200,
+   "pct": 51,
+   "count": 6,
+   "out": "2026-12-10",
+   "out_es": "10 de diciembre",
+   "new": false,
+   "img": "img/b08.png",
+   "outfits": [
+    "Venturión",
+    "Ventura"
+   ],
+   "types": [
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Venturión",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Ventura",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Capa de Venturión",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Capa de Ventura",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "Alerón",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "Triunfo",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "name": "Capitana Hatsune Miku",
+   "regular": 4100,
+   "price": 2200,
+   "save": 1900,
+   "pct": 46,
+   "count": 6,
+   "out": "2026-12-14",
+   "out_es": "14 de diciembre",
+   "new": false,
+   "img": "img/b09.png",
+   "outfits": [
+    "Capitana Hatsune Miku"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Capitana Hatsune Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Tesoro de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Flotador de ancla de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Miku Miku ni Shite Ageru♪",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Voz de Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_5.png",
+     "name": "Voz de Miku",
+     "rarity": "icon"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "Voy a pasármelo bomba",
+  "Escuadrón de emergencia",
+  "Usada Pekora y Shirakami Fubuki"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Voy a pasármelo bomba. Trae diecisiete objetos, con Eric Cartman, Butters Stotch… y más. Por separado costaría diez mil ochocientas monedas… y el lote está en cuatro mil. ¡Te ahorras seis mil ochocientas! O sea, el sesenta y tres por ciento. Está disponible hasta el doce de diciembre."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Usada Pekora y Shirakami Fubuki. Son trece objetos en total, con Usada Pekora, Shirakami Fubuki… y más. Por separado costaría ocho mil doscientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras cuatro mil ochocientas! O sea, el cincuenta y nueve por ciento. Está disponible hasta el veinte de diciembre."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Kai Cenat. Trae diez objetos, con Kai Cenat, KAI DE AMP… y más. Por separado costaría ocho mil doscientas monedas… y el lote está en tres mil quinientas. ¡Te ahorras cuatro mil setecientas! O sea, el cincuenta y siete por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el doce de diciembre."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de Lil' Uzi Vert. Trae doce objetos, con Lil Uzi Vert, Lil Uzi Vert de gira… y más. Por separado costaría siete mil cien monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil novecientas! O sea, el cincuenta y cinco por ciento. Está disponible hasta el doce de diciembre."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Los Increíbles. Trae once objetos, con Mr. Increíble, Mrs. Increíble… y más. Por separado costaría siete mil doscientas monedas… y el lote está en tres mil quinientas. ¡Te ahorras tres mil setecientas! O sea, el cincuenta y uno por ciento. Está disponible hasta el once de diciembre."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Hielo y fuego. Trae doce objetos, con Daenerys Targaryen, Jon Snow… y más. Por separado costaría siete mil doscientas monedas… y el lote está en cuatro mil. ¡Te ahorras tres mil doscientas! O sea, el cuarenta y cuatro por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el trece de diciembre."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Escuadrón de emergencia. Trae seis objetos, con Cirujana de campo, Soldado salvavidas… y más. Por separado costaría cinco mil monedas… y el lote está en dos mil. ¡Te ahorras tres mil! O sea, el sesenta por ciento. Está disponible hasta el diez de diciembre."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de The Boy y Drizzy. Trae ocho objetos, con The Boy, Drizzy… y más. Por separado costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras dos mil quinientas! O sea, el cuarenta y siete por ciento. Está disponible hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Aventura. Trae seis objetos, con Venturión, Ventura… y más. Por separado costaría cuatro mil trescientas monedas… y el lote está en dos mil cien. ¡Te ahorras dos mil doscientas! O sea, el cincuenta y uno por ciento. Está disponible hasta el diez de diciembre."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Capitana Hatsune Miku. Trae seis objetos, con Capitana Hatsune Miku… y más. Por separado costaría cuatro mil cien monedas… y el lote está en dos mil doscientas. ¡Te ahorras mil novecientas! O sea, el cuarenta y seis por ciento. Está disponible hasta el catorce de diciembre."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Usada Pekora y Shirakami Fubuki. En segundo, Escuadrón de emergencia. ¡Y en primer lugar, Voy a pasármelo bomba, con el sesenta y tres por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD en la tienda. ¡Nos vemos!"
+  }
+ ]
+}
