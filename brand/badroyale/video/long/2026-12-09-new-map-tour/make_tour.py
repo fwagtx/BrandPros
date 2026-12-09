@@ -255,7 +255,7 @@ json.dump(L, open(os.path.join(HERE, "long.json"), "w"), indent=1, ensure_ascii=
 json.dump({"phrases": phrases}, open(os.path.join(HERE, "vo.json"), "w"), indent=1, ensure_ascii=False)
 yt = f"Every Place on the New Fortnite Map 🗺️ All {len(pois)} Spots, Full Tour (v{ver})"
 assert len(yt) <= 100, len(yt)
-pick = [mid, lone, close[1]]
+pick = [mid, lone]
 json.dump({"youtubeTitle": yt,
            "youtube": f"#EpicPartner The new Fortnite map is here 🗺️ version {ver} replaced all {last['count_before']} old places with {len(pois)} new spots. "
                       f"A full tour of all {len(named)} named locations and {len(single)} landmarks with real distances, every Infinite Ruins and Infinity Vault pinned, "
@@ -264,7 +264,7 @@ json.dump({"youtubeTitle": yt,
            "tags": ["fortnite", "fortnite map", "fortnite new map", "fortnite map tour", "fortnite locations", "fortnite infinite ruins", "fortnite infinity vault"],
            "thumb": {"lines": ["THE NEW"], "big": "MAP", "chip": f"ALL {len(pois)} SPOTS",
                      "pins": [list(W.px(p)) for p in pick],
-                     "focus": [sum(W.px(p)[0] for p in pick) / 3, sum(W.px(p)[1] for p in pick) / 3]}},
+                     "focus": [sum(W.px(p)[0] for p in pick) / len(pick), sum(W.px(p)[1] for p in pick) / len(pick)]}},
           open(os.path.join(HERE, "post.json"), "w"), indent=1, ensure_ascii=False)
 man = json.load(open(os.path.join(SRC, "manifest.json")))
 for f in ("map.json", "news.json", "build.json"):
