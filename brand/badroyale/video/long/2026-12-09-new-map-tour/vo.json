@@ -1,0 +1,474 @@
+{
+ "phrases": [
+  {
+   "text": "There's a brand new Fortnite map, and this is every place on it: 14 named locations, 14 landmarks, 8 Infinite Ruins and 6 Infinity Vaults.",
+   "pause": 0.25
+  },
+  {
+   "text": "That's 42 spots on the official map, with 30 different names.",
+   "pause": 0.25
+  },
+  {
+   "text": "Everything here comes straight from Epic's official map data and in-game news. Let's go!",
+   "pause": 0.4
+  },
+  {
+   "text": "First, what changed. Our daily snapshots of the official map show it: on December 6th, the game went from version 43.11 to version 44.00.",
+   "pause": 0.2,
+   "say": "First, what changed. Our daily snapshots of the official map show it: on December 6th, the game went from version 43 point 11 to version 44 point oh oh."
+  },
+  {
+   "text": "All 16 old places were gone, and 42 new spots took their place.",
+   "pause": 0.3
+  },
+  {
+   "text": "And here's how Epic's in-game news puts it.",
+   "pause": 0.2
+  },
+  {
+   "text": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!",
+   "pause": 0.2
+  },
+  {
+   "text": "Uncharted, so let's chart it.",
+   "pause": 0.4
+  },
+  {
+   "text": "Part one: the 14 named locations, clockwise from the north.",
+   "pause": 0.3
+  },
+  {
+   "text": "First up, Signal Summit, in the north of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Ripe Retreat.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Weeping Waters, about 440 meters to the south.",
+   "pause": 0.3
+  },
+  {
+   "text": "Next, Weeping Waters, in the north-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Slurp Station and Signal Summit.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Slurp Station, about 400 meters to the east.",
+   "pause": 0.3
+  },
+  {
+   "text": "Slurp Station is in the north-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Signal Summit.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Snow Abode, about 310 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Immobile Home, about 260 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Wallside Watch, about 680 meters to the south.",
+   "pause": 0.3
+  },
+  {
+   "text": "Then Wallside Watch, in the east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Rifted Relics and Burdies.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Wally's Repairs, about 340 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Rifted Relics, about 490 meters to the west.",
+   "pause": 0.3
+  },
+  {
+   "text": "After that, Rifted Relics, in the east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Wallside Watch and Pitcher's Pit.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Burdies, about 590 meters to the south-east.",
+   "pause": 0.3
+  },
+  {
+   "text": "Keep going and you hit Burdies, on the far south-east edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Pitcher's Pit and Wallside Watch.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: The Bad Turn, about 210 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Pitcher's Pit, about 420 meters to the west.",
+   "pause": 0.3
+  },
+  {
+   "text": "Next, Pitcher's Pit, in the south-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Burdies and Rifted Relics.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Carl's Castle, about 410 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Smol Beans, about 320 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Bluebell Bluffs, about 760 meters to the south-west.",
+   "pause": 0.3
+  },
+  {
+   "text": "Bluebell Bluffs is on the far south edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Hungry Heights and Pitcher's Pit.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Bluebell Cape, about 350 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Hungry Heights, about 610 meters to the north.",
+   "pause": 0.3
+  },
+  {
+   "text": "Then Hungry Heights, in the south-west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Flaming Fields and Bluebell Bluffs.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: The Hideaway, about 200 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Butter Barn, about 280 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Flaming Fields, about 560 meters to the west.",
+   "pause": 0.3
+  },
+  {
+   "text": "After that, Flaming Fields, in the west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Ruins Reef and Hungry Heights.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Ruins Reef, about 450 meters to the north.",
+   "pause": 0.3
+  },
+  {
+   "text": "Keep going and you hit Ruins Reef, in the west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Biters Bay and Flaming Fields.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Last Point, about 260 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Peely's Point, about 570 meters to the east.",
+   "pause": 0.3
+  },
+  {
+   "text": "Next, Peely's Point, in the north-west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Weeping Waters and Ruins Reef.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Big Bullseye, about 330 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Terra-Bull Tractors, about 330 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Biters Bay, about 610 meters to the north-west.",
+   "pause": 0.3
+  },
+  {
+   "text": "Biters Bay is in the north-west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Ruins Reef and Ripe Retreat.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Banana Sands, about 330 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next stop: Ripe Retreat, about 470 meters to the north-east.",
+   "pause": 0.3
+  },
+  {
+   "text": "Then Ripe Retreat, in the north-west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "Its closest neighbors are Biters Bay and Signal Summit.",
+   "pause": 0.25
+  },
+  {
+   "text": "Landmark nearby: Sunsoak Power Facility, about 280 meters away.",
+   "pause": 0.25
+  },
+  {
+   "text": "Quick one: if you're grabbing anything from the Item Shop, use code BAD. It really helps the channel.",
+   "pause": 0.4
+  },
+  {
+   "text": "Part two: the 14 landmarks.",
+   "pause": 0.3
+  },
+  {
+   "text": "First up, Snow Abode, in the north-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 310 meters from Slurp Station, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Immobile Home is in the north-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 260 meters from Slurp Station, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Then Wally's Repairs, in the east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 340 meters from Wallside Watch, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "After that, The Bad Turn, in the south-east of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 210 meters from Burdies, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Keep going and you hit Carl's Castle, on the far south edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 410 meters from Pitcher's Pit, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next, Big Bullseye, near the center of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 330 meters from Peely's Point, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Smol Beans is in the south of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 320 meters from Pitcher's Pit, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Then The Hideaway, in the south of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 200 meters from Hungry Heights, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "After that, Bluebell Cape, on the far south-west edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 350 meters from Bluebell Bluffs, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Keep going and you hit Butter Barn, in the south-west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 280 meters from Hungry Heights, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Next, Terra-Bull Tractors, in the west of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 330 meters from Peely's Point, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Last Point is on the far west edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 260 meters from Ruins Reef, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Then Banana Sands, on the far north-west edge of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 330 meters from Biters Bay, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "After that, Sunsoak Power Facility, in the north of the island.",
+   "pause": 0.2
+  },
+  {
+   "text": "It's about 280 meters from Ripe Retreat, the closest named location.",
+   "pause": 0.25
+  },
+  {
+   "text": "Part three: two names that show up again and again across the island.",
+   "pause": 0.3
+  },
+  {
+   "text": "There are 8 Infinite Ruins on the map, all pinned here.",
+   "pause": 0.2
+  },
+  {
+   "text": "The one closest to the middle of the island is about 230 meters from Peely's Point.",
+   "pause": 0.3
+  },
+  {
+   "text": "There are 6 Infinity Vaults on the map, all pinned here.",
+   "pause": 0.2
+  },
+  {
+   "text": "The one closest to the middle of the island is about 180 meters from Flaming Fields.",
+   "pause": 0.3
+  },
+  {
+   "text": "Part four: a quick drop guide, from the same map data.",
+   "pause": 0.3
+  },
+  {
+   "text": "The two named locations closest together are Biters Bay and Ruins Reef, about 390 meters apart.",
+   "pause": 0.2
+  },
+  {
+   "text": "Land at one, and you can rotate into the other fast.",
+   "pause": 0.3
+  },
+  {
+   "text": "The most isolated named location is Bluebell Bluffs. Its closest neighbor is about 610 meters away.",
+   "pause": 0.2
+  },
+  {
+   "text": "More room to loot before anyone shows up.",
+   "pause": 0.3
+  },
+  {
+   "text": "The two named locations farthest apart are Bluebell Bluffs and Signal Summit, about 2030 meters across the island.",
+   "pause": 0.3
+  },
+  {
+   "text": "And the named location closest to the middle of the island is Peely's Point.",
+   "pause": 0.3
+  },
+  {
+   "text": "Quick recap of all the named locations, clockwise from the north.",
+   "pause": 0.25
+  },
+  {
+   "text": "Signal Summit, Weeping Waters, Slurp Station,",
+   "pause": 0.2
+  },
+  {
+   "text": "Wallside Watch, Rifted Relics, Burdies,",
+   "pause": 0.2
+  },
+  {
+   "text": "Pitcher's Pit, Bluebell Bluffs, Hungry Heights,",
+   "pause": 0.2
+  },
+  {
+   "text": "Flaming Fields, Ruins Reef, Peely's Point,",
+   "pause": 0.2
+  },
+  {
+   "text": "Biters Bay, and Ripe Retreat.",
+   "pause": 0.2
+  },
+  {
+   "text": "That's every place on the new map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Where are you dropping first? Tell me in the comments!",
+   "pause": 0.4
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "pause": 0.25
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "pause": 0.6
+  }
+ ],
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "lang": "en-us",
+ "lead": 0.2,
+ "mode": "flow"
+}

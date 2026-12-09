@@ -1,0 +1,30 @@
+{
+ "via": "fortnite-api.com (mirror of Epic in-game data). Epic CDN and fortnite.com are blocked from cloud sessions.",
+ "files": [
+  {
+   "file": "news.json",
+   "source": "Epic in-game news feed (Battle Royale MOTDs)",
+   "url": "https://fortnite-api.com/v2/news",
+   "fetched_utc": "2026-12-09T11:14:00Z"
+  },
+  {
+   "file": "map.json",
+   "source": "Battle Royale map POI data",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-12-09T11:14:00Z"
+  },
+  {
+   "file": "build.json",
+   "source": "Current game build (version)",
+   "url": "https://fortnite-api.com/v2/aes",
+   "fetched_utc": "2026-12-09T11:14:00Z"
+  },
+  {
+   "file": "map-history.json",
+   "source": "Official map places and build per day 2026-10-28..2026-12-09",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-12-09T11:14:00Z",
+   "note": "fetched_utc is today's snapshot; older days are the saved daily snapshots in sources/history/"
+  }
+ ]
+}

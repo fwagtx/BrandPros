@@ -1,0 +1,1394 @@
+{
+ "title": "Every Place on the New Fortnite Map",
+ "map": "blank",
+ "caption": "#EpicPartner Every place on the new Fortnite map, straight from Epic's official map data. Use code BAD in the Item Shop.\n#Fortnite #FortniteMap",
+ "claims": [
+  {
+   "text": "42 places: 14 named, 14 single landmarks, 8 Infinite Ruins, 6 Infinity Vaults; 30 names",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Infinite Ruins",
+    "The Bad Turn",
+    "Wally's Repairs",
+    "Infinity Vault",
+    "Bluebell Bluffs",
+    "Snow Abode",
+    "Burdies",
+    "Biters Bay",
+    "Infinite Ruins",
+    "Ruins Reef",
+    "Immobile Home",
+    "Pitcher's Pit",
+    "Infinity Vault",
+    "Infinite Ruins",
+    "Big Bullseye",
+    "Ripe Retreat",
+    "Infinity Vault",
+    "The Hideaway",
+    "Flaming Fields",
+    "Terra-Bull Tractors",
+    "Butter Barn",
+    "Carl's Castle",
+    "Infinite Ruins",
+    "Wallside Watch",
+    "Hungry Heights",
+    "Slurp Station",
+    "Infinity Vault",
+    "Peely's Point",
+    "Infinite Ruins",
+    "Signal Summit",
+    "Sunsoak Power Facility",
+    "Bluebell Cape",
+    "Banana Sands",
+    "Weeping Waters",
+    "Infinity Vault",
+    "Infinite Ruins",
+    "Last Point",
+    "Infinite Ruins",
+    "Rifted Relics",
+    "Smol Beans",
+    "Infinite Ruins"
+   ],
+   "visual": "14 ids with .POI., 28 UnNamedPOI ids"
+  },
+  {
+   "text": "Game build is v44.00",
+   "source": "build.json",
+   "match": [
+    "Release-44.00"
+   ]
+  },
+  {
+   "text": "2026-12-06: 43.11 -> 44.00, 16 places before, 42 after, none kept",
+   "source": "map-history.json",
+   "match": [
+    "\"date\": \"2026-12-06\"",
+    "\"build\": \"44.00\"",
+    "\"count_before\": 16",
+    "\"count_after\": 42",
+    "Arlong Park",
+    "Baratie",
+    "Buggy's Beachhead",
+    "Busy Bay",
+    "Cursed Cavern",
+    "Giant's Battlefield",
+    "Henry",
+    "Lantern Landing",
+    "Loguetown",
+    "Nami's Tangerine Grove",
+    "Plunder Port",
+    "Rubber Resort",
+    "The $.$. Rocky",
+    "The Chest",
+    "The Salty Skull",
+    "Windmill Village"
+   ]
+  },
+  {
+   "text": "A New Era Begins Now news tile",
+   "source": "news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!"
+   ]
+  },
+  {
+   "text": "Signal Summit: named location, in the north of the island, closest Weeping Waters, then Ripe Retreat",
+   "source": "map.json",
+   "match": [
+    "Signal Summit",
+    "Weeping Waters",
+    "Ripe Retreat"
+   ],
+   "visual": "map pixel (983.2, 269.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Signal Summit to Weeping Waters: ~440 m south",
+   "source": "map.json",
+   "match": [
+    "Signal Summit",
+    "Weeping Waters"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Weeping Waters: named location, in the north-east of the island, closest Slurp Station, then Signal Summit",
+   "source": "map.json",
+   "match": [
+    "Weeping Waters",
+    "Slurp Station",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (1053.0, 554.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Weeping Waters to Slurp Station: ~400 m east",
+   "source": "map.json",
+   "match": [
+    "Weeping Waters",
+    "Slurp Station"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Slurp Station: named location, in the north-east of the island, closest Weeping Waters, then Signal Summit",
+   "source": "map.json",
+   "match": [
+    "Slurp Station",
+    "Weeping Waters",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (1313.7, 511.9); distances between official POI coordinates"
+  },
+  {
+   "text": "Snow Abode ~310 m from Slurp Station",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Slurp Station"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home ~260 m from Slurp Station",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Slurp Station"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Slurp Station to Wallside Watch: ~680 m south",
+   "source": "map.json",
+   "match": [
+    "Slurp Station",
+    "Wallside Watch"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Wallside Watch: named location, in the east of the island, closest Rifted Relics, then Burdies",
+   "source": "map.json",
+   "match": [
+    "Wallside Watch",
+    "Rifted Relics",
+    "Burdies"
+   ],
+   "visual": "map pixel (1482.7, 926.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs ~340 m from Wallside Watch",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Wallside Watch"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Wallside Watch to Rifted Relics: ~490 m west",
+   "source": "map.json",
+   "match": [
+    "Wallside Watch",
+    "Rifted Relics"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Rifted Relics: named location, in the east of the island, closest Wallside Watch, then Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Wallside Watch",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (1159.7, 939.0); distances between official POI coordinates"
+  },
+  {
+   "text": "Rifted Relics to Burdies: ~590 m south-east",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Burdies"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Burdies: named location, on the far south-east edge of the island, closest Pitcher's Pit, then Wallside Watch",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Pitcher's Pit",
+    "Wallside Watch"
+   ],
+   "visual": "map pixel (1388.4, 1251.2); distances between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn ~210 m from Burdies",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Burdies"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Burdies to Pitcher's Pit: ~420 m west",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Pitcher's Pit: named location, in the south-east of the island, closest Burdies, then Rifted Relics",
+   "source": "map.json",
+   "match": [
+    "Pitcher's Pit",
+    "Burdies",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1115.1, 1302.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle ~410 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans ~320 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Pitcher's Pit to Bluebell Bluffs: ~760 m south-west",
+   "source": "map.json",
+   "match": [
+    "Pitcher's Pit",
+    "Bluebell Bluffs"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Bluffs: named location, on the far south edge of the island, closest Hungry Heights, then Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Hungry Heights",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (696.4, 1579.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape ~350 m from Bluebell Bluffs",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Bluebell Bluffs"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Bluffs to Hungry Heights: ~610 m north",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Hungry Heights"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Hungry Heights: named location, in the south-west of the island, closest Flaming Fields, then Bluebell Bluffs",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Flaming Fields",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (695.8, 1173.6); distances between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway ~200 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn ~280 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Hungry Heights"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Hungry Heights to Flaming Fields: ~560 m west",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Flaming Fields"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Flaming Fields: named location, in the west of the island, closest Ruins Reef, then Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "Flaming Fields",
+    "Ruins Reef",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (334.4, 1085.0); distances between official POI coordinates"
+  },
+  {
+   "text": "Flaming Fields to Ruins Reef: ~450 m north",
+   "source": "map.json",
+   "match": [
+    "Flaming Fields",
+    "Ruins Reef"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Ruins Reef: named location, in the west of the island, closest Biters Bay, then Flaming Fields",
+   "source": "map.json",
+   "match": [
+    "Ruins Reef",
+    "Biters Bay",
+    "Flaming Fields"
+   ],
+   "visual": "map pixel (367.0, 790.2); distances between official POI coordinates"
+  },
+  {
+   "text": "Last Point ~260 m from Ruins Reef",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Ruins Reef"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Ruins Reef to Peely's Point: ~570 m east",
+   "source": "map.json",
+   "match": [
+    "Ruins Reef",
+    "Peely's Point"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Peely's Point: named location, in the north-west of the island, closest Weeping Waters, then Ruins Reef",
+   "source": "map.json",
+   "match": [
+    "Peely's Point",
+    "Weeping Waters",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (741.9, 762.7); distances between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye ~330 m from Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Peely's Point"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors ~330 m from Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Peely's Point"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Peely's Point to Biters Bay: ~610 m north-west",
+   "source": "map.json",
+   "match": [
+    "Peely's Point",
+    "Biters Bay"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Biters Bay: named location, in the north-west of the island, closest Ruins Reef, then Ripe Retreat",
+   "source": "map.json",
+   "match": [
+    "Biters Bay",
+    "Ruins Reef",
+    "Ripe Retreat"
+   ],
+   "visual": "map pixel (411.0, 534.5); distances between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands ~330 m from Biters Bay",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Biters Bay"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Biters Bay to Ripe Retreat: ~470 m north-east",
+   "source": "map.json",
+   "match": [
+    "Biters Bay",
+    "Ripe Retreat"
+   ],
+   "visual": "distance and compass bearing between official POI coordinates"
+  },
+  {
+   "text": "Ripe Retreat: named location, in the north-west of the island, closest Biters Bay, then Signal Summit",
+   "source": "map.json",
+   "match": [
+    "Ripe Retreat",
+    "Biters Bay",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (687.7, 388.9); distances between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility ~280 m from Ripe Retreat",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Ripe Retreat"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Snow Abode: landmark, in the north-east of the island, closest named Slurp Station ~310 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Slurp Station"
+   ],
+   "visual": "map pixel (1166.3, 372.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home: landmark, in the north-east of the island, closest named Slurp Station ~260 m",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Slurp Station"
+   ],
+   "visual": "map pixel (1298.6, 684.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs: landmark, in the east of the island, closest named Wallside Watch ~340 m",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Wallside Watch"
+   ],
+   "visual": "map pixel (1450.1, 701.0); distances between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn: landmark, in the south-east of the island, closest named Burdies ~210 m",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Burdies"
+   ],
+   "visual": "map pixel (1387.1, 1113.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle: landmark, on the far south edge of the island, closest named Pitcher's Pit ~410 m",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (1012.1, 1553.2); distances between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye: landmark, near the center of the island, closest named Peely's Point ~330 m",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Peely's Point"
+   ],
+   "visual": "map pixel (894.6, 916.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans: landmark, in the south of the island, closest named Pitcher's Pit ~320 m",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (922.7, 1216.6); distances between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway: landmark, in the south of the island, closest named Hungry Heights ~200 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (821.7, 1140.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape: landmark, on the far south-west edge of the island, closest named Bluebell Bluffs ~350 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (467.8, 1589.9); distances between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn: landmark, in the south-west of the island, closest named Hungry Heights ~280 m",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (509.0, 1163.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors: landmark, in the west of the island, closest named Peely's Point ~330 m",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Peely's Point"
+   ],
+   "visual": "map pixel (618.9, 944.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Last Point: landmark, on the far west edge of the island, closest named Ruins Reef ~260 m",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (200.8, 829.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands: landmark, on the far north-west edge of the island, closest named Biters Bay ~330 m",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Biters Bay"
+   ],
+   "visual": "map pixel (458.8, 324.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility: landmark, in the north of the island, closest named Ripe Retreat ~280 m",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Ripe Retreat"
+   ],
+   "visual": "map pixel (842.4, 487.4); distances between official POI coordinates"
+  },
+  {
+   "text": "8 Infinite Ruins landmarks; closest to middle ~230 m from Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Peely's Point"
+   ],
+   "visual": "count of POIs with that name; centroid of named locations as the middle"
+  },
+  {
+   "text": "6 Infinity Vault landmarks; closest to middle ~180 m from Flaming Fields",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Flaming Fields"
+   ],
+   "visual": "count of POIs with that name; centroid of named locations as the middle"
+  },
+  {
+   "text": "Closest named pair Biters Bay / Ruins Reef ~390 m",
+   "source": "map.json",
+   "match": [
+    "Biters Bay",
+    "Ruins Reef"
+   ],
+   "visual": "minimum over all named pairs"
+  },
+  {
+   "text": "Most isolated named location Bluebell Bluffs, nearest ~610 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs"
+   ],
+   "visual": "maximum nearest-neighbor distance over named locations"
+  },
+  {
+   "text": "Farthest named pair Bluebell Bluffs / Signal Summit ~2030 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Signal Summit"
+   ],
+   "visual": "maximum over all named pairs"
+  },
+  {
+   "text": "Closest named location to the middle: Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Peely's Point"
+   ],
+   "visual": "middle = centroid of the named locations"
+  },
+  {
+   "text": "Recap of the named locations",
+   "source": "map.json",
+   "match": [
+    "Signal Summit",
+    "Weeping Waters",
+    "Slurp Station",
+    "Wallside Watch",
+    "Rifted Relics",
+    "Burdies",
+    "Pitcher's Pit",
+    "Bluebell Bluffs",
+    "Hungry Heights",
+    "Flaming Fields",
+    "Ruins Reef",
+    "Peely's Point",
+    "Biters Bay",
+    "Ripe Retreat"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "v44.00 MAP TOUR",
+   "lines": [
+    "Every place on the",
+    "new Fortnite map"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "42",
+   "label": "spots on the official map"
+  },
+  {
+   "type": "stat",
+   "p": 3,
+   "chapter": "What changed",
+   "big": "v44.00",
+   "label": "new map since Dec 6th"
+  },
+  {
+   "type": "quote",
+   "p": 5,
+   "kicker": "IN-GAME NEWS",
+   "title": "A New Era Begins Now",
+   "lines": [
+    {
+     "p": 6,
+     "text": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 8,
+   "chapter": "14 named locations",
+   "kicker": "PART 1",
+   "lines": [
+    "The 14 named",
+    "locations"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 9,
+   "x": 983.2,
+   "y": 269.1,
+   "z": 1.35,
+   "name": "Signal Summit",
+   "sub": "Named location · in the north of the map",
+   "pins": [
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 12,
+   "x": 1053.0,
+   "y": 554.3,
+   "z": 1.35,
+   "name": "Weeping Waters",
+   "sub": "Named location · in the north-east of the map",
+   "pins": [
+    {
+     "x": 1053.0,
+     "y": 554.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 15,
+   "x": 1313.7,
+   "y": 511.9,
+   "z": 1.35,
+   "name": "Slurp Station",
+   "sub": "Named location · in the north-east of the map",
+   "pins": [
+    {
+     "x": 1313.7,
+     "y": 511.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 20,
+   "x": 1482.7,
+   "y": 926.6,
+   "z": 1.35,
+   "name": "Wallside Watch",
+   "sub": "Named location · in the east of the map",
+   "pins": [
+    {
+     "x": 1482.7,
+     "y": 926.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 24,
+   "x": 1159.7,
+   "y": 939.0,
+   "z": 1.35,
+   "name": "Rifted Relics",
+   "sub": "Named location · in the east of the map",
+   "pins": [
+    {
+     "x": 1159.7,
+     "y": 939.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 27,
+   "x": 1388.4,
+   "y": 1251.2,
+   "z": 1.35,
+   "name": "Burdies",
+   "sub": "Named location · on the far south-east edge of the map",
+   "pins": [
+    {
+     "x": 1388.4,
+     "y": 1251.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 31,
+   "x": 1115.1,
+   "y": 1302.1,
+   "z": 1.35,
+   "name": "Pitcher's Pit",
+   "sub": "Named location · in the south-east of the map",
+   "pins": [
+    {
+     "x": 1115.1,
+     "y": 1302.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 36,
+   "x": 696.4,
+   "y": 1579.3,
+   "z": 1.35,
+   "name": "Bluebell Bluffs",
+   "sub": "Named location · on the far south edge of the map",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 40,
+   "x": 695.8,
+   "y": 1173.6,
+   "z": 1.35,
+   "name": "Hungry Heights",
+   "sub": "Named location · in the south-west of the map",
+   "pins": [
+    {
+     "x": 695.8,
+     "y": 1173.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 45,
+   "x": 334.4,
+   "y": 1085.0,
+   "z": 1.35,
+   "name": "Flaming Fields",
+   "sub": "Named location · in the west of the map",
+   "pins": [
+    {
+     "x": 334.4,
+     "y": 1085.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 48,
+   "x": 367.0,
+   "y": 790.2,
+   "z": 1.35,
+   "name": "Ruins Reef",
+   "sub": "Named location · in the west of the map",
+   "pins": [
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 52,
+   "x": 741.9,
+   "y": 762.7,
+   "z": 1.35,
+   "name": "Peely's Point",
+   "sub": "Named location · in the north-west of the map",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 57,
+   "x": 411.0,
+   "y": 534.5,
+   "z": 1.35,
+   "name": "Biters Bay",
+   "sub": "Named location · in the north-west of the map",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 61,
+   "x": 687.7,
+   "y": 388.9,
+   "z": 1.35,
+   "name": "Ripe Retreat",
+   "sub": "Named location · in the north-west of the map",
+   "pins": [
+    {
+     "x": 687.7,
+     "y": 388.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 64
+  },
+  {
+   "type": "title",
+   "p": 65,
+   "chapter": "14 landmarks",
+   "kicker": "PART 2",
+   "lines": [
+    "The 14 landmarks"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 66,
+   "x": 1166.3,
+   "y": 372.4,
+   "z": 1.5,
+   "name": "Snow Abode",
+   "sub": "Landmark · in the north-east of the map",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 68,
+   "x": 1298.6,
+   "y": 684.6,
+   "z": 1.5,
+   "name": "Immobile Home",
+   "sub": "Landmark · in the north-east of the map",
+   "pins": [
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 70,
+   "x": 1450.1,
+   "y": 701.0,
+   "z": 1.5,
+   "name": "Wally's Repairs",
+   "sub": "Landmark · in the east of the map",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 72,
+   "x": 1387.1,
+   "y": 1113.3,
+   "z": 1.5,
+   "name": "The Bad Turn",
+   "sub": "Landmark · in the south-east of the map",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 74,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 1.5,
+   "name": "Carl's Castle",
+   "sub": "Landmark · on the far south edge of the map",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 76,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 1.5,
+   "name": "Big Bullseye",
+   "sub": "Landmark · near the center of the map",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 78,
+   "x": 922.7,
+   "y": 1216.6,
+   "z": 1.5,
+   "name": "Smol Beans",
+   "sub": "Landmark · in the south of the map",
+   "pins": [
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 80,
+   "x": 821.7,
+   "y": 1140.3,
+   "z": 1.5,
+   "name": "The Hideaway",
+   "sub": "Landmark · in the south of the map",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 82,
+   "x": 467.8,
+   "y": 1589.9,
+   "z": 1.5,
+   "name": "Bluebell Cape",
+   "sub": "Landmark · on the far south-west edge of the map",
+   "pins": [
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 84,
+   "x": 509.0,
+   "y": 1163.3,
+   "z": 1.5,
+   "name": "Butter Barn",
+   "sub": "Landmark · in the south-west of the map",
+   "pins": [
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 86,
+   "x": 618.9,
+   "y": 944.1,
+   "z": 1.5,
+   "name": "Terra-Bull Tractors",
+   "sub": "Landmark · in the west of the map",
+   "pins": [
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 88,
+   "x": 200.8,
+   "y": 829.1,
+   "z": 1.5,
+   "name": "Last Point",
+   "sub": "Landmark · on the far west edge of the map",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 90,
+   "x": 458.8,
+   "y": 324.4,
+   "z": 1.5,
+   "name": "Banana Sands",
+   "sub": "Landmark · on the far north-west edge of the map",
+   "pins": [
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 92,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 1.5,
+   "name": "Sunsoak Power Facility",
+   "sub": "Landmark · in the north of the map",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 94,
+   "chapter": "Infinite Ruins and Vaults",
+   "kicker": "PART 3",
+   "lines": [
+    "Infinite Ruins",
+    "& Infinity Vaults"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 95,
+   "x": 882.1,
+   "y": 931.3,
+   "z": 0.55,
+   "name": "8× Infinite Ruins",
+   "sub": "Landmarks · all over the map",
+   "pins": [
+    {
+     "x": 543.4,
+     "y": 658.2,
+     "label": ""
+    },
+    {
+     "x": 824.2,
+     "y": 1338.0,
+     "label": ""
+    },
+    {
+     "x": 959.5,
+     "y": 438.3,
+     "label": ""
+    },
+    {
+     "x": 526.5,
+     "y": 1368.4,
+     "label": ""
+    },
+    {
+     "x": 1274.2,
+     "y": 773.2,
+     "label": ""
+    },
+    {
+     "x": 888.0,
+     "y": 793.4,
+     "label": ""
+    },
+    {
+     "x": 770.1,
+     "y": 1026.8,
+     "label": ""
+    },
+    {
+     "x": 1270.8,
+     "y": 1053.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 97,
+   "x": 874.1,
+   "y": 1015.6,
+   "z": 0.55,
+   "name": "6× Infinity Vault",
+   "sub": "Landmarks · all over the map",
+   "pins": [
+    {
+     "x": 1432.0,
+     "y": 855.3,
+     "label": ""
+    },
+    {
+     "x": 1162.9,
+     "y": 1353.7,
+     "label": ""
+    },
+    {
+     "x": 456.2,
+     "y": 1079.0,
+     "label": ""
+    },
+    {
+     "x": 745.4,
+     "y": 1573.2,
+     "label": ""
+    },
+    {
+     "x": 1056.6,
+     "y": 399.9,
+     "label": ""
+    },
+    {
+     "x": 391.6,
+     "y": 832.5,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 99,
+   "chapter": "Drop guide",
+   "kicker": "PART 4",
+   "lines": [
+    "Drop guide"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 100,
+   "x": 389.0,
+   "y": 662.4,
+   "z": 1.1,
+   "name": "Closest pair",
+   "sub": "Biters Bay + Ruins Reef",
+   "pins": [
+    {
+     "x": 411.0,
+     "y": 534.5,
+     "label": ""
+    },
+    {
+     "x": 367.0,
+     "y": 790.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 102,
+   "x": 696.4,
+   "y": 1579.3,
+   "z": 1.3,
+   "name": "Bluebell Bluffs",
+   "sub": "Most isolated · on the far south edge of the map",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 104,
+   "x": 839.8,
+   "y": 924.2,
+   "z": 0.62,
+   "name": "Farthest apart",
+   "sub": "Bluebell Bluffs ↔ Signal Summit",
+   "pins": [
+    {
+     "x": 696.4,
+     "y": 1579.3,
+     "label": ""
+    },
+    {
+     "x": 983.2,
+     "y": 269.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 105,
+   "x": 741.9,
+   "y": 762.7,
+   "z": 1.3,
+   "name": "Peely's Point",
+   "sub": "Closest to the middle · in the north-west of the map",
+   "pins": [
+    {
+     "x": 741.9,
+     "y": 762.7,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 106,
+   "chapter": "Recap",
+   "kicker": "RECAP",
+   "lines": [
+    "All 14 named",
+    "locations"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 112,
+   "chapter": "Wrap-up",
+   "kicker": "WHERE ARE YOU DROPPING?",
+   "lines": [
+    "Which spot is",
+    "your new drop?"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 114
+  }
+ ]
+}
