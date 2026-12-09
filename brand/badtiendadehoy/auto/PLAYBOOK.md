@@ -77,7 +77,7 @@ English, La Tiendita Bad in Spanish, CodigoBad in Portuguese) are run by other s
 D = `date -u +%F` (the shop day).
 1. **Already posted?** `getScheduledPosts` (blogId 8343092, America/Chicago, D-1 00:00 to D 23:59). If TikTok, Instagram,
    Facebook, YouTube and Threads each have a post whose text contains `La tienda de Fortnite de hoy, <día> de <mes>`
-   for D, stop and log "shop already posted". If only some do, post just the missing ones at step 5.
+   for D, stop and log "shop already posted". If only some do, post just the missing ones at step 5. (A TikTok provider in ERROR may still have published: check `TKPO03` first, as in DAY run step 1.)
 2. `python3 brand/badtiendadehoy/auto/shop.py build D` (≈15 min; it waits for the live shop to turn over). It prints the
    cards, every voice line with what Whisper heard, the automatic checks and the review sheet path.
 3. **Review.** Read `brand/badtiendadehoy/shop/D/qa/review-sheet.png` and look hard: the intro shows the date, "la tienda de
@@ -133,6 +133,9 @@ P = `TZ=America/Chicago date +%F` (the publish day; the video goes out at 4:00 P
 1. Setup, then `getScheduledPosts` for yesterday and today (blogId 8343092): list any provider not PUBLISHED with its
    detailedStatus. A failed network is re-tried once with a post for just that network (`onepost.py only <posts.json> <network>`;
    re-host with ghmedia if the media link is gone).
+   **TikTok ERROR can still publish** (2026-12-09: 'Tiktok internal error', yet TikTok had the video, so the retry made a
+   duplicate). Before re-trying TikTok, pull `TKPO03` for that day and convert each video id to its time
+   (`datetime.fromtimestamp(id >> 32, UTC)`); a video within 10 min of the post time means it went out: don't re-try, log it.
 2. **Metrics.** `getAnalyticsDataByMetrics` for brand 8343092, last 10 days: TikTok posts (TKPO07 views, TKPO13 full-watch
    rate, TKPO15 avg time watched, TKPO08 likes, TKPO09 comments, TKPO10 shares), Instagram reels (IGRE23 views, IGRE30 skip
    rate, IGRE24 avg watch time, IGRE09 interactions, IGRE11 reach), YouTube (YTEV02 views, YTEV05 subscribers gained,

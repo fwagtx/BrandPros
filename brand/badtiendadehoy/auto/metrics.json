@@ -429,7 +429,7 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgTmBLvAzOP/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 133,
   "skip_rate": 59.7,
   "avg_watch_time": 15.385,
@@ -456,7 +456,7 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1980384592940945/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 7,
   "avg_time_watched": 2
  },
@@ -486,7 +486,7 @@
   "day": "2026-11-29",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713391070855351565",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -521,7 +521,7 @@
   "day": "2026-11-30",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgWKIr4BipA/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 157,
   "skip_rate": 53.3,
   "avg_watch_time": 7.611,
@@ -535,7 +535,7 @@
   "day": "2026-11-29",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgVX7QNB_t2/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 182,
   "skip_rate": 45.2,
   "avg_watch_time": 7.14,
@@ -548,7 +548,7 @@
   "day": "2026-11-29",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1167376899563260/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 135,
   "avg_time_watched": 3
  },
@@ -558,7 +558,7 @@
   "day": "2026-11-30",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1975598860490480/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 2,
   "avg_time_watched": 0
  },
@@ -601,10 +601,10 @@
   "day": "2026-11-29",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=cAhFPgxBJKg",
-  "as_of": "2026-12-08",
-  "views": 768,
+  "as_of": "2026-12-09",
+  "views": 571,
   "avg_view_duration": 11,
-  "likes": 6
+  "likes": 4
  },
  {
   "key": "spot:2026-11-29|youtube",
@@ -612,7 +612,7 @@
   "day": "2026-11-29",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=-dbPm7AGgK4",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1126,
   "avg_view_duration": 8,
   "likes": 7
@@ -623,7 +623,7 @@
   "day": "2026-11-30",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=1Tk5qN_SDW8",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 651,
   "avg_view_duration": 11,
   "likes": 2
@@ -634,7 +634,7 @@
   "day": "2026-11-30",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgX8pE0S0-6/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 111,
   "skip_rate": 54,
   "avg_watch_time": 6.228,
@@ -647,7 +647,7 @@
   "day": "2026-12-01",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgYuzwCg8RH/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 30,
   "skip_rate": 51.7,
   "avg_watch_time": 8.969,
@@ -661,7 +661,7 @@
   "day": "2026-11-30",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1187907297150869/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 6,
   "avg_time_watched": 4
  },
@@ -685,7 +685,7 @@
   "day": "2026-12-02",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgbTuVpM9-P/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 108,
   "skip_rate": 44.1,
   "avg_watch_time": 9.858,
@@ -698,7 +698,7 @@
   "day": "2026-12-01",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgahZnBJwzs/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 115,
   "skip_rate": 39.6,
   "avg_watch_time": 7.756,
@@ -711,8 +711,8 @@
   "day": "2026-12-02",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1534895908691531/",
-  "as_of": "2026-12-08",
-  "views": 13,
+  "as_of": "2026-12-09",
+  "views": 14,
   "avg_time_watched": 2
  },
  {
@@ -721,7 +721,7 @@
   "day": "2026-12-01",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1170469062206037/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 191,
   "avg_time_watched": 6
  },
@@ -731,8 +731,8 @@
   "day": "2026-12-01",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1005156772664991/",
-  "as_of": "2026-12-08",
-  "views": 31,
+  "as_of": "2026-12-09",
+  "views": 32,
   "avg_time_watched": 6
  },
  {
@@ -741,7 +741,7 @@
   "day": "2026-12-02",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7714502819008580878",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 2,
   "likes": 0
  },
@@ -751,7 +751,7 @@
   "day": "2026-12-01",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7714389526889630989",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -761,7 +761,7 @@
   "day": "2026-12-01",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7714131435375971598",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -771,7 +771,7 @@
   "day": "2026-11-30",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7714018600713063693",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -781,7 +781,7 @@
   "day": "2026-11-30",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713760605995388174",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -791,7 +791,7 @@
   "day": "2026-11-29",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7713647328309071118",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -1013,7 +1013,7 @@
   "day": "2026-12-02",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgdGMZAuHZC",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 159,
   "skip_rate": 39.9,
   "avg_watch_time": 8.447,
@@ -1026,7 +1026,7 @@
   "day": "2026-12-02",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1444917680963327",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 3,
   "avg_time_watched": 8
  },
@@ -1036,7 +1036,7 @@
   "day": "2026-12-02",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7714760472846732557",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -1082,7 +1082,7 @@
   "day": "2026-12-04",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DggcwYlho9h",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 118,
   "skip_rate": 43.9,
   "avg_watch_time": 7.086,
@@ -1095,7 +1095,7 @@
   "day": "2026-12-03",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/Dgf105sBRwv",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 106,
   "skip_rate": 57,
   "avg_watch_time": 6.205,
@@ -1109,7 +1109,7 @@
   "day": "2026-12-03",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgfrIGtA3LO",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 144,
   "skip_rate": 43.2,
   "avg_watch_time": 8.279,
@@ -1122,8 +1122,8 @@
   "day": "2026-12-04",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1140360895442715",
-  "as_of": "2026-12-08",
-  "views": 21,
+  "as_of": "2026-12-09",
+  "views": 22,
   "avg_time_watched": 3
  },
  {
@@ -1132,7 +1132,7 @@
   "day": "2026-12-03",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1119830224219459",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 12,
   "avg_time_watched": 2,
   "note": "make-up shop post at 1:00 PM CST (not a spot)"
@@ -1143,8 +1143,8 @@
   "day": "2026-12-03",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2734248167029566",
-  "as_of": "2026-12-08",
-  "views": 31,
+  "as_of": "2026-12-09",
+  "views": 32,
   "avg_time_watched": 6
  },
  {
@@ -1153,7 +1153,7 @@
   "day": "2026-12-04",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715243680340266253",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1163,7 +1163,7 @@
   "day": "2026-12-03",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715156342213823757",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0,
   "note": "make-up shop post at 1:00 PM CST (not a spot)"
@@ -1174,7 +1174,7 @@
   "day": "2026-12-03",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715131815798820109",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1242,7 +1242,7 @@
   "day": "2026-12-05",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgjL1ajBUC6",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 18,
   "skip_rate": 75,
   "avg_watch_time": 4.373,
@@ -1255,7 +1255,7 @@
   "day": "2026-12-04",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgiP8W8hK0X",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 122,
   "skip_rate": 36,
   "avg_watch_time": 8.823,
@@ -1268,8 +1268,8 @@
   "day": "2026-12-05",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1534300055471383",
-  "as_of": "2026-12-08",
-  "views": 16,
+  "as_of": "2026-12-09",
+  "views": 18,
   "avg_time_watched": 5
  },
  {
@@ -1278,7 +1278,7 @@
   "day": "2026-12-04",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1390140813045989",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 12,
   "avg_time_watched": 2
  },
@@ -1288,7 +1288,7 @@
   "day": "2026-12-05",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715637929921596685",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1298,7 +1298,7 @@
   "day": "2026-12-04",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715503016777927949",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1308,7 +1308,7 @@
   "day": "2026-12-05",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgjL130BvGz",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": null,
   "replies": null,
   "likes": null
@@ -1355,7 +1355,7 @@
   "day": "2026-12-06",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DglmU5rtFWq",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 136,
   "skip_rate": 42.6,
   "avg_watch_time": 9.271,
@@ -1368,7 +1368,7 @@
   "day": "2026-12-05",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/Dgk0nDmh7Nk",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 139,
   "skip_rate": 40.9,
   "avg_watch_time": 8.576,
@@ -1381,9 +1381,9 @@
   "day": "2026-12-06",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1184018517449636",
-  "as_of": "2026-12-08",
-  "views": 62,
-  "avg_time_watched": 6
+  "as_of": "2026-12-09",
+  "views": 67,
+  "avg_time_watched": 5
  },
  {
   "key": "spot:2026-12-05|facebook",
@@ -1391,7 +1391,7 @@
   "day": "2026-12-05",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1449005570769257",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 41,
   "avg_time_watched": 6
  },
@@ -1401,7 +1401,7 @@
   "day": "2026-12-06",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715985842203806990",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1411,7 +1411,7 @@
   "day": "2026-12-05",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7715873905130343710",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1421,7 +1421,7 @@
   "day": "2026-12-06",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DglmVy0MkF5",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 7,
   "replies": null,
   "likes": 1
@@ -1432,7 +1432,7 @@
   "day": "2026-12-05",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/Dgk9C3miIkn",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 2,
   "replies": null,
   "likes": null
@@ -1443,7 +1443,7 @@
   "day": "2026-12-05",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/Dgk0n82zAOL",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": null,
   "replies": null,
   "likes": null
@@ -1468,12 +1468,12 @@
   "day": "2026-12-07",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgoVoCnRH51",
-  "as_of": "2026-12-08",
-  "views": 134,
-  "skip_rate": 36.7,
-  "avg_watch_time": 10.836,
+  "as_of": "2026-12-09",
+  "views": 135,
+  "skip_rate": 37.2,
+  "avg_watch_time": 10.76,
   "interactions": 6,
-  "reach": 117
+  "reach": 118
  },
  {
   "key": "spot:2026-12-06|instagram",
@@ -1481,7 +1481,7 @@
   "day": "2026-12-06",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgnZbG-h3Tr",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 125,
   "skip_rate": 37.7,
   "avg_watch_time": 11.205,
@@ -1494,8 +1494,8 @@
   "day": "2026-12-07",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1497121128982940",
-  "as_of": "2026-12-08",
-  "views": 34,
+  "as_of": "2026-12-09",
+  "views": 41,
   "avg_time_watched": 3
  },
  {
@@ -1504,7 +1504,7 @@
   "day": "2026-12-06",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1911797076644611",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 187,
   "avg_time_watched": 4
  },
@@ -1514,7 +1514,7 @@
   "day": "2026-12-07",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7716380558770670862",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "likes": 0
  },
@@ -1524,7 +1524,7 @@
   "day": "2026-12-06",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7716244991546363149",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1534,7 +1534,7 @@
   "day": "2026-12-07",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgoVonjg4Uu",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 13,
   "replies": null,
   "likes": null
@@ -1545,7 +1545,7 @@
   "day": "2026-12-06",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/Dgnh1teismE",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "replies": null,
   "likes": null
@@ -1556,7 +1556,7 @@
   "day": "2026-12-06",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgnZchzI9Ir",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 3,
   "replies": null,
   "likes": null
@@ -1623,7 +1623,7 @@
   "day": "2026-12-07",
   "network": "all",
   "url": null,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "tiktok": 0,
   "instagram": 2,
   "youtube": 20,
@@ -1637,7 +1637,7 @@
   "day": "2026-12-04",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=obZ5hba3mnU",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 323,
   "avg_view_duration": 10,
   "likes": 5
@@ -1648,7 +1648,7 @@
   "day": "2026-12-03",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=pVZviGsdyaw",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 627,
   "avg_view_duration": 10,
   "likes": 4
@@ -1659,7 +1659,7 @@
   "day": "2026-12-03",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=yBFy79FawbE",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1008,
   "avg_view_duration": 8,
   "likes": 6
@@ -1670,7 +1670,7 @@
   "day": "2026-12-02",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=qYxINyKnioo",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 4,
   "avg_view_duration": 2,
   "likes": 0
@@ -1681,7 +1681,7 @@
   "day": "2026-12-02",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=PMcrt73Xqgw",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1008,
   "avg_view_duration": 9,
   "likes": 9
@@ -1692,7 +1692,7 @@
   "day": "2026-12-02",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=7_E0NkRLqa0",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 599,
   "avg_view_duration": 12,
   "likes": 6
@@ -1703,7 +1703,7 @@
   "day": "2026-12-01",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=-uO_9Bo3nKk",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1148,
   "avg_view_duration": 9,
   "likes": 15
@@ -1714,7 +1714,7 @@
   "day": "2026-12-01",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=auHefSL0GEg",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 903,
   "avg_view_duration": 14,
   "likes": 9
@@ -1725,7 +1725,7 @@
   "day": "2026-11-30",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=J98ZQwx2lJA",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 954,
   "avg_view_duration": 7,
   "likes": 4
@@ -1736,12 +1736,12 @@
   "day": "2026-12-08",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/Dgqv8p_hmxx",
-  "as_of": "2026-12-08",
-  "views": 130,
-  "skip_rate": 37.8,
-  "avg_watch_time": 10.053,
+  "as_of": "2026-12-09",
+  "views": 133,
+  "skip_rate": 36.9,
+  "avg_watch_time": 9.897,
   "interactions": 5,
-  "reach": 122
+  "reach": 125
  },
  {
   "key": "spot:2026-12-07|instagram",
@@ -1749,12 +1749,12 @@
   "day": "2026-12-07",
   "network": "instagram",
   "url": "https://www.instagram.com/reel/DgqLRz_hc29",
-  "as_of": "2026-12-08",
-  "views": 1197,
-  "skip_rate": 37.4,
-  "avg_watch_time": 10.554,
+  "as_of": "2026-12-09",
+  "views": 1203,
+  "skip_rate": 37.5,
+  "avg_watch_time": 10.616,
   "interactions": 254,
-  "reach": 1061
+  "reach": 1064
  },
  {
   "key": "shop:2026-12-07|youtube",
@@ -1762,7 +1762,7 @@
   "day": "2026-12-07",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=UH6q43f-Vmo",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 294,
   "avg_view_duration": 9,
   "likes": 3
@@ -1773,7 +1773,7 @@
   "day": "2026-12-06",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=qZNz8RqPOEY",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 885,
   "avg_view_duration": 7,
   "likes": 4
@@ -1784,7 +1784,7 @@
   "day": "2026-12-06",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=QGMdA-sl998",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 959,
   "avg_view_duration": 15,
   "likes": 3
@@ -1795,7 +1795,7 @@
   "day": "2026-12-05",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=h301U-BN7CI",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "avg_view_duration": 57,
   "likes": 0
@@ -1806,7 +1806,7 @@
   "day": "2026-12-05",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=m9x7P2PCDuY",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 884,
   "avg_view_duration": 7,
   "likes": 9
@@ -1817,7 +1817,7 @@
   "day": "2026-12-05",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=UUxJnFdri74",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 903,
   "avg_view_duration": 8,
   "likes": 5
@@ -1828,7 +1828,7 @@
   "day": "2026-12-04",
   "network": "youtube",
   "url": "https://www.youtube.com/watch?v=g7oL8-xPuk0",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1004,
   "avg_view_duration": 9,
   "likes": 7
@@ -1839,9 +1839,9 @@
   "day": "2026-12-08",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/2373639260049089",
-  "as_of": "2026-12-08",
-  "views": 14,
-  "avg_time_watched": 7
+  "as_of": "2026-12-09",
+  "views": 46,
+  "avg_time_watched": 4
  },
  {
   "key": "spot:2026-12-07|facebook",
@@ -1849,9 +1849,9 @@
   "day": "2026-12-07",
   "network": "facebook",
   "url": "https://www.facebook.com/reel/1010599255455271",
-  "as_of": "2026-12-08",
-  "views": 86,
-  "avg_time_watched": 3
+  "as_of": "2026-12-09",
+  "views": 90,
+  "avg_time_watched": 4
  },
  {
   "key": "shop:2026-12-08|tiktok",
@@ -1859,8 +1859,8 @@
   "day": "2026-12-08",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7716728068768861454",
-  "as_of": "2026-12-08",
-  "views": 0,
+  "as_of": "2026-12-09",
+  "views": 3,
   "likes": 0
  },
  {
@@ -1869,7 +1869,7 @@
   "day": "2026-12-07",
   "network": "tiktok",
   "url": "https://www.tiktok.com/@codigo.bad/video/7716645401037753614",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 0,
   "likes": 0
  },
@@ -1879,8 +1879,8 @@
   "day": "2026-12-08",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/Dgqv9AEThXx",
-  "as_of": "2026-12-08",
-  "views": null,
+  "as_of": "2026-12-09",
+  "views": 2,
   "replies": null,
   "likes": null
  },
@@ -1890,8 +1890,8 @@
   "day": "2026-12-07",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgqLSg_z3fe",
-  "as_of": "2026-12-08",
-  "views": 2,
+  "as_of": "2026-12-09",
+  "views": 3,
   "replies": null,
   "likes": null
  },
@@ -1901,7 +1901,7 @@
   "day": "2026-12-07",
   "network": "threads",
   "url": "https://www.threads.com/@usacodigobad/post/DgqD6vGCucV",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "views": 1,
   "replies": null,
   "likes": null
@@ -1912,10 +1912,134 @@
   "day": "2026-12-08",
   "network": "all",
   "url": null,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
+  "tiktok": 0,
+  "instagram": 2,
+  "youtube": 22,
+  "facebook": null,
+  "threads": 0,
+  "note": "raw evolution values as Metricool returned them (TKEV07, IGEV01, YTEV01, FBEV17, THEV01)"
+ },
+ {
+  "key": "shop:2026-12-09|instagram",
+  "kind": "shop",
+  "day": "2026-12-09",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgtfH6bT-cE",
+  "as_of": "2026-12-09",
+  "views": 127,
+  "skip_rate": 36,
+  "avg_watch_time": 11.903,
+  "interactions": 3,
+  "reach": 112
+ },
+ {
+  "key": "spot:2026-12-08|instagram",
+  "kind": "spot",
+  "day": "2026-12-08",
+  "network": "instagram",
+  "url": "https://www.instagram.com/reel/DgsjEjQqfdg",
+  "as_of": "2026-12-09",
+  "views": 110,
+  "skip_rate": 43.4,
+  "avg_watch_time": 6.878,
+  "interactions": 3,
+  "reach": 99
+ },
+ {
+  "key": "shop:2026-12-09|facebook",
+  "kind": "shop",
+  "day": "2026-12-09",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/1688197976316842",
+  "as_of": "2026-12-09",
+  "views": 9,
+  "avg_time_watched": 7
+ },
+ {
+  "key": "spot:2026-12-08|facebook",
+  "kind": "spot",
+  "day": "2026-12-08",
+  "network": "facebook",
+  "url": "https://www.facebook.com/reel/2451737208927796",
+  "as_of": "2026-12-09",
+  "views": 190,
+  "avg_time_watched": 4
+ },
+ {
+  "key": "shop:2026-12-09|tiktok",
+  "kind": "shop",
+  "day": "2026-12-09",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7717128632539319565",
+  "as_of": "2026-12-09",
+  "views": 0,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-12-09|tiktok",
+  "kind": "shop",
+  "day": "2026-12-09",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7717122444112219405",
+  "as_of": "2026-12-09",
+  "views": 0,
+  "likes": 0,
+  "note": "duplicate: Metricool reported 'Tiktok internal error' for post 460138649 but TikTok published it at 02:16 UTC; the 02:40 retry (7717128632539319565) is the second copy"
+ },
+ {
+  "key": "spot:2026-12-08|tiktok",
+  "kind": "spot",
+  "day": "2026-12-08",
+  "network": "tiktok",
+  "url": "https://www.tiktok.com/@codigo.bad/video/7716987349405633822",
+  "as_of": "2026-12-09",
+  "views": 1,
+  "likes": 0
+ },
+ {
+  "key": "shop:2026-12-09|threads",
+  "kind": "shop",
+  "day": "2026-12-09",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgtfENTqptW",
+  "as_of": "2026-12-09",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "threads:2026-12-08|threads",
+  "kind": "threads",
+  "day": "2026-12-08",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgsoAV1lxKz",
+  "as_of": "2026-12-09",
+  "views": null,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "spot:2026-12-08|threads",
+  "kind": "spot",
+  "day": "2026-12-08",
+  "network": "threads",
+  "url": "https://www.threads.com/@usacodigobad/post/DgsjHmrv84F",
+  "as_of": "2026-12-09",
+  "views": 1,
+  "replies": null,
+  "likes": null
+ },
+ {
+  "key": "followers:2026-12-09",
+  "kind": "followers",
+  "day": "2026-12-09",
+  "network": "all",
+  "url": null,
+  "as_of": "2026-12-09",
   "tiktok": null,
   "instagram": null,
-  "youtube": 22,
+  "youtube": 24,
   "facebook": 0,
   "threads": null,
   "note": "raw evolution values as Metricool returned them (TKEV07, IGEV01, YTEV01, FBEV17, THEV01)"

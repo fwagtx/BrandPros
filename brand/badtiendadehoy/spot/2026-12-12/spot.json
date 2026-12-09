@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-12",
+ "day_es": "12 de diciembre",
+ "name": "Hielo y fuego",
+ "regular": 7200,
+ "price": 4000,
+ "save": 3200,
+ "pct": 44,
+ "count": 12,
+ "out": "2026-12-13",
+ "out_es": "13 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Daenerys Targaryen",
+  "Jon Snow"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Hielo y fuego? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae doce objetos, con Daenerys Targaryen, Jon Snow… y más. Por separado costaría siete mil doscientas monedas… y el lote está en cuatro mil. ¡Te ahorras el cuarenta y cuatro por ciento! Está en la tienda hasta el trece de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-09"
+}
