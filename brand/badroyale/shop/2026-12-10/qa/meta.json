@@ -1,0 +1,238 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 10): Master Chief for 2,600 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "263 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 263"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Master Chief Bundle: 2600 V-Bucks, regular 4000",
+   "source": "shop.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"inDate\": \"2026-12-10T"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: 1,400 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"regularPrice\": 4000",
+    "\"finalPrice\": 2600"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: from chapter 2, season 5",
+   "source": "shop.json",
+   "match": [
+    "Master Chief Bundle",
+    "Introduced in Chapter 2, Season 5."
+   ]
+  },
+  {
+   "text": "Soul: 1600 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Soul",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Soul: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Soul",
+    "\"inDate\": \"2026-12-10T"
+   ]
+  },
+  {
+   "text": "Soul: from chapter 7, season 3",
+   "source": "shop.json",
+   "match": [
+    "Soul",
+    "Introduced in Chapter 7, Season 3."
+   ]
+  },
+  {
+   "text": "Soul: phantom blade zero set",
+   "source": "shop.json",
+   "match": [
+    "Soul",
+    "Phantom Blade Zero"
+   ]
+  },
+  {
+   "text": "Dylan Faden: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Dylan Faden",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Dylan Faden: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Dylan Faden",
+    "\"inDate\": \"2026-12-10T"
+   ]
+  },
+  {
+   "text": "Dylan Faden: from chapter 7, season 3",
+   "source": "shop.json",
+   "match": [
+    "Dylan Faden",
+    "Introduced in Chapter 7, Season 3."
+   ]
+  },
+  {
+   "text": "Dylan Faden: control resonant set",
+   "source": "shop.json",
+   "match": [
+    "Dylan Faden",
+    "CONTROL Resonant"
+   ]
+  },
+  {
+   "text": "Red Knight: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Red Knight: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Red Knight: fort knights set",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Fort Knights"
+   ]
+  },
+  {
+   "text": "Steelsight: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Steelsight: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "\"outDate\": \"2026-12-10T23:59:59"
+   ]
+  },
+  {
+   "text": "Steelsight: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-10T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Steelsight: og · chapter 1, season 3 🔥",
+   "source": "shop.json",
+   "match": [
+    "Steelsight",
+    "Introduced in Chapter 1, Season 3."
+   ]
+  },
+  {
+   "text": "Venturion: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Venturion",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Venturion: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Venturion",
+    "\"outDate\": \"2026-12-10T23:59:59"
+   ]
+  },
+  {
+   "text": "Venturion: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-10T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Venturion: og · chapter 1, season 4 🔥",
+   "source": "shop.json",
+   "match": [
+    "Venturion",
+    "Introduced in Chapter 1, Season 4."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,600",
+  "1,600",
+  "1,500",
+  "263 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "1,400 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 2, SEASON 5",
+  "MASTER CHIEF",
+  "FROM CHAPTER 7, SEASON 3",
+  "PHANTOM BLADE ZERO SET",
+  "SOUL",
+  "CONTROL RESONANT SET",
+  "DYLAN FADEN",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "FORT KNIGHTS SET",
+  "RED KNIGHT",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 3 🔥",
+  "STEELSIGHT",
+  "OG · CHAPTER 1, SEASON 4 🔥",
+  "VENTURION",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 10",
+  " "
+ ]
+}

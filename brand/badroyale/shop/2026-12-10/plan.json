@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-10",
+ "dateLabel": "dec 10",
+ "offers": 263,
+ "picks": [
+  {
+   "key": "Master_Chief_Bundle",
+   "name": "Master Chief Bundle",
+   "kind": "bundle",
+   "final": 2600,
+   "regular": 4000,
+   "in": "2026-12-10",
+   "out": "2026-12-14",
+   "c1": "2f4456",
+   "c2": "2a465b",
+   "count": 5,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "1,400 V-Bucks below regular 🔥",
+    "from chapter 2, season 5"
+   ],
+   "claims": [
+    {
+     "text": "Master Chief Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Master Chief Bundle",
+      "\"inDate\": \"2026-12-10T"
+     ]
+    },
+    {
+     "text": "Master Chief Bundle: 1,400 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Master Chief Bundle",
+      "\"regularPrice\": 4000",
+      "\"finalPrice\": 2600"
+     ]
+    },
+    {
+     "text": "Master Chief Bundle: from chapter 2, season 5",
+     "source": "shop.json",
+     "match": [
+      "Master Chief Bundle",
+      "Introduced in Chapter 2, Season 5."
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_SubtleSilly",
+   "name": "Soul",
+   "kind": "outfit",
+   "final": 1600,
+   "regular": 1600,
+   "in": "2026-12-10",
+   "out": "2026-12-14",
+   "c1": "adc3e2",
+   "c2": "45638d",
+   "count": 3,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 3",
+    "phantom blade zero set"
+   ],
+   "claims": [
+    {
+     "text": "Soul: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Soul",
+      "\"inDate\": \"2026-12-10T"
+     ]
+    },
+    {
+     "text": "Soul: from chapter 7, season 3",
+     "source": "shop.json",
+     "match": [
+      "Soul",
+      "Introduced in Chapter 7, Season 3."
+     ]
+    },
+    {
+     "text": "Soul: phantom blade zero set",
+     "source": "shop.json",
+     "match": [
+      "Soul",
+      "Phantom Blade Zero"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_NoonDoctor",
+   "name": "Dylan Faden",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-10",
+   "out": "2026-12-14",
+   "c1": "adc3e2",
+   "c2": "45638d",
+   "count": 1,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 3",
+    "control resonant set"
+   ],
+   "claims": [
+    {
+     "text": "Dylan Faden: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Dylan Faden",
+      "\"inDate\": \"2026-12-10T"
+     ]
+    },
+    {
+     "text": "Dylan Faden: from chapter 7, season 3",
+     "source": "shop.json",
+     "match": [
+      "Dylan Faden",
+      "Introduced in Chapter 7, Season 3."
+     ]
+    },
+    {
+     "text": "Dylan Faden: control resonant set",
+     "source": "shop.json",
+     "match": [
+      "Dylan Faden",
+      "CONTROL Resonant"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_034_Athena_Commando_F_Medieval",
+   "name": "Red Knight",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-08",
+   "out": "2026-12-14",
+   "c1": "960100",
+   "c2": "660101",
+   "count": 2,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "fort knights set"
+   ],
+   "claims": [
+    {
+     "text": "Red Knight: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Red Knight",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Red Knight: fort knights set",
+     "source": "shop.json",
+     "match": [
+      "Red Knight",
+      "Fort Knights"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_111_Athena_Commando_F_Robo",
+   "name": "Steelsight",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-06",
+   "out": "2026-12-10",
+   "c1": "56a3f0",
+   "c2": "9fc6fb",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 3 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Steelsight: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Steelsight",
+      "\"outDate\": \"2026-12-10T23:59:59"
+     ]
+    },
+    {
+     "text": "Steelsight: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-10T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Steelsight: og · chapter 1, season 3 🔥",
+     "source": "shop.json",
+     "match": [
+      "Steelsight",
+      "Introduced in Chapter 1, Season 3."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_129_Athena_Commando_M_Deco",
+   "name": "Venturion",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-06",
+   "out": "2026-12-10",
+   "c1": "56a3f0",
+   "c2": "9fc6fb",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 4 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Venturion: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Venturion",
+      "\"outDate\": \"2026-12-10T23:59:59"
+     ]
+    },
+    {
+     "text": "Venturion: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-10T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Venturion: og · chapter 1, season 4 🔥",
+     "source": "shop.json",
+     "match": [
+      "Venturion",
+      "Introduced in Chapter 1, Season 4."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Master_Chief_Bundle",
+  "Character_SubtleSilly",
+  "Character_NoonDoctor"
+ ],
+ "newCount": 38,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "seed": 96653,
+  "card": 12,
+  "variant": "trap-a"
+ }
+}
