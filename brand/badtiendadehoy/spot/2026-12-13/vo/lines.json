@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Jefe Maestro? ¡Mira!",
+  "seconds": 3.27
+ },
+ {
+  "scene": "detail",
+  "text": "Trae cinco objetos, con Jefe Maestro… y más. Por separado costaría cuatro mil monedas… pero el lote completo está en dos mil seiscientas. ¡Te ahorras el treinta y cinco por ciento! Está en la tienda hasta el catorce de diciembre.",
+  "seconds": 14.34
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

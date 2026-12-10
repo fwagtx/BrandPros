@@ -1027,5 +1027,28 @@
    "threads"
   ],
   "post_id": 461694714
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-13",
+  "at": "2026-12-13T11:30:00-06:00",
+  "match": "Lote del día: Jefe Maestro",
+  "bundle": "Jefe Maestro",
+  "out": "2026-12-14",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 462713727
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-17T12:15:00-06:00",
+  "post_id": 462713748,
+  "match": "Jueves de recuerdos 🕰️",
+  "mentions_code": false
  }
 ]
