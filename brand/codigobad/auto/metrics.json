@@ -940,13 +940,13 @@
    "date": "2026-12-05",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 208
+   "views": 209
   },
   {
    "date": "2026-12-05",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 267
+   "views": 270
   },
   {
    "date": "2026-12-06",
@@ -982,27 +982,27 @@
    "date": "2026-12-06",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 125
+   "views": 127
   },
   {
    "date": "2026-12-06",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 152
+   "views": 153
   },
   {
    "date": "2026-12-06",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 175
+   "views": 177
   },
   {
    "date": "2026-12-07",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 182,
-   "reach": 168,
-   "retention": 49.1,
+   "views": 183,
+   "reach": 169,
+   "retention": 48.8,
    "avg_watch_s": 10.6,
    "interactions": 4
   },
@@ -1030,75 +1030,131 @@
    "date": "2026-12-07",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 144
+   "views": 146
   },
   {
    "date": "2026-12-07",
    "series": "s1 pacotões economia",
    "network": "tiktok",
-   "views": 280
+   "views": 285
   },
   {
    "date": "2026-12-07",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 296
+   "views": 299
   },
   {
    "date": "2026-12-07",
    "series": "long og25",
    "network": "youtube",
-   "views": 167,
+   "views": 184,
    "voice": "A pf_dora",
-   "note": "published-video views that day (channel total not synced yet)"
+   "note": "channel daily views that day"
   },
   {
    "date": "2026-12-08",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 65,
-   "reach": 60,
-   "retention": 56.7,
-   "avg_watch_s": 7.4,
-   "interactions": 0
+   "views": 119,
+   "reach": 103,
+   "retention": 56.2,
+   "avg_watch_s": 7.3,
+   "interactions": 2
   },
   {
    "date": "2026-12-08",
    "series": "s1 trajes mais caros",
    "network": "instagram",
-   "views": 119,
-   "reach": 105,
-   "retention": 41.7,
-   "avg_watch_s": 12.2,
+   "views": 121,
+   "reach": 107,
+   "retention": 40.9,
+   "avg_watch_s": 12.3,
    "interactions": 2
   },
   {
    "date": "2026-12-08",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 119,
-   "reach": 102,
-   "retention": 46.7,
-   "avg_watch_s": 10.9,
+   "views": 125,
+   "reach": 108,
+   "retention": 46.0,
+   "avg_watch_s": 10.6,
    "interactions": 1
   },
   {
    "date": "2026-12-08",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 163
+   "views": 182
   },
   {
    "date": "2026-12-08",
    "series": "s1 trajes mais caros",
    "network": "tiktok",
-   "views": 164
+   "views": 198
   },
   {
    "date": "2026-12-08",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 99
+   "views": 126
+  },
+  {
+   "date": "2026-12-09",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 138,
+   "reach": 117,
+   "retention": 55.7,
+   "avg_watch_s": 9.9,
+   "interactions": 6
+  },
+  {
+   "date": "2026-12-09",
+   "series": "s1 OG check",
+   "network": "instagram",
+   "views": 133,
+   "reach": 109,
+   "retention": 57.7,
+   "avg_watch_s": 9.6,
+   "interactions": 5
+  },
+  {
+   "date": "2026-12-09",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 120,
+   "reach": 105,
+   "retention": 45.9,
+   "avg_watch_s": 13.3,
+   "interactions": 3
+  },
+  {
+   "date": "2026-12-09",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 220
+  },
+  {
+   "date": "2026-12-09",
+   "series": "s1 OG check",
+   "network": "tiktok",
+   "views": 105
+  },
+  {
+   "date": "2026-12-09",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 165
+  },
+  {
+   "date": "2026-12-09",
+   "series": "long og25",
+   "network": "youtube",
+   "views": null,
+   "voice": "A pf_dora",
+   "note": "channel daily views not synced yet"
   }
  ],
  "notes": [
@@ -1185,6 +1241,10 @@
   {
    "date": "2026-12-09",
    "review": "All three 8 Dec posts published (YouTube thumbnail warning only). TikTok 7 Dec (bundle-savings day) settled high: 14:30 280, 16:30 296, 12:30 144; 8 Dec at under a day: 163, 164, 99. Instagram 65-182 per reel (8 Dec 12:30 only 65 so far). YouTube 6 Dec 294 channel views. Wednesday OG check repeats the long video's top 5 (Ventura, Aventurião, Visão de Aço, Cavaleira Rubra, Renegada) - the repetition problem queued for next week's test. Keep all. Change none. Test next: long-video topic rotation."
+  },
+  {
+   "date": "2026-12-10",
+   "review": "All four 9 Dec posts published (YouTube thumbnail warning only). TikTok since the rotation returned: 7 Dec bundle savings 285, 8 Dec priciest outfits 198, 9 Dec OG check 105 (under a day; it repeated outfits shown on 8 Dec and in the long video). 12:30 9 Dec 220. Instagram 119-183 per reel; OG check had the best IG retention of the day (57.7%). YouTube 7 Dec (long day) 184 channel views. Freshness gap: Cavaleira Rubra leads the 14:30 short for the third day running (priciest and OG check ignore the 7-day memory). Keep all. Change none (one change per week; made 7 Dec). Test next (from 14 Dec): freshness across the day's videos, starting with the long-video topic rotation."
   }
  ],
  "voice_test": {
