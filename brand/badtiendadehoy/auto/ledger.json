@@ -998,5 +998,34 @@
   "post_id": 461145240,
   "match": "Miércoles de imaginar 💭",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-10",
+  "at": "2026-12-09T18:42:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 10 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "bounce",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Jefe Maestro",
+   "Peleador marcado",
+   "Aerotransporte",
+   "Excálibur",
+   "Triunfo",
+   "Grace Ashcroft",
+   "Campo estelar",
+   "Hiroshi Jackson",
+   "Dylan Faden"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 461694714
  }
 ]

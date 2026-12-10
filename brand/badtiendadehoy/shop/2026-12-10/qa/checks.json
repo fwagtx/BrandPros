@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-10",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "bounce",
+  "experiment": "E3-music",
+  "variant": "bounce"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 5,
+   "said": "¡Triunfo! Del capítulo uno… quinientas.",
+   "heard": "Triunfo del capítulo 1 500",
+   "match": 0.6
+  },
+  "size_mb": 13.7
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar mil cuatrocientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 1400 monedas! ¡Mira esto!",
+   "match": 0.84
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Jefe Maestro… ¡de cuatro mil a dos mil seiscientas! Una locura.",
+   "heard": "¡Y el lote de jefe maestro de 4.000 a 2.600! ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "¡Peleador marcado! Un clásico… y se va hoy.",
+   "heard": "¡Peleador Marcado! ¡Un clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Aerotransporte, otro clásico… y se va hoy.",
+   "heard": "Aerotransporte otro clásico y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Y acaba de llegar Excálibur… mil quinientas.",
+   "heard": "Y acaba de llegar Excalibur 1500!",
+   "match": 0.62
+  },
+  {
+   "i": 5,
+   "said": "¡Triunfo! Del capítulo uno… quinientas.",
+   "heard": "Triunfo del capítulo 1 500",
+   "match": 0.6
+  },
+  {
+   "i": 6,
+   "said": "Nuevo en la tienda: Grace Ashcroft… por mil quinientas.",
+   "heard": "Nueva en la tienda Grace Ashcroft, por mil quinientas.",
+   "match": 0.89
+  },
+  {
+   "i": 7,
+   "said": "Campo estelar… de los clásicos, a quinientas.",
+   "heard": "Campo Estelar, de los clásicos a 500.",
+   "match": 0.86
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Hiroshi Jackson… mil quinientas.",
+   "heard": "Y acaba de llegar Hiroshi Jackson, de 500.",
+   "match": 0.75
+  },
+  {
+   "i": 9,
+   "said": "Y acaba de llegar Dylan Faden… mil quinientas.",
+   "heard": "¡Y acaba de llegar Dylan Faden 1500!",
+   "match": 0.8
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune fe, ade, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.67
+  }
+ ]
+}
