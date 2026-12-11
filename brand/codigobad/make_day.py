@@ -29,7 +29,7 @@ for e in s["entries"]:
     rows.append(dict(id=(bid(b["name"]) if b and b.get("image") else (m["id"] if m else e.get("offerId"))), name=fixcase(b["name"] if b else m["name"], (e.get("layout") or {}).get("name")), bundle=bool(b) or len(items) >= 3, n=len(items),
         type=(m["type"]["value"] if m else "bundle"), typeLabel=(("Traje" if m["type"]["value"] == "outfit" else m["type"]["displayValue"]) if m else "Pacote"), rarity=("bundle" if (b or len(items) >= 3) else m["rarity"]["value"]), rarityLabel=(m["rarity"]["displayValue"] if m else ""),
         final=e["finalPrice"], regular=e["regularPrice"], inDate=e.get("inDate", "")[:10], outDate=e.get("outDate", "")[:10], intro=intro(m) if m else None,
-        img=(b["image"] if b and b.get("image") else (img(m) if m else None)), setName=((m.get("set") or {}).get("value") if m else None)))
+        img=(b["image"] if b and b.get("image") else (img(m) if m else None)), setName=((m.get("set") or {}).get("value") if m else None), members=[x["id"] for x in items]))
 new = [r for r in rows if r["inDate"] == day]; leaving = [r for r in rows if r["outDate"] == day]
 bundles = sorted([r for r in rows if r["bundle"]], key=lambda r: -(r["regular"] - r["final"]))
 outfits = [r for r in rows if r["type"] == "outfit" and not r["bundle"]]
@@ -56,7 +56,9 @@ for f in glob.glob("video/dia-*/s1-pacotoes.js") + glob.glob("video/dia-*/s2-che
         try: used |= {i["name"] for i in json.loads(open(f).read().split("=", 1)[1].rstrip(";\n"))["items"]}
         except Exception: pass
 top_new = {r["name"] for r in sorted(new, key=lambda r: -r["final"])[:5]}
-back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["outDate"] != day and r["name"] not in top_new], key=lambda r: r["intro"])
+# 11 Dec: an outfit already shown inside one of the 12:30 short's bundles (Sonho in Pacotão dos Sonhos) must not repeat at 14:30
+in_top = {i for r in sorted(new, key=lambda r: -r["final"])[:5] if r["bundle"] for i in r["members"]}
+back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["outDate"] != day and r["name"] not in top_new and r["id"] not in in_top], key=lambda r: r["intro"])
 strict = [r for r in back if not any((r.get("setName") or "\x00").lower() in t.lower() for t in top_new)]
 back = strict if len(strict) >= 5 else back
 # if an older returning outfit was skipped (it is already in the 12:30 short), "the 5 most OG" would be false
@@ -90,12 +92,13 @@ elif wd in (1, 3, 5):
 pool = [r for r in bundles if r["outDate"] != day and r["inDate"] != day and r["name"] not in used] or [r for r in bundles if r["outDate"] != day and r["inDate"] != day] or bundles
 pool = [r for r in pool if r["n"] > 0 and r["regular"] - r["final"] >= 1000]
 b5 = list(reversed(pool[:5]))
-back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"]], key=lambda r: r["intro"])
+back = sorted([r for r in new if r["type"] == "outfit" and r["intro"] and not r["bundle"] and r["id"] not in in_top and r["name"] not in top_new], key=lambda r: r["intro"])
 if S1_DONE: pass
 elif wd in (0, 4) and len(pool) < 5 and len(back) >= 5:
     # not enough fresh bundle deals: the returning OG outfits among today's arrivals
     v5 = list(reversed(back[:5]))
-    write("s1-pacotoes", ["voltou pra loja hoje 🔁", "os 5 trajes mais OG que chegaram"], f"entre os {len(new)} itens novos de hoje · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
+    skipped_older = any(r["type"] == "outfit" and r["intro"] and not r["bundle"] and r not in back and r["intro"] < back[4]["intro"] for r in new)
+    write("s1-pacotoes", ["voltou pra loja hoje 🔁", "mais 5 trajes OG que voltaram" if skipped_older else "os 5 trajes mais OG que chegaram"], f"entre os {len(new)} itens novos de hoje · {dpt(day)}", "o mais OG que voltou hoje 👀", "vale",
           [(r, [f"traje · capítulo {r['intro'][0]}, temporada {r['intro'][1]}", "voltou pra loja hoje 🔁"] + ([f"sai em {dpt(r['outDate'])} ⏰"] if r["outDate"] else []) + ["você estava esperando? 👀"]) for r in v5], "qual você estava esperando? 👇")
 elif wd in (0, 4) and len(pool) < 5:
     c5 = list(reversed(sorted(outfits, key=lambda r: (-r["final"], r["name"]))[:5]))

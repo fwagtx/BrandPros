@@ -1086,27 +1086,27 @@
    "date": "2026-12-08",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 182
+   "views": 183
   },
   {
    "date": "2026-12-08",
    "series": "s1 trajes mais caros",
    "network": "tiktok",
-   "views": 198
+   "views": 201
   },
   {
    "date": "2026-12-08",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 126
+   "views": 127
   },
   {
    "date": "2026-12-09",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 138,
-   "reach": 117,
-   "retention": 55.7,
+   "views": 141,
+   "reach": 121,
+   "retention": 55.2,
    "avg_watch_s": 9.9,
    "interactions": 6
   },
@@ -1114,19 +1114,19 @@
    "date": "2026-12-09",
    "series": "s1 OG check",
    "network": "instagram",
-   "views": 133,
-   "reach": 109,
-   "retention": 57.7,
-   "avg_watch_s": 9.6,
+   "views": 137,
+   "reach": 113,
+   "retention": 57.9,
+   "avg_watch_s": 9.5,
    "interactions": 5
   },
   {
    "date": "2026-12-09",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 120,
-   "reach": 105,
-   "retention": 45.9,
+   "views": 124,
+   "reach": 108,
+   "retention": 46.0,
    "avg_watch_s": 13.3,
    "interactions": 3
   },
@@ -1134,19 +1134,19 @@
    "date": "2026-12-09",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 220
+   "views": 257
   },
   {
    "date": "2026-12-09",
    "series": "s1 OG check",
    "network": "tiktok",
-   "views": 105
+   "views": 128
   },
   {
    "date": "2026-12-09",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 165
+   "views": 212
   },
   {
    "date": "2026-12-09",
@@ -1155,6 +1155,62 @@
    "views": null,
    "voice": "A pf_dora",
    "note": "channel daily views not synced yet"
+  },
+  {
+   "date": "2026-12-10",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 122,
+   "reach": 110,
+   "retention": 48.6,
+   "avg_watch_s": 14.6,
+   "interactions": 4
+  },
+  {
+   "date": "2026-12-10",
+   "series": "s1 trajes mais caros",
+   "network": "instagram",
+   "views": 123,
+   "reach": 105,
+   "retention": 39.6,
+   "avg_watch_s": 13.6,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-10",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 121,
+   "reach": 102,
+   "retention": 53.3,
+   "avg_watch_s": 9.7,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-10",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 140
+  },
+  {
+   "date": "2026-12-10",
+   "series": "s1 trajes mais caros",
+   "network": "tiktok",
+   "views": 162
+  },
+  {
+   "date": "2026-12-10",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 174
+  },
+  {
+   "date": "2026-12-08",
+   "series": "long og25",
+   "network": "youtube",
+   "views": 253,
+   "voice": null,
+   "note": "channel daily views (no long that day); 240 on published videos, +1 subscriber"
   }
  ],
  "notes": [
@@ -1245,6 +1301,10 @@
   {
    "date": "2026-12-10",
    "review": "All four 9 Dec posts published (YouTube thumbnail warning only). TikTok since the rotation returned: 7 Dec bundle savings 285, 8 Dec priciest outfits 198, 9 Dec OG check 105 (under a day; it repeated outfits shown on 8 Dec and in the long video). 12:30 9 Dec 220. Instagram 119-183 per reel; OG check had the best IG retention of the day (57.7%). YouTube 7 Dec (long day) 184 channel views. Freshness gap: Cavaleira Rubra leads the 14:30 short for the third day running (priciest and OG check ignore the 7-day memory). Keep all. Change none (one change per week; made 7 Dec). Test next (from 14 Dec): freshness across the day's videos, starting with the long-video topic rotation."
+  },
+  {
+   "date": "2026-12-11",
+   "review": "All three 10 Dec posts published on TikTok, Instagram and Facebook; YouTube published with the thumbnail warning only. TikTok 10 Dec at under a day: 12:30 140, 14:30 priciest outfits 162, 16:30 174. 9 Dec settled: 12:30 257, OG check 128, sai hoje 212. Instagram flat at 121-141 per reel; the priciest-outfits angle has the lowest IG retention two times running (40.9% on 8 Dec, 39.6% on 10 Dec, vs 44-58% for the rest) - watch, below 7 videos so no rule applies. YouTube 8 Dec 253 channel views, +1 subscriber. Keep all. Change none (one change per week, made 7 Dec). Test next (from 14 Dec): freshness across the day's videos, long-video topic rotation first."
   }
  ],
  "voice_test": {
