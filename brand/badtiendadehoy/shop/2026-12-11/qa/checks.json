@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-11",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "house",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "house",
+  "experiment": "E3-music",
+  "variant": "house"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 2,
+   "said": "Y acaba de llegar Lani… mil doscientas.",
+   "heard": "¡Y acaba de llegar la ni! ¡1.200!",
+   "match": 0.53
+  },
+  "size_mb": 13.5
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras tres mil cuatrocientas monedas… mira.",
+   "heard": "¡Ojo! Hoy te ahorras 3.400 monedas. ¡Mira!",
+   "match": 0.71
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Mongraal… ¡de seis mil cien a dos mil setecientas! Increíble.",
+   "heard": "Y el Lote de Mungraal, de 6.100 a 2.700, ¡increíble!",
+   "match": 0.54
+  },
+  {
+   "i": 2,
+   "said": "Y acaba de llegar Lani… mil doscientas.",
+   "heard": "¡Y acaba de llegar la ni! ¡1.200!",
+   "match": 0.53
+  },
+  {
+   "i": 3,
+   "said": "Nuevo en la tienda: Arcana… por mil doscientas.",
+   "heard": "Nuevo en la tienda. Argana, por mil doscientas.",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "said": "Y acaba de llegar Cornelio… mil doscientas.",
+   "heard": "¡Y acaba de llegar Cornelio!  ¡1.200!",
+   "match": 0.71
+  },
+  {
+   "i": 5,
+   "said": "¡Corazón frío! Un clásico… y se va hoy.",
+   "heard": "Mi corazón frío, un clásico y se va hoy.",
+   "match": 0.94
+  },
+  {
+   "i": 6,
+   "said": "Nuevo en la tienda: Mongraal… por mil quinientas.",
+   "heard": "Nueva en la tienda, Mon Graal por mil quinientas.",
+   "match": 0.71
+  },
+  {
+   "i": 7,
+   "said": "Pico congelado, otro clásico… y se va hoy.",
+   "heard": "¡Pico congelado! ¡Otro clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Post Malone… mil ochocientas.",
+   "heard": "Y acaba de llegar Post Malón, ¡1800!",
+   "match": 0.67
+  },
+  {
+   "i": 9,
+   "said": "Desde ayer en la tienda: Excálibur… mil quinientas.",
+   "heard": "Desde ayer en la tienda Excalibur 1500",
+   "match": 0.67
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… aceptas… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones B, A, D, aceptas y listo.  Nos vemos mañana.",
+   "match": 0.8
+  }
+ ]
+}

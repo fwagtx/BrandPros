@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te ahorras tres mil cuatrocientas monedas… mira.",
+   "seconds": 4.09,
+   "slot": 4.5,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Mongraal… ¡de seis mil cien a dos mil setecientas! Increíble.",
+   "seconds": 5.52,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Y acaba de llegar Lani… mil doscientas.",
+   "seconds": 3.07,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "Nuevo en la tienda: Arcana… por mil doscientas.",
+   "seconds": 3.17,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Y acaba de llegar Cornelio… mil doscientas.",
+   "seconds": 3.24,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "¡Corazón frío! Un clásico… y se va hoy.",
+   "seconds": 3.14,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Nuevo en la tienda: Mongraal… por mil quinientas.",
+   "seconds": 3.64,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Pico congelado, otro clásico… y se va hoy.",
+   "seconds": 3.53,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Y acaba de llegar Post Malone… mil ochocientas.",
+   "seconds": 3.27,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Desde ayer en la tienda: Excálibur… mil quinientas.",
+   "seconds": 4.22,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… aceptas… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 4.92,
+   "slot": 4.93,
+   "speed": 1.0,
+   "status": "OK"
+  }
+ ]
+}

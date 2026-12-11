@@ -1050,5 +1050,34 @@
   "post_id": 462713748,
   "match": "Jueves de recuerdos 🕰️",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-11",
+  "at": "2026-12-10T18:49:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 11 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "house",
+  "hook": "stat",
+  "music": "house",
+  "items": [
+   "Mongraal",
+   "Lani",
+   "Arcana",
+   "Cornelio",
+   "Corazón frío",
+   "Mongraal",
+   "Pico congelado",
+   "Post Malone",
+   "Excálibur"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 463249130
  }
 ]
