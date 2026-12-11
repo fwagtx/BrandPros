@@ -1,0 +1,253 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 11): Post Malone for 3,200 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "279 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 279"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Post Malone Bundle: 3200 V-Bucks, regular 6200",
+   "source": "shop.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 6200"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"inDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: 3,000 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"regularPrice\": 6200",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Post Malone Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Captain America - Sam Wilson (MCU): 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Captain America - Sam Wilson (MCU)",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Captain America - Sam Wilson (MCU): new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Captain America - Sam Wilson (MCU)",
+    "\"inDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Captain America - Sam Wilson (MCU): in the shop until dec 14 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Captain America - Sam Wilson (MCU)",
+    "\"outDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Captain America - Sam Wilson (MCU): from chapter 4, season 1",
+   "source": "shop.json",
+   "match": [
+    "Captain America - Sam Wilson (MCU)",
+    "Introduced in Chapter 4, Season 1."
+   ]
+  },
+  {
+   "text": "Post Malone: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Post Malone",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Post Malone: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Post Malone",
+    "\"inDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Post Malone: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Post Malone",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Post Malone: set_09 set",
+   "source": "shop.json",
+   "match": [
+    "Post Malone",
+    "Set_09"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 V-Bucks, regular 10800",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: in the shop until dec 12 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"outDate\": \"2026-12-12T"
+   ]
+  },
+  {
+   "text": "Monks: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Monks",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Monks: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Monks",
+    "\"outDate\": \"2026-12-11T23:59:59"
+   ]
+  },
+  {
+   "text": "Monks: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-11T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Monks: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Monks",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  },
+  {
+   "text": "Cozy Chomps: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Cozy Chomps: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "\"outDate\": \"2026-12-11T23:59:59"
+   ]
+  },
+  {
+   "text": "Cozy Chomps: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-11T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Cozy Chomps: from chapter 2, season 3",
+   "source": "shop.json",
+   "match": [
+    "Cozy Chomps",
+    "Introduced in Chapter 2, Season 3."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,200",
+  "2,000",
+  "1,800",
+  "279 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,000 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "POST MALONE",
+  "IN THE SHOP UNTIL DEC 14 ⏰",
+  "FROM CHAPTER 4, SEASON 1",
+  "CAPTAIN AMERICA - SAM WILSON (MCU)",
+  "SET_09 SET",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "6,800 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 12 ⏰",
+  "GONNA HAVE MYSELF A TIME",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "FROM CHAPTER 2, SEASON 1",
+  "MONKS",
+  "FROM CHAPTER 2, SEASON 3",
+  "COZY CHOMPS",
+  "WHAT ARE YOU BUYING? 👇",
+  "4,000",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 11",
+  " "
+ ]
+}

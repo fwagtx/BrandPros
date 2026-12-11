@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "dec 11",
+ "offers": 279,
+ "picks": [
+  {
+   "key": "Post_Malone_Bundle",
+   "name": "Post Malone Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 6200,
+   "in": "2026-12-11",
+   "out": "2026-12-27",
+   "c1": "371e01",
+   "c2": "a36c2e",
+   "count": 12,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "3,000 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Post Malone Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Post Malone Bundle",
+      "\"inDate\": \"2026-12-11T"
+     ]
+    },
+    {
+     "text": "Post Malone Bundle: 3,000 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Post Malone Bundle",
+      "\"regularPrice\": 6200",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Post Malone Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Post Malone Bundle",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_Elevate",
+   "name": "Captain America - Sam Wilson (MCU)",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-11",
+   "out": "2026-12-14",
+   "c1": "616e6f",
+   "c2": "494f5a",
+   "count": 4,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 14 ⏰",
+    "from chapter 4, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Captain America - Sam Wilson (MCU): new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Captain America - Sam Wilson (MCU)",
+      "\"inDate\": \"2026-12-11T"
+     ]
+    },
+    {
+     "text": "Captain America - Sam Wilson (MCU): in the shop until dec 14 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Captain America - Sam Wilson (MCU)",
+      "\"outDate\": \"2026-12-14T"
+     ]
+    },
+    {
+     "text": "Captain America - Sam Wilson (MCU): from chapter 4, season 1",
+     "source": "shop.json",
+     "match": [
+      "Captain America - Sam Wilson (MCU)",
+      "Introduced in Chapter 4, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_HotRanchPit",
+   "name": "Post Malone",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-11",
+   "out": "2026-12-27",
+   "c1": "371e01",
+   "c2": "a36c2e",
+   "count": 1,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "set_09 set"
+   ],
+   "claims": [
+    {
+     "text": "Post Malone: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Post Malone",
+      "\"inDate\": \"2026-12-11T"
+     ]
+    },
+    {
+     "text": "Post Malone: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Post Malone",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Post Malone: set_09 set",
+     "source": "shop.json",
+     "match": [
+      "Post Malone",
+      "Set_09"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Gonna_Have_Myself_A_Time_Bundle",
+   "name": "Gonna Have Myself A Time Bundle",
+   "kind": "bundle",
+   "final": 4000,
+   "regular": 10800,
+   "in": "2026-12-08",
+   "out": "2026-12-12",
+   "c1": "a0efaf",
+   "c2": "8bdccf",
+   "count": 17,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "6,800 V-Bucks below regular 🔥",
+    "in the shop until dec 12 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"regularPrice\": 10800",
+      "\"finalPrice\": 4000"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"regularPrice\": 10800",
+      "\"finalPrice\": 4000"
+     ]
+    },
+    {
+     "text": "Gonna Have Myself A Time Bundle: in the shop until dec 12 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Gonna Have Myself A Time Bundle",
+      "\"outDate\": \"2026-12-12T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_658_Athena_Commando_F_ToyMonkey",
+   "name": "Monks",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-09",
+   "out": "2026-12-11",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Monks: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Monks",
+      "\"outDate\": \"2026-12-11T23:59:59"
+     ]
+    },
+    {
+     "text": "Monks: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-11T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Monks: from chapter 2, season 1",
+     "source": "shop.json",
+     "match": [
+      "Monks",
+      "Introduced in Chapter 2, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_803_Athena_Commando_F_SharkSuit",
+   "name": "Cozy Chomps",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-09",
+   "out": "2026-12-11",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 3"
+   ],
+   "claims": [
+    {
+     "text": "Cozy Chomps: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Cozy Chomps",
+      "\"outDate\": \"2026-12-11T23:59:59"
+     ]
+    },
+    {
+     "text": "Cozy Chomps: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-11T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Cozy Chomps: from chapter 2, season 3",
+     "source": "shop.json",
+     "match": [
+      "Cozy Chomps",
+      "Introduced in Chapter 2, Season 3."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Post_Malone_Bundle",
+  "Character_Elevate",
+  "Character_HotRanchPit"
+ ],
+ "newCount": 86,
+ "music": {
+  "style": "chip",
+  "bpm": 128,
+  "hook": "arp",
+  "seed": 71424,
+  "card": 8,
+  "variant": "chip-a"
+ }
+}
