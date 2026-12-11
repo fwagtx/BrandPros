@@ -416,49 +416,126 @@
    "variant": "phonk-a",
    "seed": 59965,
    "duration": 36.19,
-   "metrics": null
+   "metrics": {
+    "ig_views": 124.0,
+    "ig_avg": 5.349,
+    "ig_skip": 57.5,
+    "tt_views": 701.0,
+    "duration_tt": 36.0,
+    "yt_views": 75.0,
+    "yt_avg": 11.0,
+    "duration": 36.19,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-03",
    "variant": "trap-a",
    "seed": 83744,
    "duration": 42.86,
-   "metrics": null
+   "metrics": {
+    "ig_views": 138.0,
+    "ig_avg": 7.291,
+    "ig_skip": 41.1,
+    "tt_views": 1001.0,
+    "duration_tt": 42.0,
+    "yt_views": 16.0,
+    "yt_avg": 5.0,
+    "duration": 42.86,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-04",
    "variant": "phonk-a",
    "seed": 82120,
    "duration": 36.19,
-   "metrics": null
+   "metrics": {
+    "ig_views": 165.0,
+    "ig_avg": 6.511,
+    "ig_skip": 51.3,
+    "tt_views": 648.0,
+    "duration_tt": 36.0,
+    "yt_views": 30.0,
+    "yt_avg": 8.0,
+    "duration": 36.19,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-05",
    "variant": "trap-a",
    "seed": 84007,
    "duration": 42.86,
-   "metrics": null
+   "metrics": {
+    "ig_views": 160.0,
+    "ig_avg": 8.812,
+    "ig_skip": 45.3,
+    "tt_views": 944.0,
+    "duration_tt": 42.0,
+    "yt_views": 175.0,
+    "yt_avg": 12.0,
+    "duration": 42.86,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-06",
    "variant": "house-a",
    "seed": 72757,
    "duration": 36.77,
-   "metrics": null
+   "metrics": {
+    "ig_views": 162.0,
+    "ig_avg": 8.236,
+    "ig_skip": 47.1,
+    "tt_views": 825.0,
+    "duration_tt": 36.0,
+    "yt_views": 279.0,
+    "yt_avg": 11.0,
+    "duration": 36.77,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-07",
    "variant": "bounce-a",
    "seed": 44763,
    "duration": 39.31,
-   "metrics": null
+   "metrics": {
+    "ig_views": 171.0,
+    "ig_avg": 5.185,
+    "ig_skip": 58.4,
+    "tt_views": 620.0,
+    "duration_tt": 39.0,
+    "yt_views": 42.0,
+    "yt_avg": 8.0,
+    "duration": 39.31,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-08",
    "variant": "chip-a",
    "seed": 60711,
    "duration": 35.62,
-   "metrics": null
+   "metrics": {
+    "ig_views": 167.0,
+    "ig_avg": 9.067,
+    "ig_skip": 43.2,
+    "tt_views": 1284.0,
+    "duration_tt": 35.0,
+    "yt_views": 142.0,
+    "yt_avg": 11.0,
+    "duration": 35.62,
+    "final": true,
+    "saved": "2026-12-11"
+   }
   },
   {
    "day": "2026-12-09",

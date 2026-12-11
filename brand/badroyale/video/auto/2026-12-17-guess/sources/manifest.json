@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_141_Athena_Commando_M_DarkEagle.json",
+   "source": "Epic cosmetics data for Omen",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Omen",
+   "fetched_utc": "2026-12-11T15:45:57Z"
+  },
+  {
+   "file": "CID_458_Athena_Commando_M_TechMage.json",
+   "source": "Epic cosmetics data for Vector",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Vector",
+   "fetched_utc": "2026-12-11T15:45:57Z"
+  },
+  {
+   "file": "CID_329_Athena_Commando_F_SnowNinja.json",
+   "source": "Epic cosmetics data for Snowstrike",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Snowstrike",
+   "fetched_utc": "2026-12-11T15:45:57Z"
+  }
+ ]
+}
