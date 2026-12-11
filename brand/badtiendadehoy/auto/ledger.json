@@ -1079,5 +1079,28 @@
    "threads"
   ],
   "post_id": 463249130
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-18T12:15:00-06:00",
+  "post_id": 464181841,
+  "match": "Viernes de tienda 🛒\nCuando se actualiza",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-14",
+  "at": "2026-12-14T11:30:00-06:00",
+  "match": "Lote del día: Post Malone",
+  "bundle": "Post Malone",
+  "out": "2026-12-27",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 464194692
  }
 ]

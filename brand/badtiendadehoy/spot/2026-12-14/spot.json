@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-14",
+ "day_es": "14 de diciembre",
+ "name": "Post Malone",
+ "regular": 6200,
+ "price": 3200,
+ "save": 3000,
+ "pct": 48,
+ "count": 12,
+ "out": "2026-12-27",
+ "out_es": "27 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Post Malone",
+  "Young Stoney"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Post Malone? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae doce objetos, con Post Malone, Young Stoney… y más. Por separado costaría seis mil doscientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras el cuarenta y ocho por ciento! Está en la tienda hasta el veintisiete de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-11"
+}
