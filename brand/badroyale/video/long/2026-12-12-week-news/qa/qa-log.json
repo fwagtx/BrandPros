@@ -1,0 +1,222 @@
+{
+  "video": "badroyale-2026-12-12-week-news.mp4",
+  "checked_utc": "2026-12-12T11:58:38Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "33/33 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Hook: new map, Mjolnir, Infinite Hours today, collabs that went live this week",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Build 43.11 on 2026-12-05, 44.00 every day 2026-12-06..2026-12-12; places 16 -> 42",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "A New Era Begins Now tile, live 2026-12-06..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Win to Become an Infinite tile, live 2026-12-06..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "9 tiles this week",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "See Victory Up Close tile, live 2026-12-06..2026-12-08",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "More Sprite Dust and XP only on 12-07",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Drake Outfits 12-06..12-11, Post Malone Rolling In only 12-10",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "The Hammer Is Down tile, live 2026-12-06..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Loot Fit for a Hero tile, live 2026-12-09..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Infinite Hours This Saturday tile, live 2026-12-12..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "2-4 PM ET = 1-3 PM CT, 9-11 PM ET = 8-10 PM CT",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "18 picked collab bundles with an in-date 2026-12-06..2026-12-12",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "LISA Bundle: in 2026-12-06, 2500 (listed 3500), 6 items, out 2026-12-09, in today's shop False; outfits ['LISA']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "VENTURE BUNDLE: in 2026-12-06, 2100 (listed 4300), 6 items, out 2026-12-10, in today's shop False; outfits ['Venturion', 'Ventura']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: in 2026-12-07, 3400 (listed 8200), 13 items, out 2026-12-20, in today's shop True; outfits ['Usada Pekora', 'Shirakami Fubuki']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Gonna Have Myself A Time Bundle: in 2026-12-08, 4000 (listed 10800), 17 items, out 2026-12-12, in today's shop True; outfits ['Eric Cartman', 'Butters Stotch', 'Kenny McCormick']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "The Incredible Bundle: in 2026-12-08, 3500 (listed 7200), 11 items, out 2026-12-11, in today's shop False; outfits ['Mr. Incredible', 'Mrs. Incredible', 'Frozone']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "SypherPK Bundle: in 2026-12-08, 2800 (listed 4600), 6 items, out 2026-12-10, in today's shop False; outfits ['SypherPK']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Ice and Fire Bundle: in 2026-12-09, 4000 (listed 7200), 12 items, out 2026-12-13, in today's shop True; outfits ['Daenerys Targaryen', 'Jon Snow', 'Night King']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Kai Cenat Bundle: in 2026-12-09, 3500 (listed 8200), 10 items, out 2026-12-12, in today's shop True; outfits ['Kai Cenat', 'AMP KAI']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Master Chief Bundle: in 2026-12-10, 2600 (listed 4000), 5 items, out 2026-12-14, in today's shop True; outfits ['Master Chief']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Post Malone Bundle: in 2026-12-11, 3200 (listed 6200), 12 items, out 2026-12-27, in today's shop True; outfits ['Post Malone', 'Young Stoney']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Mongraal Bundle: in 2026-12-11, 2700 (listed 6100), 8 items, out 2026-12-13, in today's shop True; outfits ['Mongraal', 'Elite Mongraal']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Bugha Bundle: in 2026-12-11, 1800 (listed 2600), 4 items, out 2026-12-13, in today's shop True; outfits ['Bugha']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Shang-Chi Bundle: in 2026-12-11, 1800 (listed 2300), 4 items, out 2026-12-14, in today's shop True; outfits ['Shang-Chi']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "BLEACH Bundle: in 2026-12-12, 4000 (listed 7100), 13 items, out 2026-12-15, in today's shop True; outfits ['Ichigo Kurosaki', 'Rukia Kuchiki', 'Orihime Inoue']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Yoruichi Shihoin & Kisuke Urahara Bundle: in 2026-12-12, 2400 (listed 5100), 9 items, out 2026-12-15, in today's shop True; outfits ['Yoruichi Shihoin', 'Kisuke Urahara']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "TMNT Bundle: in 2026-12-12, 3400 (listed 6400), 12 items, out 2026-12-16, in today's shop True; outfits ['Leonardo', 'Michelangelo', 'Donatello']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Turtle Foes Bundle: in 2026-12-12, 3200 (listed 8900), 16 items, out 2026-12-16, in today's shop True; outfits [\"Krang's Android\", 'Bebop', 'Rocksteady']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Shredder Bundle: in 2026-12-12, 2000 (listed 4400), 5 items, out 2026-12-16, in today's shop True; outfits ['Shredder', 'Super Shredder']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Priciest ['Gonna Have Myself A Time Bundle', 'Ice and Fire Bundle', 'BLEACH Bundle'], lowest ['Bugha Bundle', 'Shang-Chi Bundle'], biggest gap ['Gonna Have Myself A Time Bundle'] (6800), most items 17 in ['Gonna Have Myself A Time Bundle']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Out after 2026-12-12: ['Usada Pekora & Shirakami Fubuki Bundle', 'Ice and Fire Bundle', 'Master Chief Bundle', 'Post Malone Bundle', 'Mongraal Bundle', 'Bugha Bundle', 'Shang-Chi Bundle', 'BLEACH Bundle', 'Yoruichi Shihoin & Kisuke Urahara Bundle', 'TMNT Bundle', 'Turtle Foes Bundle', 'Shredder Bundle']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "89 distinct words checked; code written as BAD in all 4 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.7 LUFS, true peak -1.9 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 361.8s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "6:02 long. Sheet: title card, v44.00 / 42 places stat, every quoted tile (A New Era Begins Now, Win to Become an Infinite, See Victory Up Close, The Hammer Is Down, Loot Fit for a Hero, Infinite Hours This Saturday) readable word for word, 9 tiles stat, 18 collabs stat, bundle cards with real outfit art and names (LISA, Venturion/Ventura), captions in the safe zone, nothing cut off. Thumbnail: A NEW ERA / INFINITE, +18 SHOP COLLABS chip, Master Chief and Ichigo art not covered by text, code BAD, readable at phone size.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews"
+}
