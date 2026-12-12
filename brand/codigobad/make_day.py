@@ -15,11 +15,13 @@ def intro(it):
     t = (it.get("introduction") or {}).get("text", "") or ""; m = re.search(r"(\d+).*?(\d+)", t); return (int(m.group(1)), int(m.group(2))) if m else None
 def img(it): im = it.get("images") or {}; return im.get("featured") or im.get("icon")
 SMALL = {"e", "de", "da", "do", "das", "dos", "o", "a", "os", "as", "em", "no", "na", "com", "por"}
+ACRO = {"BMW", "AMG", "GT", "GTD", "GTR", "EVO", "TMNT", "NFL", "NBA", "DC", "WWE", "RS", "SUV", "II", "III", "IV"}
 def fixcase(n, ref=None):
     if not n or n != n.upper() or not any(c.isalpha() for c in n): return n
     known = {x.lower(): x for x in re.findall(r"[\w$'.-]+", ref or "")}  # keep the shop tab's own casing (SypherPK)
+    known.update({x.lower(): x for x in ACRO})  # 12 Dec: car models and acronyms keep their capitals (BMW M4 GT3 EVO)
     w = n.lower().split(" ")
-    return " ".join(known.get(x) or (x if (i and x in SMALL) else x[:1].upper() + x[1:]) for i, x in enumerate(w))
+    return " ".join(known.get(x) or (x.upper() if re.search(r"\d", x) and re.search(r"[a-z]", x) and len(x) <= 4 else None) or (x if (i and x in SMALL) else x[:1].upper() + x[1:]) for i, x in enumerate(w))
 bid = lambda name: "bundle_" + re.sub(r"\W", "_", name)
 rows = []
 for e in s["entries"]:

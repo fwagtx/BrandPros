@@ -1134,45 +1134,45 @@
    "date": "2026-12-09",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 257
+   "views": 260
   },
   {
    "date": "2026-12-09",
    "series": "s1 OG check",
    "network": "tiktok",
-   "views": 128
+   "views": 130
   },
   {
    "date": "2026-12-09",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 212
+   "views": 214
   },
   {
    "date": "2026-12-09",
    "series": "long og25",
    "network": "youtube",
-   "views": null,
+   "views": 267,
    "voice": "A pf_dora",
-   "note": "channel daily views not synced yet"
+   "note": "channel daily views on the long day; 253 on published videos, +2 subscribers"
   },
   {
    "date": "2026-12-10",
    "series": "chegou hoje",
    "network": "instagram",
-   "views": 122,
-   "reach": 110,
-   "retention": 48.6,
-   "avg_watch_s": 14.6,
+   "views": 123,
+   "reach": 111,
+   "retention": 49.1,
+   "avg_watch_s": 14.5,
    "interactions": 4
   },
   {
    "date": "2026-12-10",
    "series": "s1 trajes mais caros",
    "network": "instagram",
-   "views": 123,
+   "views": 124,
    "reach": 105,
-   "retention": 39.6,
+   "retention": 39.3,
    "avg_watch_s": 13.6,
    "interactions": 1
   },
@@ -1180,29 +1180,29 @@
    "date": "2026-12-10",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 121,
-   "reach": 102,
-   "retention": 53.3,
-   "avg_watch_s": 9.7,
+   "views": 124,
+   "reach": 105,
+   "retention": 51.9,
+   "avg_watch_s": 9.6,
    "interactions": 2
   },
   {
    "date": "2026-12-10",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 140
+   "views": 153
   },
   {
    "date": "2026-12-10",
    "series": "s1 trajes mais caros",
    "network": "tiktok",
-   "views": 162
+   "views": 187
   },
   {
    "date": "2026-12-10",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 174
+   "views": 208
   },
   {
    "date": "2026-12-08",
@@ -1211,6 +1211,55 @@
    "views": 253,
    "voice": null,
    "note": "channel daily views (no long that day); 240 on published videos, +1 subscriber"
+  },
+  {
+   "date": "2026-12-11",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 65
+  },
+  {
+   "date": "2026-12-11",
+   "series": "s1 voltou pra loja",
+   "network": "tiktok",
+   "views": 62,
+   "note": "Friday fallback (too few bundle deals)"
+  },
+  {
+   "date": "2026-12-11",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 41
+  },
+  {
+   "date": "2026-12-11",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 129,
+   "reach": 111,
+   "retention": 42.5,
+   "avg_watch_s": 9.5,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-11",
+   "series": "s1 voltou pra loja",
+   "network": "instagram",
+   "views": 129,
+   "reach": 105,
+   "retention": 42.1,
+   "avg_watch_s": 15.7,
+   "interactions": 4
+  },
+  {
+   "date": "2026-12-11",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 124,
+   "reach": 105,
+   "retention": 45.4,
+   "avg_watch_s": 13.4,
+   "interactions": 3
   }
  ],
  "notes": [
@@ -1305,6 +1354,10 @@
   {
    "date": "2026-12-11",
    "review": "All three 10 Dec posts published on TikTok, Instagram and Facebook; YouTube published with the thumbnail warning only. TikTok 10 Dec at under a day: 12:30 140, 14:30 priciest outfits 162, 16:30 174. 9 Dec settled: 12:30 257, OG check 128, sai hoje 212. Instagram flat at 121-141 per reel; the priciest-outfits angle has the lowest IG retention two times running (40.9% on 8 Dec, 39.6% on 10 Dec, vs 44-58% for the rest) - watch, below 7 videos so no rule applies. YouTube 8 Dec 253 channel views, +1 subscriber. Keep all. Change none (one change per week, made 7 Dec). Test next (from 14 Dec): freshness across the day's videos, long-video topic rotation first."
+  },
+  {
+   "date": "2026-12-12",
+   "review": "All three 11 Dec posts published on TikTok, Instagram and Facebook; YouTube published with the thumbnail warning only. TikTok 11 Dec is unusually low at this age (65 / 62 / 41 vs 140-174 for 10 Dec a day ago) - likely partial sync, re-check tomorrow before reading anything into it. 10 Dec settled 153 / priciest 187 / 208. Instagram 123-129 per reel, priciest-outfits retention 39.3% (third lowest in a row, 4 videos so far). YouTube 9 Dec (long day) 267 channel views, +2 subscribers. Keep all. Change none (this week's change was 7 Dec). Test next (from 14 Dec): freshness across the day's videos, long-video topic rotation first."
   }
  ],
  "voice_test": {
