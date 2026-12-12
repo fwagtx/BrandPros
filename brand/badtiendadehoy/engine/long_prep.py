@@ -89,8 +89,9 @@ for k, b in enumerate(picks, 1):
     lines.append(dict(scene=f"b{k-1}", text=" ".join(t)))
 lines.append(dict(scene="top", text=f"¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, {say(top3[2]['name'])}. En segundo, {say(top3[1]['name'])}. "
                                     f"¡Y en primer lugar, {say(top3[0]['name'])}, con el {words(top3[0]['pct'])} por ciento!"))
+# the cloned voice's "BAD" is heard VAD/BUD on its own (2026-12-12): spell it like the shorts do
 lines.append(dict(scene="outro", text="¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… "
-                                      "y si compras algo, usa el código BAD en la tienda. ¡Nos vemos!"))
+                                      "y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!"))
 json.dump(dict(shop_date=shop_date.isoformat(), publish=PUB.isoformat(), publish_es=fecha(PUB), bundles=picks,
                top3=[b["name"] for b in top3], lines=lines), open(os.path.join(OUT, "long.json"), "w"), ensure_ascii=False, indent=1)
 for b in picks:
