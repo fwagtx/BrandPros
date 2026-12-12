@@ -1088,22 +1088,6 @@
   "mentions_code": false
  },
  {
-  "kind": "spot",
-  "day": "2026-12-14",
-  "at": "2026-12-14T11:30:00-06:00",
-  "match": "Lote del día: Post Malone",
-  "bundle": "Post Malone",
-  "out": "2026-12-27",
-  "networks": [
-   "tiktok",
-   "instagram",
-   "facebook",
-   "youtube",
-   "threads"
-  ],
-  "post_id": 464194692
- },
- {
   "kind": "shop",
   "D": "2026-12-12",
   "at": "2026-12-11T18:43:00-06:00",
@@ -1152,5 +1136,61 @@
   ],
   "minutes": 4.7,
   "post_id": 465273556
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-19T12:45:00-06:00",
+  "post_id": 465359765,
+  "match": "Sábado de ahorrar 🪙",
+  "mentions_code": true
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-15",
+  "at": "2026-12-15T11:30:00-06:00",
+  "match": "Lote del día: Adversarios de las tortugas",
+  "bundle": "Adversarios de las tortugas",
+  "out": "2026-12-16",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 465373067
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-16",
+  "at": "2026-12-16T11:30:00-06:00",
+  "match": "Lote del día: Post Malone",
+  "bundle": "Post Malone",
+  "out": "2026-12-27",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 465374246,
+  "note": "moved from Dec 14 (post 464194692 updated: new date + re-rendered video)"
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-14",
+  "at": "2026-12-14T11:30:00-06:00",
+  "match": "Lote del día: Bleach",
+  "bundle": "Bleach",
+  "out": "2026-12-15",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 465383207
  }
 ]

@@ -1,25 +1,25 @@
 {
- "total": 33.467,
+ "total": 33.683,
  "scenes": [
   {
    "id": "hook",
    "start": 0.0,
-   "dur": 3.527,
+   "dur": 3.354,
    "voice_at": 0.25,
-   "voice_len": 2.927
+   "voice_len": 2.754
   },
   {
    "id": "detail",
-   "start": 3.527,
-   "dur": 16.217,
-   "voice_at": 3.727,
-   "voice_len": 15.217
+   "start": 3.354,
+   "dur": 16.605,
+   "voice_at": 3.554,
+   "voice_len": 15.605
   },
   {
    "id": "cta",
-   "start": 19.744,
+   "start": 19.959,
    "dur": 13.723,
-   "voice_at": 19.944,
+   "voice_at": 20.159,
    "voice_len": 8.323
   }
  ]

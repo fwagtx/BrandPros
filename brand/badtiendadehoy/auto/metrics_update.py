@@ -91,7 +91,11 @@ def main(data_path, as_of):
             if rec:
                 put(u, "threads", vals, "spot", rec[-1].get("day") or rec[-1]["at"][:10]); continue
         first = t.split("\n")[0]
-        rec = [r for r in L if r.get("kind") == "threads" and r.get("match") and first.startswith(r["match"][:12])]
+        # Only posts already due by as_of, and a full-prefix match beats the 12-character one
+        # (2026-12-12: Dec 11 and Dec 18 both start "Viernes de tienda 🛒"; the Dec 11 row went to Dec 18).
+        rec = [r for r in L if r.get("kind") == "threads" and r.get("match") and r["at"][:10] <= as_of
+               and (t.startswith(r["match"]) or first.startswith(r["match"][:12]))]
+        rec.sort(key=lambda r: (t.startswith(r["match"]), r["at"]))
         if rec:
             put(u, "threads", vals, "threads", rec[-1]["at"][:10]); continue
         miss.append(first)

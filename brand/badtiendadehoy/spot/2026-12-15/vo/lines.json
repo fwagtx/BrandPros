@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Adversarios de las tortugas? ¡Mira!",
+  "seconds": 3.83
+ },
+ {
+  "scene": "detail",
+  "text": "Trae dieciséis objetos, con Androide de Krang, Bebop… y más. Por separado costaría ocho mil novecientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras el sesenta y cuatro por ciento! Está en la tienda hasta el dieciséis de diciembre.",
+  "seconds": 15.83
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
