@@ -709,6 +709,16 @@
    "date": "2026-12-12",
    "format": "Long: week news",
    "topic": "Fortnite This Week Dec 6 - Dec 12: new era (v43.11 -> v44.00, 16 -> 42 places on Dec 6), Win to Become an Infinite, See Victory Up Close, Sprite Dust, Drake and Post Malone tiles, Mjolnir + Loot Fit for a Hero, Infinite Hours this Saturday, 18 collabs (video/long/2026-12-12-week-news)"
+  },
+  {
+   "date": "2026-12-12",
+   "format": "Right now",
+   "topic": "News tile: Infinite Hours This Saturday (video/auto/2026-12-12-now)"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "Where Is",
+   "topic": "Where is Snow Abode (v44.00 map) (video/auto/2026-12-18-where-snow-abode)"
   }
  ]
 }

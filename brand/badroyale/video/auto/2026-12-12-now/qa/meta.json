@@ -1,0 +1,65 @@
+{
+ "duration": 22.9,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Infinite Hours This Saturday",
+ "claims": [
+  {
+   "text": "In-game news tile: Infinite Hours This Saturday",
+   "source": "news.json",
+   "match": [
+    "Infinite Hours This Saturday"
+   ]
+  },
+  {
+   "text": "The tile says: Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET!",
+   "source": "news.json",
+   "match": [
+    "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET!"
+   ]
+  },
+  {
+   "text": "The tile says: Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale.",
+   "source": "news.json",
+   "match": [
+    "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / INFINITE HOURS THIS SATURDAY",
+  "INFINITE HOURS POWER UP THIS SATURDAY, 2-4 PM ET AND 9-11 PM ET!",
+  "HUNT INFINITES AND TRACK DOWN UNVAULTED SPRITE VARIANTS IN BATTLE ROYALE AND LIMITED-TIME FIRST PERSON BATTLE ROYALE.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "INFINITE HOURS THIS",
+  "SATURDAY.",
+  "INFINITE HOURS POWER",
+  "UP THIS SATURDAY,",
+  "2-4 PM ET",
+  "AND 9-11 PM",
+  "ET!",
+  "HUNT INFINITES AND",
+  "TRACK DOWN UNVAULTED",
+  "SPRITE VARIANTS IN",
+  "BATTLE ROYALE AND",
+  "LIMITED-TIME FIRST PERSON",
+  "BATTLE ROYALE.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

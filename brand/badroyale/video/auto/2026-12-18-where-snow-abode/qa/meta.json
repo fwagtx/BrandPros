@@ -1,0 +1,46 @@
+{
+ "duration": 15,
+ "caption": "#EpicPartner Where is Snow Abode in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Snow Abode is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Snow Abode"
+   ]
+  },
+  {
+   "text": "It is in the north-east of the island, nearest named location Slurp Station",
+   "source": "map-labels.png",
+   "visual": "map pixel (1166, 372); nearest named POI by coordinates: Slurp Station"
+  }
+ ],
+ "text": [
+  "SNOW ABODE",
+  "WHERE IS SNOW ABODE? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND SNOW",
+  "ABODE IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "NORTH-EAST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO SLURP",
+  "STATION.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
