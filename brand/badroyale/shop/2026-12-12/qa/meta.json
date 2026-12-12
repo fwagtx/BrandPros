@@ -1,0 +1,253 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 12): BLEACH for 4,000 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "315 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 315"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "BLEACH Bundle: 4000 V-Bucks, regular 7100",
+   "source": "shop.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7100"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"inDate\": \"2026-12-12T"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: 3,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"regularPrice\": 7100",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: in the shop until dec 15 ⏰",
+   "source": "shop.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"outDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Yoruichi Shihoin",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Yoruichi Shihoin",
+    "\"inDate\": \"2026-12-12T"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin: in the shop until dec 15 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Yoruichi Shihoin",
+    "\"outDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin: from chapter 7, season 3",
+   "source": "shop.json",
+   "match": [
+    "Yoruichi Shihoin",
+    "Introduced in Chapter 7, Season 3."
+   ]
+  },
+  {
+   "text": "Donatello: 1600 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Donatello",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Donatello: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Donatello",
+    "\"inDate\": \"2026-12-12T"
+   ]
+  },
+  {
+   "text": "Donatello: from chapter 5, season 1",
+   "source": "shop.json",
+   "match": [
+    "Donatello",
+    "Introduced in Chapter 5, Season 1."
+   ]
+  },
+  {
+   "text": "Donatello: tmnt set",
+   "source": "shop.json",
+   "match": [
+    "Donatello",
+    "TMNT"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 V-Bucks, regular 10800",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 6,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"regularPrice\": 10800",
+    "\"finalPrice\": 4000"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"outDate\": \"2026-12-12T23:59:59"
+   ]
+  },
+  {
+   "text": "Red Knight: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Red Knight: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Red Knight: in the shop until dec 14 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"outDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Red Knight: fort knights set",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Fort Knights"
+   ]
+  },
+  {
+   "text": "Dream: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Dream",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Dream: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Dream",
+    "\"outDate\": \"2026-12-12T23:59:59"
+   ]
+  },
+  {
+   "text": "Dream: added dec 11 🆕",
+   "source": "shop.json",
+   "match": [
+    "Dream",
+    "\"inDate\": \"2026-12-11T"
+   ]
+  },
+  {
+   "text": "Dream: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-12T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "4,000",
+  "1,800",
+  "1,600",
+  "315 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,100 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 15 ⏰",
+  "BLEACH",
+  "FROM CHAPTER 7, SEASON 3",
+  "YORUICHI SHIHOIN",
+  "FROM CHAPTER 5, SEASON 1",
+  "TMNT SET",
+  "DONATELLO",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "6,800 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "GONNA HAVE MYSELF A TIME",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "IN THE SHOP UNTIL DEC 14 ⏰",
+  "FORT KNIGHTS SET",
+  "RED KNIGHT",
+  "ADDED DEC 11 🆕",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "DREAM",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 12",
+  " "
+ ]
+}
