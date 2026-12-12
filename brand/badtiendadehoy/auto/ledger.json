@@ -1102,5 +1102,33 @@
    "threads"
   ],
   "post_id": 464194692
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-12",
+  "at": "2026-12-11T18:43:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 12 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "bounce",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Adversarios de las tortugas",
+   "Bebop",
+   "Arcana",
+   "Destructor",
+   "Toallín",
+   "KAI DE AMP",
+   "Horquilla de Orihime",
+   "Superdestructor",
+   "Rocksteady"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]

@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te puedes ahorrar cinco mil setecientas monedas… mira esto.",
+   "seconds": 4.67,
+   "slot": 4.5,
+   "speed": 1.039,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Adversarios de las tortugas… ¡de ocho mil novecientas a tres mil doscientas! Una locura.",
+   "seconds": 6.33,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Nuevo en la tienda: Bebop… por mil doscientas.",
+   "seconds": 3.44,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "¡Arcana! Un clásico… y se va hoy.",
+   "seconds": 2.77,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Y acaba de llegar Destructor… mil quinientas.",
+   "seconds": 2.98,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Toallín, del capítulo siete… y se va hoy.",
+   "seconds": 2.61,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "KAI DE AMP, del capítulo seis… y se va hoy.",
+   "seconds": 3.32,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Nuevo en la tienda: Horquilla de Orihime… por quinientas.",
+   "seconds": 3.92,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Y acaba de llegar Superdestructor… mil quinientas.",
+   "seconds": 3.56,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Nuevo en la tienda: Rocksteady… por mil doscientas.",
+   "seconds": 3.31,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}

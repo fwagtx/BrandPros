@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-12",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "bounce",
+  "experiment": "E3-music",
+  "variant": "bounce"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 8,
+   "said": "Y acaba de llegar Superdestructor… mil quinientas.",
+   "heard": "Y acaba de llegar Super Destructor 1500!",
+   "match": 0.57
+  },
+  "size_mb": 14.3
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cinco mil setecientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 5700 monedas! ¡Mira esto!",
+   "match": 0.8
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Adversarios de las tortugas… ¡de ocho mil novecientas a tres mil doscientas! Una locura.",
+   "heard": "Y el lote de adversarios de las tortugas, de 8.900 a 3.200 ¡Una locura!",
+   "match": 0.71
+  },
+  {
+   "i": 2,
+   "said": "Nuevo en la tienda: Bebop… por mil doscientas.",
+   "heard": "Nuevo en la tienda, Bebop, por mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "¡Arcana! Un clásico… y se va hoy.",
+   "heard": "Arcana, un clásico y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Y acaba de llegar Destructor… mil quinientas.",
+   "heard": "Y acaba de llegar destructor 1500.",
+   "match": 0.77
+  },
+  {
+   "i": 5,
+   "said": "Toallín, del capítulo siete… y se va hoy.",
+   "heard": "¡Tua Gin del capítulo 7! ¡Y se va hoy!",
+   "match": 0.71
+  },
+  {
+   "i": 6,
+   "said": "KAI DE AMP, del capítulo seis… y se va hoy.",
+   "heard": "Kai de Ann, del capítulo 6 y se va hoy.",
+   "match": 0.8
+  },
+  {
+   "i": 7,
+   "said": "Nuevo en la tienda: Horquilla de Orihime… por quinientas.",
+   "heard": "¡Nuevo en la tienda!  ¡Orquilla de origime por 500!",
+   "match": 0.67
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Superdestructor… mil quinientas.",
+   "heard": "Y acaba de llegar Super Destructor 1500!",
+   "match": 0.57
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Rocksteady… por mil doscientas.",
+   "heard": "Nuevo en la tienda Rockstery por mil doscientas",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes B-A-T, le das a aceptar y listo.  Nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}
