@@ -1,0 +1,919 @@
+{
+ "title": "Fortnite This Week: A New Era and 18 Collabs",
+ "map": "blank",
+ "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
+ "claims": [
+  {
+   "text": "Hook: new map, Mjolnir, Infinite Hours today, collabs that went live this week",
+   "source": "week-news.json",
+   "match": [
+    "Mjolnir is unlocked and waiting on the Continent",
+    "Infinite Hours power up this Saturday",
+    "Master Chief Bundle",
+    "Post Malone Bundle",
+    "BLEACH Bundle",
+    "TMNT Bundle"
+   ]
+  },
+  {
+   "text": "Build 43.11 on 2026-12-05, 44.00 every day 2026-12-06..2026-12-12; places 16 -> 42",
+   "source": "week-news.json",
+   "match": [
+    "Release-43.11",
+    "Release-44.00",
+    "\"2026-12-05\": 16",
+    "\"2026-12-06\": 42",
+    "\"2026-12-12\": 42"
+   ]
+  },
+  {
+   "text": "A New Era Begins Now tile, live 2026-12-06..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match",
+    "Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more"
+   ]
+  },
+  {
+   "text": "Win to Become an Infinite tile, live 2026-12-06..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "Win to Become an Infinite",
+    "Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields",
+    "Every win raises the Infinite level",
+    "the Run picks up right where it left off"
+   ]
+  },
+  {
+   "text": "9 tiles this week",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Drake Outfits",
+    "See Victory Up Close",
+    "More Sprite Dust and XP",
+    "Loot Fit for a Hero",
+    "Post Malone Rolling In",
+    "Infinite Hours This Saturday"
+   ]
+  },
+  {
+   "text": "See Victory Up Close tile, live 2026-12-06..2026-12-08",
+   "source": "week-news.json",
+   "match": [
+    "See Victory Up Close",
+    "Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights"
+   ]
+  },
+  {
+   "text": "More Sprite Dust and XP only on 12-07",
+   "source": "week-news.json",
+   "match": [
+    "More Sprite Dust and XP",
+    "double Sprite Dust and XP, plus boosted Sprite Chests"
+   ]
+  },
+  {
+   "text": "Drake Outfits 12-06..12-11, Post Malone Rolling In only 12-10",
+   "source": "week-news.json",
+   "match": [
+    "Drake Outfits",
+    "Drizzy, The Boy, or the Drake Outfit",
+    "Post Malone Rolling In",
+    "The many eras of Post Malone hit the Island December 10"
+   ]
+  },
+  {
+   "text": "The Hammer Is Down tile, live 2026-12-06..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "The Hammer Is Down",
+    "Wield the power of Thor",
+    "Mjolnir is unlocked and waiting on the Continent",
+    "Track it down to bring the thunder"
+   ]
+  },
+  {
+   "text": "Loot Fit for a Hero tile, live 2026-12-09..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "Loot Fit for a Hero",
+    "Marvel weaponry has hit the Continent",
+    "Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor"
+   ]
+  },
+  {
+   "text": "Infinite Hours This Saturday tile, live 2026-12-12..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "Infinite Hours This Saturday",
+    "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET",
+    "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale",
+    "Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track"
+   ]
+  },
+  {
+   "text": "2-4 PM ET = 1-3 PM CT, 9-11 PM ET = 8-10 PM CT",
+   "source": "week-news.json",
+   "match": [
+    "2-4 PM ET and 9-11 PM ET"
+   ]
+  },
+  {
+   "text": "18 picked collab bundles with an in-date 2026-12-06..2026-12-12",
+   "source": "week-news.json",
+   "match": [
+    "LISA Bundle",
+    "VENTURE BUNDLE",
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "Gonna Have Myself A Time Bundle",
+    "The Incredible Bundle",
+    "SypherPK Bundle",
+    "Ice and Fire Bundle",
+    "Kai Cenat Bundle",
+    "Master Chief Bundle",
+    "Post Malone Bundle",
+    "Mongraal Bundle",
+    "Bugha Bundle",
+    "Shang-Chi Bundle",
+    "BLEACH Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle",
+    "TMNT Bundle",
+    "Turtle Foes Bundle",
+    "Shredder Bundle"
+   ]
+  },
+  {
+   "text": "LISA Bundle: in 2026-12-06, 2500 (listed 3500), 6 items, out 2026-12-09, in today's shop False; outfits ['LISA']",
+   "source": "week-news.json",
+   "match": [
+    "LISA Bundle",
+    "\"finalPrice\": 2500",
+    "\"regularPrice\": 3500",
+    "2026-12-09",
+    "LISA"
+   ]
+  },
+  {
+   "text": "VENTURE BUNDLE: in 2026-12-06, 2100 (listed 4300), 6 items, out 2026-12-10, in today's shop False; outfits ['Venturion', 'Ventura']",
+   "source": "week-news.json",
+   "match": [
+    "VENTURE BUNDLE",
+    "\"finalPrice\": 2100",
+    "\"regularPrice\": 4300",
+    "2026-12-10",
+    "Venturion",
+    "Ventura"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: in 2026-12-07, 3400 (listed 8200), 13 items, out 2026-12-20, in today's shop True; outfits ['Usada Pekora', 'Shirakami Fubuki']",
+   "source": "week-news.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8200",
+    "2026-12-20",
+    "Usada Pekora",
+    "Shirakami Fubuki"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: in 2026-12-08, 4000 (listed 10800), 17 items, out 2026-12-12, in today's shop True; outfits ['Eric Cartman', 'Butters Stotch', 'Kenny McCormick']",
+   "source": "week-news.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10800",
+    "2026-12-12",
+    "Eric Cartman",
+    "Butters Stotch",
+    "Kenny McCormick"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: in 2026-12-08, 3500 (listed 7200), 11 items, out 2026-12-11, in today's shop False; outfits ['Mr. Incredible', 'Mrs. Incredible', 'Frozone']",
+   "source": "week-news.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 7200",
+    "2026-12-11",
+    "Mr. Incredible",
+    "Mrs. Incredible",
+    "Frozone"
+   ]
+  },
+  {
+   "text": "SypherPK Bundle: in 2026-12-08, 2800 (listed 4600), 6 items, out 2026-12-10, in today's shop False; outfits ['SypherPK']",
+   "source": "week-news.json",
+   "match": [
+    "SypherPK Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 4600",
+    "2026-12-10",
+    "SypherPK"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: in 2026-12-09, 4000 (listed 7200), 12 items, out 2026-12-13, in today's shop True; outfits ['Daenerys Targaryen', 'Jon Snow', 'Night King']",
+   "source": "week-news.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7200",
+    "2026-12-13",
+    "Daenerys Targaryen",
+    "Jon Snow",
+    "Night King"
+   ]
+  },
+  {
+   "text": "Kai Cenat Bundle: in 2026-12-09, 3500 (listed 8200), 10 items, out 2026-12-12, in today's shop True; outfits ['Kai Cenat', 'AMP KAI']",
+   "source": "week-news.json",
+   "match": [
+    "Kai Cenat Bundle",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 8200",
+    "2026-12-12",
+    "Kai Cenat",
+    "AMP KAI"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: in 2026-12-10, 2600 (listed 4000), 5 items, out 2026-12-14, in today's shop True; outfits ['Master Chief']",
+   "source": "week-news.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4000",
+    "2026-12-14",
+    "Master Chief"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: in 2026-12-11, 3200 (listed 6200), 12 items, out 2026-12-27, in today's shop True; outfits ['Post Malone', 'Young Stoney']",
+   "source": "week-news.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 6200",
+    "2026-12-27",
+    "Post Malone",
+    "Young Stoney"
+   ]
+  },
+  {
+   "text": "Mongraal Bundle: in 2026-12-11, 2700 (listed 6100), 8 items, out 2026-12-13, in today's shop True; outfits ['Mongraal', 'Elite Mongraal']",
+   "source": "week-news.json",
+   "match": [
+    "Mongraal Bundle",
+    "\"finalPrice\": 2700",
+    "\"regularPrice\": 6100",
+    "2026-12-13",
+    "Mongraal",
+    "Elite Mongraal"
+   ]
+  },
+  {
+   "text": "Bugha Bundle: in 2026-12-11, 1800 (listed 2600), 4 items, out 2026-12-13, in today's shop True; outfits ['Bugha']",
+   "source": "week-news.json",
+   "match": [
+    "Bugha Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2600",
+    "2026-12-13",
+    "Bugha"
+   ]
+  },
+  {
+   "text": "Shang-Chi Bundle: in 2026-12-11, 1800 (listed 2300), 4 items, out 2026-12-14, in today's shop True; outfits ['Shang-Chi']",
+   "source": "week-news.json",
+   "match": [
+    "Shang-Chi Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2300",
+    "2026-12-14",
+    "Shang-Chi"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: in 2026-12-12, 4000 (listed 7100), 13 items, out 2026-12-15, in today's shop True; outfits ['Ichigo Kurosaki', 'Rukia Kuchiki', 'Orihime Inoue']",
+   "source": "week-news.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7100",
+    "2026-12-15",
+    "Ichigo Kurosaki",
+    "Rukia Kuchiki",
+    "Orihime Inoue"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin & Kisuke Urahara Bundle: in 2026-12-12, 2400 (listed 5100), 9 items, out 2026-12-15, in today's shop True; outfits ['Yoruichi Shihoin', 'Kisuke Urahara']",
+   "source": "week-news.json",
+   "match": [
+    "Yoruichi Shihoin & Kisuke Urahara Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 5100",
+    "2026-12-15",
+    "Yoruichi Shihoin",
+    "Kisuke Urahara"
+   ]
+  },
+  {
+   "text": "TMNT Bundle: in 2026-12-12, 3400 (listed 6400), 12 items, out 2026-12-16, in today's shop True; outfits ['Leonardo', 'Michelangelo', 'Donatello']",
+   "source": "week-news.json",
+   "match": [
+    "TMNT Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 6400",
+    "2026-12-16",
+    "Leonardo",
+    "Michelangelo",
+    "Donatello"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: in 2026-12-12, 3200 (listed 8900), 16 items, out 2026-12-16, in today's shop True; outfits [\"Krang's Android\", 'Bebop', 'Rocksteady']",
+   "source": "week-news.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8900",
+    "2026-12-16",
+    "Krang's Android",
+    "Bebop",
+    "Rocksteady"
+   ]
+  },
+  {
+   "text": "Shredder Bundle: in 2026-12-12, 2000 (listed 4400), 5 items, out 2026-12-16, in today's shop True; outfits ['Shredder', 'Super Shredder']",
+   "source": "week-news.json",
+   "match": [
+    "Shredder Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 4400",
+    "2026-12-16",
+    "Shredder",
+    "Super Shredder"
+   ]
+  },
+  {
+   "text": "Priciest ['Gonna Have Myself A Time Bundle', 'Ice and Fire Bundle', 'BLEACH Bundle'], lowest ['Bugha Bundle', 'Shang-Chi Bundle'], biggest gap ['Gonna Have Myself A Time Bundle'] (6800), most items 17 in ['Gonna Have Myself A Time Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "Ice and Fire Bundle",
+    "BLEACH Bundle",
+    "Bugha Bundle",
+    "Shang-Chi Bundle",
+    "Gonna Have Myself A Time Bundle",
+    "Gonna Have Myself A Time Bundle"
+   ]
+  },
+  {
+   "text": "Out after 2026-12-12: ['Usada Pekora & Shirakami Fubuki Bundle', 'Ice and Fire Bundle', 'Master Chief Bundle', 'Post Malone Bundle', 'Mongraal Bundle', 'Bugha Bundle', 'Shang-Chi Bundle', 'BLEACH Bundle', 'Yoruichi Shihoin & Kisuke Urahara Bundle', 'TMNT Bundle', 'Turtle Foes Bundle', 'Shredder Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "Ice and Fire Bundle",
+    "Master Chief Bundle",
+    "Post Malone Bundle",
+    "Mongraal Bundle",
+    "Bugha Bundle",
+    "Shang-Chi Bundle",
+    "BLEACH Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle",
+    "TMNT Bundle",
+    "Turtle Foes Bundle",
+    "Shredder Bundle"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "FORTNITE THIS WEEK",
+   "lines": [
+    "A new era begins",
+    "and 18 collabs"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 3,
+   "chapter": "A new era",
+   "big": "v44.00",
+   "label": "42 places on the map"
+  },
+  {
+   "type": "quote",
+   "p": 5,
+   "kicker": "IN-GAME NEWS",
+   "title": "A New Era Begins Now",
+   "lines": [
+    {
+     "p": 6,
+     "text": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!"
+    },
+    {
+     "p": 7,
+     "text": "Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 8,
+   "kicker": "IN-GAME NEWS",
+   "title": "Win to Become an Infinite",
+   "lines": [
+    {
+     "p": 9,
+     "text": "Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields."
+    },
+    {
+     "p": 10,
+     "text": "Every win raises the Infinite level,"
+    },
+    {
+     "p": 11,
+     "text": "the Run picks up right where it left off."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 13,
+   "chapter": "News in and out",
+   "big": "9",
+   "label": "news tiles this week"
+  },
+  {
+   "type": "quote",
+   "p": 14,
+   "kicker": "IN-GAME NEWS",
+   "title": "See Victory Up Close",
+   "lines": [
+    {
+     "p": 15,
+     "text": "Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 19,
+   "kicker": "IN-GAME NEWS",
+   "title": "The Hammer Is Down",
+   "lines": [
+    {
+     "p": 20,
+     "text": "Wield the power of Thor!"
+    },
+    {
+     "p": 21,
+     "text": "Mjolnir is unlocked and waiting on the Continent."
+    },
+    {
+     "p": 22,
+     "text": "Track it down to bring the thunder."
+    }
+   ],
+   "chapter": "Marvel loot"
+  },
+  {
+   "type": "quote",
+   "p": 23,
+   "kicker": "IN-GAME NEWS",
+   "title": "Loot Fit for a Hero",
+   "lines": [
+    {
+     "p": 24,
+     "text": "Marvel weaponry has hit the Continent!"
+    },
+    {
+     "p": 25,
+     "text": "Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 26,
+   "kicker": "IN-GAME NEWS",
+   "title": "Infinite Hours This Saturday",
+   "lines": [
+    {
+     "p": 27,
+     "text": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET!"
+    },
+    {
+     "p": 28,
+     "text": "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale."
+    },
+    {
+     "p": 29,
+     "text": "Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track."
+    }
+   ],
+   "chapter": "Infinite Hours today"
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "chapter": "The shop",
+   "big": "18",
+   "label": "collab bundles this week"
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "LISA",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_chimecurlcorn.png",
+     "name": "LISA",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 6th"
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "title": "VENTURE",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/cid_129_athena_commando_m_deco.png",
+     "name": "Venturion",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/cid_133_athena_commando_f_deco.png",
+     "name": "Ventura",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 36,
+   "title": "Usada Pekora & Shirakami Fubuki",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_dryerpawn.png",
+     "name": "Usada Pekora",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_swansmog.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 7th"
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Gonna Have Myself A Time",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_morningsoak_cook.png",
+     "name": "Eric Cartman",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_ozonecredit.png",
+     "name": "Butters Stotch",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_pacificsweater.png",
+     "name": "Kenny McCormick",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 8th"
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "The Incredible",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_citrusspoon.png",
+     "name": "Mr. Incredible",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_nutmegmayo.png",
+     "name": "Mrs. Incredible",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_satincheddar.png",
+     "name": "Frozone",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "SypherPK",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_headset.png",
+     "name": "SypherPK",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 44,
+   "title": "Ice and Fire",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_outlinelove.png",
+     "name": "Daenerys Targaryen",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_curbrestore.png",
+     "name": "Jon Snow",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_familypoll.png",
+     "name": "Night King",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 9th"
+  },
+  {
+   "type": "code",
+   "p": 46
+  },
+  {
+   "type": "items",
+   "p": 47,
+   "title": "Kai Cenat",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_essayviewmyth.png",
+     "name": "Kai Cenat",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_essayviewpier.png",
+     "name": "AMP KAI",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 49,
+   "title": "Master Chief",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/cid_971_athena_commando_m_jupiter_s0z6m.png",
+     "name": "Master Chief",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 10th"
+  },
+  {
+   "type": "items",
+   "p": 51,
+   "title": "Post Malone",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_hotranchpit.png",
+     "name": "Post Malone",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_hotranchtilt.png",
+     "name": "Young Stoney",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 11th"
+  },
+  {
+   "type": "items",
+   "p": 53,
+   "title": "Mongraal",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_vigorknackdill.png",
+     "name": "Mongraal",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_vigorknackgolf.png",
+     "name": "Elite Mongraal",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 55,
+   "title": "Bugha",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/cid_a_140_athena_commando_m_bluecheese.png",
+     "name": "Bugha",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 57,
+   "title": "Shang-Chi",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/cid_a_193_athena_commando_m_dragonfruit_7n3a3.png",
+     "name": "Shang-Chi",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 59,
+   "title": "BLEACH",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_lattestir.png",
+     "name": "Ichigo Kurosaki",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_majorspeech.png",
+     "name": "Rukia Kuchiki",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_tameeagle.png",
+     "name": "Orihime Inoue",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 12th"
+  },
+  {
+   "type": "items",
+   "p": 61,
+   "title": "Yoruichi Shihoin & Kisuke Urahara",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_shovelcrop.png",
+     "name": "Yoruichi Shihoin",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_teddypermit.png",
+     "name": "Kisuke Urahara",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 63,
+   "title": "TMNT",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_quietpeanuts.png",
+     "name": "Leonardo",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_joyfulgrin.png",
+     "name": "Michelangelo",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_qualitycreek.png",
+     "name": "Donatello",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 65,
+   "title": "Turtle Foes",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_crumbviolin.png",
+     "name": "Krang's Android",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_bakerstep.png",
+     "name": "Bebop",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_inkhoop.png",
+     "name": "Rocksteady",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 67,
+   "title": "Shredder",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_peacefulpoem.png",
+     "name": "Shredder",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-12-week-news/img/character_peacefulpoempumped.png",
+     "name": "Super Shredder",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 69,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week's collabs",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 74,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "A new era",
+    "18 collabs"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 77
+  }
+ ]
+}

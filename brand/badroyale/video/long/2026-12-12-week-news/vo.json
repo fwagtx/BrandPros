@@ -1,0 +1,342 @@
+{
+ "phrases": [
+  {
+   "text": "A brand new map, Thor's hammer on the Continent, Infinite Hours today, and 18 collabs in the Item Shop, from Master Chief and Post Malone to Bleach and the Ninja Turtles.",
+   "pause": 0.35
+  },
+  {
+   "text": "This is everything that happened in the first week of the new era, from December 6th to December 12th, straight from Epic's in-game news and Item Shop.",
+   "pause": 0.35
+  },
+  {
+   "text": "Let's get into it!",
+   "pause": 0.5
+  },
+  {
+   "text": "It started on December 6th. The game jumped from version 43.11 to version 44.00, and the official map went from 16 places to 42.",
+   "pause": 0.35,
+   "say": "It started on December 6th. The game jumped from version 43 point 11 to version 44, and the official map went from 16 places to 42."
+  },
+  {
+   "text": "It stayed on version 44.00, with the same 42 places, every day since.",
+   "pause": 0.4,
+   "say": "It stayed on version 44, with the same 42 places, every day since."
+  },
+  {
+   "text": "And Epic's main news tile, up all week, is called A New Era Begins Now.",
+   "pause": 0.3
+  },
+  {
+   "text": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match!",
+   "pause": 0.3
+  },
+  {
+   "text": "Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "pause": 0.3
+  },
+  {
+   "text": "So what's an Infinite? This tile explains it.",
+   "pause": 0.3
+  },
+  {
+   "text": "Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields.",
+   "pause": 0.3
+  },
+  {
+   "text": "Every win raises the Infinite level,",
+   "pause": 0.3
+  },
+  {
+   "text": "the Run picks up right where it left off.",
+   "pause": 0.3
+  },
+  {
+   "text": "So you win, you jump straight into another match as an Infinite, and every win levels you up.",
+   "pause": 0.4
+  },
+  {
+   "text": "9 different news tiles were up at some point this week. Here's what came and went.",
+   "pause": 0.35
+  },
+  {
+   "text": "See Victory Up Close was up from December 6th to December 8th.",
+   "pause": 0.3
+  },
+  {
+   "text": "Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights.",
+   "pause": 0.3
+  },
+  {
+   "text": "More Sprite Dust and XP was up for just one day, December 7th: double Sprite Dust and XP, plus boosted Sprite Chests.",
+   "pause": 0.35
+  },
+  {
+   "text": "Drake Outfits, the Drizzy, The Boy and the Drake Outfit, was up from December 6th until yesterday, December 11th.",
+   "pause": 0.3
+  },
+  {
+   "text": "And Post Malone Rolling In was up for one day, December 10th: the many eras of Post Malone hit the Island December 10.",
+   "pause": 0.4
+  },
+  {
+   "text": "Now the loot. The Hammer Is Down has been up all week.",
+   "pause": 0.3
+  },
+  {
+   "text": "Wield the power of Thor!",
+   "pause": 0.3
+  },
+  {
+   "text": "Mjolnir is unlocked and waiting on the Continent.",
+   "pause": 0.3
+  },
+  {
+   "text": "Track it down to bring the thunder.",
+   "pause": 0.3
+  },
+  {
+   "text": "And on December 9th, more Marvel gear joined it: Loot Fit for a Hero.",
+   "pause": 0.3
+  },
+  {
+   "text": "Marvel weaponry has hit the Continent!",
+   "pause": 0.3
+  },
+  {
+   "text": "Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor",
+   "pause": 0.3,
+   "say": "Track down Thor's Stormbreaker, Gambit’s Cards, and Cyclops' Visor"
+  },
+  {
+   "text": "And one tile went up today: Infinite Hours This Saturday. That's today.",
+   "pause": 0.3
+  },
+  {
+   "text": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET!",
+   "pause": 0.3,
+   "say": "Infinite Hours power up this Saturday, 2 to 4 PM and 9 to 11 PM Eastern!"
+  },
+  {
+   "text": "Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale.",
+   "pause": 0.3
+  },
+  {
+   "text": "Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
+   "pause": 0.3
+  },
+  {
+   "text": "In Central time that's 1 to 3 PM and 8 to 10 PM, so the evening round is still ahead.",
+   "pause": 0.5
+  },
+  {
+   "text": "Now the Item Shop. 18 collab bundles went live this week. Here they are, day by day, with every price.",
+   "pause": 0.4
+  },
+  {
+   "text": "On December 6th, the LISA Bundle.",
+   "pause": 0.25,
+   "say": "On December 6th, the Lisa Bundle."
+  },
+  {
+   "text": "2,500 V-Bucks, listed at 3,500. It was in the shop until December 9th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, VENTURE, with Venturion and Ventura.",
+   "pause": 0.25,
+   "say": "Same day, Venture, with Venturion and Ventura."
+  },
+  {
+   "text": "2,100 V-Bucks, listed at 4,300. It was in the shop until December 10th.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 7th, the Usada Pekora & Shirakami Fubuki Bundle.",
+   "pause": 0.25,
+   "say": "On December 7th, the Usada Pekora and Shirakami Fubuki Bundle."
+  },
+  {
+   "text": "3,400 V-Bucks, listed at 8,200. It's still in the shop until December 20th.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 8th, Gonna Have Myself A Time, with Eric Cartman, Butters Stotch and Kenny McCormick.",
+   "pause": 0.25
+  },
+  {
+   "text": "4,000 V-Bucks, listed at 10,800. It's in the shop until today.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, The Incredible, with Mr. Incredible, Mrs. Incredible and Frozone.",
+   "pause": 0.25
+  },
+  {
+   "text": "3,500 V-Bucks, listed at 7,200. It was in the shop until December 11th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, the SypherPK Bundle.",
+   "pause": 0.25,
+   "say": "Same day, the Sypher P K Bundle."
+  },
+  {
+   "text": "2,800 V-Bucks, listed at 4,600. It was in the shop until December 10th.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 9th, Ice and Fire, with Daenerys Targaryen, Jon Snow and Night King.",
+   "pause": 0.25
+  },
+  {
+   "text": "4,000 V-Bucks, listed at 7,200. It's still in the shop until December 13th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Quick one: if you're grabbing anything from the Item Shop this week, use code BAD. It really helps the channel.",
+   "pause": 0.5
+  },
+  {
+   "text": "Same day, Kai Cenat, with Kai Cenat and AMP KAI.",
+   "pause": 0.25,
+   "say": "Same day, Kai Cenat, with Kai Cenat and Amp Kai."
+  },
+  {
+   "text": "3,500 V-Bucks, listed at 8,200. It's in the shop until today.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 10th, the Master Chief Bundle.",
+   "pause": 0.25
+  },
+  {
+   "text": "2,600 V-Bucks, listed at 4,000. It's still in the shop until December 14th.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 11th, Post Malone, with Post Malone and Young Stoney.",
+   "pause": 0.25
+  },
+  {
+   "text": "3,200 V-Bucks, listed at 6,200. It's still in the shop until December 27th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, Mongraal, with Mongraal and Elite Mongraal.",
+   "pause": 0.25
+  },
+  {
+   "text": "2,700 V-Bucks, listed at 6,100. It's still in the shop until December 13th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, the Bugha Bundle.",
+   "pause": 0.25
+  },
+  {
+   "text": "1,800 V-Bucks, listed at 2,600. It's still in the shop until December 13th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, the Shang-Chi Bundle.",
+   "pause": 0.25,
+   "say": "Same day, the Shang Chi Bundle."
+  },
+  {
+   "text": "1,800 V-Bucks, listed at 2,300. It's still in the shop until December 14th.",
+   "pause": 0.35
+  },
+  {
+   "text": "On December 12th, BLEACH, with Ichigo Kurosaki, Rukia Kuchiki and Orihime Inoue.",
+   "pause": 0.25,
+   "say": "On December 12th, Bleach, with Ichigo Kurosaki, Rukia Kuchiki and Orihime Inoue."
+  },
+  {
+   "text": "4,000 V-Bucks, listed at 7,100. It's still in the shop until December 15th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, the Yoruichi Shihoin & Kisuke Urahara Bundle.",
+   "pause": 0.25,
+   "say": "Same day, the Yoruichi Shihoin and Kisuke Urahara Bundle."
+  },
+  {
+   "text": "2,400 V-Bucks, listed at 5,100. It's still in the shop until December 15th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, TMNT, with Leonardo, Michelangelo and Donatello.",
+   "pause": 0.25,
+   "say": "Same day, Teenage Mutant Ninja Turtles, with Leonardo, Michelangelo and Donatello."
+  },
+  {
+   "text": "3,400 V-Bucks, listed at 6,400. It's still in the shop until December 16th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, Turtle Foes, with Krang's Android, Bebop and Rocksteady.",
+   "pause": 0.25
+  },
+  {
+   "text": "3,200 V-Bucks, listed at 8,900. It's still in the shop until December 16th.",
+   "pause": 0.35
+  },
+  {
+   "text": "Same day, Shredder, with Shredder and Super Shredder.",
+   "pause": 0.25
+  },
+  {
+   "text": "2,000 V-Bucks, listed at 4,400. It's still in the shop until December 16th.",
+   "pause": 0.35
+  },
+  {
+   "text": "A few numbers from all of that.",
+   "pause": 0.35
+  },
+  {
+   "text": "The priciest: the Gonna Have Myself A Time Bundle and the Ice and Fire Bundle and the BLEACH Bundle, at 4,000 V-Bucks.",
+   "pause": 0.3,
+   "say": "The priciest: the Gonna Have Myself A Time Bundle and the Ice and Fire Bundle and the Bleach Bundle, at 4,000 V-Bucks."
+  },
+  {
+   "text": "The lowest: the Bugha Bundle and the Shang-Chi Bundle, at 1,800.",
+   "pause": 0.3,
+   "say": "The lowest: the Bugha Bundle and the Shang Chi Bundle, at 1,800."
+  },
+  {
+   "text": "The biggest gap between the listed price and the real price: the Gonna Have Myself A Time Bundle, 6,800 V-Bucks apart.",
+   "pause": 0.3
+  },
+  {
+   "text": "And the most items in one bundle: 17, in the Gonna Have Myself A Time Bundle.",
+   "pause": 0.4
+  },
+  {
+   "text": "Quick recap. Version 44.00 and a 42-place map, Infinites, Mjolnir and the Marvel loot, Infinite Hours today, and 18 collabs in the shop.",
+   "pause": 0.3,
+   "say": "Quick recap. Version 44 and a 42-place map, Infinites, Mjolnir and the Marvel loot, Infinite Hours today, and 18 collabs in the shop."
+  },
+  {
+   "text": "Still in the shop after today: Usada Pekora & Shirakami Fubuki, Ice and Fire, Master Chief, Post Malone, Mongraal, Bugha, Shang-Chi, BLEACH, Yoruichi Shihoin & Kisuke Urahara, TMNT, Turtle Foes and Shredder.",
+   "pause": 0.35,
+   "say": "Still in the shop after today: Usada Pekora and Shirakami Fubuki, Ice and Fire, Master Chief, Post Malone, Mongraal, Bugha, Shang Chi, Bleach, Yoruichi Shihoin and Kisuke Urahara, Teenage Mutant Ninja Turtles, Turtle Foes and Shredder."
+  },
+  {
+   "text": "Which collab was your favorite this week? Tell me in the comments!",
+   "pause": 0.5
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "pause": 0.35
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "pause": 0.7
+  }
+ ],
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "lang": "en-us",
+ "lead": 0.2,
+ "mode": "flow"
+}

@@ -1,0 +1,1123 @@
+{
+ "note": "Daily snapshots 2026-12-05..2026-12-12: Epic's Battle Royale news tiles (2026-12-06..2026-12-12), build and map places (sources/history/; 2026-12-05 is the day before the week, for the change), and the Item Shop bundles from the saved reset snapshots (shop/archive/). in/out = Epic's in-date and out-date for the listing.",
+ "tiles": [
+  {
+   "title": "A New Era Begins Now",
+   "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "days": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "title": "Win to Become an Infinite",
+   "body": "Welcome to the next era! Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields. Every win raises the Infinite level, and taking a break between matches is always okay: the Run picks up right where it left off.",
+   "days": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "title": "The Hammer Is Down",
+   "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+   "days": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options.",
+   "days": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11"
+   ]
+  },
+  {
+   "title": "See Victory Up Close",
+   "body": "Chase Victory from a fresh perspective! Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights. Slide into cover, climb ledges, and go Infinite in a whole new way.",
+   "days": [
+    "2026-12-06",
+    "2026-12-08"
+   ]
+  },
+  {
+   "title": "More Sprite Dust and XP",
+   "body": "Double down on the loot hunt with double Sprite Dust and XP, plus boosted Sprite Chests!",
+   "days": [
+    "2026-12-07"
+   ]
+  },
+  {
+   "title": "Loot Fit for a Hero",
+   "body": "Marvel weaponry has hit the Continent! Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor and use them to fight for Victory.",
+   "days": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "title": "Post Malone Rolling In",
+   "body": "The many eras of Post Malone hit the Island December 10.",
+   "days": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "title": "Infinite Hours This Saturday",
+   "body": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
+   "days": [
+    "2026-12-12"
+   ]
+  }
+ ],
+ "builds": {
+  "2026-12-05": "++Fortnite+Release-43.11-CL-60803671",
+  "2026-12-06": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-07": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-08": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-09": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-10": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-11": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-12": "++Fortnite+Release-44.00-CL-61084164"
+ },
+ "place_counts": {
+  "2026-12-05": 16,
+  "2026-12-06": 42,
+  "2026-12-07": 42,
+  "2026-12-08": 42,
+  "2026-12-09": 42,
+  "2026-12-10": 42,
+  "2026-12-11": 42,
+  "2026-12-12": 42
+ },
+ "bundles": {
+  "LISA Bundle": {
+   "in": "2026-12-06",
+   "out": "2026-12-09",
+   "finalPrice": 2500,
+   "regularPrice": 3500,
+   "items": [
+    [
+     "LISA",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Louis Plushie",
+     "backpack",
+     "icon"
+    ],
+    [
+     "FUTW",
+     "emote",
+     "icon"
+    ],
+    [
+     "Rockstar",
+     "emote",
+     "icon"
+    ],
+    [
+     "LISA's Classic Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "LISA's Classic Mic",
+     "pickaxe",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "VENTURE BUNDLE": {
+   "in": "2026-12-06",
+   "out": "2026-12-10",
+   "finalPrice": 2100,
+   "regularPrice": 4300,
+   "items": [
+    [
+     "Venturion",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Venturion Cape",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Ventura",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Ventura Cape",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Airfoil",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Triumph",
+     "glider",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Usada Pekora & Shirakami Fubuki Bundle": {
+   "in": "2026-12-07",
+   "out": "2026-12-20",
+   "finalPrice": 3400,
+   "regularPrice": 8200,
+   "items": [
+    [
+     "Usada Pekora",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Nousagi Bunny",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Carrot Cutters",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Pekora Cuties",
+     "shoe",
+     "uncommon"
+    ],
+    [
+     "Pekora's Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Pekora's Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Peko Rap",
+     "emote",
+     "icon"
+    ],
+    [
+     "Shirakami Fubuki",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Sukonbu Plushie",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Great White Sword",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Kon Kon Kitsune!",
+     "wrap",
+     "icon"
+    ],
+    [
+     "Fubuki's Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Fubuki's Mic",
+     "pickaxe",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Gonna Have Myself A Time Bundle": {
+   "in": "2026-12-08",
+   "out": "2026-12-12",
+   "finalPrice": 4000,
+   "regularPrice": 10800,
+   "items": [
+    [
+     "Eric Cartman",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Cartman's Frog",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Butters Stotch",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Professor Chaos' Cape",
+     "backpack",
+     "legendary"
+    ],
+    [
+     "Kenny McCormick",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Princess Kenny's Bearicorn",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Kyle Broflovski",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Kyle's Warrior Wings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Stan Marsh",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Stan's Derby Entry",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Alien Experiment",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "The Bus Stop",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Kyle's Cardboard Sword",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "AWESOM-O Crowbar",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Stan's Bus Stop Sign",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Butters' Hammer of Chaos",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Princess Kenny's Royal Scepter",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "The Incredible Bundle": {
+   "in": "2026-12-08",
+   "out": "2026-12-11",
+   "finalPrice": 3500,
+   "regularPrice": 7200,
+   "items": [
+    [
+     "Mr. Incredible",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Mrs. Incredible",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Frozone",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Omni-Head",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Drill-Bit Souvenir",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Frozone's Shield",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Omni-Claw",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Drill-Bit Destroyer",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Frozone's Shield",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Lil' Battle Robot",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Frozone's Stunt",
+     "emote",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "SypherPK Bundle": {
+   "in": "2026-12-08",
+   "out": "2026-12-10",
+   "finalPrice": 2800,
+   "regularPrice": 4600,
+   "items": [
+    [
+     "SypherPK",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Oni's Curse",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Sypher's Scimitar",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Sypher's Strut",
+     "emote",
+     "icon"
+    ],
+    [
+     "Shugoki",
+     "glider",
+     "icon"
+    ],
+    [
+     "Dark Dragon",
+     "wrap",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Ice and Fire Bundle": {
+   "in": "2026-12-09",
+   "out": "2026-12-13",
+   "finalPrice": 4000,
+   "regularPrice": 7200,
+   "items": [
+    [
+     "Daenerys Targaryen",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Dragon's Eggs",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Dragonglass Blade",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Jon Snow",
+     "outfit",
+     "epic"
+    ],
+    [
+     "House Stark Shield",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Longclaw",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Night King",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Night King's Falx",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Night King's Falx",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Drogon",
+     "glider",
+     "epic"
+    ],
+    [
+     "Mother of Dragons",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Claim The Throne",
+     "emote",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Kai Cenat Bundle": {
+   "in": "2026-12-09",
+   "out": "2026-12-12",
+   "finalPrice": 3500,
+   "regularPrice": 8200,
+   "items": [
+    [
+     "Kai Cenat",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Air Jordan 4 Retro OG 'Bred'",
+     "shoe",
+     "uncommon"
+    ],
+    [
+     "AMP KAI",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Lil' Cenat",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Fire Hazard",
+     "backpack",
+     "icon"
+    ],
+    [
+     "AMP Zap",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Pyro Rocket",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "AMP",
+     "wrap",
+     "icon"
+    ],
+    [
+     "The Tylil Dance",
+     "emote",
+     "icon"
+    ],
+    [
+     "Rocket Recline",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Master Chief Bundle": {
+   "in": "2026-12-10",
+   "out": "2026-12-14",
+   "finalPrice": 2600,
+   "regularPrice": 4000,
+   "items": [
+    [
+     "Master Chief",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Battle Legend",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Gravity Hammer",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "UNSC Pelican",
+     "glider",
+     "gaminglegends"
+    ],
+    [
+     "Lil' Warthog",
+     "emote",
+     "gaminglegends"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Post Malone Bundle": {
+   "in": "2026-12-11",
+   "out": "2026-12-27",
+   "finalPrice": 3200,
+   "regularPrice": 6200,
+   "items": [
+    [
+     "Post Malone",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Young Stoney",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Stoney Bat",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Stoney Bat",
+     "backpack",
+     "icon"
+    ],
+    [
+     "rockstar",
+     "emote",
+     "icon"
+    ],
+    [
+     "Congratulations",
+     "emote",
+     "icon"
+    ],
+    [
+     "Posty's Claymore",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Posty's Claymore",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Claymore Summon",
+     "emote",
+     "icon"
+    ],
+    [
+     "Posty’s Les Paul",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Posty’s Les Paul",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Always Fatigued",
+     "wrap",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Mongraal Bundle": {
+   "in": "2026-12-11",
+   "out": "2026-12-13",
+   "finalPrice": 2700,
+   "regularPrice": 6100,
+   "items": [
+    [
+     "Mongraal",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Mongraalien",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Elite Mongraal",
+     "outfit",
+     "icon"
+    ],
+    [
+     "The Counter",
+     "backpack",
+     "icon"
+    ],
+    [
+     "The Harvester",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Lucky Clover",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Shing Shing Shing",
+     "emote",
+     "icon"
+    ],
+    [
+     "Clover Crush",
+     "wrap",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Bugha Bundle": {
+   "in": "2026-12-11",
+   "out": "2026-12-13",
+   "finalPrice": 1800,
+   "regularPrice": 2600,
+   "items": [
+    [
+     "Bugha",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Zoey Trophy",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Bugha Blades",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Bring it around",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Shang-Chi Bundle": {
+   "in": "2026-12-11",
+   "out": "2026-12-14",
+   "finalPrice": 1800,
+   "regularPrice": 2300,
+   "items": [
+    [
+     "Shang-Chi",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Great Protector's Shield",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Blades of Brother Hand",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Dragon's Scale",
+     "wrap",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "BLEACH Bundle": {
+   "in": "2026-12-12",
+   "out": "2026-12-15",
+   "finalPrice": 4000,
+   "regularPrice": 7100,
+   "items": [
+    [
+     "Ichigo Kurosaki",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Zangetsu",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Zangetsu",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Rukia Kuchiki",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Rukia's Ribbons",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Sodenoshirayuki",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Orihime Inoue",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Orihime's Bag",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Orihime's Pin Wand",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Uryu Ishida",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Sasamekojaku",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Quincy Arrow",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Fully-Hollowfied",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Yoruichi Shihoin & Kisuke Urahara Bundle": {
+   "in": "2026-12-12",
+   "out": "2026-12-15",
+   "finalPrice": 2400,
+   "regularPrice": 5100,
+   "items": [
+    [
+     "Yoruichi Shihoin",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Shunryu Kokubyo Senki Arms",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Yoruichi's Cape",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Kisuke Urahara",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Benihime",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Soul Candy",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Shunko Raijin Senkei",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Shunko Raijin Senkei Style",
+     "wrap",
+     "rare"
+    ],
+    [
+     "Kisuke Urahara Style",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "TMNT Bundle": {
+   "in": "2026-12-12",
+   "out": "2026-12-16",
+   "finalPrice": 3400,
+   "regularPrice": 6400,
+   "items": [
+    [
+     "Leonardo",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Leo's Saya",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Leo's Katana",
+     "pickaxe",
+     "epic"
+    ],
+    [
+     "Michelangelo",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Mikey's Board & Chucks",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Mikey's Nunchucks",
+     "pickaxe",
+     "epic"
+    ],
+    [
+     "Donatello",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Donnie's Bo Sheath",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Donnie's Bo Staff",
+     "pickaxe",
+     "epic"
+    ],
+    [
+     "Raphael",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Raph's Sai Holster",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Raph's Sai",
+     "pickaxe",
+     "epic"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Turtle Foes Bundle": {
+   "in": "2026-12-12",
+   "out": "2026-12-16",
+   "finalPrice": 3200,
+   "regularPrice": 8900,
+   "items": [
+    [
+     "Krang's Android",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Dimension Axe",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Bebop",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Rocksteady",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Beatdown Boogie",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Lil' Transport Drill",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Chest Bump",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Snout Smasher",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Combat Machete",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Combat Machete",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Dimension X Portal",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Oink Lid",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Bebop Beats",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Bebop Beats",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Rock Steady",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Rock Steady",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Shredder Bundle": {
+   "in": "2026-12-12",
+   "out": "2026-12-16",
+   "finalPrice": 2000,
+   "regularPrice": 4400,
+   "items": [
+    [
+     "Shredder",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Super Shredder",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Shredder's Steel Claws",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Shredder's Cape",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Super Shredder's Cape",
+     "backpack",
+     "epic"
+    ]
+   ],
+   "in_todays_shop": true
+  }
+ }
+}
