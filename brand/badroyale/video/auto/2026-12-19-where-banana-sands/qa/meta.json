@@ -1,0 +1,46 @@
+{
+ "duration": 15.6,
+ "caption": "#EpicPartner Where is Banana Sands in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Banana Sands is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Banana Sands"
+   ]
+  },
+  {
+   "text": "It is on the far north-west edge of the island, nearest named location Biters Bay",
+   "source": "map-labels.png",
+   "visual": "map pixel (459, 324); nearest named POI by coordinates: Biters Bay"
+  }
+ ],
+ "text": [
+  "BANANA SANDS",
+  "WHERE IS BANANA SANDS? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND BANANA",
+  "SANDS IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S ON THE",
+  "FAR NORTH-WEST EDGE",
+  "OF THE ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO BITERS",
+  "BAY.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

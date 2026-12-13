@@ -1,0 +1,91 @@
+{
+ "duration": 16.5,
+ "caption": "#EpicPartner Brand new in the Item Shop: Tai Lung",
+ "claims": [
+  {
+   "text": "Tai Lung is in the Item Shop for 2026-12-13",
+   "source": "shop.json",
+   "match": [
+    "Tai Lung",
+    "\"date\": \"2026-12-13"
+   ]
+  },
+  {
+   "text": "Price 1,600 V-Bucks (listed regular price 1,600)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1600, \"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-13",
+   "source": "shop.json",
+   "match": [
+    "2026-12-13T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Tai Lung is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Tai Lung"
+   ]
+  },
+  {
+   "text": "Tortoise-Shell Restraint is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Tortoise-Shell Restraint"
+   ]
+  },
+  {
+   "text": "Tai Lung's Sword is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Tai Lung's Sword"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-10T15:00:18Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "TAI LUNG",
+  "TORTOISE-SHELL RESTRAINT",
+  "TAI LUNG'S SWORD",
+  "TAI LUNG, TORTOISE-SHELL RESTRAINT AND TAI LUNG'S SWORD",
+  "1,600 V-BUCKS",
+  "IN THE SHOP UNTIL DEC 26",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "TAI LUNG.",
+  "TAI LUNG,",
+  "TORTOISE-SHELL RESTRAINT AND",
+  "TAI LUNG'S SWORD.",
+  "1,600 V-BUCKS.",
+  "IT'S IN THE",
+  "SHOP UNTIL DECEMBER",
+  "26TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
