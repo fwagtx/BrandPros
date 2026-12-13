@@ -11,6 +11,7 @@ import datetime, json, os, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from voice import words, words_f, say, bundle_name, lote_de  # noqa: E402
+from art import center_alpha  # noqa: E402
 
 API, ROOT, LEDGER, FIRST, DAYS = sys.argv[1], sys.argv[2], sys.argv[3], datetime.date.fromisoformat(sys.argv[4]), int(sys.argv[5])
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -67,6 +68,7 @@ for k in range(DAYS):
     show = (outfits + [i for i in x["brItems"] if i["type"]["value"] != "outfit"])[:6]
     out_dir = os.path.join(ROOT, d.isoformat()); os.makedirs(os.path.join(out_dir, "img"), exist_ok=True)
     fetch(x["bundle"]["image"], os.path.join(out_dir, "img", "bundle.png"))
+    center_alpha(os.path.join(out_dir, "img", "bundle.png"))
     icons = []
     for j, it in enumerate(show):
         url = (it.get("images") or {}).get("icon") or (it.get("images") or {}).get("smallIcon")

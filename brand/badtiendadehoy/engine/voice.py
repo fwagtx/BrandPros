@@ -122,6 +122,9 @@ def bundle_name(raw):
         if n.lower().startswith(pre):
             n = n[len(pre):].strip()
             break
+    # the es-419 shop sometimes leaves the English name ("Kung Fu Panda Bundle", 2026-12-13): we already say "lote de"
+    if n.lower().endswith(" bundle"):
+        n = n[:-len(" bundle")].strip()
     if n.isupper() and len(n) > 4:
         n = n.capitalize()
     return n

@@ -1192,5 +1192,35 @@
    "threads"
   ],
   "post_id": 465383207
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-13",
+  "at": "2026-12-12T18:52:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 13 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "house",
+  "hook": "stat",
+  "music": "house",
+  "items": [
+   "Kung Fu Panda",
+   "Lani",
+   "Crucero carpa",
+   "Cornelio",
+   "Lobo huargo",
+   "Mongraal",
+   "Drogon",
+   "Bebop",
+   "Destructor"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 465755560,
+  "uuid": "-7283401597104537298"
  }
 ]
