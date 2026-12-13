@@ -87,7 +87,8 @@ for k, b in enumerate(picks, 1):
     # "Trae trece objetos" came out "trae tres" twice (Nov 25, Dec 2): say thirteen another way
     t.append((f"Son {words(b['count'])} objetos en total" if b["count"] == 13 else f"Trae {words(b['count'])} objetos")
              + (f", con {who}" if who else "") + ("… y más." if who and b["count"] > 2 else "."))   # no "y más" without names
-    t.append(f"Por separado costaría {words_f(b['regular'])} monedas… y el lote está en {words_f(b['price'])}.")
+    # "Por separado costaría" slurred to "que usarías" in two scenes (2026-12-12)
+    t.append(f"Por separado, todo costaría {words_f(b['regular'])} monedas… y el lote está en {words_f(b['price'])}.")
     t.append(f"¡Te ahorras {words_f(b['save'])}! O sea, el {words(b['pct'])} por ciento.")
     if b["new"]:
         t.append("Y ojo: llegó hoy a la tienda.")
