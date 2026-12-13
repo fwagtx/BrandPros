@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-17",
+ "day_es": "17 de diciembre",
+ "name": "Kung Fu Panda",
+ "regular": 7700,
+ "price": 4000,
+ "save": 3700,
+ "pct": 48,
+ "count": 13,
+ "out": "2026-12-26",
+ "out_es": "26 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Po",
+  "Maestra tigresa"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Kung Fu Panda? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae a Po, Maestra tigresa… y más: ¡trece objetos en total! Por separado, todo costaría siete mil setecientas monedas… y el lote está en cuatro mil. ¡Te ahorras el cuarenta y ocho por ciento! Está en la tienda hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-13"
+}

@@ -1229,5 +1229,22 @@
   "post_id": 466421393,
   "match": "Domingo de combos 🎒",
   "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-17",
+  "at": "2026-12-17T11:30:00-06:00",
+  "match": "Lote del día: Kung Fu Panda",
+  "bundle": "Kung Fu Panda",
+  "out": "2026-12-26",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 466431542,
+  "uuid": "8745591426857520247"
  }
 ]
