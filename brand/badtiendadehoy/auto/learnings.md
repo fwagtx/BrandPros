@@ -112,3 +112,57 @@ changes, it starts Dec 17 so it doesn't land in the middle of E3.
 - Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
 - Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
   shows nothing; the disclosure stays in the caption (#EpicPartner).
+
+## Week 3 · 2026-12-07 → 2026-12-14 (WEEKLY review 2026-12-14)
+Numbers: Metricool, read 2026-12-14 09:30 CT (current totals). YouTube per-video data stops around Dec 11; posts from
+Dec 12-14 are under 72 h.
+
+**Experiment E2-time (6:40 PM vs 8:15 PM CST) → no winner, re-test as E4-time.** Evening Dec 2/4/6/8 vs late Dec 5/7/9
+(Dec 3 excluded). Total views per video: late 1,087 vs evening 817 (+33%), all from YouTube: late 910/1,061/893 vs evening
+602/326/1,018/627 (+48%). Facebook went the other way (late 33 vs 45), and Instagram's mean is lower for late only because
+the Dec 5 reel got stuck at 16 reach (medians 130 vs 127 views, skip 37.2% vs 42.6%). Our rule needs "not worse on views",
+so no winner: 6:40 PM stays. YouTube is where the subscribers come from and +48% is the biggest gap we've measured, so
+E4-time (Dec 17-23) runs the same question again with the order flipped (late 17/19/21/23, evening 18/20/22); the Dec 28
+review reads both rounds together, 7 videos per slot.
+
+**Experiment E3-music (bounce vs house) → too early, decide Dec 21.** Past ~60 h: bounce Dec 10/12 skip 38.4/42.7%,
+avg watch 10.6/10.4 s; house Dec 11/13 skip 48.1/48.6%, avg watch 8.8/7.9 s; views equal (111-122). Early lean: bounce
+(the default) holds viewers better.
+
+**Best and worst (Dec 7-14):**
+- Best of the week, all networks: Lote del día Doki Doki Literature Club! (Dec 7): Instagram 1,205 views, 1,064 reach,
+  254 interactions (every other reel 0-9), YouTube 1,108 views / 21 likes (channel's most liked), Facebook 92. Its skip rate
+  (37.5%) was normal, so viewers didn't watch more; it was shared, likely by that game's fan community. Not repeatable on
+  purpose, but a reason to give new collab bundles with strong fandoms the Lote del día slot when they appear.
+- Instagram: a flat 111-139 band for everything else. Lowest skip: Dec 13 Jefe Maestro spot 34.7% and Dec 9 shop 36.8%
+  (avg watch 11.8 s, best shop hold so far). Highest skip: the two house-music shop reels (48.1%, 48.6%).
+- YouTube: shop and spot Shorts 627-1,108; worst Short Dec 11 shop 171 (probably partial: Metricool's YouTube data lags).
+  Long video Dec 9 (TOP 10 lotes): 4 views; Dec 12 not in the data yet. Long-form still finds no viewers.
+- Facebook: Dec 8 spot 193 and Dec 10 shop 122 lead; most posts 9-62. Spiky, no pattern by format this week.
+- Threads: shop posts 1-13 views, question posts 0-2, no replies all week (0 followers).
+- TikTok: 0-3 plays on every video (third week). Waiting on the owner's Account status check.
+
+**Followers (Metricool evolution values):** YouTube 20 → 35 (+15, best week; 12 on Nov 30). Instagram 2 → 2. TikTok 0,
+Threads 0, Facebook 0 (first value Metricool has returned).
+
+**Broken and fixed this week:**
+- es-419 shop data can carry the English name ("Kung Fu Panda Bundle"): `bundle_name` now strips " Bundle".
+- Some bundle renders keep the art in the top half of a transparent square (empty half on card and cover): new
+  `engine/art.py center_alpha`, used by the shop, Lote del día and long-video planners.
+- Cloned-voice slips that survived on the clean track, now in the templates: "trece objetos" → "tres" (count goes last:
+  "…y más: ¡trece objetos en total!"), "Por separado costaría" → "que usarías" ("Por separado, todo costaría"), the long
+  video's "código BAD" → "VAD" (outro spells "be, a, de"). Since then the Kung Fu Panda spot was word for word on its first
+  build. Rule kept: Whisper under music mishears a lot (Dec 14: 4 lines) that the clean track has right, so always check the
+  clean track before re-voicing.
+- `metrics_update.py`: a Threads row matched a later post with the same opening; now only posts already due, full prefix first.
+- TikTok: one Dec 9 shop video went out twice after an "internal error" retry; PLAYBOOK now checks TKPO03 first. Owner asked
+  to delete the duplicate.
+
+**Next tests (queue, one variable per week):**
+- E3-music: finishes Dec 16, decision Dec 21; the winner becomes the default from Dec 24 (after E4).
+- E4-time (Dec 17-23, scheduled in experiments.json): 8:15 PM vs 6:40 PM again, decision Dec 28.
+- E5 candidate (from Dec 24): shop opening frame, the big bundle "hero" card first vs the 3-card intro. Stuck reels were
+  rarer this week (none in Dec 8-13), so this is lower priority than before; needs a template variant.
+- Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
+- Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
+  shows nothing; the disclosure stays in the caption (#EpicPartner).

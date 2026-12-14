@@ -80,7 +80,32 @@
      }
     }
    ],
-   "notes": "Alternates by day from Dec 10: bounce Dec 10/12/14/16, house Dec 11/13/15. Slot stays 'evening' (6:40 PM CST) for the whole test. House render checked 2026-12-07 on the Dec 7 shop audio: mixes at -14.0 LUFS."
+   "notes": "Alternates by day from Dec 10: bounce Dec 10/12/14/16, house Dec 11/13/15. Slot stays 'evening' (6:40 PM CST) for the whole test. House render checked 2026-12-07 on the Dec 7 shop audio: mixes at -14.0 LUFS.",
+   "interim": {
+    "read": "2026-12-14 09:30 CT (WEEKLY), Metricool IGRE30/IGRE24/IGRE23",
+    "status": "no decision yet: only Dec 10 (bounce) and Dec 11 (house) are past 72 h; Dec 12 is at ~63 h, Dec 13 ~39 h, Dec 14 ~15 h",
+    "instagram": "bounce Dec 10/12: skip 38.4/42.7%, avg watch 10.6/10.4 s, views 122/111; house Dec 11/13: skip 48.1/48.6%, avg watch 8.8/7.9 s, views 118/119. Early direction: bounce holds viewers better.",
+    "decide": "WEEKLY 2026-12-21 (Dec 16, the last bounce day, is past 72 h on Dec 19)."
+   }
+  },
+  {
+   "id": "E4-time",
+   "from": "2026-12-17",
+   "to": "2026-12-23",
+   "question": "Re-test of E2-time (no winner): does posting the shop short at 8:15 PM CST instead of 6:40 PM CST bring more views, as YouTube suggested (+48%)?",
+   "measure": "Main: total views per video across YouTube, Instagram, Facebook and Threads at 72 h, read together with the E2 videos (7 per slot). Not worse: Instagram reach and Facebook views. YouTube views reported on their own.",
+   "variants": [
+    {
+     "name": "late",
+     "slot": "late"
+    },
+    {
+     "name": "evening",
+     "slot": "evening"
+    }
+   ],
+   "notes": "Order flipped from E2 so 'late' gets the extra day: late Dec 17/19/21/23, evening Dec 18/20/22. Music and hook stay on the defaults (E3's winner moves in only after the Dec 21 review, from Dec 24, so it doesn't change mid-test). The 02:19 UTC safety run sees the 02:15 UTC post as scheduled, as in E2.",
+   "decide": "WEEKLY 2026-12-28 (Dec 23 post is past 72 h on Dec 26)."
   }
  ],
  "results": [
@@ -91,6 +116,14 @@
    "data": "Instagram shop reels, 3 per variant (greet: Nov 25/27/29, stat: Nov 26/28/30), Metricool IGRE30/IGRE24/IGRE23 read 2026-11-30 09:28 CT",
    "result": "skip rate stat 54.7% vs greet 64.0% (14.5% better, stat lower in all 3 consecutive pairs); avg watch stat 7.05 s vs greet 7.89 s (mean skewed by one 15.5 s greet reel; medians stat 7.28 vs greet 5.81); views stat 91.7 vs greet 84.7 (not worse)",
    "caveats": "TikTok returned 0 plays for every video (distribution flag), so TikTok could not be measured; YouTube Metricool data stops at Nov 26; Nov 30 reel was under 72 h; the Nov 25 greet reel was the account's first video. Default changes from 2026-12-02 (Dec 1 still runs the test's greet slot)."
+  },
+  {
+   "id": "E2-time",
+   "decided": "2026-12-14",
+   "winner": null,
+   "data": "Shop posts Dec 2-9 except Dec 3 (make-up post at 1 PM): evening Dec 2/4/6/8, late Dec 5/7/9; Metricool IGRE23/IGRE11/IGRE30, FBRE10, YTVP06, THPO08 read 2026-12-14 09:30 CT, every post > 72 h (values are current totals, not 72 h snapshots)",
+   "result": "no winner. Total views per video (IG+FB+YT+Threads): late 1,087 vs evening 817 (+33%), carried by YouTube: late 910/1,061/893 (mean 955) vs evening 602/326/1,018/627 (mean 643, +48% for late). But Facebook favours evening (mean 45 vs 33) and Instagram mean views/reach favour evening (125/115 vs 94/84) because the late Dec 5 reel got stuck at 16 reach; Instagram medians are a tie (views 127 vs 130, skip 42.6 vs 37.2%). The rule needs 'not worse on views', which fails on Facebook and on Instagram's mean.",
+   "caveats": "3-4 videos per slot, different weekdays; stuck reels happen at both times (last week's note). The YouTube gap is the largest effect seen so far, so the slot is re-tested as E4-time (Dec 17-23) with the order flipped; both rounds together give 7 videos per slot."
   }
  ]
 }
