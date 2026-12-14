@@ -1,0 +1,64 @@
+{
+ "duration": 20.2,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Doomsday Arrives December 17",
+ "claims": [
+  {
+   "text": "In-game news tile: Doomsday Arrives December 17",
+   "source": "news.json",
+   "match": [
+    "Doomsday Arrives December 17"
+   ]
+  },
+  {
+   "text": "The tile says: Marvel's heroes and villains clash in Reload on December 17!",
+   "source": "news.json",
+   "match": [
+    "Marvel's heroes and villains clash in Reload on December 17!"
+   ]
+  },
+  {
+   "text": "The tile says: Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot.",
+   "source": "news.json",
+   "match": [
+    "Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / DOOMSDAY ARRIVES DECEMBER 17",
+  "MARVEL'S HEROES AND VILLAINS CLASH IN RELOAD ON DECEMBER 17!",
+  "JOIN THE MIGHTY AVENGERS OR SIDE WITH THE SINISTER DOCTOR DOOM TO EARN UNIQUE FACTION LOOT.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "DOOMSDAY ARRIVES DECEMBER",
+  "17.",
+  "MARVEL'S HEROES AND",
+  "VILLAINS CLASH IN",
+  "RELOAD ON DECEMBER",
+  "17!",
+  "JOIN THE MIGHTY",
+  "AVENGERS OR SIDE",
+  "WITH THE SINISTER",
+  "DOCTOR DOOM TO",
+  "EARN UNIQUE FACTION",
+  "LOOT.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

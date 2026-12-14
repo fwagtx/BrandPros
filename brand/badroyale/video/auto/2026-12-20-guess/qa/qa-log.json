@@ -1,0 +1,72 @@
+{
+  "video": "badroyale-2026-12-20-guess.mp4",
+  "checked_utc": "2026-12-14T15:49:08Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "3/3 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Relay: Chapter 1, Season 9",
+          "result": "PASS",
+          "why": "matched in CID_436_Athena_Commando_M_ReconSpecialist.json"
+        },
+        {
+          "claim": "Beastmode: Chapter 1, Season 8",
+          "result": "PASS",
+          "why": "matched in CID_301_Athena_Commando_M_Rhino.json"
+        },
+        {
+          "claim": "Venturion: Chapter 1, Season 4",
+          "result": "PASS",
+          "why": "matched in CID_129_Athena_Commando_M_Deco.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "37 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.2 LUFS, true peak -2.4 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 21.3s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Frame 1: GUESS THE SEASON, 3 SKINS NO CHEATING with three masked cards (Relay, Beastmode, Venturion); each round card, counter, countdown, WHICH SEASON? then reveal (Chapter 1 Season 9, Season 8, Season 4) matching Epic's data; readable, nothing cut off; cover shows the three with question marks and code BAD, no answers.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Guess the season 👀 Only true OGs get all 3 right. Drop your score below 👇\nUse code BAD in the Item Shop 💛\n#fortnite #fortniteog #guesstheseason"
+}

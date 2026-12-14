@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_436_Athena_Commando_M_ReconSpecialist.json",
+   "source": "Epic cosmetics data for Relay",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Relay",
+   "fetched_utc": "2026-12-14T15:41:45Z"
+  },
+  {
+   "file": "CID_301_Athena_Commando_M_Rhino.json",
+   "source": "Epic cosmetics data for Beastmode",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Beastmode",
+   "fetched_utc": "2026-12-14T15:41:45Z"
+  },
+  {
+   "file": "CID_129_Athena_Commando_M_Deco.json",
+   "source": "Epic cosmetics data for Venturion",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Venturion",
+   "fetched_utc": "2026-12-14T15:41:45Z"
+  }
+ ]
+}
