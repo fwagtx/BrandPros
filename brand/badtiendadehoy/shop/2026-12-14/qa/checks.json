@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-14",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "bounce",
+  "experiment": "E3-music",
+  "variant": "bounce"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 2,
+   "said": "Nuevo en la tienda: ¡Yija!… por mil quinientas.",
+   "heard": "Nueva en la tienda, hija, por mil quiniendas.",
+   "match": 0.62
+  },
+  "size_mb": 13.9
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar tres mil setecientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 3.700 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Bart y Lisa Simpson… ¡de seis mil cien a dos mil cuatrocientas! Una locura.",
+   "heard": "Y el lote de Barb y Lisa Simpson, de 6.100 a 2.400, una locura.",
+   "match": 0.65
+  },
+  {
+   "i": 2,
+   "said": "Nuevo en la tienda: ¡Yija!… por mil quinientas.",
+   "heard": "Nueva en la tienda, hija, por mil quiniendas.",
+   "match": 0.62
+  },
+  {
+   "i": 3,
+   "said": "Y acaba de llegar Corte original… quinientas.",
+   "heard": "¡Y acaba de llegar corte original! ¡Y ni entas!",
+   "match": 0.75
+  },
+  {
+   "i": 4,
+   "said": "¡Renegada! Un clásico… y se va hoy.",
+   "heard": "Renegada, un clásico, y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Bastón estelar, otro clásico… y se va hoy.",
+   "heard": "¡Pastón estelar otro clásico! ¡Y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 6,
+   "said": "Y acaba de llegar Defensor escarlata… ochocientas.",
+   "heard": "¡Y acaba de llegar Defensor Escarlata! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer en la tienda: Crucero carpa… ochocientas.",
+   "heard": "Desde ayer en la tienda, Crucero Carpa 800.",
+   "match": 0.88
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Lisa Simpson… mil quinientas.",
+   "heard": "¡Y acaba de llegar Lisa Simpson! ¡1500!",
+   "match": 0.8
+  },
+  {
+   "i": 9,
+   "said": "Excálibur, del capítulo siete… y se va hoy.",
+   "heard": "¡Es Calibur del capítulo 7 y se va hoy!",
+   "match": 0.71
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones B, A, D. Le das a aceptar y listo. ¡Nos vemos mañana!",
+   "match": 0.8
+  }
+ ]
+}

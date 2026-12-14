@@ -1246,5 +1246,35 @@
   ],
   "post_id": 466431542,
   "uuid": "8745591426857520247"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-14",
+  "at": "2026-12-13T18:44:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 14 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "bounce",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Bart y Lisa Simpson",
+   "¡Yija!",
+   "Corte original",
+   "Renegada",
+   "Bastón estelar",
+   "Defensor escarlata",
+   "Crucero carpa",
+   "Lisa Simpson",
+   "Excálibur"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 466900556,
+  "uuid": "-5092258397020205946"
  }
 ]
