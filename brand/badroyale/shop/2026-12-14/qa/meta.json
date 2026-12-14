@@ -1,0 +1,246 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 14): Typical Gamer for 2,700 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "323 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 323"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Typical Gamer Bundle: 2700 V-Bucks, regular 5300",
+   "source": "shop.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"finalPrice\": 2700",
+    "\"regularPrice\": 5300"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"inDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: 2,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"regularPrice\": 5300",
+    "\"finalPrice\": 2700"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: in the shop until dec 16 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"outDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Alpine Ace: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Alpine Ace: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace",
+    "\"inDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Alpine Ace: in the shop until dec 16 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace",
+    "\"outDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Alpine Ace: og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (CAN)",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (CAN)",
+    "\"inDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): in the shop until dec 16 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (CAN)",
+    "\"outDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (CAN)",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: 2400 V-Bucks, regular 6100",
+   "source": "shop.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 6100"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"inDate\": \"2026-12-14T"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: 3,700 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"regularPrice\": 6100",
+    "\"finalPrice\": 2400"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: in the shop until dec 17 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"outDate\": \"2026-12-17T"
+   ]
+  },
+  {
+   "text": "Red Knight: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Red Knight: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Red Knight: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Red Knight",
+    "\"outDate\": \"2026-12-14T23:59:59"
+   ]
+  },
+  {
+   "text": "Red Knight: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-14T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Renegade: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Renegade",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Renegade: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Renegade",
+    "\"outDate\": \"2026-12-14T23:59:59"
+   ]
+  },
+  {
+   "text": "Renegade: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-14T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Renegade: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Renegade",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,700",
+  "1,500",
+  "323 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,600 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 16 ⏰",
+  "TYPICAL GAMER",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "ALPINE ACE",
+  "ALPINE ACE (CAN)",
+  "3,700 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 17 ⏰",
+  "BART & LISA SIMPSON",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "RED KNIGHT",
+  "RENEGADE",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,400",
+  "2,000",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 14",
+  " "
+ ]
+}
