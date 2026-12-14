@@ -1,0 +1,275 @@
+{
+ "note": "Outfits in the Item Shop 2026-12-08..2026-12-14 (shop/archive) whose Epic cosmetics data says 'Introduced in Chapter 1'.",
+ "outfits": [
+  {
+   "name": "Renegade",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Red Knight",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (USA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (CAN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (FRA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (GER)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (CHN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Alpine Ace (KOR)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (USA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (CAN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (FRA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (GER)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (CHN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Mogul Master (KOR)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Scarlet Defender",
+   "introduction": "Introduced in Chapter 1, Season 3.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Steelsight",
+   "introduction": "Introduced in Chapter 1, Season 3.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Venturion",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Ventura",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Maverick",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ]
+  },
+  {
+   "name": "Field Surgeon",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Triage Trooper",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Deadfire",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09"
+   ]
+  },
+  {
+   "name": "Yee-Haw!",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Snowfoot",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-08"
+   ]
+  },
+  {
+   "name": "Lace",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Snowstrike",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-08"
+   ]
+  },
+  {
+   "name": "Dream",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "name": "Branded Brawler",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Bigfoot",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-13",
+    "2026-12-14"
+   ]
+  },
+  {
+   "name": "Infinity",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
+   "name": "Payback",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  }
+ ]
+}

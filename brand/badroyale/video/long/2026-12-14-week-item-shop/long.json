@@ -1,0 +1,1396 @@
+{
+ "title": "This Week's Fortnite Item Shop",
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "Kung Fu Panda Bundle",
+    "TMNT Bundle",
+    "BLEACH Bundle",
+    "Master Chief Bundle",
+    "Post Malone Bundle",
+    "Bart & Lisa Simpson Bundle"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 (listed 10800), in 2026-12-08 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"final\": 4000, \"regular\": 10800, \"in\": \"2026-12-08\", \"out\": \"2026-12-12\"",
+    "Eric Cartman",
+    "Butters Stotch",
+    "Kenny McCormick",
+    "Kyle Broflovski"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: 4000 (listed 7200), in 2026-12-09 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"final\": 4000, \"regular\": 7200, \"in\": \"2026-12-09\", \"out\": \"2026-12-13\"",
+    "Daenerys Targaryen",
+    "Jon Snow",
+    "Night King"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: 4000 (listed 7100), in 2026-12-12 out 2026-12-15",
+   "source": "week.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"final\": 4000, \"regular\": 7100, \"in\": \"2026-12-12\", \"out\": \"2026-12-15\"",
+    "Ichigo Kurosaki",
+    "Rukia Kuchiki",
+    "Orihime Inoue",
+    "Uryu Ishida"
+   ]
+  },
+  {
+   "text": "Kung Fu Panda Bundle: 4000 (listed 7700), in 2026-12-13 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "\"final\": 4000, \"regular\": 7700, \"in\": \"2026-12-13\", \"out\": \"2026-12-26\"",
+    "Po",
+    "Master Tigress",
+    "Tai Lung"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: 3500 (listed 7200), in 2026-12-08 out 2026-12-11",
+   "source": "week.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"final\": 3500, \"regular\": 7200, \"in\": \"2026-12-08\", \"out\": \"2026-12-11\"",
+    "Mr. Incredible",
+    "Mrs. Incredible",
+    "Frozone"
+   ]
+  },
+  {
+   "text": "SypherPK Bundle: 2800 (listed 4600), in 2026-12-08 out 2026-12-10",
+   "source": "week.json",
+   "match": [
+    "SypherPK Bundle",
+    "\"final\": 2800, \"regular\": 4600, \"in\": \"2026-12-08\", \"out\": \"2026-12-10\"",
+    "SypherPK"
+   ]
+  },
+  {
+   "text": "Kai Cenat Bundle: 3500 (listed 8200), in 2026-12-09 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Kai Cenat Bundle",
+    "\"final\": 3500, \"regular\": 8200, \"in\": \"2026-12-09\", \"out\": \"2026-12-12\"",
+    "Kai Cenat",
+    "AMP KAI"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: 2600 (listed 4000), in 2026-12-10 out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"final\": 2600, \"regular\": 4000, \"in\": \"2026-12-10\", \"out\": \"2026-12-14\"",
+    "Master Chief"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: 3200 (listed 6200), in 2026-12-11 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"final\": 3200, \"regular\": 6200, \"in\": \"2026-12-11\", \"out\": \"2026-12-27\"",
+    "Post Malone",
+    "Young Stoney"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"out\": \"2026-12-27\""
+   ]
+  },
+  {
+   "text": "Mongraal Bundle: 2700 (listed 6100), in 2026-12-11 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Mongraal Bundle",
+    "\"final\": 2700, \"regular\": 6100, \"in\": \"2026-12-11\", \"out\": \"2026-12-13\"",
+    "Mongraal",
+    "Elite Mongraal"
+   ]
+  },
+  {
+   "text": "Bugha Bundle: 1800 (listed 2600), in 2026-12-11 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Bugha Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-11\", \"out\": \"2026-12-13\"",
+    "Bugha"
+   ]
+  },
+  {
+   "text": "Shang-Chi Bundle: 1800 (listed 2300), in 2026-12-11 out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Shang-Chi Bundle",
+    "\"final\": 1800, \"regular\": 2300, \"in\": \"2026-12-11\", \"out\": \"2026-12-14\"",
+    "Shang-Chi"
+   ]
+  },
+  {
+   "text": "TMNT Bundle: 3400 (listed 6400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "TMNT Bundle",
+    "\"final\": 3400, \"regular\": 6400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Leonardo",
+    "Michelangelo",
+    "Donatello",
+    "Raphael"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: 3200 (listed 8900), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"final\": 3200, \"regular\": 8900, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Krang's Android",
+    "Bebop",
+    "Rocksteady"
+   ]
+  },
+  {
+   "text": "Shredder Bundle: 2000 (listed 4400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Shredder Bundle",
+    "\"final\": 2000, \"regular\": 4400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Shredder",
+    "Super Shredder"
+   ]
+  },
+  {
+   "text": "April O'Neil Bundle: 1800 (listed 2700), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "April O'Neil Bundle",
+    "\"final\": 1800, \"regular\": 2700, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "April O'Neil"
+   ]
+  },
+  {
+   "text": "Casey Jones Bundle: 1800 (listed 3400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Casey Jones Bundle",
+    "\"final\": 1800, \"regular\": 3400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Casey Jones"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin & Kisuke Urahara Bundle: 2400 (listed 5100), in 2026-12-12 out 2026-12-15",
+   "source": "week.json",
+   "match": [
+    "Yoruichi Shihoin & Kisuke Urahara Bundle",
+    "\"final\": 2400, \"regular\": 5100, \"in\": \"2026-12-12\", \"out\": \"2026-12-15\"",
+    "Yoruichi Shihoin",
+    "Kisuke Urahara"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: 2400 (listed 6100), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"final\": 2400, \"regular\": 6100, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Bart Simpson",
+    "Lisa Simpson"
+   ]
+  },
+  {
+   "text": "Tighty Whities Homer & Plopper Bundle: 2400 (listed 4900), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Tighty Whities Homer & Plopper Bundle",
+    "\"final\": 2400, \"regular\": 4900, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Tighty Whities Homer"
+   ]
+  },
+  {
+   "text": "Cleveland Brown Bundle: 2000 (listed 2900), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Cleveland Brown Bundle",
+    "\"final\": 2000, \"regular\": 2900, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Cleveland Brown"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: 2700 (listed 5300), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"final\": 2700, \"regular\": 5300, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Typical Gamer",
+    "Redway Ruby"
+   ]
+  },
+  {
+   "text": "Loserfruit Bundle: 1800 (listed 2600), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Loserfruit Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Loserfruit"
+   ]
+  },
+  {
+   "text": "Winter Ski Bundle: 2100 (listed 3000), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Winter Ski Bundle",
+    "\"final\": 2100, \"regular\": 3000, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Mogul Master",
+    "Alpine Ace"
+   ]
+  },
+  {
+   "text": "Kliff's 600/800, Frozen Gear 1000/2400",
+   "source": "week.json",
+   "match": [
+    "Kliff's Sword & Shield Bundle",
+    "\"final\": 600, \"regular\": 800, \"in\": \"2026-12-10\", \"out\": \"2026-12-14\"",
+    "Frozen Gear Bundle",
+    "\"final\": 1000, \"regular\": 2400, \"in\": \"2026-12-09\", \"out\": \"2026-12-11\""
+   ]
+  },
+  {
+   "text": "Froststorm Bomber Bundle: 1100 (listed 1500), in 2026-12-09 out 2026-12-11",
+   "source": "week.json",
+   "match": [
+    "Froststorm Bomber Bundle",
+    "\"final\": 1100, \"regular\": 1500, \"in\": \"2026-12-09\", \"out\": \"2026-12-11\"",
+    "Froststorm Bomber"
+   ]
+  },
+  {
+   "text": "Snowcarver Bundle: 1100 (listed 1500), in 2026-12-10 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Snowcarver Bundle",
+    "\"final\": 1100, \"regular\": 1500, \"in\": \"2026-12-10\", \"out\": \"2026-12-12\"",
+    "Snowcarver"
+   ]
+  },
+  {
+   "text": "Wolves Bundle: 1100 (listed 1300), in 2026-12-08 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "Wolves Bundle",
+    "\"final\": 1100, \"regular\": 1300, \"in\": \"2026-12-08\", \"out\": \"2026-12-09\"",
+    "Moon Punk Ione"
+   ]
+  },
+  {
+   "text": "Busiest in-date ['2026-12-12'] (10); sum of finals 102500",
+   "source": "week.json",
+   "match": [
+    "99 Nights in the Forest Bundle",
+    "April O'Neil Bundle",
+    "BLEACH Bundle",
+    "Casey Jones Bundle",
+    "Festival of Fur Bundle",
+    "Never Gonna Give You Up Bundle",
+    "Shredder Bundle",
+    "TMNT Bundle",
+    "Turtle Foes Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle"
+   ]
+  },
+  {
+   "text": "47 bundles with an in date 2026-12-08..2026-12-14 (Shredder Pack = Shredder Bundle, counted once)",
+   "source": "week.json",
+   "match": [
+    "99 Nights in the Forest Bundle",
+    "April O'Neil Bundle",
+    "BLEACH Bundle",
+    "Barricade Bundle",
+    "Bart & Lisa Simpson Bundle",
+    "Bigfoot Bundle",
+    "Bugha Bundle",
+    "Casey Jones Bundle",
+    "Cleveland Brown Bundle",
+    "Dakotaz's Locker Bundle",
+    "Dream Bundle",
+    "Festival of Fur Bundle",
+    "Froststorm Bomber Bundle",
+    "Frozen Gear Bundle",
+    "Gonna Have Myself A Time Bundle",
+    "Hollow Knight Bundle",
+    "Ice and Fire Bundle",
+    "Jivi's Locker Bundle",
+    "Kai Cenat Bundle",
+    "Kliff's Sword & Shield Bundle",
+    "Kung Fu Panda Bundle",
+    "Loserfruit Bundle",
+    "Lucien West Bundle",
+    "Master Chief Bundle",
+    "Memento Mori Bundle",
+    "Mongraal Bundle",
+    "Never Gonna Give You Up Bundle",
+    "PRINCESS FELICITY BUNDLE",
+    "Pingwin Bundle",
+    "Post Malone Bundle",
+    "River Guard Bundle",
+    "Shang-Chi Bundle",
+    "Shear Greatness Bundle",
+    "Shredder Bundle",
+    "Silence is Golden Bundle",
+    "Snowcarver Bundle",
+    "Summitseeker Evie Bundle",
+    "Support Squadron Bundle",
+    "SypherPK Bundle",
+    "TMNT Bundle",
+    "The Incredible Bundle",
+    "Tighty Whities Homer & Plopper Bundle",
+    "Turtle Foes Bundle",
+    "Typical Gamer Bundle",
+    "Winter Ski Bundle",
+    "Wolves Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle"
+   ]
+  },
+  {
+   "text": "Renegade: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Renegade\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Red Knight: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red Knight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Scarlet Defender: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Scarlet Defender\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Steelsight: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Steelsight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Venturion: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Venturion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Ventura: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ventura\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Maverick: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Maverick\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Field Surgeon: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Field Surgeon\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Triage Trooper: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Triage Trooper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Deadfire: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Deadfire\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Yee-Haw!: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yee-Haw!\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Snowfoot: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Lace: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Lace\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Snowstrike: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowstrike\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Dream: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Dream\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Branded Brawler: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Branded Brawler\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bigfoot: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bigfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Infinity: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Infinity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Payback: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Payback\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Hollow Knight Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Hollow Knight Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Kliff's Sword & Shield Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Kliff's Sword & Shield Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Master Chief Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "River Guard Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "River Guard Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Shang-Chi Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Shang-Chi Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "DEC 8 - DEC 14",
+   "lines": [
+    "This Week's",
+    "Item Shop"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 3,
+   "chapter": "Biggest bundle of the week",
+   "kicker": "BIGGEST BUNDLE",
+   "lines": [
+    "Gonna Have",
+    "Myself A Time"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 4,
+   "title": "South Park · 4,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_morningsoak_cook.png",
+     "name": "Eric Cartman",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_ozonecredit.png",
+     "name": "Butters Stotch",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_pacificsweater.png",
+     "name": "Kenny McCormick",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_lemurclam.png",
+     "name": "Kyle Broflovski",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 7,
+   "chapter": "Priciest bundles",
+   "kicker": "PRICIEST",
+   "lines": [
+    "Four-way tie at",
+    "4,000 V-Bucks"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Ice and Fire · 4,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_outlinelove.png",
+     "name": "Daenerys Targaryen",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_curbrestore.png",
+     "name": "Jon Snow",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_familypoll.png",
+     "name": "Night King",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 9,
+   "title": "BLEACH · 4,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_lattestir.png",
+     "name": "Ichigo Kurosaki",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_majorspeech.png",
+     "name": "Rukia Kuchiki",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_tameeagle.png",
+     "name": "Orihime Inoue",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_bullkeynote.png",
+     "name": "Uryu Ishida",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 10,
+   "title": "Kung Fu Panda · 4,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_geoidtusk.png",
+     "name": "Po",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_filtersamba.png",
+     "name": "Master Tigress",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_matchhockey.png",
+     "name": "Tai Lung",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 11,
+   "chapter": "Day by day",
+   "kicker": "DAY BY DAY",
+   "lines": [
+    "The week's",
+    "big drops"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "The Incredible · 3,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_citrusspoon.png",
+     "name": "Mr. Incredible",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_nutmegmayo.png",
+     "name": "Mrs. Incredible",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_satincheddar.png",
+     "name": "Frozone",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "SypherPK · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_headset.png",
+     "name": "SypherPK",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 13,
+   "title": "Kai Cenat · 3,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_essayviewmyth.png",
+     "name": "Kai Cenat",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_essayviewpier.png",
+     "name": "AMP KAI",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "Master Chief · 2,600 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_971_athena_commando_m_jupiter_s0z6m.png",
+     "name": "Master Chief",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 15,
+   "title": "Post Malone · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_hotranchpit.png",
+     "name": "Post Malone",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_hotranchtilt.png",
+     "name": "Young Stoney",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Mongraal · 2,700 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_vigorknackdill.png",
+     "name": "Mongraal",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_vigorknackgolf.png",
+     "name": "Elite Mongraal",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Bugha · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_a_140_athena_commando_m_bluecheese.png",
+     "name": "Bugha",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Shang-Chi · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_a_193_athena_commando_m_dragonfruit_7n3a3.png",
+     "name": "Shang-Chi",
+     "rarity": "marvel"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 18
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "TMNT · 3,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_quietpeanuts.png",
+     "name": "Leonardo",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_joyfulgrin.png",
+     "name": "Michelangelo",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_qualitycreek.png",
+     "name": "Donatello",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_powerfuldozen.png",
+     "name": "Raphael",
+     "rarity": "epic"
+    }
+   ],
+   "chapter": "December 12th"
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Turtle Foes · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_crumbviolin.png",
+     "name": "Krang's Android",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_bakerstep.png",
+     "name": "Bebop",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_inkhoop.png",
+     "name": "Rocksteady",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Shredder · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_peacefulpoem.png",
+     "name": "Shredder",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_peacefulpoempumped.png",
+     "name": "Super Shredder",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "April O'Neil · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_palmtree.png",
+     "name": "April O'Neil",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Casey Jones · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_sandalsite.png",
+     "name": "Casey Jones",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 22,
+   "title": "Yoruichi + Kisuke · 2,400",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_shovelcrop.png",
+     "name": "Yoruichi Shihoin",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_teddypermit.png",
+     "name": "Kisuke Urahara",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "Bart + Lisa Simpson · 2,400",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_queentruth_rind.png",
+     "name": "Bart Simpson",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_frostgalore.png",
+     "name": "Lisa Simpson",
+     "rarity": "epic"
+    }
+   ],
+   "chapter": "December 14th"
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "Homer & Plopper · 2,400",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_spongehollow.png",
+     "name": "Tighty Whities Homer",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 23,
+   "title": "Cleveland Brown · 2,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_liverromaine.png",
+     "name": "Cleveland Brown",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "Typical Gamer · 2,700 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_quarterclaspzoom.png",
+     "name": "Typical Gamer",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_quarterclaspjoin.png",
+     "name": "Redway Ruby",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "Loserfruit · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_764_athena_commando_f_loofah.png",
+     "name": "Loserfruit",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 24,
+   "title": "Winter Ski · 2,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_061_athena_commando_f_skigirl.png",
+     "name": "Mogul Master",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_053_athena_commando_m_skidude.png",
+     "name": "Alpine Ace",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 25,
+   "chapter": "Budget picks",
+   "kicker": "BUDGET PICKS",
+   "lines": [
+    "1,100 V-Bucks",
+    "or less"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Froststorm Bomber · 1,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_lunargum.png",
+     "name": "Froststorm Bomber",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Snowcarver · 1,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_metropunk.png",
+     "name": "Snowcarver",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Wolves · 1,100 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_meekcrow.png",
+     "name": "Moon Punk Ione",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 28,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week",
+    "in numbers"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 31,
+   "big": "47",
+   "label": "new bundles this week"
+  },
+  {
+   "type": "title",
+   "p": 32,
+   "chapter": "OG check",
+   "kicker": "OG CHECK",
+   "lines": [
+    "Chapter 1",
+    "returns"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_013_athena_commando_f.png",
+     "name": "Renegade",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_034_athena_commando_f_medieval.png",
+     "name": "Red Knight",
+     "rarity": "legendary"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_053_athena_commando_m_skidude.png",
+     "name": "Alpine Ace",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_061_athena_commando_f_skigirl.png",
+     "name": "Mogul Master",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_087_athena_commando_f_redsilk.png",
+     "name": "Scarlet Defender",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 34,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_111_athena_commando_f_robo.png",
+     "name": "Steelsight",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_129_athena_commando_m_deco.png",
+     "name": "Venturion",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_133_athena_commando_f_deco.png",
+     "name": "Ventura",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_177_athena_commando_m_streetracercobra.png",
+     "name": "Maverick",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_216_athena_commando_f_medic.png",
+     "name": "Field Surgeon",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_217_athena_commando_m_medic.png",
+     "name": "Triage Trooper",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_250_athena_commando_m_evilcowboy.png",
+     "name": "Deadfire",
+     "rarity": "legendary"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_266_athena_commando_f_llamarider.png",
+     "name": "Yee-Haw!",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_299_athena_commando_m_snowninja.png",
+     "name": "Snowfoot",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_310_athena_commando_f_streetgoth.png",
+     "name": "Lace",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_329_athena_commando_f_snowninja.png",
+     "name": "Snowstrike",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 36,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_395_athena_commando_f_shatterfly.png",
+     "name": "Dream",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_448_athena_commando_m_bannerc.png",
+     "name": "Branded Brawler",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_463_athena_commando_m_hairy.png",
+     "name": "Bigfoot",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_507_athena_commando_m_starwalker.png",
+     "name": "Infinity",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_524_athena_commando_f_futurebikerwhite.png",
+     "name": "Payback",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 38,
+   "chapter": "Last day",
+   "kicker": "LAST DAY",
+   "lines": [
+    "In the shop",
+    "until Dec 14"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "Until Dec 14",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_971_athena_commando_m_jupiter_s0z6m.png",
+     "name": "Master Chief",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/cid_a_193_athena_commando_m_dragonfruit_7n3a3.png",
+     "name": "Shang-Chi",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-14-week-item-shop/img/character_moonsatellite.png",
+     "name": "Takumi of the Tides",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 40,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "South Park · Kung Fu Panda",
+    "Ninja Turtles · Simpsons"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 44
+  }
+ ]
+}
