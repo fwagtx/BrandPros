@@ -186,7 +186,7 @@ claim("Gonna Have Myself A Time Bundle has the highest listed price, most items 
 
 # 2. priciest
 p = say(f"At {vb(B[G]['final'])} V-Bucks, it ties for the priciest new bundle of the week with three more.")
-S.append({"type": "title", "p": p, "chapter": "Priciest bundles", "kicker": "PRICIEST", "lines": ["Four-way tie at", f"{vb(B[G]['final'])} V-Bucks"]})
+S.append({"type": "title", "p": p, "chapter": "Priciest bundles", "kicker": "PRICIEST", "lines": ["Tied at", f"{vb(B[G]['final'])} V-Bucks"]})
 ic = show("Ice and Fire Bundle", ["Daenerys Targaryen", "Jon Snow", "Night King"])
 say(f"The Ice and Fire Bundle, with Daenerys Targaryen, Jon Snow and the Night King, listed at {vb(ic['regular'])}. It went live on {day(ic['in'])}, and it was in the shop until {day(ic['out'])}.")
 bl = show("BLEACH Bundle", ["Ichigo Kurosaki", "Rukia Kuchiki", "Orihime Inoue", "Uryu Ishida"])
