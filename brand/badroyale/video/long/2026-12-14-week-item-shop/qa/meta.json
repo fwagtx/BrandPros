@@ -1,0 +1,1021 @@
+{
+ "duration": 286.1,
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "Kung Fu Panda Bundle",
+    "TMNT Bundle",
+    "BLEACH Bundle",
+    "Master Chief Bundle",
+    "Post Malone Bundle",
+    "Bart & Lisa Simpson Bundle"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle: 4000 (listed 10800), in 2026-12-08 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle",
+    "\"final\": 4000, \"regular\": 10800, \"in\": \"2026-12-08\", \"out\": \"2026-12-12\"",
+    "Eric Cartman",
+    "Butters Stotch",
+    "Kenny McCormick",
+    "Kyle Broflovski"
+   ]
+  },
+  {
+   "text": "Gonna Have Myself A Time Bundle has the highest listed price, most items and biggest gap of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Gonna Have Myself A Time Bundle"
+   ]
+  },
+  {
+   "text": "Ice and Fire Bundle: 4000 (listed 7200), in 2026-12-09 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Ice and Fire Bundle",
+    "\"final\": 4000, \"regular\": 7200, \"in\": \"2026-12-09\", \"out\": \"2026-12-13\"",
+    "Daenerys Targaryen",
+    "Jon Snow",
+    "Night King"
+   ]
+  },
+  {
+   "text": "BLEACH Bundle: 4000 (listed 7100), in 2026-12-12 out 2026-12-15",
+   "source": "week.json",
+   "match": [
+    "BLEACH Bundle",
+    "\"final\": 4000, \"regular\": 7100, \"in\": \"2026-12-12\", \"out\": \"2026-12-15\"",
+    "Ichigo Kurosaki",
+    "Rukia Kuchiki",
+    "Orihime Inoue",
+    "Uryu Ishida"
+   ]
+  },
+  {
+   "text": "Kung Fu Panda Bundle: 4000 (listed 7700), in 2026-12-13 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "\"final\": 4000, \"regular\": 7700, \"in\": \"2026-12-13\", \"out\": \"2026-12-26\"",
+    "Po",
+    "Master Tigress",
+    "Tai Lung"
+   ]
+  },
+  {
+   "text": "The Incredible Bundle: 3500 (listed 7200), in 2026-12-08 out 2026-12-11",
+   "source": "week.json",
+   "match": [
+    "The Incredible Bundle",
+    "\"final\": 3500, \"regular\": 7200, \"in\": \"2026-12-08\", \"out\": \"2026-12-11\"",
+    "Mr. Incredible",
+    "Mrs. Incredible",
+    "Frozone"
+   ]
+  },
+  {
+   "text": "SypherPK Bundle: 2800 (listed 4600), in 2026-12-08 out 2026-12-10",
+   "source": "week.json",
+   "match": [
+    "SypherPK Bundle",
+    "\"final\": 2800, \"regular\": 4600, \"in\": \"2026-12-08\", \"out\": \"2026-12-10\"",
+    "SypherPK"
+   ]
+  },
+  {
+   "text": "Kai Cenat Bundle: 3500 (listed 8200), in 2026-12-09 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Kai Cenat Bundle",
+    "\"final\": 3500, \"regular\": 8200, \"in\": \"2026-12-09\", \"out\": \"2026-12-12\"",
+    "Kai Cenat",
+    "AMP KAI"
+   ]
+  },
+  {
+   "text": "Master Chief Bundle: 2600 (listed 4000), in 2026-12-10 out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"final\": 2600, \"regular\": 4000, \"in\": \"2026-12-10\", \"out\": \"2026-12-14\"",
+    "Master Chief"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle: 3200 (listed 6200), in 2026-12-11 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"final\": 3200, \"regular\": 6200, \"in\": \"2026-12-11\", \"out\": \"2026-12-27\"",
+    "Post Malone",
+    "Young Stoney"
+   ]
+  },
+  {
+   "text": "Post Malone Bundle has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Post Malone Bundle",
+    "\"out\": \"2026-12-27\""
+   ]
+  },
+  {
+   "text": "Mongraal Bundle: 2700 (listed 6100), in 2026-12-11 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Mongraal Bundle",
+    "\"final\": 2700, \"regular\": 6100, \"in\": \"2026-12-11\", \"out\": \"2026-12-13\"",
+    "Mongraal",
+    "Elite Mongraal"
+   ]
+  },
+  {
+   "text": "Bugha Bundle: 1800 (listed 2600), in 2026-12-11 out 2026-12-13",
+   "source": "week.json",
+   "match": [
+    "Bugha Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-11\", \"out\": \"2026-12-13\"",
+    "Bugha"
+   ]
+  },
+  {
+   "text": "Shang-Chi Bundle: 1800 (listed 2300), in 2026-12-11 out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Shang-Chi Bundle",
+    "\"final\": 1800, \"regular\": 2300, \"in\": \"2026-12-11\", \"out\": \"2026-12-14\"",
+    "Shang-Chi"
+   ]
+  },
+  {
+   "text": "TMNT Bundle: 3400 (listed 6400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "TMNT Bundle",
+    "\"final\": 3400, \"regular\": 6400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Leonardo",
+    "Michelangelo",
+    "Donatello",
+    "Raphael"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: 3200 (listed 8900), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"final\": 3200, \"regular\": 8900, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Krang's Android",
+    "Bebop",
+    "Rocksteady"
+   ]
+  },
+  {
+   "text": "Shredder Bundle: 2000 (listed 4400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Shredder Bundle",
+    "\"final\": 2000, \"regular\": 4400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Shredder",
+    "Super Shredder"
+   ]
+  },
+  {
+   "text": "April O'Neil Bundle: 1800 (listed 2700), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "April O'Neil Bundle",
+    "\"final\": 1800, \"regular\": 2700, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "April O'Neil"
+   ]
+  },
+  {
+   "text": "Casey Jones Bundle: 1800 (listed 3400), in 2026-12-12 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Casey Jones Bundle",
+    "\"final\": 1800, \"regular\": 3400, \"in\": \"2026-12-12\", \"out\": \"2026-12-16\"",
+    "Casey Jones"
+   ]
+  },
+  {
+   "text": "Yoruichi Shihoin & Kisuke Urahara Bundle: 2400 (listed 5100), in 2026-12-12 out 2026-12-15",
+   "source": "week.json",
+   "match": [
+    "Yoruichi Shihoin & Kisuke Urahara Bundle",
+    "\"final\": 2400, \"regular\": 5100, \"in\": \"2026-12-12\", \"out\": \"2026-12-15\"",
+    "Yoruichi Shihoin",
+    "Kisuke Urahara"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: 2400 (listed 6100), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"final\": 2400, \"regular\": 6100, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Bart Simpson",
+    "Lisa Simpson"
+   ]
+  },
+  {
+   "text": "Tighty Whities Homer & Plopper Bundle: 2400 (listed 4900), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Tighty Whities Homer & Plopper Bundle",
+    "\"final\": 2400, \"regular\": 4900, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Tighty Whities Homer"
+   ]
+  },
+  {
+   "text": "Cleveland Brown Bundle: 2000 (listed 2900), in 2026-12-14 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Cleveland Brown Bundle",
+    "\"final\": 2000, \"regular\": 2900, \"in\": \"2026-12-14\", \"out\": \"2026-12-17\"",
+    "Cleveland Brown"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: 2700 (listed 5300), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"final\": 2700, \"regular\": 5300, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Typical Gamer",
+    "Redway Ruby"
+   ]
+  },
+  {
+   "text": "Loserfruit Bundle: 1800 (listed 2600), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Loserfruit Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Loserfruit"
+   ]
+  },
+  {
+   "text": "Winter Ski Bundle: 2100 (listed 3000), in 2026-12-14 out 2026-12-16",
+   "source": "week.json",
+   "match": [
+    "Winter Ski Bundle",
+    "\"final\": 2100, \"regular\": 3000, \"in\": \"2026-12-14\", \"out\": \"2026-12-16\"",
+    "Mogul Master",
+    "Alpine Ace"
+   ]
+  },
+  {
+   "text": "Kliff's 600/800, Frozen Gear 1000/2400",
+   "source": "week.json",
+   "match": [
+    "Kliff's Sword & Shield Bundle",
+    "\"final\": 600, \"regular\": 800, \"in\": \"2026-12-10\", \"out\": \"2026-12-14\"",
+    "Frozen Gear Bundle",
+    "\"final\": 1000, \"regular\": 2400, \"in\": \"2026-12-09\", \"out\": \"2026-12-11\""
+   ]
+  },
+  {
+   "text": "Froststorm Bomber Bundle: 1100 (listed 1500), in 2026-12-09 out 2026-12-11",
+   "source": "week.json",
+   "match": [
+    "Froststorm Bomber Bundle",
+    "\"final\": 1100, \"regular\": 1500, \"in\": \"2026-12-09\", \"out\": \"2026-12-11\"",
+    "Froststorm Bomber"
+   ]
+  },
+  {
+   "text": "Snowcarver Bundle: 1100 (listed 1500), in 2026-12-10 out 2026-12-12",
+   "source": "week.json",
+   "match": [
+    "Snowcarver Bundle",
+    "\"final\": 1100, \"regular\": 1500, \"in\": \"2026-12-10\", \"out\": \"2026-12-12\"",
+    "Snowcarver"
+   ]
+  },
+  {
+   "text": "Wolves Bundle: 1100 (listed 1300), in 2026-12-08 out 2026-12-09",
+   "source": "week.json",
+   "match": [
+    "Wolves Bundle",
+    "\"final\": 1100, \"regular\": 1300, \"in\": \"2026-12-08\", \"out\": \"2026-12-09\"",
+    "Moon Punk Ione"
+   ]
+  },
+  {
+   "text": "Busiest in-date ['2026-12-12'] (10); sum of finals 102500",
+   "source": "week.json",
+   "match": [
+    "99 Nights in the Forest Bundle",
+    "April O'Neil Bundle",
+    "BLEACH Bundle",
+    "Casey Jones Bundle",
+    "Festival of Fur Bundle",
+    "Never Gonna Give You Up Bundle",
+    "Shredder Bundle",
+    "TMNT Bundle",
+    "Turtle Foes Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle"
+   ]
+  },
+  {
+   "text": "47 bundles with an in date 2026-12-08..2026-12-14 (Shredder Pack = Shredder Bundle, counted once)",
+   "source": "week.json",
+   "match": [
+    "99 Nights in the Forest Bundle",
+    "April O'Neil Bundle",
+    "BLEACH Bundle",
+    "Barricade Bundle",
+    "Bart & Lisa Simpson Bundle",
+    "Bigfoot Bundle",
+    "Bugha Bundle",
+    "Casey Jones Bundle",
+    "Cleveland Brown Bundle",
+    "Dakotaz's Locker Bundle",
+    "Dream Bundle",
+    "Festival of Fur Bundle",
+    "Froststorm Bomber Bundle",
+    "Frozen Gear Bundle",
+    "Gonna Have Myself A Time Bundle",
+    "Hollow Knight Bundle",
+    "Ice and Fire Bundle",
+    "Jivi's Locker Bundle",
+    "Kai Cenat Bundle",
+    "Kliff's Sword & Shield Bundle",
+    "Kung Fu Panda Bundle",
+    "Loserfruit Bundle",
+    "Lucien West Bundle",
+    "Master Chief Bundle",
+    "Memento Mori Bundle",
+    "Mongraal Bundle",
+    "Never Gonna Give You Up Bundle",
+    "PRINCESS FELICITY BUNDLE",
+    "Pingwin Bundle",
+    "Post Malone Bundle",
+    "River Guard Bundle",
+    "Shang-Chi Bundle",
+    "Shear Greatness Bundle",
+    "Shredder Bundle",
+    "Silence is Golden Bundle",
+    "Snowcarver Bundle",
+    "Summitseeker Evie Bundle",
+    "Support Squadron Bundle",
+    "SypherPK Bundle",
+    "TMNT Bundle",
+    "The Incredible Bundle",
+    "Tighty Whities Homer & Plopper Bundle",
+    "Turtle Foes Bundle",
+    "Typical Gamer Bundle",
+    "Winter Ski Bundle",
+    "Wolves Bundle",
+    "Yoruichi Shihoin & Kisuke Urahara Bundle"
+   ]
+  },
+  {
+   "text": "Renegade: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Renegade\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Red Knight: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red Knight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Scarlet Defender: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Scarlet Defender\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Steelsight: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Steelsight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Venturion: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Venturion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Ventura: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ventura\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Maverick: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Maverick\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Field Surgeon: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Field Surgeon\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Triage Trooper: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Triage Trooper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Deadfire: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Deadfire\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Yee-Haw!: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yee-Haw!\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Snowfoot: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Lace: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Lace\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Snowstrike: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Snowstrike\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Dream: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Dream\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Branded Brawler: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Branded Brawler\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bigfoot: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bigfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Infinity: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Infinity\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Payback: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Payback\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Hollow Knight Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Hollow Knight Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Kliff's Sword & Shield Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Kliff's Sword & Shield Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Master Chief Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Master Chief Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "River Guard Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "River Guard Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  },
+  {
+   "text": "Shang-Chi Bundle out 2026-12-14",
+   "source": "week.json",
+   "match": [
+    "Shang-Chi Bundle",
+    "\"out\": \"2026-12-14\""
+   ]
+  }
+ ],
+ "text": [
+  "DEC 8 - DEC 14 / THIS WEEK'S / ITEM SHOP",
+  "BIGGEST BUNDLE / GONNA HAVE / MYSELF A TIME",
+  "BIGGEST BUNDLE OF THE WEEK",
+  "SOUTH PARK · 4,000 V-BUCKS",
+  "ERIC CARTMAN",
+  "BUTTERS STOTCH",
+  "KENNY MCCORMICK",
+  "KYLE BROFLOVSKI",
+  "PRICIEST / TIED AT / 4,000 V-BUCKS",
+  "PRICIEST BUNDLES",
+  "ICE AND FIRE · 4,000 V-BUCKS",
+  "DAENERYS TARGARYEN",
+  "JON SNOW",
+  "NIGHT KING",
+  "BLEACH · 4,000 V-BUCKS",
+  "ICHIGO KUROSAKI",
+  "RUKIA KUCHIKI",
+  "ORIHIME INOUE",
+  "URYU ISHIDA",
+  "KUNG FU PANDA · 4,000 V-BUCKS",
+  "PO",
+  "MASTER TIGRESS",
+  "TAI LUNG",
+  "DAY BY DAY / THE WEEK'S / BIG DROPS",
+  "DAY BY DAY",
+  "THE INCREDIBLE · 3,500 V-BUCKS",
+  "MR. INCREDIBLE",
+  "MRS. INCREDIBLE",
+  "FROZONE",
+  "SYPHERPK · 2,800 V-BUCKS",
+  "SYPHERPK",
+  "KAI CENAT · 3,500 V-BUCKS",
+  "KAI CENAT",
+  "AMP KAI",
+  "MASTER CHIEF · 2,600 V-BUCKS",
+  "MASTER CHIEF",
+  "POST MALONE · 3,200 V-BUCKS",
+  "POST MALONE",
+  "YOUNG STONEY",
+  "MONGRAAL · 2,700 V-BUCKS",
+  "MONGRAAL",
+  "ELITE MONGRAAL",
+  "BUGHA · 1,800 V-BUCKS",
+  "BUGHA",
+  "SHANG-CHI · 1,800 V-BUCKS",
+  "SHANG-CHI",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "TMNT · 3,400 V-BUCKS",
+  "LEONARDO",
+  "MICHELANGELO",
+  "DONATELLO",
+  "RAPHAEL",
+  "DECEMBER 12TH",
+  "TURTLE FOES · 3,200 V-BUCKS",
+  "KRANG'S ANDROID",
+  "BEBOP",
+  "ROCKSTEADY",
+  "SHREDDER · 2,000 V-BUCKS",
+  "SHREDDER",
+  "SUPER SHREDDER",
+  "APRIL O'NEIL · 1,800 V-BUCKS",
+  "APRIL O'NEIL",
+  "CASEY JONES · 1,800 V-BUCKS",
+  "CASEY JONES",
+  "YORUICHI + KISUKE · 2,400",
+  "YORUICHI SHIHOIN",
+  "KISUKE URAHARA",
+  "BART + LISA SIMPSON · 2,400",
+  "BART SIMPSON",
+  "LISA SIMPSON",
+  "DECEMBER 14TH",
+  "HOMER & PLOPPER · 2,400",
+  "TIGHTY WHITIES HOMER",
+  "CLEVELAND BROWN · 2,000 V-BUCKS",
+  "CLEVELAND BROWN",
+  "TYPICAL GAMER · 2,700 V-BUCKS",
+  "TYPICAL GAMER",
+  "REDWAY RUBY",
+  "LOSERFRUIT · 1,800 V-BUCKS",
+  "LOSERFRUIT",
+  "WINTER SKI · 2,100 V-BUCKS",
+  "MOGUL MASTER",
+  "ALPINE ACE",
+  "BUDGET PICKS / 1,100 V-BUCKS / OR LESS",
+  "BUDGET PICKS",
+  "FROSTSTORM BOMBER · 1,100 V-BUCKS",
+  "FROSTSTORM BOMBER",
+  "SNOWCARVER · 1,100 V-BUCKS",
+  "SNOWCARVER",
+  "WOLVES · 1,100 V-BUCKS",
+  "MOON PUNK IONE",
+  "BY THE NUMBERS / THE WEEK / IN NUMBERS",
+  "BY THE NUMBERS",
+  "47 / NEW BUNDLES THIS WEEK",
+  "OG CHECK / CHAPTER 1 / RETURNS",
+  "OG CHECK",
+  "CHAPTER 1 OGS THIS WEEK",
+  "RENEGADE",
+  "RED KNIGHT",
+  "SCARLET DEFENDER",
+  "STEELSIGHT",
+  "VENTURION",
+  "VENTURA",
+  "MAVERICK",
+  "FIELD SURGEON",
+  "TRIAGE TROOPER",
+  "DEADFIRE",
+  "YEE-HAW!",
+  "SNOWFOOT",
+  "LACE",
+  "SNOWSTRIKE",
+  "DREAM",
+  "BRANDED BRAWLER",
+  "BIGFOOT",
+  "INFINITY",
+  "PAYBACK",
+  "LAST DAY / IN THE SHOP / UNTIL DEC 14",
+  "LAST DAY",
+  "UNTIL DEC 14",
+  "TAKUMI OF THE TIDES",
+  "QUICK RECAP / SOUTH PARK · KUNG FU PANDA / NINJA TURTLES · SIMPSONS",
+  "RECAP",
+  "THIS IS THIS WEEK'S FORTNITE ITEM",
+  "SHOP!",
+  "SOUTH PARK,",
+  "KUNG FU PANDA,",
+  "THE NINJA TURTLES,",
+  "BLEACH,",
+  "MASTER CHIEF,",
+  "POST MALONE,",
+  "AND THE SIMPSONS TODAY.",
+  "SEVEN DAYS OF THE SHOP,",
+  "FROM DECEMBER 8TH TO DECEMBER 14TH,",
+  "WITH EVERY PRICE,",
+  "STRAIGHT FROM EPIC'S OWN ITEM SHOP",
+  "DATA.",
+  "LET'S GET INTO IT!",
+  "FIRST,",
+  "THE BIGGEST NEW BUNDLE OF THE",
+  "WEEK.",
+  "THE GONNA HAVE MYSELF A TIME",
+  "BUNDLE,",
+  "WITH ERIC CARTMAN,",
+  "BUTTERS STOTCH,",
+  "KENNY MCCORMICK AND KYLE BROFLOVSKI.",
+  "17 ITEMS,",
+  "THE MOST IN ANY NEW BUNDLE",
+  "THIS WEEK.",
+  "LISTED AT 10,800 V-BUCKS,",
+  "IT'S 4,000.",
+  "THAT'S 6,800 UNDER THE LISTED PRICE,",
+  "THE BIGGEST GAP OF THE WEEK.",
+  "IT WENT LIVE ON DECEMBER 8TH,",
+  "AND IT WAS IN THE SHOP",
+  "UNTIL DECEMBER 12TH.",
+  "AT 4,000 V-BUCKS,",
+  "IT TIES FOR THE PRICIEST NEW",
+  "BUNDLE OF THE WEEK WITH THREE",
+  "MORE.",
+  "THE ICE AND FIRE BUNDLE,",
+  "WITH DAENERYS TARGARYEN,",
+  "JON SNOW AND THE NIGHT KING,",
+  "LISTED AT 7,200.",
+  "IT WENT LIVE ON DECEMBER 9TH,",
+  "UNTIL DECEMBER 13TH.",
+  "THE BLEACH BUNDLE,",
+  "WITH ICHIGO,",
+  "RUKIA,",
+  "ORIHIME AND URYU,",
+  "LISTED AT 7,100.",
+  "IT DROPPED ON DECEMBER 12TH,",
+  "AND IT'S IN THE SHOP UNTIL",
+  "DECEMBER 15TH.",
+  "AND THE KUNG FU PANDA BUNDLE,",
+  "WITH PO,",
+  "MASTER TIGRESS AND TAI LUNG,",
+  "LISTED AT 7,700.",
+  "IT DROPPED ON DECEMBER 13TH,",
+  "DECEMBER 26TH.",
+  "NOW THE REST OF THE BIG",
+  "ONES,",
+  "DAY BY DAY.",
+  "ON DECEMBER 8TH,",
+  "THE INCREDIBLE BUNDLE WITH MR.",
+  "INCREDIBLE,",
+  "MRS.",
+  "INCREDIBLE AND FROZONE,",
+  "FOR 3,500,",
+  "AND THE SYPHERPK BUNDLE,",
+  "FOR 2,800.",
+  "ON DECEMBER 9TH,",
+  "NEXT TO ICE AND FIRE,",
+  "THE KAI CENAT BUNDLE,",
+  "WITH KAI CENAT AND AMP KAI,",
+  "LISTED AT 8,200.",
+  "ON DECEMBER 10TH,",
+  "THE MASTER CHIEF BUNDLE,",
+  "FOR 2,600,",
+  "LISTED AT 4,000.",
+  "TODAY IS ITS LAST DAY.",
+  "ON DECEMBER 11TH,",
+  "THE POST MALONE BUNDLE,",
+  "WITH POST MALONE AND YOUNG STONEY,",
+  "FOR 3,200,",
+  "LISTED AT 6,200.",
+  "IT'S IN THE SHOP UNTIL DECEMBER",
+  "27TH,",
+  "THE LONGEST OF ANYTHING NEW THIS",
+  "SAME DAY,",
+  "MONGRAAL FOR 2,700,",
+  "BUGHA FOR 1,800,",
+  "AND SHANG-CHI FOR 1,800.",
+  "SHANG-CHI'S LAST DAY IS TODAY TOO.",
+  "IF YOU'RE GRABBING ANY OF THESE,",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "DECEMBER 12TH WAS NINJA TURTLES DAY.",
+  "THE TMNT BUNDLE,",
+  "WITH ALL FOUR TURTLES,",
+  "FOR 3,400,",
+  "LISTED AT 6,400.",
+  "THE TURTLE FOES BUNDLE,",
+  "WITH KRANG'S ANDROID,",
+  "BEBOP AND ROCKSTEADY,",
+  "LISTED AT 8,900.",
+  "THE SHREDDER BUNDLE FOR 2,000,",
+  "APRIL O'NEIL FOR 1,800 AND CASEY",
+  "JONES FOR 1,800.",
+  "ALL FIVE ARE IN THE SHOP",
+  "UNTIL DECEMBER 16TH.",
+  "NEXT TO THE BLEACH BUNDLE,",
+  "YORUICHI SHIHOIN AND KISUKE URAHARA,",
+  "FOR 2,400.",
+  "AND TODAY,",
+  "DECEMBER 14TH:",
+  "THE BART AND LISA SIMPSON BUNDLE",
+  "FOR 2,400,",
+  "LISTED AT 6,100,",
+  "THE TIGHTY WHITIES HOMER AND PLOPPER",
+  "BUNDLE FOR 2,400,",
+  "AND CLEVELAND BROWN FOR 2,000.",
+  "PLUS TYPICAL GAMER FOR 2,700,",
+  "LOSERFRUIT FOR 1,800,",
+  "AND THE WINTER SKI BUNDLE,",
+  "WITH MOGUL MASTER AND ALPINE ACE,",
+  "FOR 2,100.",
+  "ON A BUDGET?",
+  "THESE WERE THE CHEAPEST NEW BUNDLES",
+  "OF THE WEEK.",
+  "THE CHEAPEST:",
+  "KLIFF'S SWORD AND SHIELD BUNDLE,",
+  "FOR 600 V-BUCKS,",
+  "LISTED AT 800.",
+  "THEN THE FROZEN GEAR BUNDLE,",
+  "FOR 1,000,",
+  "LISTED AT 2,400.",
+  "WITH AN OUTFIT,",
+  "THREE AT 1,100:",
+  "THE FROSTSTORM BOMBER BUNDLE,",
+  "THE SNOWCARVER BUNDLE,",
+  "AND THE WOLVES BUNDLE WITH MOON",
+  "PUNK IONE.",
+  "A FEW MORE NUMBERS FROM THE",
+  "THE BUSIEST DAY WAS DECEMBER 12TH,",
+  "WITH 10 NEW BUNDLES.",
+  "BUYING EVERY NEW BUNDLE ONCE WOULD",
+  "COST 102,500 V-BUCKS.",
+  "THAT'S ABOUT 2,200 A BUNDLE ON",
+  "AVERAGE.",
+  "ADD IT ALL UP,",
+  "AND 47 NEW BUNDLES WENT LIVE",
+  "NOW,",
+  "THE OG CHECK.",
+  "21 DIFFERENT CHAPTER 1 OUTFITS WERE",
+  "IN THE SHOP THIS WEEK.",
+  "RENEGADE AND RED KNIGHT,",
+  "FROM CHAPTER 1,",
+  "SEASON 1.",
+  "ALPINE ACE AND MOGUL MASTER,",
+  "FROM SEASON 2,",
+  "EACH WITH SIX COUNTRY STYLES IN",
+  "THE SHOP TODAY.",
+  "AND SCARLET DEFENDER,",
+  "FROM SEASON 3.",
+  "STEELSIGHT,",
+  "ALSO FROM SEASON 3.",
+  "VENTURION AND VENTURA,",
+  "FROM SEASON 4.",
+  "MAVERICK AND FIELD SURGEON,",
+  "FROM SEASON 5.",
+  "TRIAGE TROOPER,",
+  "ALSO FROM SEASON 5.",
+  "DEADFIRE AND YEE-HAW!,",
+  "FROM SEASON 6.",
+  "SNOWFOOT,",
+  "LACE AND SNOWSTRIKE,",
+  "FROM SEASON 7.",
+  "DREAM,",
+  "FROM SEASON 8.",
+  "BRANDED BRAWLER AND BIGFOOT,",
+  "FROM SEASON 9.",
+  "AND FROM SEASON X,",
+  "INFINITY AND PAYBACK.",
+  "RENEGADE,",
+  "RED KNIGHT AND LACE WERE IN",
+  "THE SHOP ALL SEVEN DAYS.",
+  "LAST THING:",
+  "A FEW OF THIS WEEK'S BUNDLES",
+  "ARE IN THE SHOP ONLY UNTIL",
+  "TODAY.",
+  "SHANG-CHI,",
+  "THE RIVER GUARD BUNDLE WITH TAKUMI",
+  "OF THE TIDES,",
+  "THE HOLLOW KNIGHT BUNDLE,",
+  "AND KLIFF'S SWORD AND SHIELD BUNDLE.",
+  "QUICK RECAP.",
+  "BIGGEST BUNDLE:",
+  "GONNA HAVE MYSELF A TIME,",
+  "WITH 17 ITEMS.",
+  "POST MALONE IS HERE UNTIL DECEMBER",
+  "AND KUNG FU PANDA UNTIL DECEMBER",
+  "26TH.",
+  "47 NEW BUNDLES IN SEVEN DAYS,",
+  "AND 21 CHAPTER 1 OGS IN",
+  "THE SHOP.",
+  "WHICH BUNDLE DID YOU GRAB THIS",
+  "WEEK?",
+  "TELL ME IN THE COMMENTS!",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}
