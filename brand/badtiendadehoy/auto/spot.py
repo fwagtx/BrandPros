@@ -76,6 +76,15 @@ def build(day):
     check(day)
 
 
+def remix(day):
+    """After a visual fix (spot.json or template edited): render and mix again with the same voice, redo the cover, check."""
+    d = sdir(day)
+    sh("node", os.path.join(ENGINE, "spot_render.js"), d, "video", os.path.join(d, "silent.mp4"))
+    mix(d, day)
+    sh("node", os.path.join(ENGINE, "spot_render.js"), d, "cover", os.path.join(d, "cover.jpg"))
+    check(day)
+
+
 def check(day):
     d = sdir(day)
     tl = json.load(open(os.path.join(d, "timeline.json")))
@@ -181,4 +190,4 @@ if __name__ == "__main__":
     if cmd == "plan":
         plan(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     else:
-        {"build": build, "check": check, "ship": ship, "done": done}[cmd](sys.argv[2])
+        {"build": build, "remix": remix, "check": check, "ship": ship, "done": done}[cmd](sys.argv[2])

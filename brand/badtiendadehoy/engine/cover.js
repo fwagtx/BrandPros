@@ -12,20 +12,10 @@ const mes = MESES.find(x => x.startsWith(m)) || m;
 const bundle = ep.segments.find(s => s.kind === 'bundle');
 // leaving tonight = every item with the ⏰ badge (some show their chapter instead of "se va" in the caption)
 const leaving = ep.segments.filter(s => s.kind === 'item' && s.badge && s.badge.emoji === '⏰').length;
-// fit the hero by its visible art, not by its square canvas: width:92% cut the head off tall art (Ice Spice, 2026-12-15)
-function heroFit(img) {
-  try {
-    const [w, , l, t, r, b] = JSON.parse(require('child_process').execFileSync('python3', ['-I', '-c',
-      'import sys,json;from PIL import Image;im=Image.open(sys.argv[1]).convert("RGBA");print(json.dumps([*im.size,*im.getchannel("A").getbbox()]))',
-      path.join(dir, img)]).toString());
-    const k = Math.min(0.94 * 780 / (r - l), 0.92 * 560 / (b - t));
-    return `position:absolute;width:${Math.round(w * k)}px;left:${Math.round(390 - (l + r) / 2 * k)}px;top:${Math.round(280 - (t + b) / 2 * k)}px`;
-  } catch (e) { return 'position:absolute;left:50%;top:50%;width:92%;transform:translate(-50%,-50%)'; }
-}
 const grad = c => `radial-gradient(ellipse 80% 75% at 50% 45%, ${c[0]} 0%, ${c[1]} 100%)`;
 const stack = (t, size, stroke, color) => `<div style="position:relative;display:inline-block;font-weight:900;font-size:${size}px;line-height:1;letter-spacing:-3px"><span style="display:block;-webkit-text-stroke:${stroke}px #000;color:#000">${t}</span><span style="position:absolute;left:0;top:0;color:${color}">${t}</span></div>`;
 const cards = ep.intro_cards.slice(0, 3).map((c, i) => `<div style="position:absolute;left:${120 + i * 290}px;top:${1080 + (i % 2) * 40}px;width:300px;height:420px;border-radius:26px;overflow:hidden;background:${grad(c.color)};border:3px solid rgba(255,255,255,.25);box-shadow:0 20px 40px rgba(0,0,0,.45);transform:rotate(${[-6, 0, 6][i]}deg)"><img src="${c.img}" style="position:absolute;bottom:0;left:50%;height:96%;transform:translateX(-50%)"></div>`).join('');
-const hero = bundle ? `<div style="position:absolute;left:150px;top:820px;width:780px;height:560px;border-radius:30px;overflow:hidden;background:${grad(bundle.color)};border:3px solid rgba(255,255,255,.25);box-shadow:0 24px 50px rgba(0,0,0,.45);transform:rotate(-3deg)"><img src="${bundle.img}" style="${heroFit(bundle.img)}"></div>
+const hero = bundle ? `<div style="position:absolute;left:150px;top:820px;width:780px;height:560px;border-radius:30px;overflow:hidden;background:${grad(bundle.color)};border:3px solid rgba(255,255,255,.25);box-shadow:0 24px 50px rgba(0,0,0,.45);transform:rotate(-3deg)"><img src="${bundle.img}" style="${require('./artbox').fitStyle(path.join(dir, bundle.img), 780, 560) || 'position:absolute;left:50%;top:50%;width:92%;transform:translate(-50%,-50%)'}"></div>
   <div style="position:absolute;left:0;right:0;top:1420px;text-align:center"><span style="display:inline-block;background:#e6ff3a;color:#111;font-weight:900;font-size:66px;padding:12px 28px 16px;border-radius:18px;transform:rotate(-3deg);box-shadow:0 10px 0 rgba(0,0,0,.35)">AHORRA ${(bundle.regular - bundle.price).toLocaleString('en-US')} 🔥</span></div>` : cards;
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Figtree;src:url(${fonts}/figtree.woff2);font-weight:300 900}

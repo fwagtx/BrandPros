@@ -1320,5 +1320,22 @@
   "post_id": 469766730,
   "match": "Martes de regalos 🎁",
   "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-18",
+  "at": "2026-12-18T11:30:00-06:00",
+  "match": "Lote del día: Ice Spice y Patricio Estrella",
+  "bundle": "Ice Spice y Patricio Estrella",
+  "out": "2026-12-19",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 469789928,
+  "uuid": "-4490975122850165448"
  }
 ]

@@ -52,14 +52,14 @@ add(`<div id="tag" class="abs"><div class="pill plime" style="font-size:44px;pad
 
 if (MODE === 'cover') {
   add(`<div class="abs" style="left:0;right:0;top:560px;text-align:center">${stack('¿VALE LA PENA?', 112, 22)}</div>`);
-  add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px;transform:rotate(-3deg)"><img src="${D.img}"></div>`);
+  add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px;transform:rotate(-3deg)"><img src="${D.img}"${D.cardImg ? ` style="${D.cardImg}"` : ''}></div>`);
   add(`<div class="abs" style="left:0;right:0;top:1390px;text-align:center"><div class="pill pwhite" style="font-size:60px;padding:10px 26px 16px;transform:rotate(-2deg)">${D.name}</div></div>`);
   add(`<div class="abs" style="left:0;right:0;top:1510px;text-align:center"><div class="pill plime" style="font-size:56px;padding:10px 26px 14px;transform:rotate(-3deg);box-shadow:0 8px 0 rgba(0,0,0,.3)">AHORRA ${D.pct}% 🔥</div></div>`);
   window.render = () => {};
 } else {
   const S = Object.fromEntries(TL.scenes.map(s=>[s.id,s]));
   const q = add(`<div class="abs" style="left:0;right:0;top:560px;text-align:center">${stack('¿VALE LA PENA?', 112, 22)}</div>`);
-  const card = add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px"><img src="${D.img}"></div>`);
+  const card = add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px"><img src="${D.img}"${D.cardImg ? ` style="${D.cardImg}"` : ''}></div>`);
   const nm = add(`<div class="abs" style="left:0;right:0;top:1390px;text-align:center"><div class="pill pwhite" style="font-size:${nameSize}px;padding:10px 26px 16px;transform:rotate(-2deg)">${D.name}</div></div>`);
   const nm2 = add(`<div class="abs" style="left:640px;top:560px;width:400px"><div style="font-weight:900;font-size:${D.name.length>16?54:66}px;line-height:1.05;color:#fff;text-shadow:0 4px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000">${D.name}</div></div>`);
   const cnt = add(`<div class="abs pill pdark" style="left:640px;top:880px;font-size:40px;padding:8px 20px 12px">${D.count} objetos</div>`);

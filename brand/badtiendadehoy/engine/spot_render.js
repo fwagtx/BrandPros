@@ -4,6 +4,7 @@ const {chromium} = require('playwright');
 const fs = require('fs'), path = require('path'), {spawn} = require('child_process');
 const [dir, mode, arg] = process.argv.slice(2);
 const data = JSON.parse(fs.readFileSync(path.join(dir, 'spot.json'), 'utf8'));
+data.cardImg = require('./artbox').fitStyle(path.join(dir, data.img), 840, 640);   // both art cards are 840x640
 const tlp = path.join(dir, 'timeline.json');
 const tl = fs.existsSync(tlp) ? JSON.parse(fs.readFileSync(tlp, 'utf8')) : {total: 1, scenes: []};
 const html = fs.readFileSync(path.join(__dirname, 'spot_template.html'), 'utf8')
