@@ -1,0 +1,53 @@
+{
+ "duration": 18.7,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 The Mask is Off",
+ "claims": [
+  {
+   "text": "In-game news tile: The Mask is Off",
+   "source": "news.json",
+   "match": [
+    "The Mask is Off"
+   ]
+  },
+  {
+   "text": "The tile says: A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17.",
+   "source": "news.json",
+   "match": [
+    "A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / THE MASK IS OFF",
+  "A FAMILIAR FACE DELIVERS AN EXCLUSIVE LOOK AT MARVEL STUDIOS’ AVENGERS: DOOMSDAY – AND DOOM’S PLANS FOR RELOAD, COMING DECEMBER 17.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "THE MASK IS",
+  "OFF.",
+  "A FAMILIAR FACE",
+  "DELIVERS AN EXCLUSIVE",
+  "LOOK AT MARVEL",
+  "STUDIOS’ AVENGERS: DOOMSDAY",
+  "– AND DOOM’S",
+  "PLANS FOR RELOAD,",
+  "COMING DECEMBER 17.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
