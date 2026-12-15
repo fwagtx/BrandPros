@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-15",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "house",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "house",
+  "experiment": "E3-music",
+  "variant": "house"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Ice Spice y Patricio Estrella… ¡de ocho mil setecientas a tres mil cuatrocientas!",
+   "heard": "Y el lote de Ice Pies y Patricio Estrella, de 8.700 a 3.400.",
+   "match": 0.62
+  },
+  "size_mb": 13.3
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cinco mil trescientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 5.300 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Ice Spice y Patricio Estrella… ¡de ocho mil setecientas a tres mil cuatrocientas!",
+   "heard": "Y el lote de Ice Pies y Patricio Estrella, de 8.700 a 3.400.",
+   "match": 0.62
+  },
+  {
+   "i": 2,
+   "said": "Y acaba de llegar Experta en reconocimiento… mil doscientas.",
+   "heard": "¡Y acaba de llegar experta en reconocimiento 1200!",
+   "match": 0.82
+  },
+  {
+   "i": 3,
+   "said": "¡Astas! Un clásico… y se va hoy.",
+   "heard": "¡Hasta! ¡Un clásico! ¿Y se va hoy?",
+   "match": 0.86
+  },
+  {
+   "i": 4,
+   "said": "Nuevo en la tienda: Birdie… por ochocientas.",
+   "heard": "¡Nuevo en la tienda!  ¡Bernie, por 800!",
+   "match": 0.71
+  },
+  {
+   "i": 5,
+   "said": "Nuevo en la tienda: Témpano… por quinientas.",
+   "heard": "¡Nuevo en la tienda! ¡Tempano! ¡Por 500!",
+   "match": 0.71
+  },
+  {
+   "i": 6,
+   "said": "Y acaba de llegar Crystal… ochocientas.",
+   "heard": "¡Y acaba de llegar Cristal! ¡Ochocientas!",
+   "match": 0.83
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Medidor… quinientas.",
+   "heard": "Y acaba de llegar medidor y mientas.",
+   "match": 0.77
+  },
+  {
+   "i": 8,
+   "said": "Desde ayer en la tienda: ¡Yija!… mil quinientas.",
+   "heard": "Desde ayer en la tienda Chija, mil quinientas.",
+   "match": 0.88
+  },
+  {
+   "i": 9,
+   "said": "Desde ayer en la tienda: Defensor escarlata… ochocientas.",
+   "heard": "Desde ayer en la tienda  Defensor Escarlata  ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes B, A de ¿Le das a aceptar?  Y listo, nos vemos mañana.",
+   "match": 0.8
+  }
+ ]
+}

@@ -1283,5 +1283,35 @@
   "post_id": 468019274,
   "match": "Lunes de posadas 🎄",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-15",
+  "at": "2026-12-14T18:55:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 15 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "house",
+  "hook": "stat",
+  "music": "house",
+  "items": [
+   "Ice Spice y Patricio Estrella",
+   "Experta en reconocimiento",
+   "Astas",
+   "Birdie",
+   "Témpano",
+   "Crystal",
+   "Medidor",
+   "¡Yija!",
+   "Defensor escarlata"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 468686643,
+  "uuid": "3726691993962038806"
  }
 ]

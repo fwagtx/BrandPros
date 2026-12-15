@@ -102,7 +102,8 @@ const segEls = EP.segments.map((s,i)=>{
   const card = add(`<div class="abs card" style="background:${grad(s.color)}"><img src="${s.img}" style="${s.kind==='bundle'?'height:auto;width:100%;bottom:10%':''}"></div>`);
   const badge = s.badge ? add(`<div class="abs badge">${s.badge.emoji}</div>`) : null;
   const caps = s.captions.map(c=>add(`<div class="abs cap ${c.style}">${c.text.split('\n').map(l=>`<span>${l}</span>`).join('<br>')}</div>`));
-  const name = add(`<div class="abs name"><span>${s.name}</span></div>`);
+  // long names ran off the card ("Ice Spice de Fondo de Bikini y Patricio Estrella", 2026-12-15): shrink past 26 characters
+  const name = add(`<div class="abs name"><span${s.name.length > 26 ? ` style="font-size:${Math.max(36, Math.floor(62 * 26 / s.name.length))}px"` : ''}>${s.name}</span></div>`);
   return {card,badge,caps,name};
 });
 

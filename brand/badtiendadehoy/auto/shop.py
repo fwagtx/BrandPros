@@ -303,6 +303,17 @@ def fix(D, lines_json):
     check(D)
 
 
+def remix(D):
+    """After a visual fix (episode.json/art edited, silent.mp4 re-rendered): mix the same voice again, redo the cover, check."""
+    shop = os.path.join(BRAND, "shop", D)
+    v = experiment(D)
+    spec = dict(v["music"]); spec["seed"] = int(D.replace("-", "")); spec["sections"] = __import__("timeline").SECTIONS
+    sh("python3", os.path.join(ENGINE, "mix_av.py"), os.path.join(shop, "silent.mp4"), os.path.join(shop, "vo", "voice.wav"),
+       os.path.join(shop, "video.mp4"), json.dumps(spec))
+    sh("node", os.path.join(ENGINE, "cover.js"), shop, os.path.join(shop, "cover.jpg"))
+    check(D)
+
+
 if __name__ == "__main__":
     cmd, D = sys.argv[1], sys.argv[2]
-    {"build": build, "check": check, "ship": ship, "done": done, "fallback": fallback, "fix": fix}[cmd](D, *sys.argv[3:])
+    {"build": build, "check": check, "ship": ship, "done": done, "fallback": fallback, "fix": fix, "remix": remix}[cmd](D, *sys.argv[3:])

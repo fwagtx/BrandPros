@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te puedes ahorrar cinco mil trescientas monedas… mira esto.",
+   "seconds": 4.46,
+   "slot": 4.5,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Ice Spice y Patricio Estrella… ¡de ocho mil setecientas a tres mil cuatrocientas!",
+   "seconds": 5.86,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Y acaba de llegar Experta en reconocimiento… mil doscientas.",
+   "seconds": 3.75,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "¡Astas! Un clásico… y se va hoy.",
+   "seconds": 3.18,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Nuevo en la tienda: Birdie… por ochocientas.",
+   "seconds": 3.23,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Nuevo en la tienda: Témpano… por quinientas.",
+   "seconds": 3.44,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Y acaba de llegar Crystal… ochocientas.",
+   "seconds": 2.95,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Y acaba de llegar Medidor… quinientas.",
+   "seconds": 2.95,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Desde ayer en la tienda: ¡Yija!… mil quinientas.",
+   "seconds": 3.79,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Desde ayer en la tienda: Defensor escarlata… ochocientas.",
+   "seconds": 4.51,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}
