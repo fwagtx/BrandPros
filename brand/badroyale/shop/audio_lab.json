@@ -611,6 +611,13 @@
    "seed": 94828,
    "duration": 35.62,
    "metrics": null
+  },
+  {
+   "day": "2026-12-15",
+   "variant": "chip-a",
+   "seed": 76830,
+   "duration": 35.62,
+   "metrics": null
   }
  ],
  "evolutions": []

@@ -1,0 +1,245 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 15): Bikini Bottom Ice Spice & Patrick Star for 3,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "315 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 315"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 3400 V-Bucks, regular 8700",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8700"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"inDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 5,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"regularPrice\": 8700",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: from chapter 7, season 3",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "Introduced in Chapter 7, Season 3."
+   ]
+  },
+  {
+   "text": "Supersonic: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Supersonic: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "\"inDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Supersonic: og · chapter 1, season 8 🔥",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "Introduced in Chapter 1, Season 8."
+   ]
+  },
+  {
+   "text": "Supersonic: air royale set",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "Air Royale"
+   ]
+  },
+  {
+   "text": "Ant-Man: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ant-Man",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Ant-Man: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ant-Man",
+    "\"inDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Ant-Man: in the shop until dec 17 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ant-Man",
+    "\"outDate\": \"2026-12-17T"
+   ]
+  },
+  {
+   "text": "Ant-Man: from chapter 2, season 5",
+   "source": "shop.json",
+   "match": [
+    "Ant-Man",
+    "Introduced in Chapter 2, Season 5."
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: 3200 V-Bucks, regular 8900",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8900"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"regularPrice\": 8900",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Turtle Foes Bundle: 5,700 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"regularPrice\": 8900",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: in the shop until dec 16 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"outDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Recon Expert: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Recon Expert: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Recon Expert: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"inDate\": \"2026-12-15T"
+   ]
+  },
+  {
+   "text": "Bigfoot: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Bigfoot",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Bigfoot: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Bigfoot",
+    "\"outDate\": \"2026-12-15T23:59:59"
+   ]
+  },
+  {
+   "text": "Bigfoot: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-15T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Bigfoot: og · chapter 1, season 9 🔥",
+   "source": "shop.json",
+   "match": [
+    "Bigfoot",
+    "Introduced in Chapter 1, Season 9."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,400",
+  "2,000",
+  "1,500",
+  "315 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "5,300 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 7, SEASON 3",
+  "BIKINI BOTTOM ICE SPICE & PATRICK STAR",
+  "OG · CHAPTER 1, SEASON 8 🔥",
+  "AIR ROYALE SET",
+  "SUPERSONIC",
+  "IN THE SHOP UNTIL DEC 17 ⏰",
+  "FROM CHAPTER 2, SEASON 5",
+  "ANT-MAN",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,700 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 16 ⏰",
+  "TURTLE FOES",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "RECON EXPERT",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 9 🔥",
+  "BIGFOOT",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 15",
+  " "
+ ]
+}
