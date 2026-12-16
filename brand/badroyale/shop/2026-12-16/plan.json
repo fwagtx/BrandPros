@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-16",
+ "dateLabel": "dec 16",
+ "offers": 324,
+ "picks": [
+  {
+   "key": "Girlies_Squad_Locker_Bundle",
+   "name": "Girlies Squad Locker Bundle",
+   "kind": "bundle",
+   "final": 2600,
+   "regular": 4600,
+   "in": "2026-12-16",
+   "out": "2026-12-18",
+   "c1": "e0b8ce",
+   "c2": "975876",
+   "count": 5,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "2,000 V-Bucks below regular 🔥",
+    "in the shop until dec 18 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Girlies Squad Locker Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Girlies Squad Locker Bundle",
+      "\"inDate\": \"2026-12-16T"
+     ]
+    },
+    {
+     "text": "Girlies Squad Locker Bundle: 2,000 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Girlies Squad Locker Bundle",
+      "\"regularPrice\": 4600",
+      "\"finalPrice\": 2600"
+     ]
+    },
+    {
+     "text": "Girlies Squad Locker Bundle: in the shop until dec 18 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Girlies Squad Locker Bundle",
+      "\"outDate\": \"2026-12-18T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_298_Athena_Commando_F_IceMaiden",
+   "name": "Glimmer",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-16",
+   "out": "2026-12-18",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 18 ⏰",
+    "og · chapter 1, season 7 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Glimmer: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Glimmer",
+      "\"inDate\": \"2026-12-16T"
+     ]
+    },
+    {
+     "text": "Glimmer: in the shop until dec 18 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Glimmer",
+      "\"outDate\": \"2026-12-18T"
+     ]
+    },
+    {
+     "text": "Glimmer: og · chapter 1, season 7 🔥",
+     "source": "shop.json",
+     "match": [
+      "Glimmer",
+      "Introduced in Chapter 1, Season 7."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_CiderPetalFlax",
+   "name": "Club Owner David Beckham",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-16",
+   "out": "2026-12-19",
+   "c1": "cbba77",
+   "c2": "9b8630",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 19 ⏰",
+    "from chapter 7, season 3"
+   ],
+   "claims": [
+    {
+     "text": "Club Owner David Beckham: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Club Owner David Beckham",
+      "\"inDate\": \"2026-12-16T"
+     ]
+    },
+    {
+     "text": "Club Owner David Beckham: in the shop until dec 19 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Club Owner David Beckham",
+      "\"outDate\": \"2026-12-19T"
+     ]
+    },
+    {
+     "text": "Club Owner David Beckham: from chapter 7, season 3",
+     "source": "shop.json",
+     "match": [
+      "Club Owner David Beckham",
+      "Introduced in Chapter 7, Season 3."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Turtle_Foes_Bundle",
+   "name": "Turtle Foes Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 8900,
+   "in": "2026-12-12",
+   "out": "2026-12-16",
+   "c1": "ad7aca",
+   "c2": "502969",
+   "count": 16,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "5,700 V-Bucks below regular 🔥",
+    "leaves at the next reset ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Turtle Foes Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Turtle Foes Bundle",
+      "\"regularPrice\": 8900",
+      "\"finalPrice\": 3200"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Turtle Foes Bundle: 5,700 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Turtle Foes Bundle",
+      "\"regularPrice\": 8900",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Turtle Foes Bundle: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Turtle Foes Bundle",
+      "\"outDate\": \"2026-12-16T23:59:59"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_063_Athena_Commando_F_SkiGirl_CAN",
+   "name": "Mogul Master (CAN)",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-14",
+   "out": "2026-12-16",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 2 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Mogul Master (CAN): leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Mogul Master (CAN)",
+      "\"outDate\": \"2026-12-16T23:59:59"
+     ]
+    },
+    {
+     "text": "Mogul Master (CAN): the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-16T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Mogul Master (CAN): og · chapter 1, season 2 🔥",
+     "source": "shop.json",
+     "match": [
+      "Mogul Master (CAN)",
+      "Introduced in Chapter 1, Season 2."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_057_Athena_Commando_M_SkiDude_FRA",
+   "name": "Alpine Ace (FRA)",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-14",
+   "out": "2026-12-16",
+   "c1": "5bd6e6",
+   "c2": "2987a7",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 2 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Alpine Ace (FRA): leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Alpine Ace (FRA)",
+      "\"outDate\": \"2026-12-16T23:59:59"
+     ]
+    },
+    {
+     "text": "Alpine Ace (FRA): the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-16T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Alpine Ace (FRA): og · chapter 1, season 2 🔥",
+     "source": "shop.json",
+     "match": [
+      "Alpine Ace (FRA)",
+      "Introduced in Chapter 1, Season 2."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Girlies_Squad_Locker_Bundle",
+  "CID_298_Athena_Commando_F_IceMaiden",
+  "Character_CiderPetalFlax"
+ ],
+ "newCount": 52,
+ "music": {
+  "style": "house",
+  "bpm": 124,
+  "hook": "stutter",
+  "seed": 12711,
+  "card": 8,
+  "variant": "house-a"
+ }
+}

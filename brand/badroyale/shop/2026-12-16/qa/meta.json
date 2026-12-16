@@ -1,0 +1,249 @@
+{
+ "duration": 36.77,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 16): Girlies Squad Locker for 2,600 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "324 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 324"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Girlies Squad Locker Bundle: 2600 V-Bucks, regular 4600",
+   "source": "shop.json",
+   "match": [
+    "Girlies Squad Locker Bundle",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4600"
+   ]
+  },
+  {
+   "text": "Girlies Squad Locker Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Girlies Squad Locker Bundle",
+    "\"inDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Girlies Squad Locker Bundle: 2,000 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Girlies Squad Locker Bundle",
+    "\"regularPrice\": 4600",
+    "\"finalPrice\": 2600"
+   ]
+  },
+  {
+   "text": "Girlies Squad Locker Bundle: in the shop until dec 18 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Girlies Squad Locker Bundle",
+    "\"outDate\": \"2026-12-18T"
+   ]
+  },
+  {
+   "text": "Glimmer: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Glimmer: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "\"inDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Glimmer: in the shop until dec 18 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "\"outDate\": \"2026-12-18T"
+   ]
+  },
+  {
+   "text": "Glimmer: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "Club Owner David Beckham: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Club Owner David Beckham",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Club Owner David Beckham: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Club Owner David Beckham",
+    "\"inDate\": \"2026-12-16T"
+   ]
+  },
+  {
+   "text": "Club Owner David Beckham: in the shop until dec 19 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Club Owner David Beckham",
+    "\"outDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Club Owner David Beckham: from chapter 7, season 3",
+   "source": "shop.json",
+   "match": [
+    "Club Owner David Beckham",
+    "Introduced in Chapter 7, Season 3."
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: 3200 V-Bucks, regular 8900",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 8900"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"regularPrice\": 8900",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Turtle Foes Bundle: 5,700 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"regularPrice\": 8900",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Turtle Foes Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Turtle Foes Bundle",
+    "\"outDate\": \"2026-12-16T23:59:59"
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Mogul Master (CAN)",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Mogul Master (CAN)",
+    "\"outDate\": \"2026-12-16T23:59:59"
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-16T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Mogul Master (CAN): og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Mogul Master (CAN)",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (FRA)",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (FRA)",
+    "\"outDate\": \"2026-12-16T23:59:59"
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-16T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Alpine Ace (FRA): og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Alpine Ace (FRA)",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,600",
+  "2,000",
+  "1,500",
+  "324 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,000 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 18 ⏰",
+  "GIRLIES SQUAD LOCKER",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "GLIMMER",
+  "IN THE SHOP UNTIL DEC 19 ⏰",
+  "FROM CHAPTER 7, SEASON 3",
+  "CLUB OWNER DAVID BECKHAM",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,700 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "TURTLE FOES",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "MOGUL MASTER (CAN)",
+  "ALPINE ACE (FRA)",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 16",
+  " "
+ ]
+}
