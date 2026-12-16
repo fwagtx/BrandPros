@@ -10,7 +10,7 @@ Writes <spot_root>/<day>/spot.json (bundle data + script) and downloads the imag
 import datetime, json, os, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice import words, words_f, say, bundle_name, lote_de  # noqa: E402
+from voice import words, words_f, say, bundle_name, lote_de, outfit_names  # noqa: E402
 from art import center_alpha  # noqa: E402
 
 API, ROOT, LEDGER, FIRST, DAYS = sys.argv[1], sys.argv[2], sys.argv[3], datetime.date.fromisoformat(sys.argv[4]), int(sys.argv[5])
@@ -76,7 +76,7 @@ for k in range(DAYS):
             fetch(url, os.path.join(out_dir, "img", f"i{j}.png"))
             icons.append(dict(img=f"img/i{j}.png", rarity=it["rarity"]["value"]))
     pct = round(100 * c["save"] / x["regularPrice"])
-    names = [items_es.get(i["id"], i)["name"] for i in outfits][:2]
+    names = outfit_names([items_es.get(i["id"], i)["name"] for i in outfits], name)[:2]
     n = say(c["name"])
     lines = [
         dict(scene="hook", text=f"¿Vale la pena {lote_de(n)}? ¡Mira!"),

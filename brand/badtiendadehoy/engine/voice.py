@@ -127,7 +127,26 @@ def bundle_name(raw):
         n = n[:-len(" bundle")].strip()
     if n.isupper() and len(n) > 4:
         n = n.capitalize()
-    return n
+    # names too long for a card or a voice slot get the short form people use (engine/short_names.json, edited by hand):
+    # "Ice Spice de Fondo de Bikini y Patricio Estrella" ran off the shop card and the voice slot (2026-12-15)
+    return SHORT_NAMES.get(n, n)
+
+
+SHORT_NAMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "short_names.json"), encoding="utf-8"))
+
+
+def outfit_names(names, bundle):
+    """Outfit names the way people say them inside a bundle (2026-12-16 long video): drop the repeated bundle name
+    ('Sommerset amenaza triple' in 'Amenaza triple' -> 'Sommerset') and variants of a name already listed
+    ('David Beckham, propietario del club' after 'David Beckham')."""
+    tail, out = " " + bundle.lower(), []
+    for n in names:
+        if n.lower().endswith(tail) and len(n) > len(tail):
+            n = n[:-len(tail)].strip()
+        if any(n == o or n.startswith(o + ",") or n.startswith(o + " ") for o in out):
+            continue
+        out.append(n)
+    return out
 
 
 def lote_de(name, article=True):

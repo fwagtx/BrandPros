@@ -10,7 +10,7 @@ Writes <out_dir>/long.json and downloads the bundle and item images to <out_dir>
 import datetime, json, os, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from voice import words, words_f, say, bundle_name, lote_de  # noqa: E402
+from voice import words, words_f, say, bundle_name, lote_de, outfit_names  # noqa: E402
 from art import center_alpha  # noqa: E402
 
 API, OUT, PUB = sys.argv[1], sys.argv[2], datetime.date.fromisoformat(sys.argv[3])
@@ -72,7 +72,7 @@ for x in sorted((x for x in en["entries"] if x.get("bundle") and x.get("brItems"
                       pct=round(100 * save / x["regularPrice"]), count=len(x["brItems"]), out=out.isoformat(),
                       out_es=fecha(out), new=day(x["inDate"]) == shop_date,
                       img=centered(fetch(x["bundle"]["image"], f"b{len(picks):02d}.png")),
-                      outfits=[items_es.get(i["id"], i)["name"] for i in outfits][:3],
+                      outfits=outfit_names([items_es.get(i["id"], i)["name"] for i in outfits], name)[:3],
                       types=sorted({TYPE_ES.get(i["type"]["value"], "") for i in x["brItems"]} - {""}), icons=icons))
     if len(picks) == 10:
         break
