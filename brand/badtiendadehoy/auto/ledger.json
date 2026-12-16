@@ -1337,5 +1337,35 @@
   ],
   "post_id": 469789928,
   "uuid": "-4490975122850165448"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-16",
+  "at": "2026-12-15T18:47:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 16 de diciembre 🛒",
+  "experiment": "E3-music",
+  "variant": "bounce",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Amenaza triple",
+   "Disturbios",
+   "Oso aéreo uno",
+   "Recluta recostada",
+   "Corte original",
+   "Ramirez retornada",
+   "Ráfaga",
+   "Experta en reconocimiento",
+   "Birdie"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 470393039,
+  "uuid": "608161664687165135"
  }
 ]

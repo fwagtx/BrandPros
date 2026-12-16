@@ -121,13 +121,21 @@ for i, x in enumerate(picks):
         es_name = bundle_name(s["bundle"]["name"])
         n_items = len(x["brItems"])
         names = [b["name"] for b in sorted(s["brItems"], key=lambda b: b["type"]["value"] != "outfit") if b["type"]["value"] != "shoe"][:3]
+        # "Sommerset amenaza triple, Reddysh amenaza triple" in the "Amenaza triple" bundle made a 3-line caption that
+        # can't be read in half a second (2026-12-16): drop the repeated bundle name, keep the caption to 2 lines
+        tail = " " + es_name.lower()
+        names = [n[:-len(tail)] if n.lower().endswith(tail) and len(n) > len(tail) else n for n in names]
+        k = 3 if len(", ".join(names)) <= 30 else 2
+        items_cap = f"{n_items} objetos: {', '.join(names[:k])} y más"
+        if len(items_cap) > 48:
+            items_cap = f"{n_items} objetos: {names[0]} y más"
         save = x["regularPrice"] - x["finalPrice"]
         seg = dict(kind="bundle", name=es_name, img=img, color=RARITY["bundle"],
                    regular=x["regularPrice"], price=x["finalPrice"],
                    captions=[
                        dict(text=("el lote con más ahorro hoy 🔥" if x["offerId"] == BIGGEST else "lote nuevo hoy 🆕"), style="dark", at=1.33),
                        dict(text=f"ahorra {num(save)} monedas V 🔥", style="yellow", at=4.33),
-                       dict(text=f"{n_items} objetos: {', '.join(names[:2])} y más", style="dark", at=6.0),
+                       dict(text=items_cap, style="dark", at=6.0),
                    ], badge=dict(emoji="🔥", at=4.33))
     else:
         im = it_en["images"]
