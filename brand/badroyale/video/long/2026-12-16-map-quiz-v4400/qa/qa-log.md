@@ -1,6 +1,6 @@
 # Pre-post check: badroyale-2026-12-16-map-quiz-v4400.mp4
 
-Checked 2026-12-16T12:03:27Z · **DO NOT POST: fix failures**
+Checked 2026-12-16T12:54:34Z · **READY TO POST**
 
 ## 1. Facts: PASS
 56/56 claims verified against saved official data
@@ -61,26 +61,17 @@ Checked 2026-12-16T12:03:27Z · **DO NOT POST: fix failures**
 - 8 Infinite Ruins, 6 Infinity Vault POIs · PASS · matched in map.json; count of POIs with each name
 - Closest quiz pair The Hideaway / Smol Beans ~190 m; farthest Signal Summit / Bluebell Cape ~2150 m · PASS · matched in map.json; all pairwise distances between official POI coordinates
 
-## 2. Spelling and grammar: FAIL
-Unknown words or a misspelled code
-- one-of-a-kind · FAIL
-- twenty-eight · FAIL
-- twenty-five · FAIL
-- twenty-four · FAIL
-- twenty-one · FAIL
-- twenty-seven · FAIL
-- twenty-six · FAIL
-- twenty-three · FAIL
-- twenty-two · FAIL
+## 2. Spelling and grammar: PASS
+162 distinct words checked; code written as BAD in all 4 mentions
 
 ## 3. Frames: PASS
 No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png
 
 ## 4. Audio: PASS
-Integrated -13.9 LUFS, true peak -1.8 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
+Integrated -13.9 LUFS, true peak -1.6 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.
 
 ## 5. Specs and safe zones: PASS
-1920x1080 h264 30 fps, aac 48000 Hz, 466.4s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
+1920x1080 h264 30 fps, aac 48000 Hz, 466.1s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.
 
 ## 6. Disclosure and wording: PASS
 #EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.
