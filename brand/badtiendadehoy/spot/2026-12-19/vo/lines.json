@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Drake? ¡Mira!",
+  "seconds": 2.71
+ },
+ {
+  "scene": "detail",
+  "text": "Trae cuatro objetos, con Drake… y más. Por separado, todo costaría tres mil seiscientas monedas… y el lote está en dos mil cuatrocientas monedas. ¡Te ahorras el treinta y tres por ciento! Está en la tienda hasta el veintiséis de diciembre.",
+  "seconds": 14.79
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

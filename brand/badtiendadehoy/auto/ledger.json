@@ -1389,5 +1389,29 @@
   "minutes": 4.6,
   "post_id": 471205808,
   "uuid": "6548667692961646949"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-23T12:15:00-06:00",
+  "post_id": 471457322,
+  "match": "Miércoles de planeadores",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-19",
+  "at": "2026-12-19T11:30:00-06:00",
+  "match": "Lote del día: Drake",
+  "bundle": "Drake",
+  "out": "2026-12-26",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 471479253,
+  "uuid": "1103141455003209177"
  }
 ]
