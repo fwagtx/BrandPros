@@ -3,7 +3,7 @@
     python3 make_quiz.py        (run from anywhere; reads brand/badroyale/sources/, writes next to this file)
 
 Each place is pinned on the unlabeled official map; the viewer guesses, then the name is revealed. Round 1: the 14 named
-locations. Round 2: the 14 one-of-a-kind landmarks. Bonus: how many Infinite Ruins and Infinity Vaults (the repeated
+locations. Round 2: the 14 unique landmarks. Bonus: how many Infinite Ruins and Infinity Vaults (the repeated
 landmarks), then the closest and farthest pair. Places, types, directions and distances all come from map.json, measured
 as in new_where.py and the earlier quizzes (100 map units = 1 meter, rounded to 10 meters, always said as "about").
 """
@@ -34,8 +34,8 @@ a = [W.px(p) for p in named]
 W.C[0], W.C[1] = sum(x for x, y in a) / len(a), sum(y for x, y in a) / len(a)
 SAY = {"v44.00": "version 44"}
 NUM = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen",
-       "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two",
-       "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight"]
+       "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty one", "twenty two",
+       "twenty three", "twenty four", "twenty five", "twenty six", "twenty seven", "twenty eight"]
 
 
 def m(p, q):
@@ -108,7 +108,7 @@ def question(i, p, kind):
 segs.append({"type": "title", "p": 0, "kicker": "MAP QUIZ", "lines": ["Can you name every", "place on the new map?"]})
 ph(f"Can you name every place on the new Fortnite map? Here are all {total} of them, with no labels.")
 segs.append({"type": "stat", "p": 1, "big": str(total), "label": "places to guess"})
-ph(f"The official map has {len(named)} named locations and {len(single)} one-of-a-kind landmarks, plus some repeats we'll get to in the bonus round.", 0.25)
+ph(f"The official map has {len(named)} named locations and {len(single)} unique landmarks, plus some repeats we'll get to in the bonus round.", 0.25)
 ph("I'll pin a spot, give you a moment, then reveal it. Keep score, and tell me how you did at the end!", 0.4)
 claims.append({"text": f"{len(pois)} POIs: {len(named)} named, {len(single)} single landmarks, 8 Infinite Ruins, 6 Infinity Vaults", "source": "map.json",
                "match": [p["name"] for p in pois], "visual": f"{len(named)} ids with .POI., {len(marks)} UnNamedPOI ids"})
@@ -192,7 +192,7 @@ yt = f"Can You Name Every Place on the NEW Fortnite Map? 🗺️ Map Quiz (All {
 assert len(yt) <= 100, len(yt)
 json.dump({"youtubeTitle": yt,
            "youtube": f"#EpicPartner Fortnite map quiz 🗺️ every place on the brand new v44.00 map, pinned on the official map with the labels hidden. "
-                      f"All {len(named)} named locations, all {len(single)} one-of-a-kind landmarks, and a bonus round with the Infinite Ruins, "
+                      f"All {len(named)} named locations, all {len(single)} unique landmarks, and a bonus round with the Infinite Ruins, "
                       f"the Infinity Vaults and the closest and farthest spots. Guess each one before the reveal and keep score!\n\n"
                       f"How many out of {total} did you get? 👇\n\nUse code BAD in the Item Shop 💛\n\n{{chapters}}\n\n#Fortnite #FortniteMap #FortniteQuiz",
            "tags": ["fortnite", "fortnite map", "fortnite map quiz", "fortnite quiz", "fortnite new map", "fortnite v44.00", "fortnite locations", "fortnite poi"],
