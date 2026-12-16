@@ -1,0 +1,849 @@
+{
+ "duration": 466.8,
+ "caption": "#EpicPartner Can you name every place on the new Fortnite map? Use code BAD in the Item Shop.\n#Fortnite #FortniteMap",
+ "claims": [
+  {
+   "text": "42 POIs: 14 named, 14 single landmarks, 8 Infinite Ruins, 6 Infinity Vaults",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Infinite Ruins",
+    "The Bad Turn",
+    "Wally's Repairs",
+    "Infinity Vault",
+    "Bluebell Bluffs",
+    "Snow Abode",
+    "Burdies",
+    "Biters Bay",
+    "Infinite Ruins",
+    "Ruins Reef",
+    "Immobile Home",
+    "Pitcher's Pit",
+    "Infinity Vault",
+    "Infinite Ruins",
+    "Big Bullseye",
+    "Ripe Retreat",
+    "Infinity Vault",
+    "The Hideaway",
+    "Flaming Fields",
+    "Terra-Bull Tractors",
+    "Butter Barn",
+    "Carl's Castle",
+    "Infinite Ruins",
+    "Wallside Watch",
+    "Hungry Heights",
+    "Slurp Station",
+    "Infinity Vault",
+    "Peely's Point",
+    "Infinite Ruins",
+    "Signal Summit",
+    "Sunsoak Power Facility",
+    "Bluebell Cape",
+    "Banana Sands",
+    "Weeping Waters",
+    "Infinity Vault",
+    "Infinite Ruins",
+    "Last Point",
+    "Infinite Ruins",
+    "Rifted Relics",
+    "Smol Beans",
+    "Infinite Ruins"
+   ],
+   "visual": "14 ids with .POI., 28 UnNamedPOI ids"
+  },
+  {
+   "text": "Game build is v44.00",
+   "source": "build.json",
+   "match": [
+    "Release-44.00"
+   ]
+  },
+  {
+   "text": "No overlap between the 16 Dec 5 names and today's names",
+   "source": "map-changes.json",
+   "match": [
+    "Arlong Park",
+    "Baratie",
+    "Buggy's Beachhead"
+   ],
+   "visual": "set intersection of POI names, Dec 5 snapshot vs today, is empty"
+  },
+  {
+   "text": "Signal Summit: named location, in the north of the map, closest named Weeping Waters ~440 m",
+   "source": "map.json",
+   "match": [
+    "Signal Summit",
+    "Weeping Waters"
+   ],
+   "visual": "map pixel (983.2, 269.1); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Wallside Watch: named location, in the east of the map, closest named Rifted Relics ~490 m",
+   "source": "map.json",
+   "match": [
+    "Wallside Watch",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1482.7, 926.6); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Pitcher's Pit: named location, in the south-east of the map, closest named Burdies ~420 m",
+   "source": "map.json",
+   "match": [
+    "Pitcher's Pit",
+    "Burdies"
+   ],
+   "visual": "map pixel (1115.1, 1302.1); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Flaming Fields: named location, in the west of the map, closest named Ruins Reef ~450 m",
+   "source": "map.json",
+   "match": [
+    "Flaming Fields",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (334.4, 1085.0); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Biters Bay: named location, in the north-west of the map, closest named Ruins Reef ~390 m",
+   "source": "map.json",
+   "match": [
+    "Biters Bay",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (411.0, 534.5); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Weeping Waters ~440 m from Signal Summit",
+   "source": "map.json",
+   "match": [
+    "Weeping Waters",
+    "Signal Summit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Weeping Waters: named location, in the north-east of the map, closest named Slurp Station ~400 m",
+   "source": "map.json",
+   "match": [
+    "Weeping Waters",
+    "Slurp Station"
+   ],
+   "visual": "map pixel (1053.0, 554.3); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Rifted Relics ~490 m from Wallside Watch",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Wallside Watch"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Rifted Relics: named location, in the east of the map, second closest named Pitcher's Pit ~550 m",
+   "source": "map.json",
+   "match": [
+    "Rifted Relics",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (1159.7, 939.0); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Bluffs ~760 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Bluffs: named location, on the far south edge of the map, closest named Hungry Heights ~610 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (696.4, 1579.3); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Ruins Reef ~390 m from Biters Bay",
+   "source": "map.json",
+   "match": [
+    "Ruins Reef",
+    "Biters Bay"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Ruins Reef: named location, in the west of the map, second closest named Flaming Fields ~450 m",
+   "source": "map.json",
+   "match": [
+    "Ruins Reef",
+    "Flaming Fields"
+   ],
+   "visual": "map pixel (367.0, 790.2); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Ripe Retreat ~470 m from Biters Bay",
+   "source": "map.json",
+   "match": [
+    "Ripe Retreat",
+    "Biters Bay"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Ripe Retreat: named location, in the north-west of the map, second closest named Signal Summit ~480 m",
+   "source": "map.json",
+   "match": [
+    "Ripe Retreat",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (687.7, 388.9); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Slurp Station ~400 m from Weeping Waters",
+   "source": "map.json",
+   "match": [
+    "Slurp Station",
+    "Weeping Waters"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Slurp Station: named location, in the north-east of the map, second closest named Signal Summit ~620 m",
+   "source": "map.json",
+   "match": [
+    "Slurp Station",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (1313.7, 511.9); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Burdies ~420 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Burdies: named location, on the far south-east edge of the map, second closest named Wallside Watch ~510 m",
+   "source": "map.json",
+   "match": [
+    "Burdies",
+    "Wallside Watch"
+   ],
+   "visual": "map pixel (1388.4, 1251.2); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Hungry Heights ~560 m from Flaming Fields",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Flaming Fields"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Hungry Heights: named location, in the south-west of the map, second closest named Bluebell Bluffs ~610 m",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (695.8, 1173.6); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Peely's Point ~570 m from Weeping Waters",
+   "source": "map.json",
+   "match": [
+    "Peely's Point",
+    "Weeping Waters"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Peely's Point: named location, in the north-west of the map, second closest named Ruins Reef ~570 m",
+   "source": "map.json",
+   "match": [
+    "Peely's Point",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (741.9, 762.7); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility ~280 m from Ripe Retreat",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Ripe Retreat"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility: landmark, in the north of the map, second closest named Weeping Waters ~330 m",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Weeping Waters"
+   ],
+   "visual": "map pixel (842.4, 487.4); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands ~330 m from Biters Bay",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Biters Bay"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands: landmark, on the far north-west edge of the map, second closest named Ripe Retreat ~360 m",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Ripe Retreat"
+   ],
+   "visual": "map pixel (458.8, 324.4); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Last Point ~260 m from Ruins Reef",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Ruins Reef"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Last Point: landmark, on the far west edge of the map, second closest named Flaming Fields ~440 m",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Flaming Fields"
+   ],
+   "visual": "map pixel (200.8, 829.1); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors ~330 m from Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Peely's Point"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors: landmark, in the west of the map, second closest named Hungry Heights ~370 m",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (618.9, 944.1); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn ~280 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Hungry Heights"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn: landmark, in the south-west of the map, second closest named Flaming Fields ~290 m",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Flaming Fields"
+   ],
+   "visual": "map pixel (509.0, 1163.3); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape ~350 m from Bluebell Bluffs",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Bluebell Bluffs"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape: landmark, on the far south-west edge of the map, second closest named Hungry Heights ~720 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (467.8, 1589.9); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway ~200 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway: landmark, in the south of the map, second closest named Pitcher's Pit ~510 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Pitcher's Pit"
+   ],
+   "visual": "map pixel (821.7, 1140.3); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans ~320 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans: landmark, in the south of the map, second closest named Hungry Heights ~350 m",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (922.7, 1216.6); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye ~330 m from Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Peely's Point"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye: landmark, near the center of the map, second closest named Rifted Relics ~400 m",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (894.6, 916.4); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle ~410 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle: landmark, on the far south edge of the map, second closest named Bluebell Bluffs ~480 m",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (1012.1, 1553.2); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn ~210 m from Burdies",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Burdies"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn: landmark, in the south-east of the map, second closest named Wallside Watch ~320 m",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Wallside Watch"
+   ],
+   "visual": "map pixel (1387.1, 1113.3); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs ~340 m from Wallside Watch",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Wallside Watch"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs: landmark, in the east of the map, second closest named Slurp Station ~350 m",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Slurp Station"
+   ],
+   "visual": "map pixel (1450.1, 701.0); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home ~260 m from Slurp Station",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Slurp Station"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home: landmark, in the north-east of the map, second closest named Weeping Waters ~420 m",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Weeping Waters"
+   ],
+   "visual": "map pixel (1298.6, 684.6); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "Snow Abode ~310 m from Slurp Station",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Slurp Station"
+   ],
+   "visual": "distance between official POI coordinates"
+  },
+  {
+   "text": "Snow Abode: landmark, in the north-east of the map, second closest named Signal Summit ~320 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (1166.3, 372.4); unlabeled official map; distances between official POI coordinates"
+  },
+  {
+   "text": "8 Infinite Ruins, 6 Infinity Vault POIs",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Infinity Vault"
+   ],
+   "visual": "count of POIs with each name"
+  },
+  {
+   "text": "Closest quiz pair The Hideaway / Smol Beans ~190 m; farthest Signal Summit / Bluebell Cape ~2150 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Smol Beans",
+    "Signal Summit",
+    "Bluebell Cape"
+   ],
+   "visual": "all pairwise distances between official POI coordinates"
+  }
+ ],
+ "text": [
+  "MAP QUIZ / CAN YOU NAME EVERY / PLACE ON THE NEW MAP?",
+  "28 / PLACES TO GUESS",
+  "NEW MAP / EVERY ANSWER / IS NEW",
+  "ROUND 1 / THE 14 NAMED / LOCATIONS",
+  "ROUND 1: NAMED LOCATIONS",
+  "?",
+  "PLACE 1 OF 28 / NAMED LOCATION · IN THE NORTH OF THE MAP",
+  "SIGNAL SUMMIT / NAMED LOCATION",
+  "PLACE 2 OF 28 / NAMED LOCATION · IN THE EAST OF THE MAP",
+  "WALLSIDE WATCH / NAMED LOCATION",
+  "PLACE 3 OF 28 / NAMED LOCATION · IN THE SOUTH-EAST OF THE MAP",
+  "PITCHER'S PIT / NAMED LOCATION",
+  "PLACE 4 OF 28 / NAMED LOCATION · IN THE WEST OF THE MAP",
+  "FLAMING FIELDS / NAMED LOCATION",
+  "PLACE 5 OF 28 / NAMED LOCATION · IN THE NORTH-WEST OF THE MAP",
+  "BITERS BAY / NAMED LOCATION",
+  "PLACE 6 OF 28 / NAMED LOCATION · IN THE NORTH-EAST OF THE MAP",
+  "WEEPING WATERS / NAMED LOCATION",
+  "PLACE 7 OF 28 / NAMED LOCATION · IN THE EAST OF THE MAP",
+  "RIFTED RELICS / NAMED LOCATION",
+  "PLACE 8 OF 28 / NAMED LOCATION · ON THE FAR SOUTH EDGE OF THE MAP",
+  "BLUEBELL BLUFFS / NAMED LOCATION",
+  "PLACE 9 OF 28 / NAMED LOCATION · IN THE WEST OF THE MAP",
+  "RUINS REEF / NAMED LOCATION",
+  "PLACE 10 OF 28 / NAMED LOCATION · IN THE NORTH-WEST OF THE MAP",
+  "RIPE RETREAT / NAMED LOCATION",
+  "PLACE 11 OF 28 / NAMED LOCATION · IN THE NORTH-EAST OF THE MAP",
+  "SLURP STATION / NAMED LOCATION",
+  "PLACE 12 OF 28 / NAMED LOCATION · ON THE FAR SOUTH-EAST EDGE OF THE MAP",
+  "BURDIES / NAMED LOCATION",
+  "PLACE 13 OF 28 / NAMED LOCATION · IN THE SOUTH-WEST OF THE MAP",
+  "HUNGRY HEIGHTS / NAMED LOCATION",
+  "PLACE 14 OF 28 / NAMED LOCATION · IN THE NORTH-WEST OF THE MAP",
+  "PEELY'S POINT / NAMED LOCATION",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "ROUND 2 / THE 14 LANDMARKS",
+  "ROUND 2: LANDMARKS",
+  "PLACE 15 OF 28 / LANDMARK · IN THE NORTH OF THE MAP",
+  "SUNSOAK POWER FACILITY / LANDMARK",
+  "PLACE 16 OF 28 / LANDMARK · ON THE FAR NORTH-WEST EDGE OF THE MAP",
+  "BANANA SANDS / LANDMARK",
+  "PLACE 17 OF 28 / LANDMARK · ON THE FAR WEST EDGE OF THE MAP",
+  "LAST POINT / LANDMARK",
+  "PLACE 18 OF 28 / LANDMARK · IN THE WEST OF THE MAP",
+  "TERRA-BULL TRACTORS / LANDMARK",
+  "PLACE 19 OF 28 / LANDMARK · IN THE SOUTH-WEST OF THE MAP",
+  "BUTTER BARN / LANDMARK",
+  "PLACE 20 OF 28 / LANDMARK · ON THE FAR SOUTH-WEST EDGE OF THE MAP",
+  "BLUEBELL CAPE / LANDMARK",
+  "PLACE 21 OF 28 / LANDMARK · IN THE SOUTH OF THE MAP",
+  "THE HIDEAWAY / LANDMARK",
+  "PLACE 22 OF 28 / LANDMARK · IN THE SOUTH OF THE MAP",
+  "SMOL BEANS / LANDMARK",
+  "PLACE 23 OF 28 / LANDMARK · NEAR THE CENTER OF THE MAP",
+  "BIG BULLSEYE / LANDMARK",
+  "PLACE 24 OF 28 / LANDMARK · ON THE FAR SOUTH EDGE OF THE MAP",
+  "CARL'S CASTLE / LANDMARK",
+  "PLACE 25 OF 28 / LANDMARK · IN THE SOUTH-EAST OF THE MAP",
+  "THE BAD TURN / LANDMARK",
+  "PLACE 26 OF 28 / LANDMARK · IN THE EAST OF THE MAP",
+  "WALLY'S REPAIRS / LANDMARK",
+  "PLACE 27 OF 28 / LANDMARK · IN THE NORTH-EAST OF THE MAP",
+  "IMMOBILE HOME / LANDMARK",
+  "PLACE 28 OF 28 / LANDMARK · IN THE NORTH-EAST OF THE MAP",
+  "SNOW ABODE / LANDMARK",
+  "BONUS ROUND / THREE BONUS / QUESTIONS",
+  "BONUS ROUND",
+  "8 RUINS + 6 VAULTS / INFINITE RUINS · INFINITY VAULTS",
+  "THE HIDEAWAY + SMOL BEANS / ABOUT 190 M APART",
+  "SIGNAL SUMMIT + BLUEBELL CAPE / ABOUT 2150 M APART",
+  "YOUR SCORE / HOW MANY OUT / OF 28?",
+  "YOUR SCORE",
+  "CAN YOU NAME EVERY PLACE ON",
+  "THE NEW FORTNITE MAP?",
+  "HERE ARE ALL 28 OF THEM,",
+  "WITH NO LABELS.",
+  "THE OFFICIAL MAP HAS 14 NAMED",
+  "LOCATIONS AND 14 ONE-OF-A-KIND LANDMARKS,",
+  "PLUS SOME REPEATS WE'LL GET TO",
+  "IN THE BONUS ROUND.",
+  "I'LL PIN A SPOT,",
+  "GIVE YOU A MOMENT,",
+  "THEN REVEAL IT.",
+  "KEEP SCORE,",
+  "AND TELL ME HOW YOU DID",
+  "AT THE END!",
+  "HEADS UP IF YOU TOOK MY",
+  "LAST MAP QUIZ:",
+  "THE WHOLE MAP CHANGED WITH V44.00.",
+  "NOT ONE OF THE 16 OLD",
+  "PLACE NAMES IS STILL ON IT,",
+  "SO YOU CAN'T JUST REMEMBER THE",
+  "OLD ANSWERS.",
+  "ROUND ONE:",
+  "THE 14 NAMED LOCATIONS.",
+  "THESE ARE THE BIG ONES,",
+  "SO LET'S SEE HOW YOU DO.",
+  "NUMBER ONE.",
+  "A NAMED LOCATION,",
+  "IN THE NORTH OF THE MAP.",
+  "THREE,",
+  "TWO,",
+  "ONE.",
+  "IT'S SIGNAL SUMMIT!",
+  "ITS CLOSEST NAMED NEIGHBOR IS WEEPING",
+  "WATERS,",
+  "ABOUT 440 METERS AWAY.",
+  "NUMBER TWO.",
+  "IN THE EAST OF THE MAP.",
+  "IT'S WALLSIDE WATCH!",
+  "ITS CLOSEST NAMED NEIGHBOR IS RIFTED",
+  "RELICS,",
+  "ABOUT 490 METERS AWAY.",
+  "NUMBER THREE.",
+  "IN THE SOUTH-EAST OF THE MAP.",
+  "IT'S PITCHER'S PIT!",
+  "ITS CLOSEST NAMED NEIGHBOR IS BURDIES,",
+  "ABOUT 420 METERS AWAY.",
+  "NUMBER FOUR.",
+  "IN THE WEST OF THE MAP.",
+  "IT'S FLAMING FIELDS!",
+  "ITS CLOSEST NAMED NEIGHBOR IS RUINS",
+  "REEF,",
+  "ABOUT 450 METERS AWAY.",
+  "NUMBER FIVE.",
+  "IN THE NORTH-WEST OF THE MAP.",
+  "IT'S BITERS BAY!",
+  "ABOUT 390 METERS AWAY.",
+  "NUMBER SIX.",
+  "IN THE NORTH-EAST OF THE MAP.",
+  "HINT:",
+  "IT'S ABOUT 440 METERS FROM SIGNAL",
+  "SUMMIT,",
+  "WHICH YOU ALREADY GOT.",
+  "IT'S WEEPING WATERS!",
+  "ITS CLOSEST NAMED NEIGHBOR IS SLURP",
+  "STATION,",
+  "ABOUT 400 METERS AWAY.",
+  "NUMBER SEVEN.",
+  "IT'S ABOUT 490 METERS FROM WALLSIDE",
+  "WATCH,",
+  "IT'S RIFTED RELICS!",
+  "ITS SECOND CLOSEST NAMED NEIGHBOR IS",
+  "PITCHER'S PIT,",
+  "ABOUT 550 METERS AWAY.",
+  "NUMBER EIGHT.",
+  "ON THE FAR SOUTH EDGE OF",
+  "THE MAP.",
+  "IT'S ABOUT 760 METERS FROM PITCHER'S",
+  "PIT,",
+  "IT'S BLUEBELL BLUFFS!",
+  "ITS CLOSEST NAMED NEIGHBOR IS HUNGRY",
+  "HEIGHTS,",
+  "ABOUT 610 METERS AWAY.",
+  "NUMBER NINE.",
+  "IT'S ABOUT 390 METERS FROM BITERS",
+  "BAY,",
+  "IT'S RUINS REEF!",
+  "FLAMING FIELDS,",
+  "NUMBER TEN.",
+  "IT'S ABOUT 470 METERS FROM BITERS",
+  "IT'S RIPE RETREAT!",
+  "SIGNAL SUMMIT,",
+  "ABOUT 480 METERS AWAY.",
+  "NUMBER ELEVEN.",
+  "IT'S ABOUT 400 METERS FROM WEEPING",
+  "IT'S SLURP STATION!",
+  "ABOUT 620 METERS AWAY.",
+  "NUMBER TWELVE.",
+  "ON THE FAR SOUTH-EAST EDGE OF",
+  "IT'S ABOUT 420 METERS FROM PITCHER'S",
+  "IT'S BURDIES!",
+  "WALLSIDE WATCH,",
+  "ABOUT 510 METERS AWAY.",
+  "NUMBER THIRTEEN.",
+  "IN THE SOUTH-WEST OF THE MAP.",
+  "IT'S ABOUT 560 METERS FROM FLAMING",
+  "FIELDS,",
+  "IT'S HUNGRY HEIGHTS!",
+  "BLUEBELL BLUFFS,",
+  "NUMBER FOURTEEN.",
+  "IT'S ABOUT 570 METERS FROM WEEPING",
+  "IT'S PEELY'S POINT!",
+  "RUINS REEF,",
+  "ABOUT 570 METERS AWAY.",
+  "HALFWAY CHECK:",
+  "IF YOU'RE GRABBING ANYTHING FROM THE",
+  "ITEM SHOP,",
+  "USE CODE BAD.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "ROUND TWO:",
+  "THE 14 LANDMARKS.",
+  "THESE ARE SMALLER,",
+  "SO THEY'RE HARDER.",
+  "NUMBER FIFTEEN.",
+  "A LANDMARK,",
+  "IT'S ABOUT 280 METERS FROM RIPE",
+  "RETREAT,",
+  "IT'S SUNSOAK POWER FACILITY!",
+  "ITS SECOND CLOSEST NAMED LOCATION IS",
+  "WEEPING WATERS,",
+  "ABOUT 330 METERS AWAY.",
+  "NUMBER SIXTEEN.",
+  "ON THE FAR NORTH-WEST EDGE OF",
+  "IT'S ABOUT 330 METERS FROM BITERS",
+  "IT'S BANANA SANDS!",
+  "RIPE RETREAT,",
+  "ABOUT 360 METERS AWAY.",
+  "NUMBER SEVENTEEN.",
+  "ON THE FAR WEST EDGE OF",
+  "IT'S ABOUT 260 METERS FROM RUINS",
+  "IT'S LAST POINT!",
+  "NUMBER EIGHTEEN.",
+  "IT'S ABOUT 330 METERS FROM PEELY'S",
+  "POINT,",
+  "IT'S TERRA-BULL TRACTORS!",
+  "HUNGRY HEIGHTS,",
+  "ABOUT 370 METERS AWAY.",
+  "NUMBER NINETEEN.",
+  "IT'S ABOUT 280 METERS FROM HUNGRY",
+  "IT'S BUTTER BARN!",
+  "ABOUT 290 METERS AWAY.",
+  "NUMBER TWENTY.",
+  "ON THE FAR SOUTH-WEST EDGE OF",
+  "IT'S ABOUT 350 METERS FROM BLUEBELL",
+  "BLUFFS,",
+  "IT'S BLUEBELL CAPE!",
+  "ABOUT 720 METERS AWAY.",
+  "NUMBER TWENTY-ONE.",
+  "IN THE SOUTH OF THE MAP.",
+  "IT'S ABOUT 200 METERS FROM HUNGRY",
+  "IT'S THE HIDEAWAY!",
+  "NUMBER TWENTY-TWO.",
+  "IT'S ABOUT 320 METERS FROM PITCHER'S",
+  "IT'S SMOL BEANS!",
+  "ABOUT 350 METERS AWAY.",
+  "NUMBER TWENTY-THREE.",
+  "NEAR THE CENTER OF THE MAP.",
+  "IT'S BIG BULLSEYE!",
+  "RIFTED RELICS,",
+  "NUMBER TWENTY-FOUR.",
+  "IT'S ABOUT 410 METERS FROM PITCHER'S",
+  "IT'S CARL'S CASTLE!",
+  "NUMBER TWENTY-FIVE.",
+  "IT'S ABOUT 210 METERS FROM BURDIES,",
+  "IT'S THE BAD TURN!",
+  "ABOUT 320 METERS AWAY.",
+  "NUMBER TWENTY-SIX.",
+  "IT'S ABOUT 340 METERS FROM WALLSIDE",
+  "IT'S WALLY'S REPAIRS!",
+  "SLURP STATION,",
+  "NUMBER TWENTY-SEVEN.",
+  "IT'S ABOUT 260 METERS FROM SLURP",
+  "IT'S IMMOBILE HOME!",
+  "NUMBER TWENTY-EIGHT.",
+  "IT'S ABOUT 310 METERS FROM SLURP",
+  "IT'S SNOW ABODE!",
+  "BONUS ROUND,",
+  "THREE QUICK ONES.",
+  "TWO LANDMARKS SHOW UP MORE THAN",
+  "ONCE ON THIS MAP:",
+  "THE INFINITE RUINS AND THE INFINITY",
+  "VAULTS.",
+  "HOW MANY OF EACH ARE THERE?",
+  "EIGHT INFINITE RUINS AND SIX INFINITY",
+  "NEXT:",
+  "WHICH TWO PLACES FROM THE QUIZ",
+  "ARE THE CLOSEST TOGETHER?",
+  "IT'S THE HIDEAWAY AND SMOL BEANS,",
+  "ONLY ABOUT 190 METERS APART.",
+  "AND WHICH TWO ARE THE FARTHEST",
+  "APART?",
+  "SIGNAL SUMMIT AND BLUEBELL CAPE,",
+  "ABOUT 2,150 METERS APART,",
+  "CORNER TO CORNER.",
+  "THAT'S ALL 28.",
+  "SO,",
+  "HOW MANY DID YOU GET?",
+  "ALL 28?",
+  "YOU KNOW THE NEW MAP BETTER",
+  "THAN MOST.",
+  "FIFTEEN OR MORE IS A SOLID",
+  "SCORE THIS EARLY IN THE SEASON,",
+  "AND BONUS POINTS IF YOU NAILED",
+  "THE BONUS ROUND.",
+  "UNDER FIFTEEN?",
+  "TIME TO DROP IN AND EXPLORE.",
+  "TELL ME YOUR SCORE IN THE",
+  "COMMENTS!",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}
