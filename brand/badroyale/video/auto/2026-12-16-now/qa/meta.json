@@ -1,0 +1,63 @@
+{
+ "duration": 19.9,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Winterfest Returns December 17",
+ "claims": [
+  {
+   "text": "In-game news tile: Winterfest Returns December 17",
+   "source": "news.json",
+   "match": [
+    "Winterfest Returns December 17"
+   ]
+  },
+  {
+   "text": "The tile says: Prepare for festive fun and mischievous merriment when Winterfest kicks off December 17!",
+   "source": "news.json",
+   "match": [
+    "Prepare for festive fun and mischievous merriment when Winterfest kicks off December 17!"
+   ]
+  },
+  {
+   "text": "The tile says: Mark the date and get ready to unwrap gifts through January 8.",
+   "source": "news.json",
+   "match": [
+    "Mark the date and get ready to unwrap gifts through January 8."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / WINTERFEST RETURNS DECEMBER 17",
+  "PREPARE FOR FESTIVE FUN AND MISCHIEVOUS MERRIMENT WHEN WINTERFEST KICKS OFF DECEMBER 17!",
+  "MARK THE DATE AND GET READY TO UNWRAP GIFTS THROUGH JANUARY 8.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "WINTERFEST RETURNS DECEMBER",
+  "17.",
+  "PREPARE FOR FESTIVE",
+  "FUN AND MISCHIEVOUS",
+  "MERRIMENT WHEN WINTERFEST",
+  "KICKS OFF DECEMBER",
+  "17!",
+  "MARK THE DATE",
+  "AND GET READY",
+  "TO UNWRAP GIFTS",
+  "THROUGH JANUARY 8.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
