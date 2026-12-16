@@ -1,0 +1,641 @@
+{
+ "phrases": [
+  {
+   "text": "Can you name every place on the new Fortnite map? Here are all 28 of them, with no labels.",
+   "pause": 0.25
+  },
+  {
+   "text": "The official map has 14 named locations and 14 one-of-a-kind landmarks, plus some repeats we'll get to in the bonus round.",
+   "pause": 0.25
+  },
+  {
+   "text": "I'll pin a spot, give you a moment, then reveal it. Keep score, and tell me how you did at the end!",
+   "pause": 0.4
+  },
+  {
+   "text": "Heads up if you took my last map quiz: the whole map changed with v44.00. Not one of the 16 old place names is still on it, so you can't just remember the old answers.",
+   "pause": 0.35,
+   "say": "Heads up if you took my last map quiz: the whole map changed with version 44. Not one of the 16 old place names is still on it, so you can't just remember the old answers."
+  },
+  {
+   "text": "Round one: the 14 named locations. These are the big ones, so let's see how you do.",
+   "pause": 0.3
+  },
+  {
+   "text": "Number one. A named location, in the north of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Signal Summit!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Weeping Waters, about 440 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number two. A named location, in the east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Wallside Watch!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Rifted Relics, about 490 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number three. A named location, in the south-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Pitcher's Pit!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Burdies, about 420 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number four. A named location, in the west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Flaming Fields!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Ruins Reef, about 450 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number five. A named location, in the north-west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Biters Bay!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Ruins Reef, about 390 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number six. A named location, in the north-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 440 meters from Signal Summit, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Weeping Waters!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Slurp Station, about 400 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number seven. A named location, in the east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 490 meters from Wallside Watch, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Rifted Relics!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Pitcher's Pit, about 550 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number eight. A named location, on the far south edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 760 meters from Pitcher's Pit, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Bluebell Bluffs!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its closest named neighbor is Hungry Heights, about 610 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number nine. A named location, in the west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 390 meters from Biters Bay, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Ruins Reef!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Flaming Fields, about 450 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number ten. A named location, in the north-west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 470 meters from Biters Bay, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Ripe Retreat!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Signal Summit, about 480 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number eleven. A named location, in the north-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 400 meters from Weeping Waters, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Slurp Station!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Signal Summit, about 620 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twelve. A named location, on the far south-east edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 420 meters from Pitcher's Pit, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Burdies!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Wallside Watch, about 510 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number thirteen. A named location, in the south-west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 560 meters from Flaming Fields, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Hungry Heights!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Bluebell Bluffs, about 610 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number fourteen. A named location, in the north-west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 570 meters from Weeping Waters, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Peely's Point!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named neighbor is Ruins Reef, about 570 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Halfway check: if you're grabbing anything from the Item Shop, use code BAD. It really helps the channel.",
+   "pause": 0.4
+  },
+  {
+   "text": "Round two: the 14 landmarks. These are smaller, so they're harder.",
+   "pause": 0.3
+  },
+  {
+   "text": "Number fifteen. A landmark, in the north of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 280 meters from Ripe Retreat, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Sunsoak Power Facility!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Weeping Waters, about 330 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number sixteen. A landmark, on the far north-west edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 330 meters from Biters Bay, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Banana Sands!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Ripe Retreat, about 360 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number seventeen. A landmark, on the far west edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 260 meters from Ruins Reef, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Last Point!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Flaming Fields, about 440 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number eighteen. A landmark, in the west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 330 meters from Peely's Point, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Terra-Bull Tractors!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Hungry Heights, about 370 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number nineteen. A landmark, in the south-west of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 280 meters from Hungry Heights, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Butter Barn!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Flaming Fields, about 290 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty. A landmark, on the far south-west edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 350 meters from Bluebell Bluffs, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Bluebell Cape!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Hungry Heights, about 720 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-one. A landmark, in the south of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 200 meters from Hungry Heights, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's The Hideaway!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Pitcher's Pit, about 510 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-two. A landmark, in the south of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 320 meters from Pitcher's Pit, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Smol Beans!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Hungry Heights, about 350 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-three. A landmark, near the center of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 330 meters from Peely's Point, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Big Bullseye!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Rifted Relics, about 400 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-four. A landmark, on the far south edge of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 410 meters from Pitcher's Pit, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Carl's Castle!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Bluebell Bluffs, about 480 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-five. A landmark, in the south-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 210 meters from Burdies, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's The Bad Turn!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Wallside Watch, about 320 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-six. A landmark, in the east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 340 meters from Wallside Watch, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Wally's Repairs!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Slurp Station, about 350 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-seven. A landmark, in the north-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 260 meters from Slurp Station, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Immobile Home!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Weeping Waters, about 420 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Number twenty-eight. A landmark, in the north-east of the map.",
+   "pause": 0.2
+  },
+  {
+   "text": "Hint: it's about 310 meters from Slurp Station, which you already got.",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's Snow Abode!",
+   "pause": 0.25
+  },
+  {
+   "text": "Its second closest named location is Signal Summit, about 320 meters away.",
+   "pause": 0.35
+  },
+  {
+   "text": "Bonus round, three quick ones.",
+   "pause": 0.2
+  },
+  {
+   "text": "Two landmarks show up more than once on this map: the Infinite Ruins and the Infinity Vaults. How many of each are there?",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "Eight Infinite Ruins and six Infinity Vaults.",
+   "pause": 0.3
+  },
+  {
+   "text": "Next: which two places from the quiz are the closest together?",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "It's The Hideaway and Smol Beans, only about 190 meters apart.",
+   "pause": 0.3
+  },
+  {
+   "text": "And which two are the farthest apart?",
+   "pause": 0.2
+  },
+  {
+   "text": "Three, two, one.",
+   "pause": 1.0
+  },
+  {
+   "text": "Signal Summit and Bluebell Cape, about 2,150 meters apart, corner to corner.",
+   "pause": 0.35
+  },
+  {
+   "text": "That's all 28. So, how many did you get?",
+   "pause": 0.25
+  },
+  {
+   "text": "All 28? You know the new map better than most.",
+   "pause": 0.2
+  },
+  {
+   "text": "Fifteen or more is a solid score this early in the season, and bonus points if you nailed the bonus round.",
+   "pause": 0.2
+  },
+  {
+   "text": "Under fifteen? Time to drop in and explore.",
+   "pause": 0.3
+  },
+  {
+   "text": "Tell me your score in the comments!",
+   "pause": 0.4
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "pause": 0.25
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "pause": 0.6
+  }
+ ]
+}
