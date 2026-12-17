@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_321_Athena_Commando_M_MilitaryFashion1.json",
+   "source": "Epic cosmetics data for Verge",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Verge",
+   "fetched_utc": "2026-12-17T15:47:05Z"
+  },
+  {
+   "file": "CID_383_Athena_Commando_F_Cacti.json",
+   "source": "Epic cosmetics data for Prickly Patroller",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Prickly%20Patroller",
+   "fetched_utc": "2026-12-17T15:47:05Z"
+  },
+  {
+   "file": "CID_448_Athena_Commando_M_BannerC.json",
+   "source": "Epic cosmetics data for Branded Brawler",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Branded%20Brawler",
+   "fetched_utc": "2026-12-17T15:47:05Z"
+  }
+ ]
+}

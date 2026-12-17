@@ -596,21 +596,54 @@
    "variant": "chip-a",
    "seed": 33348,
    "duration": 35.62,
-   "metrics": null
+   "metrics": {
+    "ig_views": 123.0,
+    "ig_avg": 8.163,
+    "ig_skip": 44.8,
+    "tt_views": 676.0,
+    "duration_tt": 35.0,
+    "yt_views": 123.0,
+    "yt_avg": 8.0,
+    "duration": 35.62,
+    "final": true,
+    "saved": "2026-12-17"
+   }
   },
   {
    "day": "2026-12-13",
    "variant": "bounce-a",
    "seed": 30947,
    "duration": 39.31,
-   "metrics": null
+   "metrics": {
+    "ig_views": 186.0,
+    "ig_avg": 8.277,
+    "ig_skip": 38.5,
+    "tt_views": 621.0,
+    "duration_tt": 39.0,
+    "yt_views": 8.0,
+    "yt_avg": 19.0,
+    "duration": 39.31,
+    "final": true,
+    "saved": "2026-12-17"
+   }
   },
   {
    "day": "2026-12-14",
    "variant": "chip-a",
    "seed": 94828,
    "duration": 35.62,
-   "metrics": null
+   "metrics": {
+    "ig_views": 271.0,
+    "ig_avg": 6.9,
+    "ig_skip": 54.9,
+    "tt_views": 926.0,
+    "duration_tt": 35.0,
+    "yt_views": 40.0,
+    "yt_avg": 8.0,
+    "duration": 35.62,
+    "final": true,
+    "saved": "2026-12-17"
+   }
   },
   {
    "day": "2026-12-15",
