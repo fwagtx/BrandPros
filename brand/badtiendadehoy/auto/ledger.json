@@ -1443,5 +1443,29 @@
   ],
   "post_id": 472070894,
   "uuid": "8368527380037126513"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-24T12:15:00-06:00",
+  "post_id": 473140338,
+  "match": "Jueves de Nochebuena",
+  "mentions_code": true
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-20",
+  "at": "2026-12-20T11:30:00-06:00",
+  "match": "Lote del día: MrBeast",
+  "bundle": "MrBeast",
+  "out": "2026-12-21",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 473156696,
+  "uuid": "-8003278964717567425"
  }
 ]

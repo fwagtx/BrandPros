@@ -1,0 +1,53 @@
+{
+ "day": "2026-12-20",
+ "day_es": "20 de diciembre",
+ "name": "MrBeast",
+ "regular": 2800,
+ "price": 1800,
+ "save": 1000,
+ "pct": 36,
+ "count": 5,
+ "out": "2026-12-21",
+ "out_es": "21 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "MrBeast"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de MrBeast? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae cinco objetos, con MrBeast… y más. Por separado, todo costaría dos mil ochocientas monedas… y el lote está en mil ochocientas monedas. ¡Te ahorras el treinta y seis por ciento! Está en la tienda hasta el veintiuno de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-17"
+}

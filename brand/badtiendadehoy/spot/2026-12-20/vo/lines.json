@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de MrBeast? ¡Mira!",
+  "seconds": 3.1
+ },
+ {
+  "scene": "detail",
+  "text": "Trae cinco objetos, con MrBeast… y más. Por separado, todo costaría dos mil ochocientas monedas… y el lote está en mil ochocientas monedas. ¡Te ahorras el treinta y seis por ciento! Está en la tienda hasta el veintiuno de diciembre.",
+  "seconds": 14.0
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
