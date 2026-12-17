@@ -1413,5 +1413,35 @@
   ],
   "post_id": 471479253,
   "uuid": "1103141455003209177"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-17",
+  "at": "2026-12-16T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 17 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "MrBeast",
+   "Disturbios",
+   "Marioneta sombría",
+   "¡Yija!",
+   "Pico tachonado",
+   "Defensor escarlata",
+   "Capa duradera",
+   "Soldado del Invierno (a pluma y tinta)",
+   "Lisa Simpson"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 472070894,
+  "uuid": "8368527380037126513"
  }
 ]

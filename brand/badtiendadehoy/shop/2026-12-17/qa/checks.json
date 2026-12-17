@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-17",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E4-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -13.9,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 4,
+   "said": "¡¡Yija!! Del capítulo uno… mil quinientas.",
+   "heard": "¡Yija! ¡Del capítulo 1, 1500!",
+   "match": 0.55
+  },
+  "size_mb": 14.1
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar mil monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar mil monedas! ¡Mira esto!",
+   "match": 1.0
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de MrBeast… ¡de dos mil ochocientas a mil ochocientas! Una locura.",
+   "heard": "Y el lote de Mr. Beast, de dos mil ochocientas a mil ochocientas, una locura!",
+   "match": 0.9
+  },
+  {
+   "i": 2,
+   "said": "¡Disturbios! Un clásico… y se va hoy.",
+   "heard": "¡Disturbiós! ¡Un clásico! ¡Y se va hoy!",
+   "match": 0.86
+  },
+  {
+   "i": 3,
+   "said": "Marioneta sombría, otro clásico… y se va hoy.",
+   "heard": "Marioneta Sombría, otro clásico y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "¡¡Yija!! Del capítulo uno… mil quinientas.",
+   "heard": "¡Yija! ¡Del capítulo 1, 1500!",
+   "match": 0.55
+  },
+  {
+   "i": 5,
+   "said": "Pico tachonado… de los clásicos, a ochocientas.",
+   "heard": "pico tachonado de los clásicos a ochocientas",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "¡Defensor escarlata! Un clásico… y se va hoy.",
+   "heard": "Defensor Escarlata. Un clásico. Y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "said": "Nuevo en la tienda: Capa duradera… por ochocientas.",
+   "heard": "Nuevo en la tienda, capa duradera por 800.",
+   "match": 0.88
+  },
+  {
+   "i": 8,
+   "said": "Soldado del Invierno, del capítulo seis… y se va hoy.",
+   "heard": "Soldado del invierno del capítulo 6 y se va hoy",
+   "match": 0.9
+  },
+  {
+   "i": 9,
+   "said": "Lisa Simpson, del capítulo seis… y se va hoy.",
+   "heard": "Lisa Simpson del capítulo 6 y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune C, A, D, ¿Le das a aceptar?  ¡Y listo! ¡Nos vemos mañana!",
+   "match": 0.72
+  }
+ ]
+}
