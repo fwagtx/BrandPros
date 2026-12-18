@@ -1,0 +1,243 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 18): Thunder for 1,800 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "224 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 224"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Thunder Bundle: 1800 V-Bucks, regular 2000",
+   "source": "shop.json",
+   "match": [
+    "Thunder Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Thunder Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Thunder Bundle",
+    "\"inDate\": \"2026-12-18T"
+   ]
+  },
+  {
+   "text": "Thunder Bundle: 200 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Thunder Bundle",
+    "\"regularPrice\": 2000",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Thunder Bundle: in the shop until dec 19 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Thunder Bundle",
+    "\"outDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Jittershock: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Jittershock",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Jittershock: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Jittershock",
+    "\"inDate\": \"2026-12-18T"
+   ]
+  },
+  {
+   "text": "Jittershock: in the shop until dec 19 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Jittershock",
+    "\"outDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Jittershock: from chapter 4, season 3",
+   "source": "shop.json",
+   "match": [
+    "Jittershock",
+    "Introduced in Chapter 4, Season 3."
+   ]
+  },
+  {
+   "text": "Agency Ace: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Agency Ace",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Agency Ace: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Agency Ace",
+    "\"inDate\": \"2026-12-18T"
+   ]
+  },
+  {
+   "text": "Agency Ace: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Agency Ace",
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ]
+  },
+  {
+   "text": "Agency Ace: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Crackshot: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Crackshot: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Crackshot: added dec 17 🆕",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "\"inDate\": \"2026-12-17T"
+   ]
+  },
+  {
+   "text": "Crackshot: in the shop until dec 19 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "\"outDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Magnus: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Magnus",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Magnus: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Magnus",
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ]
+  },
+  {
+   "text": "Magnus: added dec 17 🆕",
+   "source": "shop.json",
+   "match": [
+    "Magnus",
+    "\"inDate\": \"2026-12-17T"
+   ]
+  },
+  {
+   "text": "Magnus: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Glimmer: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Glimmer: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ]
+  },
+  {
+   "text": "Glimmer: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-18T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Glimmer: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Glimmer",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "1,800",
+  "1,500",
+  "1,200",
+  "224 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "200 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 19 ⏰",
+  "THUNDER",
+  "FROM CHAPTER 4, SEASON 3",
+  "JITTERSHOCK",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "AGENCY ACE",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "ADDED DEC 17 🆕",
+  "CRACKSHOT",
+  "MAGNUS",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "GLIMMER",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 18",
+  " "
+ ]
+}
