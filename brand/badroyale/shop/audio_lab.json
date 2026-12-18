@@ -650,7 +650,18 @@
    "variant": "chip-a",
    "seed": 76830,
    "duration": 35.62,
-   "metrics": null
+   "metrics": {
+    "ig_views": 136.0,
+    "ig_avg": 5.542,
+    "ig_skip": 58.5,
+    "tt_views": 714.0,
+    "duration_tt": 35.0,
+    "yt_views": 69.0,
+    "yt_avg": 7.0,
+    "duration": 35.62,
+    "final": true,
+    "saved": "2026-12-18"
+   }
   },
   {
    "day": "2026-12-16",
