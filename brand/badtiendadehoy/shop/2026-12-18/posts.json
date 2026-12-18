@@ -1,0 +1,112 @@
+{
+ "D": "2026-12-18",
+ "at": "2026-12-17T18:53:00-06:00",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "evening",
+  "experiment": "E4-time",
+  "variant": "evening"
+ },
+ "video": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-18.mp4",
+ "cover": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-18-cover.jpg",
+ "calls": [
+  {
+   "network": "all",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "facebook",
+    "youtube",
+    "threads"
+   ],
+   "blogId": "8343092",
+   "date": "2026-12-17T18:53:00-06:00",
+   "match": "La tienda de Fortnite de hoy, 18 de diciembre 🛒",
+   "info": {
+    "autoPublish": true,
+    "draft": false,
+    "descendants": [],
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-18.mp4"
+    ],
+    "mediaAltText": [],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "publicationDate": {
+     "dateTime": "2026-12-17T18:53:00",
+     "timezone": "America/Chicago"
+    },
+    "text": "La tienda de Fortnite de hoy, 18 de diciembre 🛒\n🔥 Lote de Ice Spice y Patricio Estrella: de 8,700 a 3,400 monedas V\n⏰ Se va hoy: As de La Agencia, Dirigible brillante, Francotiradora frenética\n¿Qué vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #fortnitemexico #fortnitelatam #skinsfortnite",
+    "providers": [
+     {
+      "network": "tiktok"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "youtube"
+     },
+     {
+      "network": "threads"
+     }
+    ],
+    "tiktokData": {
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false,
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "commercialContentThirdParty": true,
+     "commercialContentOwnBrand": false,
+     "title": "La tienda de Fortnite de hoy, 18 de diciembre 🛒\n🔥 Lote de Ice Spice y Patricio Estrella: de 8,700 a 3,400 monedas V\n⏰ Se va hoy: As de La Agencia, Dirigible brillante, Francotiradora frenética\n¿Qué vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #fortnitemexico #fortnitelatam",
+     "autoAddMusic": false,
+     "isAigc": true
+    },
+    "instagramData": {
+     "type": "REEL",
+     "showReelOnFeed": true,
+     "isAiGenerated": true,
+     "collaborators": [],
+     "carouselTags": {}
+    },
+    "facebookData": {
+     "type": "REEL",
+     "title": ""
+    },
+    "youtubeData": {
+     "title": "La tienda de Fortnite de hoy 🛒 18 de diciembre | código BAD #shorts",
+     "type": "short",
+     "privacy": "public",
+     "tags": [
+      "fortnite",
+      "tienda de fortnite",
+      "fortnite mexico",
+      "codigo BAD"
+     ],
+     "category": "GAMING",
+     "madeForKids": false,
+     "isAiGeneratedContent": false
+    },
+    "threadsData": {
+     "replyControl": "EVERYONE",
+     "type": "POST",
+     "shareAsInstagramStory": false
+    },
+    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-18-cover.jpg"
+   }
+  }
+ ]
+}

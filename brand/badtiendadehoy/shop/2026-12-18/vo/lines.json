@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te puedes ahorrar cinco mil trescientas monedas… mira esto.",
+   "seconds": 4.46,
+   "slot": 4.5,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "¡Y el lote de Ice Spice y Patricio Estrella! De ocho mil setecientas… a tres mil cuatrocientas. Una locura.",
+   "seconds": 7.26,
+   "slot": 6.83,
+   "speed": 1.063,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "As de La Agencia, del capítulo cuatro… y se va hoy.",
+   "seconds": 3.34,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "¡Dirigible brillante! Un clásico… y se va hoy.",
+   "seconds": 3.98,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Francotiradora frenética, del capítulo cuatro… y se va hoy.",
+   "seconds": 4.12,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Capa duradera, otro clásico… y se va hoy.",
+   "seconds": 3.3,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Desde ayer en la tienda: Soldado de juguete… ochocientas.",
+   "seconds": 4.29,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "¡Colmillo! Del capítulo uno… quinientas.",
+   "seconds": 3.32,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Desde ayer en la tienda: Patrullero de plástico… ochocientas.",
+   "seconds": 4.23,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Experta en reconocimiento… de los clásicos, a mil doscientas.",
+   "seconds": 4.51,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}

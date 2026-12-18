@@ -1467,5 +1467,35 @@
   ],
   "post_id": 473156696,
   "uuid": "-8003278964717567425"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-18",
+  "at": "2026-12-17T18:53:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 18 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Ice Spice y Patricio Estrella",
+   "As de La Agencia",
+   "Dirigible brillante",
+   "Francotiradora frenética",
+   "Capa duradera",
+   "Soldado de juguete",
+   "Colmillo",
+   "Patrullero de plástico",
+   "Experta en reconocimiento"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 473751116,
+  "uuid": "-650232504141527105"
  }
 ]
