@@ -85,9 +85,9 @@ for k in range(DAYS):
             (f"Trae a {', '.join(say(m) for m in names) or 'de todo'}… y más: ¡trece objetos en total!" if len(x['brItems']) == 13 else
              f"Trae {words(len(x['brItems']))} objetos" + (", con " + ", ".join(say(m) for m in names) if names else "") + "… y más."),
             # "Por separado costaría" slurred to "que usarías" (long video, 2026-12-12)
-            f"Por separado, todo costaría {words_f(x['regularPrice'])} monedas… y el lote está en {words_f(x['finalPrice'])} monedas.",
+            f"Por separado, todo costaría {words_f(x['regularPrice'])} monedas… y el lote cuesta {words_f(x['finalPrice'])} monedas.",
             f"¡Te ahorras el {words(pct)} por ciento!",
-            f"Está en la tienda hasta el {words(c['out'].day)} de {MESES[c['out'].month - 1]}."])),
+            f"Está en la tienda hasta el {'primero' if c['out'].day == 1 else words(c['out'].day)} de {MESES[c['out'].month - 1]}."])),
         # the cloned voice's "BAD" is heard BUD/PAS/VAD: spell it like the shop video does ("be, a, de")
         dict(scene="cta", text="¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"),
     ]

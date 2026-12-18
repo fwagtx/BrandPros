@@ -92,7 +92,7 @@ for k, b in enumerate(picks, 1):
     t.append(f"¡Te ahorras {words_f(b['save'])}! O sea, el {words(b['pct'])} por ciento.")
     if b["new"]:
         t.append("Y ojo: llegó hoy a la tienda.")
-    t.append(f"Está disponible hasta el {words(int(b['out_es'].split()[0]))} de {b['out_es'].split(' de ')[1]}.")
+    t.append(f"Está disponible hasta el {'primero' if int(b['out_es'].split()[0]) == 1 else words(int(b['out_es'].split()[0]))} de {b['out_es'].split(' de ')[1]}.")
     lines.append(dict(scene=f"b{k-1}", text=" ".join(t)))
 lines.append(dict(scene="top", text=f"¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, {say(top3[2]['name'])}. En segundo, {say(top3[1]['name'])}. "
                                     f"¡Y en primer lugar, {say(top3[0]['name'])}, con el {words(top3[0]['pct'])} por ciento!"))

@@ -1497,5 +1497,46 @@
   ],
   "post_id": 473751116,
   "uuid": "-650232504141527105"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-25T12:15:00-06:00",
+  "post_id": 474762999,
+  "match": "Viernes de Navidad",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-22",
+  "at": "2026-12-22T11:30:00-06:00",
+  "match": "Lote del día: Avengers: Doomsday",
+  "bundle": "Avengers: Doomsday",
+  "out": "2027-01-01",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 474784341,
+  "uuid": "7985146725588026238"
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-21",
+  "at": "2026-12-21T11:30:00-06:00",
+  "match": "Lote del día: Tuff y Rudy",
+  "bundle": "Tuff y Rudy",
+  "out": "2026-12-24",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 474800713,
+  "uuid": "-8244648834494869993"
  }
 ]

@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-21",
+ "day_es": "21 de diciembre",
+ "name": "Tuff y Rudy",
+ "regular": 3400,
+ "price": 1800,
+ "save": 1600,
+ "pct": 47,
+ "count": 6,
+ "out": "2026-12-24",
+ "out_es": "24 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Tuff",
+  "Rudy"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Tuff y Rudy? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae seis objetos, con Tuff, Rudy… y más. Por separado, todo costaría tres mil cuatrocientas monedas… y el lote cuesta mil ochocientas monedas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veinticuatro de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-18"
+}

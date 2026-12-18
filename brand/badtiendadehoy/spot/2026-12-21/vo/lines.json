@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Tuff y Rudy? ¡Mira!",
+  "seconds": 3.27
+ },
+ {
+  "scene": "detail",
+  "text": "Trae seis objetos, con Tuff, Rudy… y más. Por separado, todo costaría tres mil cuatrocientas monedas… y el lote cuesta mil ochocientas monedas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veinticuatro de diciembre.",
+  "seconds": 15.53
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
