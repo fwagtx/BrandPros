@@ -77,7 +77,8 @@ for x in sorted((x for x in en["entries"] if x.get("bundle") and x.get("brItems"
     if len(picks) == 10:
         break
 
-top3 = sorted(picks, key=lambda b: -b["pct"])[:3]
+# exact ratio, not the rounded pct: two bundles that both read "48%" must still be ranked by their real saving
+top3 = sorted(picks, key=lambda b: -b["save"] / b["regular"])[:3]
 lines = [dict(scene="intro", text=f"¡Qué onda, banda! Hoy te enseño los {words(len(picks))} lotes con más ahorro de la tienda de Fortnite: "
                                   "qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!")]
 for k, b in enumerate(picks, 1):

@@ -1,0 +1,639 @@
+{
+ "shop_date": "2026-12-19",
+ "publish": "2026-12-19",
+ "publish_es": "19 de diciembre",
+ "bundles": [
+  {
+   "name": "Usada Pekora y Shirakami Fubuki",
+   "regular": 8200,
+   "price": 3400,
+   "save": 4800,
+   "pct": 59,
+   "count": 13,
+   "out": "2026-12-20",
+   "out_es": "20 de diciembre",
+   "new": false,
+   "img": "img/b00.png",
+   "outfits": [
+    "Usada Pekora",
+    "Shirakami Fubuki"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Usada Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Shirakami Fubuki",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Conejito Nousagi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "Cortazanahorias",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Pekoratuflas",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Voz de Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Voz de Pekora",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Peko Rap",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Kung Fu Panda",
+   "regular": 7700,
+   "price": 4000,
+   "save": 3700,
+   "pct": 48,
+   "count": 13,
+   "out": "2026-12-26",
+   "out_es": "26 de diciembre",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Po",
+    "Maestra tigresa",
+    "Tai Lung"
+   ],
+   "types": [
+    "calzado",
+    "compañero",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Po",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Maestra tigresa",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Tai Lung",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Baos de Po",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Espada de los héroes",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Lanza dorada",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "Escudo y lanza dorados",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Tortuga de restricción",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Post Malone",
+   "regular": 6200,
+   "price": 3200,
+   "save": 3000,
+   "pct": 48,
+   "count": 12,
+   "out": "2026-12-27",
+   "out_es": "27 de diciembre",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Post Malone",
+    "Young Stoney"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Post Malone",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Young Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Bate de Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Bate de Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "rockstar",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Congratulations",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "Claymore de Posty",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "Claymore de Posty",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "The Boy y Drizzy",
+   "regular": 5300,
+   "price": 2800,
+   "save": 2500,
+   "pct": 47,
+   "count": 8,
+   "out": "2026-12-26",
+   "out_es": "26 de diciembre",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "The Boy",
+    "Drizzy"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "The Boy",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Drizzy",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "SINODA",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Daddy GOAT",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Burning Bridges",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "Cadena de búho",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "The 6",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "The 6",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Avengers: Doomsday",
+   "regular": 4600,
+   "price": 2400,
+   "save": 2200,
+   "pct": 48,
+   "count": 7,
+   "out": "2027-01-01",
+   "out_es": "1 de enero",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Doctor Doom (Avengers: Doomsday)",
+    "Cíclope (Avengers: Doomsday)"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Doctor Doom (Avengers: Doomsday)",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Cíclope (Avengers: Doomsday)",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Libro de hechizos de Doctor Doom",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Cabeza de centinela chamuscada",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Magia de Latveria",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Brazo de centinela cortado",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "Rompertormentas implacable",
+     "rarity": "marvel"
+    }
+   ]
+  },
+  {
+   "name": "Dune: Parte tres",
+   "regular": 4300,
+   "price": 2400,
+   "save": 1900,
+   "pct": 44,
+   "count": 8,
+   "out": "2027-01-01",
+   "out_es": "1 de enero",
+   "new": true,
+   "img": "img/b05.png",
+   "outfits": [
+    "Chani (Dune 3)",
+    "Paul Atreides (con capa)"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Chani (Dune 3)",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Paul Atreides (con capa)",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Cuchillo crys",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Espada de guardia imperial",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Martilleador",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Gusano de arena portátil",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Cántico de guerra fremen",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Atreides",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Tuff y Rudy",
+   "regular": 3400,
+   "price": 1800,
+   "save": 1600,
+   "pct": 47,
+   "count": 6,
+   "out": "2026-12-24",
+   "out_es": "24 de diciembre",
+   "new": false,
+   "img": "img/b06.png",
+   "outfits": [
+    "Tuff",
+    "Rudy"
+   ],
+   "types": [
+    "envoltorio",
+    "mochila",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Tuff",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Rudy",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Copo afilado",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Galletas del Festival de invierno",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Galleta Festival de invierno",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Noche de copos",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Drake",
+   "regular": 3600,
+   "price": 2400,
+   "save": 1200,
+   "pct": 33,
+   "count": 4,
+   "out": "2026-12-26",
+   "out_es": "26 de diciembre",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Drake"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Drake",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "La llamada",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "Llamada entrante",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Hotline Bling",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Pandilla gruñona",
+   "regular": 2900,
+   "price": 1800,
+   "save": 1100,
+   "pct": 38,
+   "count": 4,
+   "out": "2026-12-21",
+   "out_es": "21 de diciembre",
+   "new": true,
+   "img": "img/b08.png",
+   "outfits": [
+    "Pulgoso"
+   ],
+   "types": [
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Pulgoso",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Devorado",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Hidrante de regalo",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Hacha ahumada",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "name": "Snow Miku",
+   "regular": 3300,
+   "price": 2200,
+   "save": 1100,
+   "pct": 33,
+   "count": 5,
+   "out": "2026-12-23",
+   "out_es": "23 de diciembre",
+   "new": true,
+   "img": "img/b09.png",
+   "outfits": [
+    "Snow Miku"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Snow Miku",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Coneja Yukine",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Snow Mix",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Melodía glacial",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Melodía glacial",
+     "rarity": "icon"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "Usada Pekora y Shirakami Fubuki",
+  "Post Malone",
+  "Kung Fu Panda"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Usada Pekora y Shirakami Fubuki. Son trece objetos en total, con Usada Pekora, Shirakami Fubuki… y más. Por separado, todo costaría ocho mil doscientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras cuatro mil ochocientas! O sea, el cincuenta y nueve por ciento. Está disponible hasta el veinte de diciembre."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Kung Fu Panda. Son trece objetos en total, con Po, Maestra tigresa… y más. Por separado, todo costaría siete mil setecientas monedas… y el lote está en cuatro mil. ¡Te ahorras tres mil setecientas! O sea, el cuarenta y ocho por ciento. Está disponible hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Post Malone. Trae doce objetos, con Post Malone, Young Stoney… y más. Por separado, todo costaría seis mil doscientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil! O sea, el cuarenta y ocho por ciento. Está disponible hasta el veintisiete de diciembre."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de The Boy y Drizzy. Trae ocho objetos, con The Boy, Drizzy… y más. Por separado, todo costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras dos mil quinientas! O sea, el cuarenta y siete por ciento. Está disponible hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Avengers: Doomsday. Trae siete objetos, con Doctor Doom, Cíclope… y más. Por separado, todo costaría cuatro mil seiscientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras dos mil doscientas! O sea, el cuarenta y ocho por ciento. Está disponible hasta el primero de enero."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Dune: Parte tres. Trae ocho objetos, con Chani, Paul Atreides… y más. Por separado, todo costaría cuatro mil trescientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras mil novecientas! O sea, el cuarenta y cuatro por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el primero de enero."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Tuff y Rudy. Trae seis objetos, con Tuff, Rudy… y más. Por separado, todo costaría tres mil cuatrocientas monedas… y el lote está en mil ochocientas. ¡Te ahorras mil seiscientas! O sea, el cuarenta y siete por ciento. Está disponible hasta el veinticuatro de diciembre."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Drake. Trae cuatro objetos, con Drake… y más. Por separado, todo costaría tres mil seiscientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras mil doscientas! O sea, el treinta y tres por ciento. Está disponible hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Pandilla gruñona. Trae cuatro objetos, con Pulgoso… y más. Por separado, todo costaría dos mil novecientas monedas… y el lote está en mil ochocientas. ¡Te ahorras mil cien! O sea, el treinta y ocho por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el veintiuno de diciembre."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Snow Miku. Trae cinco objetos, con Snow Miku… y más. Por separado, todo costaría tres mil trescientas monedas… y el lote está en dos mil doscientas. ¡Te ahorras mil cien! O sea, el treinta y tres por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el veintitrés de diciembre."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Kung Fu Panda. En segundo, Post Malone. ¡Y en primer lugar, Usada Pekora y Shirakami Fubuki, con el cincuenta y nueve por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!"
+  }
+ ]
+}

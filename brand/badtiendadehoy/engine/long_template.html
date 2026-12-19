@@ -113,7 +113,8 @@ if (MODE === 'thumb') {
   });
 
   // ---------- top 3
-  const order = [...B].map((b,i)=>({b,i})).sort((x,y)=>y.b.pct-x.b.pct).slice(0,3);
+  // exact ratio, same as long_prep.py: bundles that both read "48%" keep their real order
+  const order = [...B].map((b,i)=>({b,i})).sort((x,y)=>y.b.save/y.b.regular-x.b.save/x.b.regular).slice(0,3);
   const top = add(`<div class="abs" style="inset:0"></div>`);
   top.innerHTML = `<div class="abs" style="left:0;width:1920px;top:170px;text-align:center">${stack('MAYOR AHORRO', 110, 22, 'lime')}</div>` +
     [1,0,2].map((r,j)=>{ const o=order[r]; if(!o) return ''; const w=[440,520,440][j], x=[190,700,1290][j], y=[390,330,420][j];
@@ -134,7 +135,11 @@ if (MODE === 'thumb') {
 
   const sc = Object.fromEntries(TL.scenes.map(s=>[s.id,s]));
   const all = [intro, ...fan, ...scenes, top, outro];
+  // shrink any bundle name wider than its column (measured once, after fonts are ready, before scenes are hidden)
+  let fitted = false;
+  const fitNames = () => { document.querySelectorAll('.nm .stack').forEach(s => { const w = s.offsetWidth, f = parseFloat(s.style.fontSize); if (w > 860) s.style.fontSize = (f*860/w) + 'px'; }); fitted = true; };
   window.render = function(t){
+    if (!fitted) fitNames();
     all.forEach(e=>e.style.display='none'); Object.values(bgs).forEach(b=>b.style.opacity=0);
     prog.style.width = (1920*clamp(t/TL.total))+'px';
     const cur = TL.scenes.find(s=> t>=s.start && t<s.start+s.dur) || TL.scenes[TL.scenes.length-1];
