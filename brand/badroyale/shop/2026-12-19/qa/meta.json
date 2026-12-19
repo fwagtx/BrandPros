@@ -1,0 +1,252 @@
+{
+ "duration": 36.77,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 19): Dune: Part Three for 2,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "234 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 234"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Dune: Part Three Bundle: 2400 V-Bucks, regular 4300",
+   "source": "shop.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4300"
+   ]
+  },
+  {
+   "text": "Dune: Part Three Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "\"inDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Dune: Part Three Bundle: 1,900 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "\"regularPrice\": 4300",
+    "\"finalPrice\": 2400"
+   ]
+  },
+  {
+   "text": "Dune: Part Three Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Chani (Dune 3): 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Chani (Dune 3)",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Chani (Dune 3): new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Chani (Dune 3)",
+    "\"inDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Chani (Dune 3): brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Chani (Dune 3)",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Chani (Dune 3): dune set",
+   "source": "shop.json",
+   "match": [
+    "Chani (Dune 3)",
+    "DUNE"
+   ]
+  },
+  {
+   "text": "Doggo: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Doggo",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Doggo: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Doggo",
+    "\"inDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Doggo: in the shop until dec 21 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Doggo",
+    "\"outDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Doggo: og · chapter 1, season 9 🔥",
+   "source": "shop.json",
+   "match": [
+    "Doggo",
+    "Introduced in Chapter 1, Season 9."
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 3400 V-Bucks, regular 8700",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8700"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"regularPrice\": 8700",
+    "\"finalPrice\": 3400"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 5,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"regularPrice\": 8700",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"outDate\": \"2026-12-19T23:59:59"
+   ]
+  },
+  {
+   "text": "Crackshot: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Crackshot: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Crackshot: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Crackshot",
+    "\"outDate\": \"2026-12-19T23:59:59"
+   ]
+  },
+  {
+   "text": "Crackshot: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-19T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Crackabella: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Crackabella",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Crackabella: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Crackabella",
+    "\"outDate\": \"2026-12-19T23:59:59"
+   ]
+  },
+  {
+   "text": "Crackabella: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-19T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Crackabella: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Crackabella",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,400",
+  "1,500",
+  "234 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "1,900 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "DUNE: PART THREE",
+  "DUNE SET",
+  "CHANI (DUNE 3)",
+  "IN THE SHOP UNTIL DEC 21 ⏰",
+  "OG · CHAPTER 1, SEASON 9 🔥",
+  "DOGGO",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,300 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "BIKINI BOTTOM ICE SPICE & PATRICK STAR",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "CRACKSHOT",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "CRACKABELLA",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,400",
+  "2,000",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 19",
+  " "
+ ]
+}

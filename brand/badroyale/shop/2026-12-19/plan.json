@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-19",
+ "dateLabel": "dec 19",
+ "offers": 234,
+ "picks": [
+  {
+   "key": "Dune_Part_Three_Bundle",
+   "name": "Dune: Part Three Bundle",
+   "kind": "bundle",
+   "final": 2400,
+   "regular": 4300,
+   "in": "2026-12-19",
+   "out": "2027-01-01",
+   "c1": "03170d",
+   "c2": "9f783c",
+   "count": 8,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "1,900 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Dune: Part Three Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Dune: Part Three Bundle",
+      "\"inDate\": \"2026-12-19T"
+     ]
+    },
+    {
+     "text": "Dune: Part Three Bundle: 1,900 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Dune: Part Three Bundle",
+      "\"regularPrice\": 4300",
+      "\"finalPrice\": 2400"
+     ]
+    },
+    {
+     "text": "Dune: Part Three Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Dune: Part Three Bundle",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_StokeCrepe",
+   "name": "Chani (Dune 3)",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-19",
+   "out": "2027-01-01",
+   "c1": "03170d",
+   "c2": "9f783c",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "dune set"
+   ],
+   "claims": [
+    {
+     "text": "Chani (Dune 3): new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Chani (Dune 3)",
+      "\"inDate\": \"2026-12-19T"
+     ]
+    },
+    {
+     "text": "Chani (Dune 3): brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Chani (Dune 3)",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Chani (Dune 3): dune set",
+     "source": "shop.json",
+     "match": [
+      "Chani (Dune 3)",
+      "DUNE"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_419_Athena_Commando_M_Pug",
+   "name": "Doggo",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-19",
+   "out": "2026-12-21",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 21 ⏰",
+    "og · chapter 1, season 9 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Doggo: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Doggo",
+      "\"inDate\": \"2026-12-19T"
+     ]
+    },
+    {
+     "text": "Doggo: in the shop until dec 21 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Doggo",
+      "\"outDate\": \"2026-12-21T"
+     ]
+    },
+    {
+     "text": "Doggo: og · chapter 1, season 9 🔥",
+     "source": "shop.json",
+     "match": [
+      "Doggo",
+      "Introduced in Chapter 1, Season 9."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Bikini_Bottom_Ice_Spice__Patrick_Star_Bundle",
+   "name": "Bikini Bottom Ice Spice & Patrick Star Bundle",
+   "kind": "bundle",
+   "final": 3400,
+   "regular": 8700,
+   "in": "2026-12-15",
+   "out": "2026-12-19",
+   "c1": "2bcdf7",
+   "c2": "003c51",
+   "count": 12,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "5,300 V-Bucks below regular 🔥",
+    "leaves at the next reset ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Bikini Bottom Ice Spice & Patrick Star Bundle",
+      "\"regularPrice\": 8700",
+      "\"finalPrice\": 3400"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 5,300 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Bikini Bottom Ice Spice & Patrick Star Bundle",
+      "\"regularPrice\": 8700",
+      "\"finalPrice\": 3400"
+     ]
+    },
+    {
+     "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Bikini Bottom Ice Spice & Patrick Star Bundle",
+      "\"outDate\": \"2026-12-19T23:59:59"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_050_Athena_Commando_M_HolidayNutcracker",
+   "name": "Crackshot",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-17",
+   "out": "2026-12-19",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 2,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Crackshot: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Crackshot",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Crackshot: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Crackshot",
+      "\"outDate\": \"2026-12-19T23:59:59"
+     ]
+    },
+    {
+     "text": "Crackshot: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-19T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_302_Athena_Commando_F_Nutcracker",
+   "name": "Crackabella",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-17",
+   "out": "2026-12-19",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 7 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Crackabella: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Crackabella",
+      "\"outDate\": \"2026-12-19T23:59:59"
+     ]
+    },
+    {
+     "text": "Crackabella: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-19T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Crackabella: og · chapter 1, season 7 🔥",
+     "source": "shop.json",
+     "match": [
+      "Crackabella",
+      "Introduced in Chapter 1, Season 7."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Dune_Part_Three_Bundle",
+  "Character_StokeCrepe",
+  "CID_419_Athena_Commando_M_Pug"
+ ],
+ "newCount": 48,
+ "music": {
+  "style": "house",
+  "bpm": 124,
+  "hook": "stutter",
+  "seed": 76853,
+  "card": 8,
+  "variant": "house-a"
+ }
+}
