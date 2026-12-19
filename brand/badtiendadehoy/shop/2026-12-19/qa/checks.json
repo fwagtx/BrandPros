@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-19",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E4-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Dune: Parte tres… ¡de cuatro mil trescientas a dos mil cuatrocientas! Una locura.",
+   "heard": "Y el Lote de Dunn, parte 3 de 4.300 a 2.400, una locura.",
+   "match": 0.56
+  },
+  "size_mb": 13.5
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar mil novecientas monedas… mira esto.",
+   "heard": "¡Ojo! Hoy te puedes ahorrar 1.900 monedas. ¡Mira esto!",
+   "match": 0.8
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Dune: Parte tres… ¡de cuatro mil trescientas a dos mil cuatrocientas! Una locura.",
+   "heard": "Y el Lote de Dunn, parte 3 de 4.300 a 2.400, una locura.",
+   "match": 0.56
+  },
+  {
+   "i": 2,
+   "said": "¡Noqueador! Un clásico… y se va hoy.",
+   "heard": "Lockeador, un clásico. Y se va hoy.",
+   "match": 0.86
+  },
+  {
+   "i": 3,
+   "said": "Moderno, otro clásico… y se va hoy.",
+   "heard": "¡Moderno otro clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "¡Soldado de juguete! Del capítulo uno… ochocientas.",
+   "heard": "¡Soldado de Juguete!  Del capítulo 1. 800",
+   "match": 0.71
+  },
+  {
+   "i": 5,
+   "said": "Nuevo en la tienda: Pico de caramelo… por mil quinientas.",
+   "heard": "Nuevo en la tienda, pico de caramelo, por mil quinientas.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Patrullero de plástico… de los clásicos, a ochocientas.",
+   "heard": "Patrullero de Plástico de los Clásicos a 800",
+   "match": 0.88
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Entrega de caramelos… ochocientas.",
+   "heard": "Y acaba de llegar entrega de caramelos, 800!",
+   "match": 0.88
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Juego de luces… ochocientas.",
+   "heard": "¡Y acaba de llegar juego de luces! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "said": "Ice Spice de Fondo de Bikini, del capítulo siete… y se va hoy.",
+   "heard": "Hay Spice de Fondo de Bikini del Capítulo 7 y se va hoy!",
+   "match": 0.85
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones B, A, D. Le das a aceptar y listo. Nos vemos mañana.",
+   "match": 0.8
+  }
+ ]
+}

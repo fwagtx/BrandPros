@@ -1538,5 +1538,33 @@
   ],
   "post_id": 474800713,
   "uuid": "-8244648834494869993"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-19",
+  "at": "2026-12-18T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 19 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Dune: Parte tres",
+   "Noqueador",
+   "Moderno",
+   "Soldado de juguete",
+   "Pico de caramelo",
+   "Patrullero de plástico",
+   "Entrega de caramelos",
+   "Juego de luces",
+   "Ice Spice de Fondo de Bikini"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ]
  }
 ]
