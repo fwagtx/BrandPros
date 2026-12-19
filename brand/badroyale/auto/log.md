@@ -176,3 +176,4 @@ One line per run: date, run, what posted (time, networks) or why not.
 - 2026-12-18 SHOP: posted 6:25 PM CT Dec 17 on TikTok, Instagram, Facebook, YouTube (lead Thunder Bundle 1,800; music chip-a)
 - 2026-12-18 DAY: new build v44.10, new place Crackshot's Cabin; 12:30 news tile "Double XP and Infinite Hours" (4 networks); 4:30 Dec 24 Where Is Crackshot's Cabin (4 networks); queue full through Dec 24; removed tile (The Cabin Is Open) only in a past post; Dec 17 all PUBLISHED; audio lab: chip-a 0.979 best active, old-voice 1.355, no EVOLVED
 - 2026-12-19 SHOP: posted 6:25 PM CT Dec 18 on TikTok, Instagram, Facebook, YouTube (lead Dune: Part Three Bundle 2,400; music house-a)
+- 2026-12-19 LONG: week news Dec 13 - Dec 19 (Winterfest, Doomsday in Reload, v44.10 with 44 places, Double XP, 16 collabs), 5:40, YouTube 3:00 PM CT, id 475771758, chapters relabeled (Dec 13 and Dec 19 folded)
