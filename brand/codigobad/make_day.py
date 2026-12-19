@@ -31,10 +31,18 @@ for e in s["entries"]:
     rows.append(dict(id=(bid(b["name"]) if b and b.get("image") else (m["id"] if m else e.get("offerId"))), name=fixcase(b["name"] if b else m["name"], (e.get("layout") or {}).get("name")), bundle=bool(b) or len(items) >= 3, n=len(items),
         type=(m["type"]["value"] if m else "bundle"), typeLabel=(("Traje" if m["type"]["value"] == "outfit" else m["type"]["displayValue"]) if m else "Pacote"), rarity=("bundle" if (b or len(items) >= 3) else m["rarity"]["value"]), rarityLabel=(m["rarity"]["displayValue"] if m else ""),
         final=e["finalPrice"], regular=e["regularPrice"], inDate=e.get("inDate", "")[:10], outDate=e.get("outDate", "")[:10], intro=intro(m) if m else None,
-        img=(b["image"] if b and b.get("image") else (img(m) if m else None)), setName=((m.get("set") or {}).get("value") if m else None), members=[x["id"] for x in items]))
+        img=(b["image"] if b and b.get("image") else (img(m) if m else None)), setName=(None if not m or re.fullmatch(r"Set_\d+", (m.get("set") or {}).get("value") or "Set_0") else m["set"]["value"]), members=[x["id"] for x in items]))
 new = [r for r in rows if r["inDate"] == day]; leaving = [r for r in rows if r["outDate"] == day]
 bundles = sorted([r for r in rows if r["bundle"]], key=lambda r: -(r["regular"] - r["final"]))
 outfits = [r for r in rows if r["type"] == "outfit" and not r["bundle"]]
+# 14 Dec: country editions of one skin (Mestra Magnata (CAN), (FRA), ...) count once, under the plain name, so they cannot fill a top-5 or top-25 list
+_grp = {}
+for r in outfits: _grp.setdefault(re.sub(r" \([A-Z]{3}\)$", "", r["name"]), []).append(r)
+outfits = []
+for base, rs in _grp.items():
+    r = dict(next((x for x in rs if x["name"] == base), rs[0])); r["name"] = base
+    if len(rs) > 1: r["setName"] = f"{len(rs)} versões de país"
+    outfits.append(r)
 oldest = sorted([r for r in outfits if r["intro"]], key=lambda r: r["intro"])
 json.dump(dict(date=day, new=new, leaving=leaving, bundles=bundles, oldest=oldest[:30], rows=rows), open(f"{S}/plan-ptbr.json", "w"), ensure_ascii=False, indent=1)
 num = lambda n: f"{n:,}".replace(",", ".")
@@ -116,21 +124,39 @@ write("s2-chegou-hoje", ["chegou hoje na loja 🆕", "os 5 itens novos mais caro
 l5 = list(reversed(sorted(leaving, key=lambda r: -r["final"])[:5]))
 write("s3-sai-hoje", ["sai da loja hoje à noite ⏰", "os 5 mais caros que vão embora"], f"{len(leaving)} itens saem às 21h, horário de Brasília · {dpt(day)}", "o mais caro que sai hoje 👀", "vale",
       [(r, [((f"pacote · {r['n']} itens" if r["n"] else "pacote") if r["bundle"] else r["typeLabel"].lower() + (f" · capítulo {r['intro'][0]}, temporada {r['intro'][1]}" if r["intro"] else "")), "sai da loja hoje às 21h", "última chance ⏰"]) for r in l5], "vai pegar algum antes de sair? 👇")
-# long: 25 oldest outfits
-L = oldest[:25]; [fetch(r) for r in L]
+# long: topic rotation (test week from 14 Dec 2026, the week's one variable): Mon 25 priciest outfits, Wed 25 oldest (control), Sat 25 newest releases
+TOPIC = {0: "caros25", 2: "og25", 5: "novos25"}.get(wd, "og25")
+withintro = [r for r in outfits if r["intro"]]
+if TOPIC == "caros25": L = sorted(withintro, key=lambda r: (-r["final"], r["intro"]))[:25]
+elif TOPIC == "novos25": L = sorted(withintro, key=lambda r: (tuple(-x for x in r["intro"]), -r["final"]))[:25]
+else: L = oldest[:25]
+[fetch(r) for r in L]
 U = ["", "um", "dois", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "vinte e um", "vinte e dois", "vinte e três", "vinte e quatro", "vinte e cinco", "vinte e seis", "vinte e sete", "vinte e oito", "vinte e nove", "trinta"]
-PR = {800: "oitocentos", 1200: "mil e duzentos", 1500: "mil e quinhentos", 1000: "mil", 500: "quinhentos", 400: "quatrocentos", 1800: "mil e oitocentos", 2000: "dois mil"}
+def say_vb(v):  # V-Bucks prices are multiples of 100 up to 9.900
+    th, h = divmod(v, 1000); H = ["", "cem", "duzentos", "trezentos", "quatrocentos", "quinhentos", "seiscentos", "setecentos", "oitocentos", "novecentos"]
+    a = ("mil" if th == 1 else f"{U[th]} mil") if th else ""
+    b = H[h // 100] if h % 100 == 0 else str(h)
+    return (a + (" e " if a and b else "") + b) or "zero"
 months = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
-dlong = f"{int(day[8:10])} de {months[int(day[5:7]) - 1]}"
-lines = [{"text": f"Esses são os 25 trajes mais antigos da loja do Fortnite de hoje, {dlong}.", "say": f"Esses são os vinte e cinco trajes mais antigos da loja do Fortnite de hoje, {U[int(day[8:10])]} de {months[int(day[5:7]) - 1]}.", "pause": 0.3}, {"text": "Do mais novo pro mais OG. Vamos lá!", "pause": 0.5}]
+dlong = f"{int(day[8:10])} de {months[int(day[5:7]) - 1]}"; dsay = f"{U[int(day[8:10])]} de {months[int(day[5:7]) - 1]}"
+COPY = {
+  "og25": dict(what="mais antigos", order=("Do mais novo pro mais OG. Vamos lá!", None), title="os 25 trajes mais OG", sub="do mais novo pro mais antigo 👀", end="qual desses você tem no armário? 👇", ask="Qual desses você tem no armário?", t1="25 trajes", t2="mais OG", badge=lambda r: f"#1 é do Capítulo {r['intro'][0]} ☠"),
+  "caros25": dict(what="mais caros", order=("Do mais barato pro mais caro. Vamos lá!", None), title="os 25 trajes mais caros", sub="do mais barato pro mais caro 💰", end="qual desses você pegaria? 👇", ask="Qual desses você pegaria?", t1="25 trajes", t2="mais caros", badge=lambda r: f"#1 custa {num(r['final'])} v-bucks 💰"),
+  "novos25": dict(what="mais novos", order=("Do mais antigo pro lançamento mais recente. Vamos lá!", None), title="os 25 trajes mais novos", sub="do mais antigo pro mais recente 🆕", end="qual desses você pegaria? 👇", ask="Qual desses você pegaria?", t1="25 trajes", t2="mais novos", badge=lambda r: f"#1 é do Capítulo {r['intro'][0]}, Temporada {r['intro'][1]} 🆕"),
+}[TOPIC]
+lines = [{"text": f"Esses são os 25 trajes {COPY['what']} da loja do Fortnite de hoje, {dlong}.", "say": f"Esses são os vinte e cinco trajes {COPY['what']} da loja do Fortnite de hoje, {dsay}.", "pause": 0.3}, {"text": COPY["order"][0], "pause": 0.5}]
 items = []
 for k, r in enumerate(reversed(L)):
-    n = 25 - k; c, t = r["intro"]
+    n = len(L) - k; c, t = r["intro"]
     lines.append({"text": f"Número {n}: {r['name']}.", "say": f"Número {U[n]}: {r['name']}.", "pause": 0.25})
-    lines.append({"text": f"Lançado no Capítulo {c}, Temporada {t}. {num(r['final'])} V-Bucks.", "say": f"Lançado no Capítulo {U[c]}, Temporada {U[t]}. {PR.get(r['final'], str(r['final']))} vi-baks.", "pause": 0.6})
+    if TOPIC == "caros25":
+        lines.append({"text": f"{num(r['final'])} V-Bucks. Lançado no Capítulo {c}, Temporada {t}.", "say": f"{say_vb(r['final'])} vi-baks. Lançado no Capítulo {U[c]}, Temporada {U[t]}.", "pause": 0.6})
+    else:
+        lines.append({"text": f"Lançado no Capítulo {c}, Temporada {t}. {num(r['final'])} V-Bucks.", "say": f"Lançado no Capítulo {U[c]}, Temporada {U[t]}. {say_vb(r['final'])} vi-baks.", "pause": 0.6})
     items.append(dict(n=n, name=r["name"], id=r["id"], r=r["rarity"], rarityLabel=r["rarityLabel"], price=r["final"], chapter=c, season=t, setName=r.get("setName")))
-lines += [{"text": "Qual desses você tem no armário?", "pause": 0.3}, {"text": "Usa o código BAD na Loja de Itens. Isso ajuda muito o canal.", "say": "Usa o código béd na Loja de Itens. Isso ajuda muito o canal.", "pause": 0.3}, {"text": "Valeu por assistir! Segue pra mais conteúdo todo dia.", "pause": 0.4}]
-LD = f"video/long-{day}-og25"; os.makedirs(LD, exist_ok=True)
+lines += [{"text": COPY["ask"], "pause": 0.3}, {"text": "Usa o código BAD na Loja de Itens. Isso ajuda muito o canal.", "say": "Usa o código béd na Loja de Itens. Isso ajuda muito o canal.", "pause": 0.3}, {"text": "Valeu por assistir! Segue pra mais conteúdo todo dia.", "pause": 0.4}]
+LD = f"video/long-{day}-{TOPIC}"; os.makedirs(LD, exist_ok=True)
 json.dump({"voice": "pf_dora", "speed": 1.15, "lang": "pt-br", "lead": 0.3, "mode": "flow", "mic": False, "phrases": lines}, open(f"{LD}/vo.json", "w"), ensure_ascii=False, indent=1)
-open(f"{LD}/items.js", "w").write("window.LONG=" + json.dumps(dict(items=items, imgBase=f"../shop/{day}/img/", date=dlong), ensure_ascii=False) + ";\n")
-print("ok", day, "new", len(new), "leaving", len(leaving), "bundles", len(bundles), "oldest", [(r["name"], r["intro"]) for r in L[:3]])
+copy = dict(title=COPY["title"], sub=COPY["sub"], end=COPY["end"], t1=COPY["t1"], t2=COPY["t2"], badge=COPY["badge"](L[0]), endLabel="price" if TOPIC == "caros25" else "season")
+open(f"{LD}/items.js", "w").write("window.LONG=" + json.dumps(dict(items=items, imgBase=f"../shop/{day}/img/", date=dlong, topic=TOPIC, copy=copy), ensure_ascii=False) + ";\n")
+print("ok", day, "new", len(new), "leaving", len(leaving), "bundles", len(bundles), "long", TOPIC, [(r["name"], r["intro"], r["final"]) for r in L[:3]])

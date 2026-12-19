@@ -1042,7 +1042,7 @@
    "date": "2026-12-07",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 299
+   "views": 301
   },
   {
    "date": "2026-12-07",
@@ -1140,7 +1140,7 @@
    "date": "2026-12-09",
    "series": "s1 OG check",
    "network": "tiktok",
-   "views": 130
+   "views": 131
   },
   {
    "date": "2026-12-09",
@@ -1190,19 +1190,19 @@
    "date": "2026-12-10",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 153
+   "views": 168
   },
   {
    "date": "2026-12-10",
    "series": "s1 trajes mais caros",
    "network": "tiktok",
-   "views": 187
+   "views": 196
   },
   {
    "date": "2026-12-10",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 208
+   "views": 228
   },
   {
    "date": "2026-12-08",
@@ -1216,39 +1216,39 @@
    "date": "2026-12-11",
    "series": "chegou hoje",
    "network": "tiktok",
-   "views": 65
+   "views": 97
   },
   {
    "date": "2026-12-11",
    "series": "s1 voltou pra loja",
    "network": "tiktok",
-   "views": 62,
+   "views": 117,
    "note": "Friday fallback (too few bundle deals)"
   },
   {
    "date": "2026-12-11",
    "series": "sai hoje",
    "network": "tiktok",
-   "views": 41
+   "views": 48
   },
   {
    "date": "2026-12-11",
    "series": "sai hoje",
    "network": "instagram",
-   "views": 129,
-   "reach": 111,
-   "retention": 42.5,
-   "avg_watch_s": 9.5,
+   "views": 131,
+   "reach": 113,
+   "retention": 42.6,
+   "avg_watch_s": 9.4,
    "interactions": 1
   },
   {
    "date": "2026-12-11",
    "series": "s1 voltou pra loja",
    "network": "instagram",
-   "views": 129,
-   "reach": 105,
-   "retention": 42.1,
-   "avg_watch_s": 15.7,
+   "views": 130,
+   "reach": 107,
+   "retention": 41.7,
+   "avg_watch_s": 15.6,
    "interactions": 4
   },
   {
@@ -1260,6 +1260,303 @@
    "retention": 45.4,
    "avg_watch_s": 13.4,
    "interactions": 3
+  },
+  {
+   "date": "2026-12-12",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": 135
+  },
+  {
+   "date": "2026-12-12",
+   "series": "s1 trajes mais caros",
+   "network": "tiktok",
+   "views": 99
+  },
+  {
+   "date": "2026-12-12",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 77
+  },
+  {
+   "date": "2026-12-12",
+   "series": "sai hoje",
+   "network": "instagram",
+   "views": 126,
+   "reach": 108,
+   "retention": 54.6,
+   "avg_watch_s": 11.0,
+   "interactions": 3
+  },
+  {
+   "date": "2026-12-12",
+   "series": "s1 trajes mais caros",
+   "network": "instagram",
+   "views": 134,
+   "reach": 112,
+   "retention": 49.1,
+   "avg_watch_s": 14.0,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-12",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 130,
+   "reach": 107,
+   "retention": 53.7,
+   "avg_watch_s": 10.3,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-12",
+   "series": "long og25",
+   "network": "youtube",
+   "views": null,
+   "voice": "A pf_dora",
+   "note": "channel daily views not synced yet"
+  },
+  {
+   "date": "2026-12-10",
+   "series": "long og25",
+   "network": "youtube",
+   "views": 251,
+   "voice": null,
+   "note": "channel daily views (no long that day); 233 on published videos"
+  },
+  {
+   "date": "2026-12-13",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 98
+  },
+  {
+   "date": "2026-12-13",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 131,
+   "reach": 117,
+   "retention": 53.8,
+   "avg_watch_s": 8.2,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-13",
+   "series": "s1 OG check",
+   "network": "tiktok",
+   "views": null,
+   "note": "not posted: helper waited on owner approval"
+  },
+  {
+   "date": "2026-12-13",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": null,
+   "note": "not posted: helper waited on owner approval"
+  },
+  {
+   "date": "2026-12-11",
+   "series": "long og25",
+   "network": "youtube",
+   "views": 203,
+   "voice": null,
+   "note": "channel daily views (no long that day), +1 subscriber"
+  },
+  {
+   "date": "2026-12-14",
+   "series": "s1 pacotões",
+   "network": "tiktok",
+   "views": 301
+  },
+  {
+   "date": "2026-12-14",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 212
+  },
+  {
+   "date": "2026-12-14",
+   "series": "s1 pacotões",
+   "network": "instagram",
+   "views": 126,
+   "reach": 106,
+   "retention": 48.6,
+   "avg_watch_s": 7.9,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-14",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 77,
+   "reach": 65,
+   "retention": 52.2,
+   "avg_watch_s": 7.8,
+   "interactions": 1
+  },
+  {
+   "date": "2026-12-12",
+   "series": "channel",
+   "network": "youtube",
+   "views": 244,
+   "subs": 1,
+   "note": "channel daily views; long og25 published 15:00"
+  },
+  {
+   "date": "2026-12-14",
+   "series": "long caros25",
+   "network": "youtube",
+   "views": null,
+   "voice": "A pf_dora",
+   "note": "published (thumbnail warning); views lag 1-2 days"
+  },
+  {
+   "date": "2026-12-14",
+   "series": "sai hoje",
+   "network": "tiktok",
+   "views": null,
+   "note": "not posted: helper waited on owner approval"
+  },
+  {
+   "date": "2026-12-13",
+   "series": "channel",
+   "network": "youtube",
+   "views": 201,
+   "subs": 0
+  },
+  {
+   "date": "2026-12-14",
+   "series": "channel",
+   "network": "youtube",
+   "views": 167,
+   "note": "channel daily views; long caros25 published 15:00; published-video views 143",
+   "subs": 0
+  },
+  {
+   "date": "2026-12-15",
+   "series": "chegou hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-15",
+   "series": "s1 trajes mais caros",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-15",
+   "series": "sai hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-16",
+   "series": "chegou hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-16",
+   "series": "s1 OG check",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-16",
+   "series": "long og25",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-16",
+   "series": "sai hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-17",
+   "series": "sai hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval"
+  },
+  {
+   "date": "2026-12-17",
+   "series": "s1 trajes mais caros",
+   "network": "tiktok",
+   "views": 85
+  },
+  {
+   "date": "2026-12-17",
+   "series": "chegou hoje",
+   "network": "tiktok",
+   "views": 76
+  },
+  {
+   "date": "2026-12-17",
+   "series": "s1 trajes mais caros",
+   "network": "instagram",
+   "views": 122,
+   "reach": 106,
+   "retention": 43.9,
+   "avg_watch_s": 12.3,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-17",
+   "series": "chegou hoje",
+   "network": "instagram",
+   "views": 116,
+   "reach": 104,
+   "retention": 45.3,
+   "avg_watch_s": 9.3,
+   "interactions": 2
+  },
+  {
+   "date": "2026-12-15",
+   "series": "channel",
+   "network": "youtube",
+   "views": 82,
+   "subs": 0,
+   "note": "no posts on 15 Dec"
+  },
+  {
+   "date": "2026-12-16",
+   "series": "channel",
+   "network": "youtube",
+   "views": 44,
+   "subs": 0,
+   "note": "no posts on 15-16 Dec"
+  },
+  {
+   "date": "2026-12-18",
+   "series": "chegou hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-18",
+   "series": "s1 pacotoes",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
+  },
+  {
+   "date": "2026-12-18",
+   "series": "sai hoje",
+   "network": "all",
+   "views": null,
+   "note": "not posted: helper waited on owner approval all day"
   }
  ],
  "notes": [
@@ -1358,6 +1655,34 @@
   {
    "date": "2026-12-12",
    "review": "All three 11 Dec posts published on TikTok, Instagram and Facebook; YouTube published with the thumbnail warning only. TikTok 11 Dec is unusually low at this age (65 / 62 / 41 vs 140-174 for 10 Dec a day ago) - likely partial sync, re-check tomorrow before reading anything into it. 10 Dec settled 153 / priciest 187 / 208. Instagram 123-129 per reel, priciest-outfits retention 39.3% (third lowest in a row, 4 videos so far). YouTube 9 Dec (long day) 267 channel views, +2 subscribers. Keep all. Change none (this week's change was 7 Dec). Test next (from 14 Dec): freshness across the day's videos, long-video topic rotation first."
+  },
+  {
+   "date": "2026-12-13",
+   "review": "All four 12 Dec posts published (YouTube thumbnail warning only, long included). TikTok dipped on 11-12 Dec: 11 Dec settled at 95 / 113 / 47 (sai hoje 47 is the lowest of the month) and 12 Dec at under a day is 58 / 69 / 113, against 129-299 per post for 6-10 Dec. Instagram did not dip (124-133 per reel; 12 Dec retention 48.7-55.1%, priciest-outfits recovered to 48.7%). Same videos, same times, same captions format: the drop is TikTok-side distribution, not a content signal yet - two days is not a trend. YouTube 10 Dec 251 channel views. Decision rules: chegou hoje and sai hoje have 7+ videos; neither is 30% below the channel median on Instagram retention; TikTok full-watch is not returned. Keep all. Change none today. Test next (from 14 Dec, the week's one variable): freshness - the long video stops repeating the 25-oldest list (same top 5 every time) and rotates topics."
+  },
+  {
+   "date": "2026-12-14",
+   "review": "13 Dec: only the 12:30 short went out (published on all four; YouTube thumbnail warning); 14:30 and 16:30 were never scheduled because both helpers waited on a createScheduledPost permission prompt and the owner did not approve. TikTok stays low for a third day: 11 Dec 97/117/47, 12 Dec 77/97/135, 13 Dec 80, against 146-301 for 7-10 Dec; Instagram flat (124-134, retention 49-55%). Weekly rule check (7-13 Dec): chegou hoje IG retention median 53.4 and sai hoje ~46 vs channel ~49: nothing 30% below; TikTok full-watch is not returned. Keep: shorts as they are. Change (this week's one variable, from 14 Dec): long-video topic rotation - Mon 25 priciest outfits, Wed 25 oldest (control), Sat 25 newest releases. Accuracy fixes (not strategy): country editions of one skin count once; raw Set_NN set names hidden. Test next: judge the rotation on YouTube views per long by 21 Dec; keep watching the TikTok dip."
+  },
+  {
+   "date": "2026-12-15",
+   "review": "14 Dec: 12:30, 14:30 and the 15:00 long (caros25) published; YouTube thumbnail warning on all three; 16:30 sai hoje not posted (helper waited on owner approval all day). TikTok recovered: 14 Dec pacotões 280, chegou hoje 194 (vs 77-135 on 11-13 Dec). Instagram steady (125-134 per reel; 14 Dec chegou hoje only 61 at under a day). YouTube 12 Dec 244 channel views, +1 subscriber; long caros25 views not in yet. No rule triggers (weekly check done 14 Dec). Keep: everything; change: none (topic rotation is this week's variable); test next: caros25 vs og25 (Wed) vs novos25 (Sat) YouTube views."
+  },
+  {
+   "date": "2026-12-16",
+   "review": "15 Dec: nothing posted; the helper uploaded the files and waited all day on its first createScheduledPost approval. The 14 and 15 Dec helpers were interrupted on 16 Dec and told to create nothing, so a late approval can't post stale content. 14 Dec settled well: TikTok pacotões 299, chegou hoje 210 (best since 10 Dec); Instagram 125 and 75. YouTube 13 Dec 201 channel views; 14 Dec published-video views 147 so far (long caros25 day). No rule triggers. Keep: everything. Change: none (topic rotation continues: today og25 as control). Test next: og25 vs caros25 YouTube views."
+  },
+  {
+   "date": "2026-12-17",
+   "review": "16 Dec: nothing posted (third helper in a row stopped on its first createScheduledPost approval; interrupted on 17 Dec and told to create nothing). Nothing has been published since 14 Dec 15:00. 14 Dec settled: TikTok pacotões 301, chegou hoje 212; Instagram 126 and 77. YouTube 14 Dec (caros25 long day): 167 channel views, 143 published-video views, 0 subscribers, versus 244/228 on 12 Dec (og25 long day). Too little to judge the topic test: og25 (16 Dec) never went out. No rule triggers. Keep: everything. Change: none. Test next: the topic rotation needs the og25 and novos25 long videos to publish."
+  },
+  {
+   "date": "2026-12-18",
+   "review": "17 Dec: 12:30 and 14:30 published (YouTube thumbnail warning); 16:30 not posted (helper waited on approval; interrupted 18 Dec). TikTok 17 Dec only 64 and 61 at under a day, Instagram 116 and 120 (retention 45% and 44%). YouTube channel views fell to 82 on 15 Dec with no posts, against 167-244 on posting days: the gaps are costing reach. Session container was replaced on 17 Dec; the pipeline was restored from the 17 Dec transfer package and a fresh clone. No rule triggers. Keep: everything. Change: none. Test next: Saturday novos25 needs the voice tools reinstalled (owner asked)."
+  },
+  {
+   "date": "2026-12-19",
+   "review": "18 Dec: nothing posted; the helper waited on its first createScheduledPost approval all day and was interrupted on 19 Dec. 17 Dec settled: TikTok 85 (trajes mais caros) and 76 (chegou hoje); Instagram 122 and 116. YouTube channel views 167 (14 Dec, posting day), 82 (15 Dec), 44 (16 Dec): two days without posts more than halved channel views. No decision rule triggers (no new data on any series). Keep: everything. Change: none. Test next: the topic rotation is stalled; today's novos25 long is skipped because the voice tools need reinstalling and the owner has not said yes."
   }
  ],
  "voice_test": {
