@@ -1,0 +1,830 @@
+{
+ "note": "Daily snapshots 2026-12-12..2026-12-19: Epic's Battle Royale news tiles (2026-12-13..2026-12-19), build and map places (sources/history/; 2026-12-12 is the day before the week, for the change), and the Item Shop bundles from the saved reset snapshots (shop/archive/). in/out = Epic's in-date and out-date for the listing.",
+ "tiles": [
+  {
+   "title": "A New Era Begins Now",
+   "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "days": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "title": "Win to Become an Infinite",
+   "body": "Welcome to the next era! Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields. Every win raises the Infinite level, and taking a break between matches is always okay: the Run picks up right where it left off.",
+   "days": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "title": "The Hammer Is Down",
+   "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+   "days": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options.",
+   "days": [
+    "2026-12-13",
+    "2026-12-19"
+   ]
+  },
+  {
+   "title": "Hotline Bling Emote",
+   "body": "It can only mean one thing...",
+   "days": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "title": "Doomsday Arrives December 17",
+   "body": "Marvel's heroes and villains clash in Reload on December 17! Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot.",
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "title": "More Sprite Dust and XP",
+   "body": "Double down on the loot hunt with double Sprite Dust and XP, plus more Sprite Chests!",
+   "days": [
+    "2026-12-14"
+   ]
+  },
+  {
+   "title": "The Mask is Off",
+   "body": "A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17.",
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "title": "Winterfest Begins December 17",
+   "body": "Deck the halls with spirited Sprites! Winterfest kicks off December 17 with gifts to unwrap through January 8.",
+   "days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "title": "Winterfest Returns December 17",
+   "body": "Prepare for festive fun and mischievous merriment when Winterfest kicks off December 17! Mark the date and get ready to unwrap gifts through January 8.",
+   "days": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "title": "The Cabin Is Open, Gifts Await",
+   "body": "Join the Sprites for holiday havoc in the cabin! Open presents throughout Winterfest to unlock frosty rewards, including two Outfits.",
+   "days": [
+    "2026-12-17"
+   ]
+  },
+  {
+   "title": "Conquer Iconic Ground",
+   "body": "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload! Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City.",
+   "days": [
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
+   "title": "Double XP and Infinite Hours",
+   "body": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday! Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests.",
+   "days": [
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  }
+ ],
+ "builds": {
+  "2026-12-12": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-13": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-14": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-15": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-16": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-17": "++Fortnite+Release-44.00-CL-61084164",
+  "2026-12-18": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-19": "++Fortnite+Release-44.10-CL-61568780"
+ },
+ "place_counts": {
+  "2026-12-12": 42,
+  "2026-12-13": 42,
+  "2026-12-14": 42,
+  "2026-12-15": 42,
+  "2026-12-16": 42,
+  "2026-12-17": 42,
+  "2026-12-18": 44,
+  "2026-12-19": 44
+ },
+ "places_added": {
+  "2026-12-18": [
+   "Crackshot's Cabin",
+   "Infinity Vault"
+  ]
+ },
+ "bundles": {
+  "Kung Fu Panda Bundle": {
+   "in": "2026-12-13",
+   "out": "2026-12-26",
+   "finalPrice": 4000,
+   "regularPrice": 7700,
+   "items": [
+    [
+     "Po",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Po's Dumplings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Sword of Heroes",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Master Tigress",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Golden Spear",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Golden Spear & Shield",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Tai Lung",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Tortoise-Shell Restraint",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Tai Lung's Sword",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Master Shifu",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Po Slippers",
+     "shoe",
+     "uncommon"
+    ],
+    [
+     "Stiltin'",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Po's Training",
+     "loadingscreen",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Bart & Lisa Simpson Bundle": {
+   "in": "2026-12-14",
+   "out": "2026-12-17",
+   "finalPrice": 2400,
+   "regularPrice": 6100,
+   "items": [
+    [
+     "Bart Simpson",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Lisa Simpson",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Squishee Boarding",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Saxophone Solo",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Bart's Skateboard",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Krusty Alarm Clock",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Lisa's Essentials",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Lisa's Saxamaphone",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Tighty Whities Homer & Plopper Bundle": {
+   "in": "2026-12-14",
+   "out": "2026-12-17",
+   "finalPrice": 2400,
+   "regularPrice": 4900,
+   "items": [
+    [
+     "Tighty Whities Homer",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Plopper",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Homer's Hedge Retreat",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Homer's Toolbox",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Wonder Bat",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Cleveland Brown Bundle": {
+   "in": "2026-12-14",
+   "out": "2026-12-17",
+   "finalPrice": 2000,
+   "regularPrice": 2900,
+   "items": [
+    [
+     "Cleveland Brown",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Mailbox",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Cleveland's Mailbag",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Mailman's Stroll",
+     "emote",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Typical Gamer Bundle": {
+   "in": "2026-12-14",
+   "out": "2026-12-16",
+   "finalPrice": 2700,
+   "regularPrice": 5300,
+   "items": [
+    [
+     "Typical Gamer",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Redway Ruby",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Heist Duffel",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Gifford Shuffle",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Stealth Slicer",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Stealth Breaker",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Go Live",
+     "emote",
+     "icon"
+    ],
+    [
+     "Random Challenge",
+     "emote",
+     "icon"
+    ],
+    [
+     "Energy Burn",
+     "wrap",
+     "icon"
+    ],
+    [
+     "The Ultimate Heist",
+     "loadingscreen",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Loserfruit Bundle": {
+   "in": "2026-12-14",
+   "out": "2026-12-16",
+   "finalPrice": 1800,
+   "regularPrice": 2600,
+   "items": [
+    [
+     "Loserfruit",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Buddy Bag",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Bounce Berry",
+     "emote",
+     "icon"
+    ],
+    [
+     "Fruit Punchers",
+     "pickaxe",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Ant-Man Bundle": {
+   "in": "2026-12-15",
+   "out": "2026-12-17",
+   "finalPrice": 2100,
+   "regularPrice": 2900,
+   "items": [
+    [
+     "Ant-Man",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Ant-Tonio",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Mighty Ant",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Toothpick",
+     "pickaxe",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Loki Bundle": {
+   "in": "2026-12-15",
+   "out": "2026-12-17",
+   "finalPrice": 2000,
+   "regularPrice": 2800,
+   "items": [
+    [
+     "Loki, God of Stories",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Miss Minutes",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "TVA Time Stick",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Mischief Flip",
+     "emote",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Thunderbolts Bundle": {
+   "in": "2026-12-15",
+   "out": "2026-12-17",
+   "finalPrice": 2800,
+   "regularPrice": 5200,
+   "items": [
+    [
+     "Winter Soldier (Pen & Ink)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "White Widow (Pen & Ink)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Armament Axe",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Arm-Up",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Winter Soldier's Spare",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "White Widow's Fangs",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "White Widow's Pack",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Widow's Mac",
+     "emote",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Bikini Bottom Ice Spice & Patrick Star Bundle": {
+   "in": "2026-12-15",
+   "out": "2026-12-19",
+   "finalPrice": 3400,
+   "regularPrice": 8700,
+   "items": [
+    [
+     "Bikini Bottom Ice Spice",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Patrick Star",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Spicefish",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Ice's Parasol",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Big Guy (From \"The Spongebob Movie: Search for SquarePants\")",
+     "emote",
+     "icon"
+    ],
+    [
+     "Patrick's Ultimate Cone",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Jellyfish Net",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Bikini Bottom Jellyfish",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Rockstarfish",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Rockstarfish",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "K-BLUB Special",
+     "backpack",
+     "rare"
+    ],
+    [
+     "K-BLUB Special",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "David Beckham Bundle": {
+   "in": "2026-12-16",
+   "out": "2026-12-19",
+   "finalPrice": 2400,
+   "regularPrice": 5000,
+   "items": [
+    [
+     "David Beckham",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Beckham's Number",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Club Owner David Beckham",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Club Crest",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Number Seven Scythe",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Meteor Baller",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Beckham's Shot",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "MrBeast Bundle": {
+   "in": "2026-12-17",
+   "out": "2026-12-21",
+   "finalPrice": 1800,
+   "regularPrice": 2800,
+   "items": [
+    [
+     "MrBeast",
+     "outfit",
+     "icon"
+    ],
+    [
+     "MrDiamond Eyes",
+     "backpack",
+     "icon"
+    ],
+    [
+     "MrBeast Smasher",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Beast Backdrop",
+     "wrap",
+     "icon"
+    ],
+    [
+     "Beast Blastin'",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "MrBeast6000 Bundle": {
+   "in": "2026-12-17",
+   "out": "2026-12-21",
+   "finalPrice": 2200,
+   "regularPrice": 3100,
+   "items": [
+    [
+     "MrBeast6000",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Prize Package",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Beast Claw",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Wrapped and Revved",
+     "glider",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Avengers: Doomsday Bundle": {
+   "in": "2026-12-18",
+   "out": "2027-01-01",
+   "finalPrice": 2400,
+   "regularPrice": 4600,
+   "items": [
+    [
+     "Doctor Doom (Avengers: Doomsday)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Doctor Doom’s Book of Spells",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Cyclops (Avengers: Doomsday)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Scorched Sentinel Head",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Latverian Magic",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Sliced Sentinel Arm",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Stormbreaker Block",
+     "emote",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Dune: Part Three Bundle": {
+   "in": "2026-12-19",
+   "out": "2027-01-01",
+   "finalPrice": 2400,
+   "regularPrice": 4300,
+   "items": [
+    [
+     "Chani (Dune 3)",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Chani's Crysknife",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Paul Atreides (Cloaked)",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Imperial Guard Sword",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Thumper",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Portable Sandworm",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Fremen War Chant",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Atreides",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Snow Miku Bundle": {
+   "in": "2026-12-19",
+   "out": "2026-12-23",
+   "finalPrice": 2200,
+   "regularPrice": 3300,
+   "items": [
+    [
+     "Snow Miku",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Rabbit Yukine",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Snow Mix",
+     "emote",
+     "icon"
+    ],
+    [
+     "Snowy Song",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Snowy Song",
+     "pickaxe",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  }
+ }
+}

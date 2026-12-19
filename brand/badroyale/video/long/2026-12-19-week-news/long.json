@@ -1,0 +1,764 @@
+{
+ "title": "Fortnite This Week: Winterfest, Doomsday and 16 Collabs",
+ "map": "blank",
+ "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
+ "claims": [
+  {
+   "text": "Hook: Winterfest, Doom in Reload, update with two new places, collabs that went live this week",
+   "source": "week-news.json",
+   "match": [
+    "Winterfest kicks off December 17",
+    "Doctor Doom’s forces are battling for control of Reload",
+    "Kung Fu Panda Bundle",
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "MrBeast Bundle",
+    "Dune: Part Three Bundle",
+    "\"places_added\""
+   ]
+  },
+  {
+   "text": "Winterfest Begins December 17 tile, live 2026-12-15..2026-12-15",
+   "source": "week-news.json",
+   "match": [
+    "Winterfest Begins December 17",
+    "Deck the halls with spirited Sprites",
+    "Winterfest kicks off December 17 with gifts to unwrap through January 8"
+   ]
+  },
+  {
+   "text": "The Cabin Is Open, Gifts Await tile, live 2026-12-17..2026-12-17",
+   "source": "week-news.json",
+   "match": [
+    "The Cabin Is Open, Gifts Await",
+    "Join the Sprites for holiday havoc in the cabin",
+    "Open presents throughout Winterfest to unlock frosty rewards, including two Outfits"
+   ]
+  },
+  {
+   "text": "Doomsday Arrives December 17 tile, live 2026-12-14..2026-12-14",
+   "source": "week-news.json",
+   "match": [
+    "Doomsday Arrives December 17",
+    "Marvel's heroes and villains clash in Reload on December 17",
+    "Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot"
+   ]
+  },
+  {
+   "text": "Conquer Iconic Ground tile, live 2026-12-17..2026-12-18",
+   "source": "week-news.json",
+   "match": [
+    "Conquer Iconic Ground",
+    "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload",
+    "Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City"
+   ]
+  },
+  {
+   "text": "Avengers: Doomsday Bundle in 12-18 with Doctor Doom and Cyclops outfits",
+   "source": "week-news.json",
+   "match": [
+    "Avengers: Doomsday Bundle",
+    "Doctor Doom (Avengers: Doomsday)",
+    "Cyclops (Avengers: Doomsday)",
+    "\"in\": \"2026-12-18\""
+   ]
+  },
+  {
+   "text": "Build 44.00 2026-12-13..12-17, 44.10 from 2026-12-18; places 42 -> 44: +Crackshot's Cabin, +Infinity Vault (6 -> 7)",
+   "source": "week-news.json",
+   "match": [
+    "Release-44.00",
+    "Release-44.10",
+    "\"2026-12-12\": 42",
+    "\"2026-12-19\": 44",
+    "Crackshot's Cabin",
+    "Infinity Vault"
+   ]
+  },
+  {
+   "text": "Double XP and Infinite Hours tile, live 2026-12-18..2026-12-19",
+   "source": "week-news.json",
+   "match": [
+    "Double XP and Infinite Hours",
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday",
+    "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests"
+   ]
+  },
+  {
+   "text": "9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
+   "source": "week-news.json",
+   "match": [
+    "from 9 AM ET Saturday to 9 AM ET Sunday",
+    "2-4 PM ET and 9-11 PM ET"
+   ]
+  },
+  {
+   "text": "13 tiles this week",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Drake Outfits",
+    "Hotline Bling Emote",
+    "Doomsday Arrives December 17",
+    "More Sprite Dust and XP",
+    "The Mask is Off",
+    "Winterfest Begins December 17",
+    "Winterfest Returns December 17",
+    "The Cabin Is Open, Gifts Await",
+    "Conquer Iconic Ground",
+    "Double XP and Infinite Hours"
+   ]
+  },
+  {
+   "text": "Hotline Bling Emote only 12-13; Drake Outfits 12-13 and 12-19; More Sprite Dust and XP only 12-14; 3 tiles all week",
+   "source": "week-news.json",
+   "match": [
+    "Hotline Bling Emote",
+    "It can only mean one thing",
+    "Drake Outfits",
+    "More Sprite Dust and XP",
+    "double Sprite Dust and XP, plus more Sprite Chests",
+    "A New Era Begins Now",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Mjolnir is unlocked"
+   ]
+  },
+  {
+   "text": "16 picked collab bundles with an in-date 2026-12-13..2026-12-19",
+   "source": "week-news.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "Bart & Lisa Simpson Bundle",
+    "Tighty Whities Homer & Plopper Bundle",
+    "Cleveland Brown Bundle",
+    "Typical Gamer Bundle",
+    "Loserfruit Bundle",
+    "Ant-Man Bundle",
+    "Loki Bundle",
+    "Thunderbolts Bundle",
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "David Beckham Bundle",
+    "MrBeast Bundle",
+    "MrBeast6000 Bundle",
+    "Avengers: Doomsday Bundle",
+    "Dune: Part Three Bundle",
+    "Snow Miku Bundle"
+   ]
+  },
+  {
+   "text": "Kung Fu Panda Bundle: in 2026-12-13, 4000 (listed 7700), 13 items, out 2026-12-26, in today's shop True; outfits ['Po', 'Master Tigress', 'Tai Lung']",
+   "source": "week-news.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 7700",
+    "2026-12-26",
+    "Po",
+    "Master Tigress",
+    "Tai Lung"
+   ]
+  },
+  {
+   "text": "Bart & Lisa Simpson Bundle: in 2026-12-14, 2400 (listed 6100), 8 items, out 2026-12-17, in today's shop False; outfits ['Bart Simpson', 'Lisa Simpson']",
+   "source": "week-news.json",
+   "match": [
+    "Bart & Lisa Simpson Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 6100",
+    "2026-12-17",
+    "Bart Simpson",
+    "Lisa Simpson"
+   ]
+  },
+  {
+   "text": "Tighty Whities Homer & Plopper Bundle: in 2026-12-14, 2400 (listed 4900), 5 items, out 2026-12-17, in today's shop False; outfits ['Tighty Whities Homer']",
+   "source": "week-news.json",
+   "match": [
+    "Tighty Whities Homer & Plopper Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4900",
+    "2026-12-17",
+    "Tighty Whities Homer"
+   ]
+  },
+  {
+   "text": "Cleveland Brown Bundle: in 2026-12-14, 2000 (listed 2900), 4 items, out 2026-12-17, in today's shop False; outfits ['Cleveland Brown']",
+   "source": "week-news.json",
+   "match": [
+    "Cleveland Brown Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 2900",
+    "2026-12-17",
+    "Cleveland Brown"
+   ]
+  },
+  {
+   "text": "Typical Gamer Bundle: in 2026-12-14, 2700 (listed 5300), 10 items, out 2026-12-16, in today's shop False; outfits ['Typical Gamer', 'Redway Ruby']",
+   "source": "week-news.json",
+   "match": [
+    "Typical Gamer Bundle",
+    "\"finalPrice\": 2700",
+    "\"regularPrice\": 5300",
+    "2026-12-16",
+    "Typical Gamer",
+    "Redway Ruby"
+   ]
+  },
+  {
+   "text": "Loserfruit Bundle: in 2026-12-14, 1800 (listed 2600), 4 items, out 2026-12-16, in today's shop False; outfits ['Loserfruit']",
+   "source": "week-news.json",
+   "match": [
+    "Loserfruit Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2600",
+    "2026-12-16",
+    "Loserfruit"
+   ]
+  },
+  {
+   "text": "Ant-Man Bundle: in 2026-12-15, 2100 (listed 2900), 4 items, out 2026-12-17, in today's shop False; outfits ['Ant-Man']",
+   "source": "week-news.json",
+   "match": [
+    "Ant-Man Bundle",
+    "\"finalPrice\": 2100",
+    "\"regularPrice\": 2900",
+    "2026-12-17",
+    "Ant-Man"
+   ]
+  },
+  {
+   "text": "Loki Bundle: in 2026-12-15, 2000 (listed 2800), 4 items, out 2026-12-17, in today's shop False; outfits ['Loki, God of Stories']",
+   "source": "week-news.json",
+   "match": [
+    "Loki Bundle",
+    "\"finalPrice\": 2000",
+    "\"regularPrice\": 2800",
+    "2026-12-17",
+    "Loki, God of Stories"
+   ]
+  },
+  {
+   "text": "Thunderbolts Bundle: in 2026-12-15, 2800 (listed 5200), 8 items, out 2026-12-17, in today's shop False; outfits ['Winter Soldier (Pen & Ink)', 'White Widow (Pen & Ink)']",
+   "source": "week-news.json",
+   "match": [
+    "Thunderbolts Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 5200",
+    "2026-12-17",
+    "Winter Soldier (Pen & Ink)",
+    "White Widow (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: in 2026-12-15, 3400 (listed 8700), 12 items, out 2026-12-19, in today's shop True; outfits ['Bikini Bottom Ice Spice']",
+   "source": "week-news.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8700",
+    "2026-12-19",
+    "Bikini Bottom Ice Spice"
+   ]
+  },
+  {
+   "text": "David Beckham Bundle: in 2026-12-16, 2400 (listed 5000), 7 items, out 2026-12-19, in today's shop True; outfits ['David Beckham', 'Club Owner David Beckham']",
+   "source": "week-news.json",
+   "match": [
+    "David Beckham Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 5000",
+    "2026-12-19",
+    "David Beckham",
+    "Club Owner David Beckham"
+   ]
+  },
+  {
+   "text": "MrBeast Bundle: in 2026-12-17, 1800 (listed 2800), 5 items, out 2026-12-21, in today's shop True; outfits ['MrBeast']",
+   "source": "week-news.json",
+   "match": [
+    "MrBeast Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2800",
+    "2026-12-21",
+    "MrBeast"
+   ]
+  },
+  {
+   "text": "MrBeast6000 Bundle: in 2026-12-17, 2200 (listed 3100), 4 items, out 2026-12-21, in today's shop True; outfits ['MrBeast6000']",
+   "source": "week-news.json",
+   "match": [
+    "MrBeast6000 Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 3100",
+    "2026-12-21",
+    "MrBeast6000"
+   ]
+  },
+  {
+   "text": "Avengers: Doomsday Bundle: in 2026-12-18, 2400 (listed 4600), 7 items, out 2027-01-01, in today's shop True; outfits ['Doctor Doom (Avengers: Doomsday)', 'Cyclops (Avengers: Doomsday)']",
+   "source": "week-news.json",
+   "match": [
+    "Avengers: Doomsday Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4600",
+    "2027-01-01",
+    "Doctor Doom (Avengers: Doomsday)",
+    "Cyclops (Avengers: Doomsday)"
+   ]
+  },
+  {
+   "text": "Dune: Part Three Bundle: in 2026-12-19, 2400 (listed 4300), 8 items, out 2027-01-01, in today's shop True; outfits ['Chani (Dune 3)', 'Paul Atreides (Cloaked)']",
+   "source": "week-news.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4300",
+    "2027-01-01",
+    "Chani (Dune 3)",
+    "Paul Atreides (Cloaked)"
+   ]
+  },
+  {
+   "text": "Snow Miku Bundle: in 2026-12-19, 2200 (listed 3300), 5 items, out 2026-12-23, in today's shop True; outfits ['Snow Miku']",
+   "source": "week-news.json",
+   "match": [
+    "Snow Miku Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 3300",
+    "2026-12-23",
+    "Snow Miku"
+   ]
+  },
+  {
+   "text": "Priciest ['Kung Fu Panda Bundle'], lowest ['Loserfruit Bundle', 'MrBeast Bundle'], biggest gap ['Bikini Bottom Ice Spice & Patrick Star Bundle'] (5300), most items 13 in ['Kung Fu Panda Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "Loserfruit Bundle",
+    "MrBeast Bundle",
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "Kung Fu Panda Bundle"
+   ]
+  },
+  {
+   "text": "Out after 2026-12-19: ['Kung Fu Panda Bundle', 'MrBeast Bundle', 'MrBeast6000 Bundle', 'Avengers: Doomsday Bundle', 'Dune: Part Three Bundle', 'Snow Miku Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Kung Fu Panda Bundle",
+    "MrBeast Bundle",
+    "MrBeast6000 Bundle",
+    "Avengers: Doomsday Bundle",
+    "Dune: Part Three Bundle",
+    "Snow Miku Bundle"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "FORTNITE THIS WEEK",
+   "lines": [
+    "Winterfest and Doomsday",
+    "and 16 collabs"
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 3,
+   "kicker": "IN-GAME NEWS",
+   "title": "Winterfest Begins December 17",
+   "lines": [
+    {
+     "p": 4,
+     "text": "Deck the halls with spirited Sprites!"
+    },
+    {
+     "p": 5,
+     "text": "Winterfest kicks off December 17 with gifts to unwrap through January 8."
+    }
+   ],
+   "chapter": "Winterfest"
+  },
+  {
+   "type": "quote",
+   "p": 6,
+   "kicker": "IN-GAME NEWS",
+   "title": "The Cabin Is Open, Gifts Await",
+   "lines": [
+    {
+     "p": 7,
+     "text": "Join the Sprites for holiday havoc in the cabin!"
+    },
+    {
+     "p": 8,
+     "text": "Open presents throughout Winterfest to unlock frosty rewards, including two Outfits."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 10,
+   "kicker": "IN-GAME NEWS",
+   "title": "Doomsday Arrives December 17",
+   "lines": [
+    {
+     "p": 11,
+     "text": "Marvel's heroes and villains clash in Reload on December 17!"
+    },
+    {
+     "p": 12,
+     "text": "Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot."
+    }
+   ],
+   "chapter": "Doomsday in Reload"
+  },
+  {
+   "type": "quote",
+   "p": 13,
+   "kicker": "IN-GAME NEWS",
+   "title": "Conquer Iconic Ground",
+   "lines": [
+    {
+     "p": 14,
+     "text": "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload!"
+    },
+    {
+     "p": 15,
+     "text": "Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 17,
+   "chapter": "The update",
+   "big": "v44.10",
+   "label": "44 places on the map"
+  },
+  {
+   "type": "quote",
+   "p": 19,
+   "kicker": "IN-GAME NEWS",
+   "title": "Double XP and Infinite Hours",
+   "lines": [
+    {
+     "p": 20,
+     "text": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!"
+    },
+    {
+     "p": 21,
+     "text": "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."
+    }
+   ],
+   "chapter": "Double XP today"
+  },
+  {
+   "type": "stat",
+   "p": 23,
+   "chapter": "News in and out",
+   "big": "13",
+   "label": "news tiles this week"
+  },
+  {
+   "type": "stat",
+   "p": 28,
+   "chapter": "The shop",
+   "big": "16",
+   "label": "collab bundles this week"
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "Kung Fu Panda",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_geoidtusk.png",
+     "name": "Po",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_filtersamba.png",
+     "name": "Master Tigress",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_matchhockey.png",
+     "name": "Tai Lung",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 13th"
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "Bart & Lisa Simpson",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_queentruth_rind.png",
+     "name": "Bart Simpson",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_frostgalore.png",
+     "name": "Lisa Simpson",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 14th"
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Tighty Whities Homer & Plopper",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_spongehollow.png",
+     "name": "Tighty Whities Homer",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Cleveland Brown",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_liverromaine.png",
+     "name": "Cleveland Brown",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "Typical Gamer",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_quarterclaspzoom.png",
+     "name": "Typical Gamer",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_quarterclaspjoin.png",
+     "name": "Redway Ruby",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "Loserfruit",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/cid_764_athena_commando_f_loofah.png",
+     "name": "Loserfruit",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 41,
+   "title": "Ant-Man",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/cid_a_033_athena_commando_m_smallfry_z73ek.png",
+     "name": "Ant-Man",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 15th"
+  },
+  {
+   "type": "items",
+   "p": 43,
+   "title": "Loki",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_carrotcake.png",
+     "name": "Loki, God of Stories",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 45,
+   "title": "Thunderbolts",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_stylusfluff.png",
+     "name": "Winter Soldier (Pen & Ink)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_lintmermaid.png",
+     "name": "White Widow (Pen & Ink)",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 47,
+   "title": "Bikini Bottom Ice Spice & Patrick Star",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_dangerindex.png",
+     "name": "Bikini Bottom Ice Spice",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 49,
+   "title": "David Beckham",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_ciderpetalclover.png",
+     "name": "David Beckham",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_ciderpetalflax.png",
+     "name": "Club Owner David Beckham",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 16th"
+  },
+  {
+   "type": "code",
+   "p": 51
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "MrBeast",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_lettuce.png",
+     "name": "MrBeast",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 17th"
+  },
+  {
+   "type": "items",
+   "p": 54,
+   "title": "MrBeast6000",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_lettucecat.png",
+     "name": "MrBeast6000",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 56,
+   "title": "Avengers: Doomsday",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_dashcrumpled.png",
+     "name": "Doctor Doom (Avengers: Doomsday)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_yachtapricot.png",
+     "name": "Cyclops (Avengers: Doomsday)",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 18th"
+  },
+  {
+   "type": "items",
+   "p": 58,
+   "title": "Dune: Part Three",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_stokecrepe.png",
+     "name": "Chani (Dune 3)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_gearrecent.png",
+     "name": "Paul Atreides (Cloaked)",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 19th"
+  },
+  {
+   "type": "items",
+   "p": 60,
+   "title": "Snow Miku",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-19-week-news/img/character_flossyawn.png",
+     "name": "Snow Miku",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 62,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week's collabs",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 67,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Winterfest and Doomsday",
+    "16 collabs"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 70
+  }
+ ]
+}
