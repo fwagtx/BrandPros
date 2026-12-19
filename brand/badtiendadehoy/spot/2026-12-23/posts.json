@@ -1,0 +1,102 @@
+{
+ "day": "2026-12-23",
+ "at": "2026-12-23T11:30:00-06:00",
+ "match": "Lote del día: Dune: Parte tres",
+ "video": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-23.mp4",
+ "cover": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-23-cover.jpg",
+ "calls": [
+  {
+   "network": "all",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "facebook",
+    "youtube",
+    "threads"
+   ],
+   "blogId": "8343092",
+   "date": "2026-12-23T11:30:00-06:00",
+   "match": "Lote del día: Dune: Parte tres",
+   "info": {
+    "autoPublish": true,
+    "draft": false,
+    "descendants": [],
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-23.mp4"
+    ],
+    "mediaAltText": [],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "publicationDate": {
+     "dateTime": "2026-12-23T11:30:00",
+     "timezone": "America/Chicago"
+    },
+    "text": "Lote del día: Dune: Parte tres 🛒 ¿Vale la pena?\n🔥 De 4,300 a 2,400 monedas V: te ahorras el 44%\n🎁 8 objetos: Chani, Paul Atreides (con capa), el gesto Cántico de guerra fremen y más\n⏰ En la tienda hasta el 1 de enero\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #lotesfortnite #fortnitemexico #skinsfortnite",
+    "providers": [
+     {
+      "network": "tiktok"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "youtube"
+     },
+     {
+      "network": "threads"
+     }
+    ],
+    "tiktokData": {
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false,
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "commercialContentThirdParty": true,
+     "commercialContentOwnBrand": false,
+     "title": "Lote del día: Dune: Parte tres 🛒 ¿Vale la pena?\n🔥 De 4,300 a 2,400 monedas V: te ahorras el 44%\n🎁 8 objetos: Chani, Paul Atreides (con capa), el gesto Cántico de guerra fremen y más\n⏰ En la tienda hasta el 1 de enero\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #lotesfortnite #fortnitemexico",
+     "autoAddMusic": false,
+     "isAigc": true
+    },
+    "instagramData": {
+     "type": "REEL",
+     "showReelOnFeed": true,
+     "isAiGenerated": true,
+     "collaborators": [],
+     "carouselTags": {}
+    },
+    "facebookData": {
+     "type": "REEL",
+     "title": ""
+    },
+    "youtubeData": {
+     "title": "¿Vale la pena el lote de Dune: Parte tres? 🛒 Fortnite | código BAD #shorts",
+     "type": "short",
+     "privacy": "public",
+     "tags": [
+      "fortnite",
+      "lotes fortnite",
+      "tienda de fortnite",
+      "Dune: Parte tres",
+      "codigo BAD"
+     ],
+     "category": "GAMING",
+     "madeForKids": false,
+     "isAiGeneratedContent": false
+    },
+    "threadsData": {
+     "replyControl": "EVERYONE",
+     "type": "POST",
+     "shareAsInstagramStory": false
+    },
+    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-23-cover.jpg"
+   }
+  }
+ ]
+}

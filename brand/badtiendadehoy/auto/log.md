@@ -100,3 +100,12 @@
     1. Names wider than the column ran off the edge ('Avengers: Doomsda'). long_template.html now shrinks them to 860 px after fonts load.
     2. The top-3 by percentage was sorted on the rounded number, which ranked Kung Fu Panda (48.05%) over Post Malone (48.39%) in both voice and podium. long_prep.py and the podium now sort by the exact ratio.
   - Clean voice checks out: 'monelas'/'Maz' on the mixed track were music. Build finished 08:10 CT.
+- 2026-12-19 DAY (10:33 CT):
+  - No failures. Ice Spice Lote del día (all 5), Threads 'Viernes de tienda' and the Dec 19 shop (all 5) PUBLISHED. The Dec 19 shop has a single TikTok video (7720833140247235854), so no duplicate; the earlier 'Published:…261151' was the publish id. Today's Drake Lote del día (11:30), Threads 'Sábado de ahorrar' (12:45) and the long video (4 PM) are PENDING.
+  - Metrics saved (302 rows). Best Dec 18 post: Ice Spice Lote del día, Facebook 193 views. Its Instagram got only 25 views / reach 22, and the Dec 18 shop got IG 4, so Instagram under-distributed both Dec 18 posts. The Dec 19 shop (E4 late) is back at IG 123 in ~14 h. Flag for WEEKLY with the Dec 15 IG miss.
+  - Followers: YouTube 50 (+2), Instagram +2 on Dec 18.
+  - Metrics fix: the Dec 18 Threads 'Viernes de tienda' row had been filed under Dec 11 (same first line as the Dec 11 post); re-keyed to threads:2026-12-18.
+  - Lote del día: Dec 23 Dune: Parte tres (4,300 → 2,400, 44%, until Jan 1; 476062888, all 5 PENDING, draft false), first spot voiced with 'el lote cuesta'. Caption names the Gesto 'Cántico de guerra fremen', checked in shop data.
+  - Queued bundles (MrBeast, Tuff y Rudy, Avengers, Dune) all keep their leave dates. Dec 24-26 open: no bundle in today's shop lasts past them. The next runs retry, with repeat only when ≤2 days away.
+  - Threads: added Dec 26 'Sábado de clásicos 🕹️' (476054742, no code; last code post Dec 24).
+  - Queue: Lote del día Dec 19-23; Threads through Dec 26.
