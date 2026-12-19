@@ -668,7 +668,18 @@
    "variant": "house-a",
    "seed": 12711,
    "duration": 36.77,
-   "metrics": null
+   "metrics": {
+    "ig_views": 165.0,
+    "ig_avg": 7.241,
+    "ig_skip": 49.7,
+    "tt_views": 530.0,
+    "duration_tt": 36.0,
+    "yt_views": 126.0,
+    "yt_avg": 6.0,
+    "duration": 36.77,
+    "final": true,
+    "saved": "2026-12-19"
+   }
   },
   {
    "day": "2026-12-17",
