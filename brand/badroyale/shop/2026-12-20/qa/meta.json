@@ -1,0 +1,244 @@
+{
+ "duration": 36.19,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 20): Tfue for 2,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "221 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 221"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Tfue Bundle: 2400 V-Bucks, regular 4700",
+   "source": "shop.json",
+   "match": [
+    "Tfue Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4700"
+   ]
+  },
+  {
+   "text": "Tfue Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Tfue Bundle",
+    "\"inDate\": \"2026-12-20T"
+   ]
+  },
+  {
+   "text": "Tfue Bundle: 2,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Tfue Bundle",
+    "\"regularPrice\": 4700",
+    "\"finalPrice\": 2400"
+   ]
+  },
+  {
+   "text": "Tfue Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Tfue Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Seafue: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Seafue",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Seafue: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Seafue",
+    "\"inDate\": \"2026-12-20T"
+   ]
+  },
+  {
+   "text": "Seafue: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Seafue",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Seafue: tfue set",
+   "source": "shop.json",
+   "match": [
+    "Seafue",
+    "Tfue"
+   ]
+  },
+  {
+   "text": "Tfue: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Tfue",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Tfue: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Tfue",
+    "\"inDate\": \"2026-12-20T"
+   ]
+  },
+  {
+   "text": "Tfue: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Tfue",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Tfue: tfue set",
+   "source": "shop.json",
+   "match": [
+    "Tfue",
+    "Tfue"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 3400 V-Bucks, regular 8200",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 8200"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"regularPrice\": 8200",
+    "\"finalPrice\": 3400"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: 4,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"regularPrice\": 8200",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Usada Pekora & Shirakami Fubuki Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Usada Pekora & Shirakami Fubuki Bundle",
+    "\"outDate\": \"2026-12-20T23:59:59"
+   ]
+  },
+  {
+   "text": "Recon Expert: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Recon Expert: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Recon Expert: in the shop until dec 21 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"outDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Liteshow: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Liteshow: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"outDate\": \"2026-12-20T23:59:59"
+   ]
+  },
+  {
+   "text": "Liteshow: added dec 19 🆕",
+   "source": "shop.json",
+   "match": [
+    "Liteshow",
+    "\"inDate\": \"2026-12-19T"
+   ]
+  },
+  {
+   "text": "Liteshow: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-20T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,400",
+  "1,500",
+  "221 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,300 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "TFUE",
+  "TFUE SET",
+  "SEAFUE",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "4,800 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "USADA PEKORA & SHIRAKAMI FUBUKI",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "IN THE SHOP UNTIL DEC 21 ⏰",
+  "RECON EXPERT",
+  "ADDED DEC 19 🆕",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "LITESHOW",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,400",
+  "1,200",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 20",
+  " "
+ ]
+}

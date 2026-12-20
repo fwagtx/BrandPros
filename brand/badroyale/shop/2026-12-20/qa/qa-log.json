@@ -1,0 +1,177 @@
+{
+  "video": "badroyale-shop-2026-12-20.mp4",
+  "checked_utc": "2026-12-20T00:09:03Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "24/24 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "221 offers in today's shop",
+          "result": "PASS",
+          "why": "matched in plan.json; entries with cosmetics in shop.json, counted by reel_pick.py"
+        },
+        {
+          "claim": "Tfue Bundle: 2400 V-Bucks, regular 4700",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue Bundle: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue Bundle: 2,300 V-Bucks below regular 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue Bundle: brand new this season ✨",
+          "result": "PASS",
+          "why": "matched in shop.json; introduced in the newest season in today's shop data"
+        },
+        {
+          "claim": "Seafue: 1500 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Seafue: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Seafue: brand new this season ✨",
+          "result": "PASS",
+          "why": "matched in shop.json; introduced in the newest season in today's shop data"
+        },
+        {
+          "claim": "Seafue: tfue set",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue: 1500 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Tfue: brand new this season ✨",
+          "result": "PASS",
+          "why": "matched in shop.json; introduced in the newest season in today's shop data"
+        },
+        {
+          "claim": "Tfue: tfue set",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: 3400 V-Bucks, regular 8200",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: biggest bundle saving today 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json; largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: 4,800 V-Bucks below regular 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Usada Pekora & Shirakami Fubuki Bundle: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Recon Expert: 1200 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Recon Expert: og · chapter 1, season 1 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Recon Expert: in the shop until dec 21 ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Liteshow: 800 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Liteshow: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Liteshow: added dec 19 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Liteshow: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "11 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.9 LUFS, true peak -4.8 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 36.2s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Hook shows dec 20, today's item shop and 3 real cards (Tfue Bundle 2,400, Seafue 1,500, Tfue 1,500); cards have real art, readable prices, names and stickers (Recon Expert C1S1 OG, Liteshow last day); grid, support-a-creator BAD and thank-you end card present; nothing cut off or overlapping.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Today's Fortnite Item Shop (dec 20): Tfue for 2,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop"
+}
