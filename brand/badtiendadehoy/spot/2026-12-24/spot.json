@@ -1,0 +1,54 @@
+{
+ "day": "2026-12-24",
+ "day_es": "24 de diciembre",
+ "name": "Campanas de invierno",
+ "regular": 3400,
+ "price": 1800,
+ "save": 1600,
+ "pct": 47,
+ "count": 5,
+ "out": "2026-12-26",
+ "out_es": "26 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Cervina",
+  "Elfina"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Campanas de invierno? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae cinco objetos, con Cervina, Elfina… y más. Por separado, todo costaría tres mil cuatrocientas monedas… y el lote cuesta mil ochocientas monedas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veintiséis de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-20"
+}

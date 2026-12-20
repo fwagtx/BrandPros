@@ -166,3 +166,10 @@ Threads 0, Facebook 0 (first value Metricool has returned).
 - Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
 - Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
   shows nothing; the disclosure stays in the caption (#EpicPartner).
+
+## Voice: English creator names (2026-12-20)
+- "Tfue" read by the Spanish voice came out "fue" (hook "el lote de fue", even Whisper with the name as hint heard "Fue")
+  and "Seafue, Tfue" as "CIA fue, TWEE". The voice lines in spot.json are never shown on screen, so respell the name for
+  the voice only ("Tifiú") and keep the real name on screen and in the caption. When a name is hard to say, the item types
+  ("dos atuendos, dos mochilas, dos picos y un gesto", checked in shop_es.json) are a safe replacement for the outfit list.
+  Watch for this with any English handle (check the hook in the clean track, not only the mix).

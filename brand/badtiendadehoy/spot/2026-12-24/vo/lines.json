@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Campanas de invierno? ¡Mira!",
+  "seconds": 3.57
+ },
+ {
+  "scene": "detail",
+  "text": "Trae cinco objetos, con Cervina, Elfina… y más. Por separado, todo costaría tres mil cuatrocientas monedas… y el lote cuesta mil ochocientas monedas. ¡Te ahorras el cuarenta y siete por ciento! Está en la tienda hasta el veintiséis de diciembre.",
+  "seconds": 15.99
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

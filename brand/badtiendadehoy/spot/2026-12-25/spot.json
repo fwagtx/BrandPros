@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-25",
+ "day_es": "25 de diciembre",
+ "name": "Tfue",
+ "regular": 4700,
+ "price": 2400,
+ "save": 2300,
+ "pct": 49,
+ "count": 7,
+ "out": "2026-12-29",
+ "out_es": "29 de diciembre",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Seafue",
+  "Tfue"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Tifiú? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae siete objetos: dos atuendos, dos mochilas, dos picos… y un gesto. Por separado, todo costaría cuatro mil setecientas monedas… y el lote cuesta dos mil cuatrocientas monedas. ¡Te ahorras el cuarenta y nueve por ciento! Está en la tienda hasta el veintinueve de diciembre."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-20"
+}

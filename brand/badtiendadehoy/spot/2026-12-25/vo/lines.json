@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Tifiú? ¡Mira!",
+  "seconds": 2.78
+ },
+ {
+  "scene": "detail",
+  "text": "Trae siete objetos: dos atuendos, dos mochilas, dos picos… y un gesto. Por separado, todo costaría cuatro mil setecientas monedas… y el lote cuesta dos mil cuatrocientas monedas. ¡Te ahorras el cuarenta y nueve por ciento! Está en la tienda hasta el veintinueve de diciembre.",
+  "seconds": 17.72
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
