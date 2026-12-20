@@ -1614,5 +1614,35 @@
   ],
   "post_id": 476062888,
   "uuid": "-2573664921075496807"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-20",
+  "at": "2026-12-19T18:47:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 20 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Tfue",
+   "Juego de luces",
+   "Pico de caramelo",
+   "Iridia Vayne",
+   "Martillo multiusos",
+   "Experta en reconocimiento",
+   "Entrega de caramelos",
+   "Jonesy jovial",
+   "Bananín bajo cero"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 476482234,
+  "uuid": "2593347883227366574"
  }
 ]

@@ -109,3 +109,8 @@
   - Queued bundles (MrBeast, Tuff y Rudy, Avengers, Dune) all keep their leave dates. Dec 24-26 open: no bundle in today's shop lasts past them. The next runs retry, with repeat only when ≤2 days away.
   - Threads: added Dec 26 'Sábado de clásicos 🕹️' (476054742, no code; last code post Dec 24).
   - Queue: Lote del día Dec 19-23; Threads through Dec 26.
+- 2026-12-20 SHOP (00:09 UTC): shop 2026-12-20 (E4-time · evening; slot 00:40 UTC moved to 00:47 by the now+20 min rule) scheduled 18:47 CT Dec 19 as one post on TikTok, Instagram, Facebook, YouTube, Threads (476482234, all 5 PENDING, draft false).
+  - Bundle: Lote de Tfue 4,700 → 2,400 (new today, until Dec 29; a Lote del día candidate).
+  - Leaving: Juego de luces, Iridia Vayne, Martillo multiusos (all outDate Dec 20). New: Jonesy jovial, Bananín bajo cero.
+  - Fix: first AUTO CHECKS FAILED on speech. Line 2 matched 0.44 under the music although the clean voice was word for word. Reworded with `shop.py fix` ('Un clásico: Juego de luces… y se va hoy.') → PASS.
+  - Yesterday: Drake Lote del día (all 5), Threads 'Sábado de ahorrar' and the long video (YouTube BuuZvNAKapo) PUBLISHED.
