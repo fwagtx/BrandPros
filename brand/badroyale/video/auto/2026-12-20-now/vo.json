@@ -1,0 +1,37 @@
+{
+ "phrases": [
+  {
+   "text": "Fortnite just put this in the in-game news!",
+   "pause": 0.2
+  },
+  {
+   "text": "Stand with Doctor Doom or the Avengers.",
+   "pause": 0.25
+  },
+  {
+   "text": "The showdown between the Avengers and Doctor Doom has begun in Reload!",
+   "pause": 0.2
+  },
+  {
+   "text": "Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City.",
+   "pause": 0.2
+  },
+  {
+   "text": "What do you think? Tell me in the comments.",
+   "pause": 0.2
+  },
+  {
+   "text": "Use code BAD in the Item Shop. It really helps the channel.",
+   "pause": 0.25
+  },
+  {
+   "text": "Thank you for watching! Follow for more daily content.",
+   "pause": 0.3
+  }
+ ],
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "lang": "en-us",
+ "lead": 0.2,
+ "mode": "flow"
+}

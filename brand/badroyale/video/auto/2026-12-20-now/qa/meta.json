@@ -1,0 +1,65 @@
+{
+ "duration": 20.1,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Stand with Doctor Doom or the Avengers",
+ "claims": [
+  {
+   "text": "In-game news tile: Stand with Doctor Doom or the Avengers",
+   "source": "news.json",
+   "match": [
+    "Stand with Doctor Doom or the Avengers"
+   ]
+  },
+  {
+   "text": "The tile says: The showdown between the Avengers and Doctor Doom has begun in Reload!",
+   "source": "news.json",
+   "match": [
+    "The showdown between the Avengers and Doctor Doom has begun in Reload!"
+   ]
+  },
+  {
+   "text": "The tile says: Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City.",
+   "source": "news.json",
+   "match": [
+    "Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / STAND WITH DOCTOR DOOM OR THE AVENGERS",
+  "THE SHOWDOWN BETWEEN THE AVENGERS AND DOCTOR DOOM HAS BEGUN IN RELOAD!",
+  "PICK A FACTION, CLAIM FACTION LOOT, AND EXPLORE THE X-MANSION, CASTLE DOOM, AND BIGTOWN CITY.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "STAND WITH DOCTOR",
+  "DOOM OR THE",
+  "AVENGERS.",
+  "THE SHOWDOWN BETWEEN",
+  "THE AVENGERS AND",
+  "DOCTOR DOOM HAS",
+  "BEGUN IN RELOAD!",
+  "PICK A FACTION,",
+  "CLAIM FACTION LOOT,",
+  "AND EXPLORE THE",
+  "X-MANSION,",
+  "CASTLE DOOM,",
+  "AND BIGTOWN CITY.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

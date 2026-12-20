@@ -143,9 +143,10 @@ def html(s):
              f'<div class=chip style="font-size:44px">CODE</div><div style="font-family:Lucky;font-size:92px;color:{Y};-webkit-text-stroke:12px {INK};'
              f'paint-order:stroke fill;text-shadow:0 8px 0 {INK}">BAD</div></div>')
     # fit: shrink each headline block until it is no wider than the frame and no taller than its budget;
-    # then put the chip under the headline when it has no fixed place
+    # shrink the chip until it fits the frame (long news tile titles); then put it under the headline when it has no fixed place
     js = """<script>document.fonts.ready.then(()=>{for(const e of document.querySelectorAll('.fit')){let f=+e.dataset.max;
 while(f>40&&(e.scrollWidth>e.clientWidth+2||e.offsetHeight>+e.dataset.h)){f-=4;e.style.fontSize=f+'px'}}
+const k=document.querySelector('#chip .chip');if(k){let f=64;while(f>30&&k.getBoundingClientRect().width>1000){f-=2;k.style.fontSize=f+'px'}}
 const c=document.getElementById('chip');if(c&&c.style.top=='0px'){c.style.top=(document.querySelector('.t').getBoundingClientRect().bottom+40)+'px'}
 document.body.dataset.ready=1})</script>"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
