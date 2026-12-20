@@ -114,3 +114,4 @@
   - Leaving: Juego de luces, Iridia Vayne, Martillo multiusos (all outDate Dec 20). New: Jonesy jovial, Bananín bajo cero.
   - Fix: first AUTO CHECKS FAILED on speech. Line 2 matched 0.44 under the music although the clean voice was word for word. Reworded with `shop.py fix` ('Un clásico: Juego de luces… y se va hoy.') → PASS.
   - Yesterday: Drake Lote del día (all 5), Threads 'Sábado de ahorrar' and the long video (YouTube BuuZvNAKapo) PUBLISHED.
+- 2026-12-20 SHOP safety (02:19 UTC): Dec 20 shop post 476482234 PUBLISHED on all 5 — TikTok 7721181468717894926, Instagram DhJpqD0PNdd, Facebook reel 41989238014008116, YouTube PmiELtEUbkg, Threads DhJpqXzTBDx. Nothing to do.
