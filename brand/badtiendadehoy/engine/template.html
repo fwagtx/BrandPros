@@ -96,6 +96,9 @@ const introTitle = add(`<div id="introTitle" class="abs"><span>${S.intro_title}<
 const icards = EP.intro_cards.map((c,i)=>add(`<div class="abs icard" style="left:${48+i*290}px;background:${grad(c.color)};transform:rotate(${[-2,0,2][i]}deg)"><img src="${c.img}"><div class="ptag">${fmt(c.price)}</div></div>`));
 const introCap1 = add(`<div class="abs cap dark"><span>${S.offers}</span></div>`);
 const introCap2 = add(`<div class="abs cap dark"><span>${S.worth}</span></div>`);
+// E5-intro (2026-12-21): intro "hero" opens on the day's first card (the bundle) where the bundle segment shows it, instead of
+// the three small outfit cards; the card then simply stays for the bundle segment (no slide-out/slide-in)
+const HERO = EP.intro === 'hero' && EP.segments.length ? EP.segments[0] : null;
 
 // segment layers
 const segEls = EP.segments.map((s,i)=>{
@@ -142,7 +145,8 @@ window.render = function(t){
     bgs.intro.style.opacity=1; bgs.intro.style.transform=`scale(${zoom(0)})`;
     show(date,true); show(introTitle,true);
     const out = clamp((r-(T.bundle-0.18))/0.18);
-    icards.forEach((c,i)=>{ show(c,true); c.style.transform=`translateX(${-out*900}px) rotate(${[-2,0,2][i]}deg) scale(${1+0.015*Math.sin(r*2+i)})`; });
+    if (HERO) { const c = segEls[0].card; show(c,true); c.style.transform = `scale(${1+0.012*Math.sin(r*2)})`; }
+    else icards.forEach((c,i)=>{ show(c,true); c.style.transform=`translateX(${-out*900}px) rotate(${[-2,0,2][i]}deg) scale(${1+0.015*Math.sin(r*2+i)})`; });
     const cap = r < 2.4 ? introCap1 : introCap2; show(cap,true); placeCap(cap, r<2.4?1:pop(r-2.4), 0, 1372);
     introTitle.style.transform = `rotate(-1.5deg)`;
     return;
@@ -151,7 +155,7 @@ window.render = function(t){
   if (segIdx >= 0) { // ---------- ITEM / BUNDLE ----------
     const s = EP.segments[segIdx], e = segEls[segIdx], r = t - T.segs[segIdx];
     bgs['s'+segIdx].style.opacity=1; bgs['s'+segIdx].style.transform=`scale(${zoom(T.segs[segIdx])})`;
-    const slide = easeOut(r/0.22);
+    const slide = (HERO && segIdx === 0) ? 1 : easeOut(r/0.22);
     show(e.card,true); e.card.style.transform = `translateX(${(1-slide)*-760}px) scale(${0.96+0.04*slide})`;
     num.style.display='';
     if (s.kind==='bundle') {

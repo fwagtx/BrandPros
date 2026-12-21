@@ -173,3 +173,53 @@ Threads 0, Facebook 0 (first value Metricool has returned).
   the voice only ("Tifiú") and keep the real name on screen and in the caption. When a name is hard to say, the item types
   ("dos atuendos, dos mochilas, dos picos y un gesto", checked in shop_es.json) are a safe replacement for the outfit list.
   Watch for this with any English handle (check the hook in the clean track, not only the mix).
+
+## Week 4 · 2026-12-14 → 2026-12-20 (WEEKLY review 2026-12-21)
+Numbers: Metricool, read 2026-12-21 09:27 CT (current totals). YouTube per-video data stops at the Dec 19 shop Short; the
+Dec 19 Lote del día, Dec 19 long video and Dec 20 posts aren't in it yet.
+
+**Experiment E3-music (bounce vs house) → no change: bounce stays the default, house is dropped.** Instagram, the test's main
+measure: bounce Dec 10/12/14/16 skip mean 40.2% and avg watch 11.1 s; house Dec 11/13 skip 48.6% and 8.5 s (the Dec 15 house
+reel got stuck at 8 reach; with it, house is 57.4% / 6.8 s). So bounce holds viewers clearly better (-8.4 points skip, +31%
+watch). Views: Instagram equal (117 vs 120), Facebook higher for bounce, YouTube higher on the two house days (700 vs 595 mean)
+but with the same avg view duration (10.8 vs 11.5 s), so that gap is the Dec 14/16 bounce Shorts being weak on YouTube (352,
+107), not the music. Why we think bounce wins: the house kick on every beat and busy 16th hats sit on top of the voice; the
+viewer has to work to hear the prices. Lesson for any future music test: keep the voice the loudest thing in the first 3 s.
+
+**Experiment E4-time (8:15 PM vs 6:40 PM, Dec 17-23) → running, decide Dec 28.** Too early: only the Dec 17 post is past
+72 h with YouTube data. So far, views across YouTube + Instagram + Facebook + Threads: late Dec 17 599, late Dec 19 398 (YouTube
+239 may still be partial); evening Dec 18 860 (YouTube 819, but its Instagram reel got stuck at 4 views); evening Dec 20 no
+YouTube yet.
+
+**Best and worst (posts of Dec 14-20):**
+- YouTube: Lote del día Shorts beat the shop Shorts again: spots 556-994 (median 789) vs shop 107-819 (median 415). Best
+  Dec 16 Adversarios de las tortugas 994 and Dec 17 Kung Fu Panda 950. Worst Short: Dec 16 shop 107. Long video Dec 16 (TOP 10
+  lotes): 3 views, though those who watched stayed 175 s. Long-form still finds no audience (Dec 19 not in the data yet).
+  Why we think spots win: one big-name bundle with a clear question ("¿vale la pena?") and price drop, posted 11:30 AM; the shop
+  Short is a list. Time of day is mixed into this, which E4 is testing for the shop Short.
+- Instagram: everything in the usual 92-128 band (spot Dec 19 Drake 128 best; skip 38.8-45.4%) except two stuck shop reels:
+  Dec 15 (8 views) and Dec 18 (4 views, 13 reach). That's 3 stuck reels in 3 weeks, all shop videos; no pattern in time or music.
+- Facebook: Dec 18 Ice Spice y Patricio Estrella spot 193 (61% saving, the biggest of the week) and Dec 14 Bleach spot 102;
+  shop reels 2-35. Big savings on known brands are what Facebook shares.
+- Threads: 1-6 views per post, no replies recorded all week (0 followers). Most viewed question: "Viernes de tienda 🛒 …
+  ¿qué es lo primero que buscas: skins, gestos o picos?" (4 views).
+- TikTok: 0-1 plays on every video (fourth week). Still waiting on the owner's Account status check.
+
+**Followers (Metricool evolution values):** YouTube 35 → 50 (+15, same as last week; it was 20 on Dec 7). Instagram 2 → 2.
+TikTok 0, Threads 0, Facebook 0.
+
+**Broken and fixed this week:**
+- Long video Dec 19: a long bundle name ("Avengers: Doomsday") was cut off, and two bundles that both round to 48% were ranked by
+  the rounded number. The template now shrinks names to fit, and the podium/voice use the exact saving ratio.
+- Voice slips caught on the clean track before posting: "el lote" heard as "el hotel" (template now says "el lote cuesta"),
+  "uno de enero" (now "primero de enero"), "Tfue" said as "fue" (voice-only respelling "Tifiú", see the voice note above).
+- `metrics_update.py` mis-keyed a Threads row once more (two "Viernes de tienda 🛒" posts); fixed by hand and checked each run.
+
+**Next tests (queue, one variable per week):**
+- E5-intro (Dec 24-30, scheduled in experiments.json): shop Short opens on the bundle card ("hero", Dec 24/26/28/30) vs the three
+  outfit cards ("cards", Dec 25/27/29). Template variant built and test-rendered on the Dec 21 episode. Decide Jan 4.
+- E4-time: decide Dec 28; a slot change, if any, starts Dec 31.
+- Candidate: shop Short at 11:30 AM like the spots? Only after E4 (that's the time question again).
+- Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
+- Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
+  shows nothing; the disclosure stays in the caption (#EpicPartner).

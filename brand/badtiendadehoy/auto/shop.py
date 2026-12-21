@@ -130,6 +130,9 @@ def build(D):
     v = experiment(D)
     fetch(D, os.path.join(shop, "api"))
     sh("python3", "-I", os.path.join(ENGINE, "prep.py"), os.path.join(shop, "api"), shop)
+    # the intro variant (E5-intro: "cards" = three outfit cards, "hero" = the day's bundle card) goes to the template via episode.json
+    ep_path = os.path.join(shop, "episode.json"); ep = json.load(open(ep_path)); ep["intro"] = v.get("intro", "cards")
+    json.dump(ep, open(ep_path, "w"), ensure_ascii=False, indent=1)
     sh("python3", "-I", os.path.join(ENGINE, "bg.py"), shop)
     sh("node", os.path.join(ENGINE, "render.js"), shop, os.path.join(shop, "silent.mp4"), "-")
     sh("python3", os.path.join(ENGINE, "voice.py"), os.path.join(MODELS, "Base"), shop, "--hook", v["hook"])
@@ -286,7 +289,7 @@ def done(D):
     ep = json.load(open(os.path.join(shop, "episode.json")))
     led = [r for r in led if not (r.get("kind") == "shop" and r.get("D") == D)]
     led.append(dict(kind="shop", D=D, at=p["at"], match=p["calls"][0]["match"], experiment=p["variant"]["experiment"],
-                    variant=p["variant"]["variant"], hook=p["variant"]["hook"], music=p["variant"]["music"]["style"],
+                    variant=p["variant"]["variant"], hook=p["variant"]["hook"], music=p["variant"]["music"]["style"], intro=p["variant"].get("intro", "cards"),
                     items=[s["name"] for s in ep["segments"]], networks=[n for c in p["calls"] for n in c.get("networks", [c["network"]])]))
     json.dump(led, open(led_path, "w"), ensure_ascii=False, indent=1)
     print("ledger updated:", D)

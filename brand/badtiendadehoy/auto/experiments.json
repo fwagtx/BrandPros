@@ -7,7 +7,8 @@
    "style": "bounce",
    "bpm": 116,
    "hook": "impact"
-  }
+  },
+  "intro": "cards"
  },
  "schedule": [
   {
@@ -86,6 +87,12 @@
     "status": "no decision yet: only Dec 10 (bounce) and Dec 11 (house) are past 72 h; Dec 12 is at ~63 h, Dec 13 ~39 h, Dec 14 ~15 h",
     "instagram": "bounce Dec 10/12: skip 38.4/42.7%, avg watch 10.6/10.4 s, views 122/111; house Dec 11/13: skip 48.1/48.6%, avg watch 8.8/7.9 s, views 118/119. Early direction: bounce holds viewers better.",
     "decide": "WEEKLY 2026-12-21 (Dec 16, the last bounce day, is past 72 h on Dec 19)."
+   },
+   "result": {
+    "read": "2026-12-21 09:27 CT (WEEKLY), Metricool current totals; every shop video is 5-11 days old (past 72 h)",
+    "decision": "no change: bounce stays the default, house is dropped",
+    "instagram": "bounce Dec 10/12/14/16: skip 38.4/42.7/37.5/42.3% (mean 40.2), avg watch 10.6/10.4/13.0/10.4 s (mean 11.1), views 122/111/119/117, reach 113/105/103/103; house Dec 11/13: skip 48.1/49.1% (mean 48.6), avg watch 8.8/8.2 s (mean 8.5), views 118/122, reach 105/106; house Dec 15: 8 views / 8 reach / skip 75% (stuck reel, read both with and without it)",
+    "why": "on the main measure bounce is clearly better: skip 8.4 points lower (-17%) and avg watch +31% without Dec 15 (house mean with Dec 15: skip 57.4%, watch 6.8 s). Views: Instagram equal (117 vs 120), Facebook higher for bounce (mean 45 vs 24 without Dec 15), YouTube higher for the two house days (mean 700 vs 595; bounce Dec 14/16 only 352/107) with the same YouTube avg view duration (10.8 vs 11.5 s). House is not >=10% better on the main measure, so it can't win; bounce was already the default."
    }
   },
   {
@@ -104,8 +111,27 @@
      "slot": "evening"
     }
    ],
-   "notes": "Order flipped from E2 so 'late' gets the extra day: late Dec 17/19/21/23, evening Dec 18/20/22. Music and hook stay on the defaults (E3's winner moves in only after the Dec 21 review, from Dec 24, so it doesn't change mid-test). The 02:19 UTC safety run sees the 02:15 UTC post as scheduled, as in E2.",
+   "notes": "Order flipped from E2 so 'late' gets the extra day: late Dec 17/19/21/23, evening Dec 18/20/22. Music and hook stay on the defaults (E3's winner moves in only after the Dec 21 review, from Dec 24, so it doesn't change mid-test). The 02:19 UTC safety run sees the 02:15 UTC post as scheduled, as in E2. If 'late' wins on Dec 28, it moves into defaults from Dec 31 (after E5-intro ends), not mid-test.",
    "decide": "WEEKLY 2026-12-28 (Dec 23 post is past 72 h on Dec 26)."
+  },
+  {
+   "id": "E5-intro",
+   "from": "2026-12-24",
+   "to": "2026-12-30",
+   "question": "Does opening the shop short on the day's big bundle card (the art the cover already shows, which then stays on screen for the bundle segment) hold viewers better in the first seconds than the three small outfit cards?",
+   "measure": "Main: Instagram skip rate (IGRE30, lower is better) at 72 h; also Instagram avg watch time (IGRE24) and YouTube avg view duration (YTVP08). Not worse: views at 72 h on YouTube, Instagram and Facebook.",
+   "variants": [
+    {
+     "name": "hero",
+     "intro": "hero"
+    },
+    {
+     "name": "cards",
+     "intro": "cards"
+    }
+   ],
+   "notes": "hero Dec 24/26/28/30, cards Dec 25/27/29. Only the intro frames change: same voice (hook 'stat'), music (bounce), slot (evening, 6:40 PM CST; E4's winner waits until Dec 31), cover and captions. Template variant engine/template.html (EP.intro), set by shop.py build; test render on the Dec 21 episode checked 2026-12-21. If a day has no bundle, the hero is the first item card.",
+   "decide": "WEEKLY 2027-01-04 (the Dec 30 post is past 72 h on Jan 2)."
   }
  ],
  "results": [
