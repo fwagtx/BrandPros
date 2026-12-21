@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-26",
+ "day_es": "26 de diciembre",
+ "name": "Padre de familia",
+ "regular": 7900,
+ "price": 3800,
+ "save": 4100,
+ "pct": 52,
+ "count": 10,
+ "out": "2027-01-03",
+ "out_es": "3 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Peter Griffin clásico",
+  "Glenn Quagmire"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Padre de familia? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote cuesta tres mil ochocientas monedas. ¡Te ahorras el cincuenta y dos por ciento! Está en la tienda hasta el tres de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-21"
+}
