@@ -1,0 +1,249 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 21): Family Guy for 3,800 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "229 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 229"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Family Guy Bundle: 3800 V-Bucks, regular 7900",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 7900"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"inDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Krampus: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Krampus",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Krampus: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Krampus",
+    "\"inDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Krampus: in the shop until dec 23 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Krampus",
+    "\"outDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Krampus: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Krampus",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "Classic Peter Griffin: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Classic Peter Griffin",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Classic Peter Griffin: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Classic Peter Griffin",
+    "\"inDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Classic Peter Griffin: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Classic Peter Griffin",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Classic Peter Griffin: family guy set",
+   "source": "shop.json",
+   "match": [
+    "Classic Peter Griffin",
+    "Family Guy"
+   ]
+  },
+  {
+   "text": "Nog Ops: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Nog Ops: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Nog Ops: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "\"inDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Nog Ops: in the shop until dec 23 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "\"outDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Recon Expert: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Recon Expert: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "\"outDate\": \"2026-12-21T23:59:59"
+   ]
+  },
+  {
+   "text": "Recon Expert: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-21T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Recon Expert: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Recon Expert",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Supersonic: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Supersonic: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "\"outDate\": \"2026-12-21T23:59:59"
+   ]
+  },
+  {
+   "text": "Supersonic: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-21T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Supersonic: og · chapter 1, season 8 🔥",
+   "source": "shop.json",
+   "match": [
+    "Supersonic",
+    "Introduced in Chapter 1, Season 8."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,800",
+  "2,000",
+  "1,500",
+  "229 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "4,100 V-BUCKS BELOW REGULAR 🔥",
+  "FAMILY GUY",
+  "IN THE SHOP UNTIL DEC 23 ⏰",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "KRAMPUS",
+  "BRAND NEW THIS SEASON ✨",
+  "FAMILY GUY SET",
+  "CLASSIC PETER GRIFFIN",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "NOG OPS",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "RECON EXPERT",
+  "OG · CHAPTER 1, SEASON 8 🔥",
+  "SUPERSONIC",
+  "WHAT ARE YOU BUYING? 👇",
+  "800",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 21",
+  " "
+ ]
+}

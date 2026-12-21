@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-21",
+ "dateLabel": "dec 21",
+ "offers": 229,
+ "picks": [
+  {
+   "key": "Family_Guy_Bundle",
+   "name": "Family Guy Bundle",
+   "kind": "bundle",
+   "final": 3800,
+   "regular": 7900,
+   "in": "2026-12-21",
+   "out": "2027-01-03",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 10,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "biggest bundle saving today 🔥",
+    "4,100 V-Bucks below regular 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Family Guy Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"inDate\": \"2026-12-21T"
+     ]
+    },
+    {
+     "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_314_Athena_Commando_M_Krampus",
+   "name": "Krampus",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-21",
+   "out": "2026-12-23",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 23 ⏰",
+    "og · chapter 1, season 7 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Krampus: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Krampus",
+      "\"inDate\": \"2026-12-21T"
+     ]
+    },
+    {
+     "text": "Krampus: in the shop until dec 23 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Krampus",
+      "\"outDate\": \"2026-12-23T"
+     ]
+    },
+    {
+     "text": "Krampus: og · chapter 1, season 7 🔥",
+     "source": "shop.json",
+     "match": [
+      "Krampus",
+      "Introduced in Chapter 1, Season 7."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_IslandDepth",
+   "name": "Classic Peter Griffin",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-21",
+   "out": "2027-01-03",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "family guy set"
+   ],
+   "claims": [
+    {
+     "text": "Classic Peter Griffin: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Classic Peter Griffin",
+      "\"inDate\": \"2026-12-21T"
+     ]
+    },
+    {
+     "text": "Classic Peter Griffin: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Classic Peter Griffin",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Classic Peter Griffin: family guy set",
+     "source": "shop.json",
+     "match": [
+      "Classic Peter Griffin",
+      "Family Guy"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_046_Athena_Commando_F_HolidaySweater",
+   "name": "Nog Ops",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-21",
+   "out": "2026-12-23",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "new in today's shop 🆕",
+    "in the shop until dec 23 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Nog Ops: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Nog Ops",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Nog Ops: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Nog Ops",
+      "\"inDate\": \"2026-12-21T"
+     ]
+    },
+    {
+     "text": "Nog Ops: in the shop until dec 23 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Nog Ops",
+      "\"outDate\": \"2026-12-23T"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_022_Athena_Commando_F",
+   "name": "Recon Expert",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-15",
+   "out": "2026-12-21",
+   "c1": "710094",
+   "c2": "4e006e",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Recon Expert: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Recon Expert",
+      "\"outDate\": \"2026-12-21T23:59:59"
+     ]
+    },
+    {
+     "text": "Recon Expert: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-21T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Recon Expert: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Recon Expert",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_385_Athena_Commando_M_PilotSkull",
+   "name": "Supersonic",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-15",
+   "out": "2026-12-21",
+   "c1": "710094",
+   "c2": "4e006e",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 8 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Supersonic: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Supersonic",
+      "\"outDate\": \"2026-12-21T23:59:59"
+     ]
+    },
+    {
+     "text": "Supersonic: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-21T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Supersonic: og · chapter 1, season 8 🔥",
+     "source": "shop.json",
+     "match": [
+      "Supersonic",
+      "Introduced in Chapter 1, Season 8."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Family_Guy_Bundle",
+  "CID_314_Athena_Commando_M_Krampus",
+  "Character_IslandDepth"
+ ],
+ "newCount": 62,
+ "music": {
+  "style": "chip",
+  "bpm": 128,
+  "hook": "arp",
+  "seed": 82760,
+  "card": 8,
+  "variant": "chip-a"
+ }
+}
