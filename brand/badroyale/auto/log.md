@@ -181,3 +181,4 @@ One line per run: date, run, what posted (time, networks) or why not.
 - 2026-12-20 SHOP: posted 6:25 PM CT Dec 19 on TikTok, Instagram, Facebook, YouTube (lead Tfue Bundle 2,400; music phonk-a)
 - 2026-12-20 DAY: tile Double XP removed (only past posts), new tile Stand with Doctor Doom or the Avengers; 12:30 news short on it (4 networks; cover chip cut off, fixed cover.py to shrink long chips); 4:30 Dec 26 Guess the Season Burnout/Ventura/Nog Ops (4 networks); queue full through Dec 26; Dec 19 all PUBLISHED incl. long; audio lab: chip-a 0.992 best active, old-voice 1.365, no EVOLVED
 - 2026-12-21 SHOP: posted 6:25 PM CT Dec 20 on TikTok, Instagram, Facebook, YouTube (lead Family Guy Bundle 3,800; music chip-a)
+- 2026-12-21 LONG: This Week's Item Shop Dec 15 - Dec 21 (Family Guy priciest, Bikini Bottom biggest gap, Triple Threat most items, 36 bundles, 27 OGs), 4:22, YouTube 3:00 PM CT, id 478371113, chapters relabeled (Day by day and Recap folded)

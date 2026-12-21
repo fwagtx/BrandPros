@@ -1,0 +1,1011 @@
+{
+ "duration": 261.7,
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "Family Guy Bundle",
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "MrBeast Bundle",
+    "Avengers: Doomsday Bundle",
+    "Dune: Part Three Bundle",
+    "Tfue Bundle"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: 3800 (listed 7900), in 2026-12-21 out 2027-01-03",
+   "source": "week.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"final\": 3800, \"regular\": 7900, \"in\": \"2026-12-21\", \"out\": \"2027-01-03\"",
+    "Classic Peter Griffin",
+    "Glenn Quagmire"
+   ]
+  },
+  {
+   "text": "Lois Griffin Bundle: 2000 (listed 2500), in 2026-12-21 out 2027-01-03",
+   "source": "week.json",
+   "match": [
+    "Lois Griffin Bundle",
+    "\"final\": 2000, \"regular\": 2500, \"in\": \"2026-12-21\", \"out\": \"2027-01-03\"",
+    "Lois Griffin"
+   ]
+  },
+  {
+   "text": "Family Guy and Lois Griffin bundles have the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "Family Guy Bundle",
+    "Lois Griffin Bundle",
+    "\"out\": \"2027-01-03\""
+   ]
+  },
+  {
+   "text": "Bikini Bottom Ice Spice & Patrick Star Bundle: 3400 (listed 8700), in 2026-12-15 out 2026-12-19",
+   "source": "week.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "\"final\": 3400, \"regular\": 8700, \"in\": \"2026-12-15\", \"out\": \"2026-12-19\"",
+    "Bikini Bottom Ice Spice"
+   ]
+  },
+  {
+   "text": "Bikini Bottom bundle has the highest listed price and biggest gap; SpongeBob SquarePants Bundle same in/out",
+   "source": "week.json",
+   "match": [
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "SpongeBob SquarePants Bundle",
+    "\"final\": 3000, \"regular\": 7800, \"in\": \"2026-12-15\", \"out\": \"2026-12-19\""
+   ]
+  },
+  {
+   "text": "Triple Threat Bundle: 2200 (listed 6400), in 2026-12-16 out 2026-12-18",
+   "source": "week.json",
+   "match": [
+    "Triple Threat Bundle",
+    "\"final\": 2200, \"regular\": 6400, \"in\": \"2026-12-16\", \"out\": \"2026-12-18\"",
+    "Triple Threat Sommerset",
+    "Triple Threat Reddysh",
+    "Triple Threat Moxie"
+   ]
+  },
+  {
+   "text": "Thunderbolts Bundle: 2800 (listed 5200), in 2026-12-15 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Thunderbolts Bundle",
+    "\"final\": 2800, \"regular\": 5200, \"in\": \"2026-12-15\", \"out\": \"2026-12-17\"",
+    "Winter Soldier (Pen & Ink)",
+    "White Widow (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "Ant-Man Bundle: 2100 (listed 2900), in 2026-12-15 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Ant-Man Bundle",
+    "\"final\": 2100, \"regular\": 2900, \"in\": \"2026-12-15\", \"out\": \"2026-12-17\"",
+    "Ant-Man"
+   ]
+  },
+  {
+   "text": "Loki Bundle: 2000 (listed 2800), in 2026-12-15 out 2026-12-17",
+   "source": "week.json",
+   "match": [
+    "Loki Bundle",
+    "\"final\": 2000, \"regular\": 2800, \"in\": \"2026-12-15\", \"out\": \"2026-12-17\"",
+    "Loki, God of Stories"
+   ]
+  },
+  {
+   "text": "David Beckham Bundle: 2400 (listed 5000), in 2026-12-16 out 2026-12-19",
+   "source": "week.json",
+   "match": [
+    "David Beckham Bundle",
+    "\"final\": 2400, \"regular\": 5000, \"in\": \"2026-12-16\", \"out\": \"2026-12-19\"",
+    "David Beckham",
+    "Club Owner David Beckham"
+   ]
+  },
+  {
+   "text": "Glimmer Bundle: 2400 (listed 3600), in 2026-12-16 out 2026-12-18",
+   "source": "week.json",
+   "match": [
+    "Glimmer Bundle",
+    "\"final\": 2400, \"regular\": 3600, \"in\": \"2026-12-16\", \"out\": \"2026-12-18\"",
+    "Glimmer"
+   ]
+  },
+  {
+   "text": "Girlies Squad Locker Bundle: 2600 (listed 4600), in 2026-12-16 out 2026-12-18",
+   "source": "week.json",
+   "match": [
+    "Girlies Squad Locker Bundle",
+    "\"final\": 2600, \"regular\": 4600, \"in\": \"2026-12-16\", \"out\": \"2026-12-18\"",
+    "Leelah"
+   ]
+  },
+  {
+   "text": "MrBeast Bundle: 1800 (listed 2800), in 2026-12-17 out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "MrBeast Bundle",
+    "\"final\": 1800, \"regular\": 2800, \"in\": \"2026-12-17\", \"out\": \"2026-12-21\"",
+    "MrBeast"
+   ]
+  },
+  {
+   "text": "MrBeast6000 Bundle: 2200 (listed 3100), in 2026-12-17 out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "MrBeast6000 Bundle",
+    "\"final\": 2200, \"regular\": 3100, \"in\": \"2026-12-17\", \"out\": \"2026-12-21\"",
+    "MrBeast6000"
+   ]
+  },
+  {
+   "text": "Nutcracker Bundle: 2800 (listed 5100), in 2026-12-17 out 2026-12-19",
+   "source": "week.json",
+   "match": [
+    "Nutcracker Bundle",
+    "\"final\": 2800, \"regular\": 5100, \"in\": \"2026-12-17\", \"out\": \"2026-12-19\"",
+    "Crackshot",
+    "Crackabella"
+   ]
+  },
+  {
+   "text": "Avengers: Doomsday Bundle: 2400 (listed 4600), in 2026-12-18 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Avengers: Doomsday Bundle",
+    "\"final\": 2400, \"regular\": 4600, \"in\": \"2026-12-18\", \"out\": \"2027-01-01\"",
+    "Doctor Doom (Avengers: Doomsday)",
+    "Cyclops (Avengers: Doomsday)"
+   ]
+  },
+  {
+   "text": "Tuff & Rudy Bundle: 1800 (listed 3400), in 2026-12-18 out 2026-12-24",
+   "source": "week.json",
+   "match": [
+    "Tuff & Rudy Bundle",
+    "\"final\": 1800, \"regular\": 3400, \"in\": \"2026-12-18\", \"out\": \"2026-12-24\"",
+    "Tuff",
+    "Rudy"
+   ]
+  },
+  {
+   "text": "Dune: Part Three Bundle: 2400 (listed 4300), in 2026-12-19 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Dune: Part Three Bundle",
+    "\"final\": 2400, \"regular\": 4300, \"in\": \"2026-12-19\", \"out\": \"2027-01-01\"",
+    "Chani (Dune 3)",
+    "Paul Atreides (Cloaked)"
+   ]
+  },
+  {
+   "text": "Snow Miku Bundle: 2200 (listed 3300), in 2026-12-19 out 2026-12-23",
+   "source": "week.json",
+   "match": [
+    "Snow Miku Bundle",
+    "\"final\": 2200, \"regular\": 3300, \"in\": \"2026-12-19\", \"out\": \"2026-12-23\"",
+    "Snow Miku"
+   ]
+  },
+  {
+   "text": "Tfue Bundle: 2400 (listed 4700), in 2026-12-20 out 2026-12-29",
+   "source": "week.json",
+   "match": [
+    "Tfue Bundle",
+    "\"final\": 2400, \"regular\": 4700, \"in\": \"2026-12-20\", \"out\": \"2026-12-29\"",
+    "Seafue",
+    "Tfue"
+   ]
+  },
+  {
+   "text": "Belles of Winter Bundle: 1800 (listed 3400), in 2026-12-20 out 2026-12-26",
+   "source": "week.json",
+   "match": [
+    "Belles of Winter Bundle",
+    "\"final\": 1800, \"regular\": 3400, \"in\": \"2026-12-20\", \"out\": \"2026-12-26\"",
+    "Fawna",
+    "Elfina"
+   ]
+  },
+  {
+   "text": "Krampus Bundle: 2200 (listed 4000), in 2026-12-21 out 2026-12-23",
+   "source": "week.json",
+   "match": [
+    "Krampus Bundle",
+    "\"final\": 2200, \"regular\": 4000, \"in\": \"2026-12-21\", \"out\": \"2026-12-23\"",
+    "Krampus"
+   ]
+  },
+  {
+   "text": "Nightmare Yule Bundle: 2100 (listed 3200), in 2026-12-21 out 2026-12-23",
+   "source": "week.json",
+   "match": [
+    "Nightmare Yule Bundle",
+    "\"final\": 2100, \"regular\": 3200, \"in\": \"2026-12-21\", \"out\": \"2026-12-23\"",
+    "Kane",
+    "Cutiepie"
+   ]
+  },
+  {
+   "text": "Bundled Up Bundle: 2000 (listed 2900), in 2026-12-21 out 2026-12-23",
+   "source": "week.json",
+   "match": [
+    "Bundled Up Bundle",
+    "\"final\": 2000, \"regular\": 2900, \"in\": \"2026-12-21\", \"out\": \"2026-12-23\"",
+    "Nog Ops",
+    "Yuletide Ranger"
+   ]
+  },
+  {
+   "text": "Boss Kōji Bundle: 1200 (listed 1800), in 2026-12-21 out 2026-12-22",
+   "source": "week.json",
+   "match": [
+    "Boss Kōji Bundle",
+    "\"final\": 1200, \"regular\": 1800, \"in\": \"2026-12-21\", \"out\": \"2026-12-22\"",
+    "Boss Kōji"
+   ]
+  },
+  {
+   "text": "Shining Sentinel Bundle: 1200 (listed 2000), in 2026-12-19 out 2026-12-20",
+   "source": "week.json",
+   "match": [
+    "Shining Sentinel Bundle",
+    "\"final\": 1200, \"regular\": 2000, \"in\": \"2026-12-19\", \"out\": \"2026-12-20\"",
+    "Iridia Vayne"
+   ]
+  },
+  {
+   "text": "Champion Cate Meowdy Bundle: 1400 (listed 2000), in 2026-12-16 out 2026-12-22",
+   "source": "week.json",
+   "match": [
+    "Champion Cate Meowdy Bundle",
+    "\"final\": 1400, \"regular\": 2000, \"in\": \"2026-12-16\", \"out\": \"2026-12-22\"",
+    "Champion Cate Meowdy"
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-Fishstick Bundle: 1400 (listed 2200), in 2026-12-20 out 2026-12-22",
+   "source": "week.json",
+   "match": [
+    "Fa-la-la-la-Fishstick Bundle",
+    "\"final\": 1400, \"regular\": 2200, \"in\": \"2026-12-20\", \"out\": \"2026-12-22\"",
+    "Fa-La-La-La-Fishstick"
+   ]
+  },
+  {
+   "text": "Busiest in-date ['2026-12-21'] (7); sum of finals 75300",
+   "source": "week.json",
+   "match": [
+    "Boss Kōji Bundle",
+    "Bundled Up Bundle",
+    "Family Guy Bundle",
+    "Krampus Bundle",
+    "Lois Griffin Bundle",
+    "Nightmare Yule Bundle",
+    "Reina Bundle"
+   ]
+  },
+  {
+   "text": "36 bundles with an in date 2026-12-15..2026-12-21",
+   "source": "week.json",
+   "match": [
+    "Ant-Man Bundle",
+    "Avengers: Doomsday Bundle",
+    "Belles of Winter Bundle",
+    "Bikini Bottom Ice Spice & Patrick Star Bundle",
+    "Boss Kōji Bundle",
+    "Bundled Up Bundle",
+    "Champion Cate Meowdy Bundle",
+    "David Beckham Bundle",
+    "Dune: Part Three Bundle",
+    "Fa-la-la-la-Fishstick Bundle",
+    "Family Guy Bundle",
+    "Flakey the Snowbird Bundle",
+    "Girlies Squad Locker Bundle",
+    "Glimmer Bundle",
+    "Grumble Gang Bundle",
+    "Guffmas Tree Bundle",
+    "I'm Not Okay (I Promise) Bundle",
+    "Kinetic Knight Bundle",
+    "Krampus Bundle",
+    "Lois Griffin Bundle",
+    "Loki Bundle",
+    "MrBeast Bundle",
+    "MrBeast6000 Bundle",
+    "Nightmare Yule Bundle",
+    "Nutcracker Bundle",
+    "Reina Bundle",
+    "Shining Sentinel Bundle",
+    "Snow Miku Bundle",
+    "SpongeBob SquarePants Bundle",
+    "Tfue Bundle",
+    "Thunder Bundle",
+    "Thunderbolts Bundle",
+    "Tiger's Eye Bundle",
+    "Triple Threat Bundle",
+    "Tuff & Rudy Bundle",
+    "Twinkle Team Bundle"
+   ]
+  },
+  {
+   "text": "Recon Expert: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Recon Expert\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yuletide Ranger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Nog Ops: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Nog Ops\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Crackshot: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Crackshot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Alpine Ace (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Alpine Ace (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (USA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (USA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CAN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CAN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (FRA): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (FRA)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (GER): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (GER)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (CHN): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (CHN)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Mogul Master (KOR): Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Mogul Master (KOR)\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Scarlet Defender: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Scarlet Defender\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Liteshow: Introduced in Chapter 1, Season 4.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Liteshow\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 4.\""
+   ]
+  },
+  {
+   "text": "Magnus: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Magnus\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Yee-Haw!: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yee-Haw!\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Riot: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Riot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Insight: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Insight\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Glimmer: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Glimmer\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Crackabella: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Crackabella\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Grimbles: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Grimbles\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Krampus: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Krampus\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Jaeger: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Jaeger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Fyra: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Fyra\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Supersonic: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Supersonic\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Birdie: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Birdie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Doggo: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Doggo\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Plastic Patroller: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Plastic Patroller\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Toy Trooper: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Toy Trooper\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bigfoot: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bigfoot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Crystal: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Crystal\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Frontier: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Frontier\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Knockout: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Knockout\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Grumble Gang Bundle out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "Grumble Gang Bundle",
+    "\"out\": \"2026-12-21\""
+   ]
+  },
+  {
+   "text": "Kinetic Knight Bundle out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "Kinetic Knight Bundle",
+    "\"out\": \"2026-12-21\""
+   ]
+  },
+  {
+   "text": "MrBeast Bundle out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "MrBeast Bundle",
+    "\"out\": \"2026-12-21\""
+   ]
+  },
+  {
+   "text": "MrBeast6000 Bundle out 2026-12-21",
+   "source": "week.json",
+   "match": [
+    "MrBeast6000 Bundle",
+    "\"out\": \"2026-12-21\""
+   ]
+  },
+  {
+   "text": "Grumble Gang has Doggo; Kinetic Knight has Core Knight Talus",
+   "source": "week.json",
+   "match": [
+    "Grumble Gang Bundle",
+    "Doggo",
+    "Kinetic Knight Bundle",
+    "Core Knight Talus"
+   ]
+  }
+ ],
+ "text": [
+  "DEC 15 - DEC 21 / THIS WEEK'S / ITEM SHOP",
+  "PRICIEST / FAMILY GUY / 3,800 V-BUCKS",
+  "PRICIEST BUNDLE",
+  "FAMILY GUY · 3,800 V-BUCKS",
+  "CLASSIC PETER GRIFFIN",
+  "GLENN QUAGMIRE",
+  "LOIS GRIFFIN · 2,000 V-BUCKS",
+  "LOIS GRIFFIN",
+  "BIGGEST GAP / BIKINI BOTTOM / 5,300 UNDER",
+  "BIGGEST GAP",
+  "ICE SPICE + PATRICK · 3,400",
+  "BIKINI BOTTOM ICE SPICE",
+  "TRIPLE THREAT · 2,200 V-BUCKS",
+  "TRIPLE THREAT SOMMERSET",
+  "TRIPLE THREAT REDDYSH",
+  "TRIPLE THREAT MOXIE",
+  "MOST ITEMS",
+  "DAY BY DAY / THE WEEK'S / BIG DROPS",
+  "DAY BY DAY",
+  "THUNDERBOLTS · 2,800 V-BUCKS",
+  "WINTER SOLDIER (PEN & INK)",
+  "WHITE WIDOW (PEN & INK)",
+  "ANT-MAN · 2,100 V-BUCKS",
+  "ANT-MAN",
+  "LOKI · 2,000 V-BUCKS",
+  "LOKI, GOD OF STORIES",
+  "DAVID BECKHAM · 2,400 V-BUCKS",
+  "DAVID BECKHAM",
+  "CLUB OWNER DAVID BECKHAM",
+  "GLIMMER · 2,400 V-BUCKS",
+  "GLIMMER",
+  "GIRLIES SQUAD LOCKER · 2,600",
+  "LEELAH",
+  "MRBEAST · 1,800 V-BUCKS",
+  "MRBEAST",
+  "MRBEAST6000 · 2,200 V-BUCKS",
+  "MRBEAST6000",
+  "NUTCRACKER · 2,800 V-BUCKS",
+  "CRACKSHOT",
+  "CRACKABELLA",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "AVENGERS: DOOMSDAY · 2,400 V-BUCKS",
+  "DOCTOR DOOM (AVENGERS: DOOMSDAY)",
+  "CYCLOPS (AVENGERS: DOOMSDAY)",
+  "DECEMBER 18TH",
+  "TUFF + RUDY · 1,800 V-BUCKS",
+  "TUFF",
+  "RUDY",
+  "DUNE: PART THREE · 2,400 V-BUCKS",
+  "CHANI (DUNE 3)",
+  "PAUL ATREIDES (CLOAKED)",
+  "DECEMBER 19TH",
+  "SNOW MIKU · 2,200 V-BUCKS",
+  "SNOW MIKU",
+  "TFUE · 2,400 V-BUCKS",
+  "SEAFUE",
+  "TFUE",
+  "DECEMBER 20TH",
+  "BELLES OF WINTER · 1,800 V-BUCKS",
+  "FAWNA",
+  "ELFINA",
+  "KRAMPUS · 2,200 V-BUCKS",
+  "KRAMPUS",
+  "DECEMBER 21ST",
+  "NIGHTMARE YULE · 2,100 V-BUCKS",
+  "KANE",
+  "CUTIEPIE",
+  "BUNDLED UP · 2,000 V-BUCKS",
+  "NOG OPS",
+  "YULETIDE RANGER",
+  "BUDGET PICKS / 1,400 V-BUCKS / OR LESS",
+  "BUDGET PICKS",
+  "BOSS KŌJI · 1,200 V-BUCKS",
+  "BOSS KŌJI",
+  "SHINING SENTINEL · 1,200 V-BUCKS",
+  "IRIDIA VAYNE",
+  "CHAMPION CATE MEOWDY · 1,400",
+  "CHAMPION CATE MEOWDY",
+  "FA-LA-LA-LA-FISHSTICK · 1,400",
+  "FA-LA-LA-LA-FISHSTICK",
+  "BY THE NUMBERS / THE WEEK / IN NUMBERS",
+  "BY THE NUMBERS",
+  "36 / NEW BUNDLES THIS WEEK",
+  "OG CHECK / CHAPTER 1 / RETURNS",
+  "OG CHECK",
+  "CHAPTER 1 OGS THIS WEEK",
+  "RECON EXPERT",
+  "ALPINE ACE",
+  "MOGUL MASTER",
+  "SCARLET DEFENDER",
+  "LITESHOW",
+  "MAGNUS",
+  "INSIGHT",
+  "RIOT",
+  "YEE-HAW!",
+  "FYRA",
+  "GRIMBLES",
+  "JAEGER",
+  "BIRDIE",
+  "SUPERSONIC",
+  "BIGFOOT",
+  "DOGGO",
+  "PLASTIC PATROLLER",
+  "TOY TROOPER",
+  "CRYSTAL",
+  "FRONTIER",
+  "KNOCKOUT",
+  "LAST DAY / IN THE SHOP / UNTIL DEC 21",
+  "LAST DAY",
+  "UNTIL DEC 21",
+  "CORE KNIGHT TALUS",
+  "QUICK RECAP / FAMILY GUY · SPONGEBOB / MRBEAST · DUNE",
+  "RECAP",
+  "THIS IS THIS WEEK'S FORTNITE ITEM",
+  "SHOP!",
+  "FAMILY GUY,",
+  "SPONGEBOB,",
+  "MRBEAST,",
+  "DOCTOR DOOM,",
+  "DUNE AND TFUE,",
+  "ALL IN ONE WEEK.",
+  "SEVEN DAYS OF THE SHOP,",
+  "FROM DECEMBER 15TH TO DECEMBER 21ST,",
+  "WITH EVERY PRICE,",
+  "STRAIGHT FROM EPIC'S OWN ITEM SHOP",
+  "DATA.",
+  "LET'S GET INTO IT!",
+  "FIRST,",
+  "THE PRICIEST NEW BUNDLE OF THE",
+  "WEEK.",
+  "THE FAMILY GUY BUNDLE,",
+  "WITH CLASSIC PETER GRIFFIN AND GLENN",
+  "QUAGMIRE.",
+  "10 ITEMS FOR 3,800 V-BUCKS,",
+  "LISTED AT 7,900.",
+  "IT DROPPED TODAY,",
+  "NEXT TO THE LOIS GRIFFIN BUNDLE",
+  "FOR 2,000.",
+  "BOTH ARE IN THE SHOP UNTIL",
+  "JANUARY 3RD,",
+  "THE LONGEST OF ANYTHING NEW THIS",
+  "THE BIGGEST LISTED PRICE OF THE",
+  "WEEK WENT TO BIKINI BOTTOM.",
+  "THE BIKINI BOTTOM ICE SPICE AND",
+  "PATRICK STAR BUNDLE.",
+  "LISTED AT 8,700 V-BUCKS,",
+  "IT WAS 3,400.",
+  "THAT'S 5,300 UNDER THE LISTED PRICE,",
+  "THE BIGGEST GAP OF THE WEEK.",
+  "THE SPONGEBOB SQUAREPANTS BUNDLE CAME OUT",
+  "THE SAME DAY,",
+  "FOR 3,000.",
+  "BOTH WENT LIVE ON DECEMBER 15TH,",
+  "AND BOTH WERE IN THE SHOP",
+  "UNTIL DECEMBER 19TH.",
+  "THE MOST ITEMS IN ONE NEW",
+  "BUNDLE:",
+  "13,",
+  "IN THE TRIPLE THREAT BUNDLE,",
+  "WITH TRIPLE THREAT SOMMERSET,",
+  "TRIPLE THREAT REDDYSH AND TRIPLE THREAT",
+  "MOXIE,",
+  "FOR 2,200,",
+  "LISTED AT 6,400.",
+  "NOW THE REST OF THE BIG",
+  "ONES,",
+  "DAY BY DAY.",
+  "ON DECEMBER 15TH,",
+  "MARVEL:",
+  "THE THUNDERBOLTS BUNDLE FOR 2,800,",
+  "LISTED AT 5,200,",
+  "THE ANT-MAN BUNDLE FOR 2,100,",
+  "AND THE LOKI BUNDLE FOR 2,000.",
+  "ON DECEMBER 16TH,",
+  "THE DAVID BECKHAM BUNDLE,",
+  "WITH DAVID BECKHAM AND CLUB OWNER",
+  "DAVID BECKHAM,",
+  "FOR 2,400.",
+  "PLUS THE GLIMMER BUNDLE FOR 2,400,",
+  "AND THE GIRLIES SQUAD LOCKER BUNDLE",
+  "FOR 2,600.",
+  "ON DECEMBER 17TH,",
+  "THE MRBEAST BUNDLE FOR 1,800 AND",
+  "THE MRBEAST6000 BUNDLE FOR 2,200.",
+  "AND THE NUTCRACKER BUNDLE,",
+  "WITH CRACKSHOT AND CRACKABELLA,",
+  "FOR 2,800.",
+  "IF YOU'RE GRABBING ANY OF THESE,",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "ON DECEMBER 18TH,",
+  "THE AVENGERS:",
+  "DOOMSDAY BUNDLE,",
+  "WITH DOCTOR DOOM AND CYCLOPS,",
+  "FOR 2,400,",
+  "LISTED AT 4,600.",
+  "IT'S IN THE SHOP UNTIL JANUARY",
+  "1ST.",
+  "SAME DAY,",
+  "THE TUFF AND RUDY BUNDLE FOR",
+  "1,800.",
+  "ON DECEMBER 19TH,",
+  "THE DUNE:",
+  "PART THREE BUNDLE,",
+  "WITH CHANI AND PAUL ATREIDES,",
+  "LISTED AT 4,300,",
+  "ALSO UNTIL JANUARY 1ST.",
+  "AND THE SNOW MIKU BUNDLE FOR",
+  "2,200.",
+  "ON DECEMBER 20TH,",
+  "THE TFUE BUNDLE,",
+  "WITH SEAFUE AND TFUE,",
+  "LISTED AT 4,700,",
+  "UNTIL DECEMBER 29TH.",
+  "AND THE BELLES OF WINTER BUNDLE,",
+  "WITH FAWNA AND ELFINA,",
+  "FOR 1,800.",
+  "AND TODAY,",
+  "NEXT TO FAMILY GUY:",
+  "THE KRAMPUS BUNDLE FOR 2,200,",
+  "THE NIGHTMARE YULE BUNDLE,",
+  "WITH KANE AND CUTIEPIE,",
+  "FOR 2,100,",
+  "AND THE BUNDLED UP BUNDLE,",
+  "WITH NOG OPS AND YULETIDE RANGER,",
+  "ON A BUDGET?",
+  "THESE WERE THE CHEAPEST NEW BUNDLES",
+  "OF THE WEEK.",
+  "TWO TIED FOR THE CHEAPEST AT",
+  "1,200 V-BUCKS:",
+  "THE BOSS KŌJI BUNDLE,",
+  "LISTED AT 1,800,",
+  "AND THE SHINING SENTINEL BUNDLE WITH",
+  "IRIDIA VAYNE,",
+  "LISTED AT 2,000.",
+  "THEN TWO AT 1,400:",
+  "THE CHAMPION CATE MEOWDY BUNDLE,",
+  "AND THE FA-LA-LA-LA-FISHSTICK BUNDLE.",
+  "A FEW MORE NUMBERS FROM THE",
+  "THE BUSIEST DAY WAS TODAY,",
+  "DECEMBER 21ST,",
+  "WITH 7 NEW BUNDLES.",
+  "BUYING EVERY NEW BUNDLE ONCE WOULD",
+  "COST 75,300 V-BUCKS.",
+  "THAT'S ABOUT 2,100 A BUNDLE ON",
+  "AVERAGE.",
+  "ADD IT ALL UP,",
+  "AND 36 NEW BUNDLES WENT LIVE",
+  "THIS WEEK.",
+  "NOW,",
+  "THE OG CHECK.",
+  "27 DIFFERENT CHAPTER 1 OUTFITS WERE",
+  "IN THE SHOP THIS WEEK.",
+  "FROM CHAPTER 1,",
+  "SEASON 1:",
+  "CRACKSHOT,",
+  "NOG OPS,",
+  "RECON EXPERT AND YULETIDE RANGER.",
+  "FROM SEASON 2,",
+  "ALPINE ACE AND MOGUL MASTER,",
+  "WITH ALL SIX COUNTRY STYLES EACH.",
+  "SCARLET DEFENDER,",
+  "FROM SEASON 3.",
+  "LITESHOW,",
+  "FROM SEASON 4.",
+  "MAGNUS,",
+  "FROM SEASON 5.",
+  "AND INSIGHT,",
+  "RIOT AND YEE-HAW!,",
+  "FROM SEASON 6.",
+  "SIX FROM SEASON 7:",
+  "CRACKABELLA,",
+  "FYRA,",
+  "GLIMMER,",
+  "GRIMBLES,",
+  "JAEGER AND KRAMPUS.",
+  "BIRDIE AND SUPERSONIC,",
+  "FROM SEASON 8.",
+  "BIGFOOT,",
+  "DOGGO,",
+  "PLASTIC PATROLLER AND TOY TROOPER,",
+  "FROM SEASON 9.",
+  "AND FROM SEASON X:",
+  "CRYSTAL,",
+  "FRONTIER AND KNOCKOUT.",
+  "RECON EXPERT,",
+  "BIRDIE,",
+  "SUPERSONIC AND CRYSTAL WERE IN THE",
+  "SHOP ALL SEVEN DAYS.",
+  "LAST THING:",
+  "A FEW OF THIS WEEK'S BUNDLES",
+  "ARE IN THE SHOP ONLY UNTIL",
+  "TODAY.",
+  "BOTH MRBEAST BUNDLES,",
+  "THE GRUMBLE GANG BUNDLE WITH DOGGO,",
+  "AND THE KINETIC KNIGHT BUNDLE WITH",
+  "CORE KNIGHT TALUS.",
+  "QUICK RECAP.",
+  "PRICIEST:",
+  "AT 3,800.",
+  "BIGGEST GAP:",
+  "BIKINI BOTTOM.",
+  "MOST ITEMS:",
+  "TRIPLE THREAT,",
+  "WITH 13.",
+  "36 NEW BUNDLES IN SEVEN DAYS,",
+  "AND 27 CHAPTER 1 OGS IN",
+  "THE SHOP.",
+  "WHICH BUNDLE DID YOU GRAB THIS",
+  "WEEK?",
+  "TELL ME IN THE COMMENTS!",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}

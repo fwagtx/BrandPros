@@ -1,0 +1,432 @@
+{
+  "video": "badroyale-2026-12-21-week-item-shop.mp4",
+  "checked_utc": "2026-12-21T11:41:27Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "75/75 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Hook names are bundles with an in-date this week",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Family Guy Bundle: 3800 (listed 7900), in 2026-12-21 out 2027-01-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Lois Griffin Bundle: 2000 (listed 2500), in 2026-12-21 out 2027-01-03",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Family Guy and Lois Griffin bundles have the latest out date of the week's new bundles",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Bikini Bottom Ice Spice & Patrick Star Bundle: 3400 (listed 8700), in 2026-12-15 out 2026-12-19",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Bikini Bottom bundle has the highest listed price and biggest gap; SpongeBob SquarePants Bundle same in/out",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Triple Threat Bundle: 2200 (listed 6400), in 2026-12-16 out 2026-12-18",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Thunderbolts Bundle: 2800 (listed 5200), in 2026-12-15 out 2026-12-17",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Ant-Man Bundle: 2100 (listed 2900), in 2026-12-15 out 2026-12-17",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Loki Bundle: 2000 (listed 2800), in 2026-12-15 out 2026-12-17",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "David Beckham Bundle: 2400 (listed 5000), in 2026-12-16 out 2026-12-19",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Glimmer Bundle: 2400 (listed 3600), in 2026-12-16 out 2026-12-18",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Girlies Squad Locker Bundle: 2600 (listed 4600), in 2026-12-16 out 2026-12-18",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "MrBeast Bundle: 1800 (listed 2800), in 2026-12-17 out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "MrBeast6000 Bundle: 2200 (listed 3100), in 2026-12-17 out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Nutcracker Bundle: 2800 (listed 5100), in 2026-12-17 out 2026-12-19",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Avengers: Doomsday Bundle: 2400 (listed 4600), in 2026-12-18 out 2027-01-01",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Tuff & Rudy Bundle: 1800 (listed 3400), in 2026-12-18 out 2026-12-24",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Dune: Part Three Bundle: 2400 (listed 4300), in 2026-12-19 out 2027-01-01",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Snow Miku Bundle: 2200 (listed 3300), in 2026-12-19 out 2026-12-23",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Tfue Bundle: 2400 (listed 4700), in 2026-12-20 out 2026-12-29",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Belles of Winter Bundle: 1800 (listed 3400), in 2026-12-20 out 2026-12-26",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Krampus Bundle: 2200 (listed 4000), in 2026-12-21 out 2026-12-23",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Nightmare Yule Bundle: 2100 (listed 3200), in 2026-12-21 out 2026-12-23",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Bundled Up Bundle: 2000 (listed 2900), in 2026-12-21 out 2026-12-23",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Boss Kōji Bundle: 1200 (listed 1800), in 2026-12-21 out 2026-12-22",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Shining Sentinel Bundle: 1200 (listed 2000), in 2026-12-19 out 2026-12-20",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Champion Cate Meowdy Bundle: 1400 (listed 2000), in 2026-12-16 out 2026-12-22",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Fa-la-la-la-Fishstick Bundle: 1400 (listed 2200), in 2026-12-20 out 2026-12-22",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Busiest in-date ['2026-12-21'] (7); sum of finals 75300",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "36 bundles with an in date 2026-12-15..2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Recon Expert: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Yuletide Ranger: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Nog Ops: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Crackshot: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace: Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (USA): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (CAN): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (FRA): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (GER): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (CHN): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Alpine Ace (KOR): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master: Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (USA): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (CAN): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (FRA): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (GER): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (CHN): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Mogul Master (KOR): Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Scarlet Defender: Introduced in Chapter 1, Season 3.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Liteshow: Introduced in Chapter 1, Season 4.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Magnus: Introduced in Chapter 1, Season 5.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Yee-Haw!: Introduced in Chapter 1, Season 6.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Riot: Introduced in Chapter 1, Season 6.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Insight: Introduced in Chapter 1, Season 6.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Glimmer: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Crackabella: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Grimbles: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Krampus: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Jaeger: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Fyra: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Supersonic: Introduced in Chapter 1, Season 8.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Birdie: Introduced in Chapter 1, Season 8.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Doggo: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Plastic Patroller: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Toy Trooper: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Bigfoot: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Crystal: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Frontier: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Knockout: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Grumble Gang Bundle out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Kinetic Knight Bundle out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "MrBeast Bundle out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "MrBeast6000 Bundle out 2026-12-21",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Grumble Gang has Doggo; Kinetic Knight has Core Knight Talus",
+          "result": "PASS",
+          "why": "matched in week.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "62 distinct words checked; code written as BAD in all 3 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.7 LUFS, true peak -1.3 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 261.2s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Week item shop Dec 15-21, 4:22: hook title, priciest Family Guy 3,800 (+ Lois Griffin, until Jan 3), biggest gap Bikini Bottom (5,300 under) + SpongeBob bundle, most items Triple Threat (13), day by day with real art and prices, code ask mid and end, budget picks, numbers (36 bundles, busiest Dec 21), 27 Chapter 1 OGs from Epic data, last day MrBeast/Grumble Gang/Kinetic Knight, recap, sign-off. Thumbnail readable, faces not covered. Audio -13.7 LUFS, peak -1.3 dB.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop"
+}
