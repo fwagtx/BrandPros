@@ -1686,5 +1686,35 @@
   ],
   "post_id": 477223489,
   "uuid": "-7946205960521825271"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-21",
+  "at": "2026-12-20T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 21 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "late",
+  "hook": "stat",
+  "music": "bounce",
+  "items": [
+   "Padre de familia",
+   "Experta en reconocimiento",
+   "Viaje",
+   "Guarda navideño",
+   "Pico de caramelo",
+   "Eladia",
+   "Pequeño ayudante de Krampus",
+   "Birdie",
+   "Crystal"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 477704190,
+  "uuid": "1626053886824566038"
  }
 ]

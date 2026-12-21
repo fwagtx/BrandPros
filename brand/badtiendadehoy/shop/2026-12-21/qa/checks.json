@@ -1,0 +1,104 @@
+{
+ "D": "2026-12-21",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "name": "late",
+  "experiment": "E4-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 5,
+   "said": "¡Pico de caramelo! Del capítulo uno… mil quinientas.",
+   "heard": "Pico de Caramelo, del capítulo 1. 1.500.",
+   "match": 0.62
+  },
+  "size_mb": 14.2
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cuatro mil cien monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 4.100 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Padre de familia… ¡de siete mil novecientas a tres mil ochocientas! Una locura.",
+   "heard": "Y el lote de padre de familia de 7.900 a 3.800 ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "¡Experta en reconocimiento! Un clásico… y se va hoy.",
+   "heard": "Experte en reconocimiento. Un clásico y se va hoy.",
+   "match": 0.89
+  },
+  {
+   "i": 3,
+   "said": "Viaje, otro clásico… y se va hoy.",
+   "heard": "Viaje otro clásico y se va hoy",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Y acaba de llegar Guarda navideño… ochocientas.",
+   "heard": "¡Y acaba de llegar Guarda Navideño 800!",
+   "match": 0.86
+  },
+  {
+   "i": 5,
+   "said": "¡Pico de caramelo! Del capítulo uno… mil quinientas.",
+   "heard": "Pico de Caramelo, del capítulo 1. 1.500.",
+   "match": 0.62
+  },
+  {
+   "i": 6,
+   "said": "Eladia, del capítulo seis… y se va hoy.",
+   "heard": "¡El área del capítulo seis! ¡Y se va hoy!",
+   "match": 0.82
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Pequeño ayudante de Krampus… mil doscientas.",
+   "heard": "Y acaba de llegar pequeño ayudante de Krampus, 1.200!",
+   "match": 0.8
+  },
+  {
+   "i": 8,
+   "said": "Birdie… de los clásicos, a ochocientas.",
+   "heard": "Verdi, de los clásicos, a ochocientas.",
+   "match": 0.83
+  },
+  {
+   "i": 9,
+   "said": "¡Crystal! Un clásico… y se va hoy.",
+   "heard": "¡Festal! ¡Un clásico! ¡Y se va hoy!",
+   "match": 0.86
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune B, A, D, le das a aceptar y listo.  Nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}
