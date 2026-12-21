@@ -1,0 +1,334 @@
+{
+ "note": "Outfits in the Item Shop 2026-12-15..2026-12-21 (shop/archive) whose Epic cosmetics data says 'Introduced in Chapter 1'.",
+ "outfits": [
+  {
+   "name": "Recon Expert",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Yuletide Ranger",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Nog Ops",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Crackshot",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "name": "Alpine Ace",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (USA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (CAN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (FRA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (GER)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (CHN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Alpine Ace (KOR)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (USA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (CAN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (FRA)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (GER)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (CHN)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Mogul Master (KOR)",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  },
+  {
+   "name": "Scarlet Defender",
+   "introduction": "Introduced in Chapter 1, Season 3.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ]
+  },
+  {
+   "name": "Liteshow",
+   "introduction": "Introduced in Chapter 1, Season 4.",
+   "shop_days": [
+    "2026-12-19",
+    "2026-12-20"
+   ]
+  },
+  {
+   "name": "Magnus",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
+   "name": "Yee-Haw!",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ]
+  },
+  {
+   "name": "Riot",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-16",
+    "2026-12-17"
+   ]
+  },
+  {
+   "name": "Insight",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-20"
+   ]
+  },
+  {
+   "name": "Glimmer",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
+   "name": "Crackabella",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "name": "Grimbles",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Krampus",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Jaeger",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
+   "name": "Fyra",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
+   "name": "Supersonic",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Birdie",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Doggo",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Plastic Patroller",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "name": "Toy Trooper",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-18",
+    "2026-12-19"
+   ]
+  },
+  {
+   "name": "Bigfoot",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "name": "Crystal",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ]
+  },
+  {
+   "name": "Frontier",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "name": "Knockout",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-19"
+   ]
+  }
+ ]
+}
