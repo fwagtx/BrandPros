@@ -1,0 +1,59 @@
+{
+ "duration": 16.9,
+ "caption": "#EpicPartner New in Fortnite's in-game news 📰 Open Four Presents for Snaffle",
+ "claims": [
+  {
+   "text": "In-game news tile: Open Four Presents for Snaffle",
+   "source": "news.json",
+   "match": [
+    "Open Four Presents for Snaffle"
+   ]
+  },
+  {
+   "text": "The tile says: 'Tis the season for Snaffle!",
+   "source": "news.json",
+   "match": [
+    "'Tis the season for Snaffle!"
+   ]
+  },
+  {
+   "text": "The tile says: Open four presents in the Winterfest cabin to unlock the Snaffle Outfit.",
+   "source": "news.json",
+   "match": [
+    "Open four presents in the Winterfest cabin to unlock the Snaffle Outfit."
+   ]
+  }
+ ],
+ "text": [
+  "NEW IN FORTNITE / OPEN FOUR PRESENTS FOR SNAFFLE",
+  "'TIS THE SEASON FOR SNAFFLE!",
+  "OPEN FOUR PRESENTS IN THE WINTERFEST CABIN TO UNLOCK THE SNAFFLE OUTFIT.",
+  "JUST ADDED / IN FORTNITE",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "FORTNITE JUST PUT",
+  "THIS IN THE",
+  "IN-GAME NEWS!",
+  "OPEN FOUR PRESENTS",
+  "FOR SNAFFLE.",
+  "'TIS THE SEASON",
+  "FOR SNAFFLE!",
+  "IN THE WINTERFEST",
+  "CABIN TO UNLOCK",
+  "THE SNAFFLE OUTFIT.",
+  "WHAT DO YOU",
+  "THINK?",
+  "TELL ME IN",
+  "THE COMMENTS.",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
