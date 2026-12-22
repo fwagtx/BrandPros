@@ -1,0 +1,243 @@
+{
+ "duration": 36.77,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 22): HappyHappyGal's Locker for 2,600 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "242 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 242"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: 2600 V-Bucks, regular 4700",
+   "source": "shop.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4700"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"inDate\": \"2026-12-22T"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: 2,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"regularPrice\": 4700",
+    "\"finalPrice\": 2600"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: in the shop until dec 24 ⏰",
+   "source": "shop.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"outDate\": \"2026-12-24T"
+   ]
+  },
+  {
+   "text": "Holiday Kim K: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Holiday Kim K",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Holiday Kim K: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Holiday Kim K",
+    "\"inDate\": \"2026-12-22T"
+   ]
+  },
+  {
+   "text": "Holiday Kim K: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Holiday Kim K",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Aniyah: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Aniyah",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Aniyah: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Aniyah",
+    "\"inDate\": \"2026-12-22T"
+   ]
+  },
+  {
+   "text": "Aniyah: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Aniyah",
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ]
+  },
+  {
+   "text": "Aniyah: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Family Guy Bundle: 3800 V-Bucks, regular 7900",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 7900"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: added dec 21 🆕",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"inDate\": \"2026-12-21T"
+   ]
+  },
+  {
+   "text": "Grimbles: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Grimbles",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Grimbles: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Grimbles",
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ]
+  },
+  {
+   "text": "Grimbles: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Grimbles: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Grimbles",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "Blinky: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Blinky",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Blinky: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Blinky",
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ]
+  },
+  {
+   "text": "Blinky: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-22T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Blinky: from chapter 2, season 5",
+   "source": "shop.json",
+   "match": [
+    "Blinky",
+    "Introduced in Chapter 2, Season 5."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,600",
+  "1,800",
+  "1,500",
+  "242 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,100 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL DEC 24 ⏰",
+  "HAPPYHAPPYGAL'S LOCKER",
+  "BRAND NEW THIS SEASON ✨",
+  "HOLIDAY KIM K",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "ANIYAH",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "4,100 V-BUCKS BELOW REGULAR 🔥",
+  "ADDED DEC 21 🆕",
+  "FAMILY GUY",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "GRIMBLES",
+  "FROM CHAPTER 2, SEASON 5",
+  "BLINKY",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,800",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 22",
+  " "
+ ]
+}

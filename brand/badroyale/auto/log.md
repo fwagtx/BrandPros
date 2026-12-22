@@ -183,3 +183,4 @@ One line per run: date, run, what posted (time, networks) or why not.
 - 2026-12-21 SHOP: posted 6:25 PM CT Dec 20 on TikTok, Instagram, Facebook, YouTube (lead Family Guy Bundle 3,800; music chip-a)
 - 2026-12-21 LONG: This Week's Item Shop Dec 15 - Dec 21 (Family Guy priciest, Bikini Bottom biggest gap, Triple Threat most items, 36 bundles, 27 OGs), 4:22, YouTube 3:00 PM CT, id 478371113, chapters relabeled (Day by day and Recap folded)
 - 2026-12-21 DAY: tiles Stand with Doom and Drake removed (only past posts), new Snaffle and More Sprite Dust tiles; 12:30 news short Open Four Presents for Snaffle (4 networks); 4:30 Dec 27 Where Is Last Point (4 networks); queue full through Dec 27; Dec 20 all PUBLISHED; audio lab: house-a 0.983 best active (chip-a 0.969 after Dec 18), old-voice 1.38, no EVOLVED
+- 2026-12-22 SHOP: posted 6:25 PM CT Dec 21 on TikTok, Instagram, Facebook, YouTube (lead HappyHappyGal's Locker Bundle 2,600; music house-a)

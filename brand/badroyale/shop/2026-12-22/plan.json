@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-22",
+ "dateLabel": "dec 22",
+ "offers": 242,
+ "picks": [
+  {
+   "key": "HappyHappyGals_Locker_Bundle",
+   "name": "HappyHappyGal's Locker Bundle",
+   "kind": "bundle",
+   "final": 2600,
+   "regular": 4700,
+   "in": "2026-12-22",
+   "out": "2026-12-24",
+   "c1": "e2aa55",
+   "c2": "ba350d",
+   "count": 6,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "2,100 V-Bucks below regular 🔥",
+    "in the shop until dec 24 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "HappyHappyGal's Locker Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "HappyHappyGal's Locker Bundle",
+      "\"inDate\": \"2026-12-22T"
+     ]
+    },
+    {
+     "text": "HappyHappyGal's Locker Bundle: 2,100 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "HappyHappyGal's Locker Bundle",
+      "\"regularPrice\": 4700",
+      "\"finalPrice\": 2600"
+     ]
+    },
+    {
+     "text": "HappyHappyGal's Locker Bundle: in the shop until dec 24 ⏰",
+     "source": "shop.json",
+     "match": [
+      "HappyHappyGal's Locker Bundle",
+      "\"outDate\": \"2026-12-24T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_HaikuHeron",
+   "name": "Holiday Kim K",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-22",
+   "out": "2027-01-04",
+   "c1": "b39577",
+   "c2": "67503a",
+   "count": 1,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Holiday Kim K: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Holiday Kim K",
+      "\"inDate\": \"2026-12-22T"
+     ]
+    },
+    {
+     "text": "Holiday Kim K: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Holiday Kim K",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_DyedDuelist",
+   "name": "Aniyah",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-22",
+   "out": "2026-12-22",
+   "c1": "441703",
+   "c2": "9c6711",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Aniyah: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Aniyah",
+      "\"inDate\": \"2026-12-22T"
+     ]
+    },
+    {
+     "text": "Aniyah: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Aniyah",
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ]
+    },
+    {
+     "text": "Aniyah: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Family_Guy_Bundle",
+   "name": "Family Guy Bundle",
+   "kind": "bundle",
+   "final": 3800,
+   "regular": 7900,
+   "in": "2026-12-21",
+   "out": "2027-01-03",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 10,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "4,100 V-Bucks below regular 🔥",
+    "added dec 21 🆕"
+   ],
+   "claims": [
+    {
+     "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ]
+    },
+    {
+     "text": "Family Guy Bundle: added dec 21 🆕",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"inDate\": \"2026-12-21T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_304_Athena_Commando_M_Gnome",
+   "name": "Grimbles",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-20",
+   "out": "2026-12-22",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 7 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Grimbles: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Grimbles",
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ]
+    },
+    {
+     "text": "Grimbles: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Grimbles: og · chapter 1, season 7 🔥",
+     "source": "shop.json",
+     "match": [
+      "Grimbles",
+      "Introduced in Chapter 1, Season 7."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_984_Athena_Commando_M_HolidayLights",
+   "name": "Blinky",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-20",
+   "out": "2026-12-22",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 5"
+   ],
+   "claims": [
+    {
+     "text": "Blinky: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Blinky",
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ]
+    },
+    {
+     "text": "Blinky: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-22T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Blinky: from chapter 2, season 5",
+     "source": "shop.json",
+     "match": [
+      "Blinky",
+      "Introduced in Chapter 2, Season 5."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "HappyHappyGals_Locker_Bundle",
+  "Character_HaikuHeron",
+  "Character_DyedDuelist"
+ ],
+ "newCount": 57,
+ "music": {
+  "style": "house",
+  "bpm": 124,
+  "hook": "stutter",
+  "seed": 72063,
+  "card": 8,
+  "variant": "house-a"
+ }
+}
