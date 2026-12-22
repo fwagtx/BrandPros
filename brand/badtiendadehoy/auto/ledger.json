@@ -1741,5 +1741,36 @@
   ],
   "post_id": 478890677,
   "uuid": "2503180285665952060"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-22",
+  "at": "2026-12-21T18:46:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 22 de diciembre 🛒",
+  "experiment": "E4-time",
+  "variant": "evening",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "cards",
+  "items": [
+   "Casillero de HappyHappyGal",
+   "Saqueadora de nariz roja",
+   "Pico Chillón",
+   "Guarda de nariz roja",
+   "Dirigible brillante",
+   "Simone",
+   "Choque estruendoso",
+   "Caída mortal",
+   "Rayo"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 479577453,
+  "uuid": "2674971360865108646"
  }
 ]
