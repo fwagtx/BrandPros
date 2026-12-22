@@ -1772,5 +1772,30 @@
   ],
   "post_id": 479577453,
   "uuid": "2674971360865108646"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-29T12:15:00-06:00",
+  "post_id": 480826780,
+  "uuid": "-5786163393328821172",
+  "match": "Martes de mochilas 🎒\n¿Juegas con mochila retro",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-27",
+  "at": "2026-12-27T11:30:00-06:00",
+  "match": "Lote del día: Kim K festiva",
+  "bundle": "Kim K festiva",
+  "out": "2027-01-04",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 480835615,
+  "uuid": "-6336728262775321444"
  }
 ]
