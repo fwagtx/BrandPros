@@ -1,0 +1,101 @@
+{
+ "duration": 19.4,
+ "caption": "#EpicPartner Brand new in the Item Shop: Holiday Kim K Bundle",
+ "claims": [
+  {
+   "text": "Holiday Kim K Bundle is in the Item Shop for 2026-12-22",
+   "source": "shop.json",
+   "match": [
+    "Holiday Kim K Bundle",
+    "\"date\": \"2026-12-22"
+   ]
+  },
+  {
+   "text": "Price 2,200 V-Bucks (listed regular price 3,500)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 3500, \"finalPrice\": 2200"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-22",
+   "source": "shop.json",
+   "match": [
+    "2026-12-22T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Holiday Kim K is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Holiday Kim K"
+   ]
+  },
+  {
+   "text": "Snowflake is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Snowflake"
+   ]
+  },
+  {
+   "text": "Kim’s Cozy Tote is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Kim’s Cozy Tote"
+   ]
+  },
+  {
+   "text": "Selfie Control is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Selfie Control"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-21T19:00:46Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "HOLIDAY KIM K",
+  "SNOWFLAKE",
+  "KIM’S COZY TOTE",
+  "HOLIDAY KIM K BUNDLE",
+  "HOLIDAY KIM K, SNOWFLAKE, KIM’S COZY TOTE AND SELFIE CONTROL",
+  "2,200 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 4",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE HOLIDAY KIM",
+  "K BUNDLE.",
+  "HOLIDAY KIM K,",
+  "SNOWFLAKE,",
+  "AND SELFIE CONTROL.",
+  "2,200 V-BUCKS,",
+  "INSTEAD OF 3,500.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "4TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
