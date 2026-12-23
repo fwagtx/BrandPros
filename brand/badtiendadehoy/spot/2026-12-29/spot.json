@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-29",
+ "day_es": "29 de diciembre",
+ "name": "Kim Kardashian",
+ "regular": 5900,
+ "price": 3000,
+ "save": 2900,
+ "pct": 49,
+ "count": 9,
+ "out": "2027-01-04",
+ "out_es": "4 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Kim Kardashian icónica",
+  "Kim Kardashian"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Kim Kardashian? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote cuesta tres mil monedas. ¡Te ahorras el cuarenta y nueve por ciento! Está en la tienda hasta el cuatro de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-23"
+}

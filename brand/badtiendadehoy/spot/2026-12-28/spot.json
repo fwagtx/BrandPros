@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-28",
+ "day_es": "28 de diciembre",
+ "name": "Smiling Friends",
+ "regular": 5800,
+ "price": 3200,
+ "save": 2600,
+ "pct": 45,
+ "count": 8,
+ "out": "2027-01-01",
+ "out_es": "1 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Allan",
+  "Charlie"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Smiling Friends? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae ocho objetos, con Allan, Charlie… y más. Por separado, todo costaría cinco mil ochocientas monedas… y el lote cuesta tres mil doscientas monedas. ¡Te ahorras el cuarenta y cinco por ciento! Está en la tienda hasta el primero de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-23"
+}

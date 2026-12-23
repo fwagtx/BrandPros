@@ -1850,5 +1850,47 @@
   "minutes": 4.6,
   "post_id": 482463465,
   "uuid": "5722469411057779667"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-30T12:15:00-06:00",
+  "post_id": 482726594,
+  "uuid": "8449581008475081213",
+  "match": "Miércoles de propósitos 🎯\n¿Cuál es tu propósito de Fortnite",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-28",
+  "at": "2026-12-28T11:30:00-06:00",
+  "match": "Lote del día: Smiling Friends",
+  "bundle": "Smiling Friends",
+  "out": "2027-01-01",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 482740643,
+  "uuid": "-9010970856362980062"
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-29",
+  "at": "2026-12-29T11:30:00-06:00",
+  "match": "Lote del día: Kim Kardashian",
+  "bundle": "Kim Kardashian",
+  "out": "2027-01-04",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 482749487,
+  "uuid": "4054617559879273087"
  }
 ]
