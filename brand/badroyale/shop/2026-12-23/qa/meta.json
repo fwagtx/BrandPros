@@ -1,0 +1,244 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 23): Smiling Friends for 3,200 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "256 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 256"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Smiling Friends Bundle: 3200 V-Bucks, regular 5800",
+   "source": "shop.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 5800"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"inDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: 2,600 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"regularPrice\": 5800",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Allan Red: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Allan Red",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Allan Red: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Allan Red",
+    "\"inDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Allan Red: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Allan Red",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Allan Red: smiling friends set",
+   "source": "shop.json",
+   "match": [
+    "Allan Red",
+    "Smiling Friends"
+   ]
+  },
+  {
+   "text": "Charlie Dompler: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Charlie Dompler",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Charlie Dompler: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Charlie Dompler",
+    "\"inDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Charlie Dompler: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Charlie Dompler",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Charlie Dompler: smiling friends set",
+   "source": "shop.json",
+   "match": [
+    "Charlie Dompler",
+    "Smiling Friends"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Ginger Gunner: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "\"inDate\": \"2026-12-23T"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: in the shop until dec 25 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "\"outDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Nog Ops: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Nog Ops: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "\"outDate\": \"2026-12-23T23:59:59"
+   ]
+  },
+  {
+   "text": "Nog Ops: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-23T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Nog Ops: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Nog Ops",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Yuletide Ranger",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Yuletide Ranger",
+    "\"outDate\": \"2026-12-23T23:59:59"
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-23T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Yuletide Ranger: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Yuletide Ranger",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,200",
+  "1,500",
+  "256 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "2,600 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "SMILING FRIENDS",
+  "SMILING FRIENDS SET",
+  "ALLAN RED",
+  "CHARLIE DOMPLER",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "IN THE SHOP UNTIL DEC 25 ⏰",
+  "GINGER GUNNER",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "NOG OPS",
+  "YULETIDE RANGER",
+  "WHAT ARE YOU BUYING? 👇",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 23",
+  " "
+ ]
+}

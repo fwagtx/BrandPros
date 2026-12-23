@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "dec 23",
+ "offers": 256,
+ "picks": [
+  {
+   "key": "Smiling_Friends_Bundle",
+   "name": "Smiling Friends Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 5800,
+   "in": "2026-12-23",
+   "out": "2027-01-01",
+   "c1": "73b3db",
+   "c2": "73b3db",
+   "count": 8,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "2,600 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Smiling Friends Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Smiling Friends Bundle",
+      "\"inDate\": \"2026-12-23T"
+     ]
+    },
+    {
+     "text": "Smiling Friends Bundle: 2,600 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Smiling Friends Bundle",
+      "\"regularPrice\": 5800",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Smiling Friends Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Smiling Friends Bundle",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_CrayonGush",
+   "name": "Allan Red",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-23",
+   "out": "2027-01-01",
+   "c1": "b3d974",
+   "c2": "b3d974",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "smiling friends set"
+   ],
+   "claims": [
+    {
+     "text": "Allan Red: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Allan Red",
+      "\"inDate\": \"2026-12-23T"
+     ]
+    },
+    {
+     "text": "Allan Red: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Allan Red",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Allan Red: smiling friends set",
+     "source": "shop.json",
+     "match": [
+      "Allan Red",
+      "Smiling Friends"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_RepsSlate",
+   "name": "Charlie Dompler",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-23",
+   "out": "2027-01-01",
+   "c1": "ebabcb",
+   "c2": "ebabcb",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "smiling friends set"
+   ],
+   "claims": [
+    {
+     "text": "Charlie Dompler: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Charlie Dompler",
+      "\"inDate\": \"2026-12-23T"
+     ]
+    },
+    {
+     "text": "Charlie Dompler: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Charlie Dompler",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Charlie Dompler: smiling friends set",
+     "source": "shop.json",
+     "match": [
+      "Charlie Dompler",
+      "Smiling Friends"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_048_Athena_Commando_F_HolidayGingerbread",
+   "name": "Ginger Gunner",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-23",
+   "out": "2026-12-25",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 2,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "new in today's shop 🆕",
+    "in the shop until dec 25 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Ginger Gunner: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Ginger Gunner",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Ginger Gunner: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Ginger Gunner",
+      "\"inDate\": \"2026-12-23T"
+     ]
+    },
+    {
+     "text": "Ginger Gunner: in the shop until dec 25 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Ginger Gunner",
+      "\"outDate\": \"2026-12-25T"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_046_Athena_Commando_F_HolidaySweater",
+   "name": "Nog Ops",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-21",
+   "out": "2026-12-23",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Nog Ops: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Nog Ops",
+      "\"outDate\": \"2026-12-23T23:59:59"
+     ]
+    },
+    {
+     "text": "Nog Ops: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-23T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Nog Ops: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Nog Ops",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_045_Athena_Commando_M_HolidaySweater",
+   "name": "Yuletide Ranger",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-21",
+   "out": "2026-12-23",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Yuletide Ranger: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Yuletide Ranger",
+      "\"outDate\": \"2026-12-23T23:59:59"
+     ]
+    },
+    {
+     "text": "Yuletide Ranger: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-23T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Yuletide Ranger: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Yuletide Ranger",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Smiling_Friends_Bundle",
+  "Character_CrayonGush",
+  "Character_RepsSlate"
+ ],
+ "newCount": 61,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "seed": 69475,
+  "card": 12,
+  "variant": "trap-a"
+ }
+}
