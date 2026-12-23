@@ -46,7 +46,9 @@ def words_f(n):
     return w[:-3] + "una" if w.endswith("uno") else w
 
 
-SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Iron Mouse"), ("KizunaAI", "Kizuna AI"), ("PAC-MAN", "Pacman"), ("Pac-man", "Pacman"), ("Pac-Man", "Pacman"), ("-", " ")]
+SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Iron Mouse"), ("KizunaAI", "Kizuna AI"), ("PAC-MAN", "Pacman"), ("Pac-man", "Pacman"), ("Pac-Man", "Pacman"),
+       # English creator names said the Spanish way (2026-12-20 Tfue short said "el lote de fue"; "Tifiú" came out right)
+       ("Seafue", "Sifiú"), ("Tfue", "Tifiú"), ("-", " ")]
 LEET = str.maketrans("0134578", "OIEASTB")
 
 

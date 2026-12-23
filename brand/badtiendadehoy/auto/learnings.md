@@ -223,3 +223,7 @@ TikTok 0, Threads 0, Facebook 0.
 - Candidate: long YouTube video at 8 bundles (~3 min) with a Shorts-style title vs the 10-bundle 4.5 min version.
 - Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
   shows nothing; the disclosure stays in the caption (#EpicPartner).
+
+## Voice: creator names in the long video (2026-12-23)
+- The long script runs every name through `say()` in engine/voice.py. Tfue had no entry there, so the long video would have said "fue". Added ("Tfue","Tifiú") and ("Seafue","Sifiú") to SAY: the clean track then reads "T-FU"/"C-FU", which is the right sound. Put a new English creator name in SAY once, not as a one-off spot.json respelling, so shop, spot and long videos all say it the same way.
+- A background build that runs more than 30 min needs `timeout: 7200000` (the long build was stopped at 30 min). Voice scenes are cached in long/P/vo/cache, so a restart resumes where it stopped.

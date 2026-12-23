@@ -1,0 +1,67 @@
+[
+ {
+  "scene": "intro",
+  "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!",
+  "seconds": 12.51
+ },
+ {
+  "scene": "b0",
+  "text": "Número uno: el lote de Padre de familia. Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote está en tres mil ochocientas. ¡Te ahorras cuatro mil cien! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero.",
+  "seconds": 21.49
+ },
+ {
+  "scene": "b1",
+  "text": "Número dos: el lote de Kung Fu Panda. Son trece objetos en total, con Po, Maestra tigresa… y más. Por separado, todo costaría siete mil setecientas monedas… y el lote está en cuatro mil. ¡Te ahorras tres mil setecientas! O sea, el cuarenta y ocho por ciento. Está disponible hasta el veintiséis de diciembre.",
+  "seconds": 20.42
+ },
+ {
+  "scene": "b2",
+  "text": "Número tres: el lote de Post Malone. Trae doce objetos, con Post Malone, Young Stoney… y más. Por separado, todo costaría seis mil doscientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil! O sea, el cuarenta y ocho por ciento. Está disponible hasta el veintisiete de diciembre.",
+  "seconds": 20.12
+ },
+ {
+  "scene": "b3",
+  "text": "Número cuatro: el lote de Kim Kardashian. Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en tres mil. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y nueve por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el cuatro de enero.",
+  "seconds": 23.39
+ },
+ {
+  "scene": "b4",
+  "text": "Número cinco: el lote de Smiling Friends. Trae ocho objetos, con Allan Red, Charlie Dompler… y más. Por separado, todo costaría cinco mil ochocientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras dos mil seiscientas! O sea, el cuarenta y cinco por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el primero de enero.",
+  "seconds": 23.85
+ },
+ {
+  "scene": "b5",
+  "text": "Número seis: el lote de The Boy y Drizzy. Trae ocho objetos, con The Boy, Drizzy… y más. Por separado, todo costaría cinco mil trescientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras dos mil quinientas! O sea, el cuarenta y siete por ciento. Está disponible hasta el veintiséis de diciembre.",
+  "seconds": 20.67
+ },
+ {
+  "scene": "b6",
+  "text": "Número siete: el lote de Tifiú. Trae siete objetos, con Sifiú, Tifiú… y más. Por separado, todo costaría cuatro mil setecientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras dos mil trescientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el veintinueve de diciembre.",
+  "seconds": 21.02
+ },
+ {
+  "scene": "b7",
+  "text": "Número ocho: el lote de Avengers: Doomsday. Trae siete objetos, con Doctor Doom, Cíclope… y más. Por separado, todo costaría cuatro mil seiscientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras dos mil doscientas! O sea, el cuarenta y ocho por ciento. Está disponible hasta el primero de enero.",
+  "seconds": 21.32
+ },
+ {
+  "scene": "b8",
+  "text": "Número nueve: el lote de Casillero de HappyHappyGal. Trae seis objetos, con Penny señorita conejita… y más. Por separado, todo costaría cuatro mil setecientas monedas… y el lote está en dos mil seiscientas. ¡Te ahorras dos mil cien! O sea, el cuarenta y cinco por ciento. Está disponible hasta el veinticuatro de diciembre.",
+  "seconds": 21.93
+ },
+ {
+  "scene": "b9",
+  "text": "Número diez: el lote de Dune: Parte tres. Trae ocho objetos, con Chani, Paul Atreides… y más. Por separado, todo costaría cuatro mil trescientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras mil novecientas! O sea, el cuarenta y cuatro por ciento. Está disponible hasta el primero de enero.",
+  "seconds": 19.99
+ },
+ {
+  "scene": "top",
+  "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Tifiú. En segundo, Kim Kardashian. ¡Y en primer lugar, Padre de familia, con el cincuenta y dos por ciento!",
+  "seconds": 10.44
+ },
+ {
+  "scene": "outro",
+  "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!",
+  "seconds": 12.38
+ }
+]
