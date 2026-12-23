@@ -1,0 +1,422 @@
+{
+ "duration": 247.3,
+ "caption": "#EpicPartner Every Infinity Vault and Infinite Ruins on the Fortnite map. Use code BAD in the Item Shop.\n#Fortnite #FortniteMap",
+ "claims": [
+  {
+   "text": "7 Infinity Vault POIs and 8 Infinite Ruins POIs of 44",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Infinite Ruins"
+   ],
+   "visual": "count of POIs with each name"
+  },
+  {
+   "text": "Game build is v44.10",
+   "source": "build.json",
+   "match": [
+    "Release-44.10"
+   ]
+  },
+  {
+   "text": "Infinity Vaults 6 on 12-17 -> 7 on 12-18; Infinite Ruins unchanged",
+   "source": "map-changes.json",
+   "match": [
+    "Infinity Vault"
+   ],
+   "visual": "POI coordinates compared between the Dec 17 and Dec 18 snapshots"
+  },
+  {
+   "text": "Infinity Vault #1: in the north of the map, closest named Signal Summit ~230 m, next Weeping Waters ~230 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Signal Summit",
+    "Weeping Waters"
+   ],
+   "visual": "map pixel (1056.6, 399.9); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #2: in the east of the map, closest named Wallside Watch ~120 m, next Rifted Relics ~440 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Wallside Watch",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1432.0, 855.3); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #3: in the south-east of the map, closest named Pitcher's Pit ~110 m, next Burdies ~370 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Pitcher's Pit",
+    "Burdies"
+   ],
+   "visual": "map pixel (1162.9, 1353.7); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #4: on the far south edge of the map, closest named Bluebell Bluffs ~70 m, next Hungry Heights ~610 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Bluebell Bluffs",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (745.4, 1573.2); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #5: in the south-west of the map, closest named Flaming Fields ~180 m, next Hungry Heights ~390 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Flaming Fields",
+    "Hungry Heights"
+   ],
+   "visual": "map pixel (456.2, 1079.0); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #6: in the west of the map, closest named Ruins Reef ~70 m, next Flaming Fields ~390 m",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Ruins Reef",
+    "Flaming Fields"
+   ],
+   "visual": "map pixel (391.6, 832.5); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinity Vault #7: near the center of the map, closest named Peely's Point ~150 m, next Crackshot's Cabin ~400 m (new in 44.10)",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Peely's Point",
+    "Crackshot's Cabin"
+   ],
+   "visual": "map pixel (840.9, 737.9); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #1: in the north of the map, closest named Weeping Waters ~230 m, next Signal Summit ~260 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Weeping Waters",
+    "Signal Summit"
+   ],
+   "visual": "map pixel (959.5, 438.3); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #2: in the east of the map, closest named Crackshot's Cabin ~260 m, next Rifted Relics ~320 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Crackshot's Cabin",
+    "Rifted Relics"
+   ],
+   "visual": "map pixel (1274.2, 773.2); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #3: in the south-east of the map, closest named Rifted Relics ~230 m, next Burdies ~350 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Rifted Relics",
+    "Burdies"
+   ],
+   "visual": "map pixel (1270.8, 1053.9); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #4: in the south of the map, closest named Hungry Heights ~320 m, next Bluebell Bluffs ~410 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Hungry Heights",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (824.2, 1338.0); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #5: on the far south-west edge of the map, closest named Hungry Heights ~390 m, next Bluebell Bluffs ~410 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Hungry Heights",
+    "Bluebell Bluffs"
+   ],
+   "visual": "map pixel (526.5, 1368.4); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #6: in the south-west of the map, closest named Hungry Heights ~250 m, next Peely's Point ~400 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Hungry Heights",
+    "Peely's Point"
+   ],
+   "visual": "map pixel (770.1, 1026.8); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #7: in the north-west of the map, closest named Biters Bay ~270 m, next Ruins Reef ~330 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Biters Bay",
+    "Ruins Reef"
+   ],
+   "visual": "map pixel (543.4, 658.2); distance between official POI coordinates"
+  },
+  {
+   "text": "Infinite Ruins #8: near the center of the map, closest named Peely's Point ~230 m, next Crackshot's Cabin ~340 m",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Peely's Point",
+    "Crackshot's Cabin"
+   ],
+   "visual": "map pixel (888.0, 793.4); distance between official POI coordinates"
+  },
+  {
+   "text": "Closest vault/ruins pair ~110 m, vault near Peely's Point",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Infinite Ruins",
+    "Peely's Point"
+   ],
+   "visual": "all vault-ruins distances between official POI coordinates"
+  },
+  {
+   "text": "Vaults within 150 m of their closest named location: ['Bluebell Bluffs', \"Pitcher's Pit\", 'Ruins Reef', 'Wallside Watch']",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Pitcher's Pit",
+    "Ruins Reef",
+    "Wallside Watch"
+   ],
+   "visual": "distance from each Infinity Vault to its closest named POI"
+  },
+  {
+   "text": "Most remote: Infinite Ruins on the far south-west edge of the map, 390 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "Infinite Ruins",
+    "Hungry Heights"
+   ],
+   "visual": "largest distance to the closest named POI"
+  },
+  {
+   "text": "Farthest vault pair ~1840 m, by Bluebell Bluffs / Signal Summit",
+   "source": "map.json",
+   "match": [
+    "Infinity Vault",
+    "Bluebell Bluffs",
+    "Signal Summit"
+   ],
+   "visual": "all vault-vault distances between official POI coordinates"
+  },
+  {
+   "text": "Most vaults/ruins by closest named location: ['Hungry Heights'] with 3",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights"
+   ],
+   "visual": "closest named POI for each vault and ruins"
+  }
+ ],
+ "text": [
+  "EVERY ONE ON THE MAP / EVERY INFINITY VAULT / AND INFINITE RUIN",
+  "15 / SPOTS ON THE MAP",
+  "THE UPDATE / V44.10 ADDED / ONE MORE VAULT",
+  "WHAT CHANGED",
+  "ROUND 1 / ALL 7 INFINITY / VAULTS",
+  "INFINITY VAULTS",
+  "INFINITY VAULT 1 OF 7 / CLOSEST: SIGNAL SUMMIT",
+  "INFINITY VAULT 2 OF 7 / CLOSEST: WALLSIDE WATCH",
+  "INFINITY VAULT 3 OF 7 / CLOSEST: PITCHER'S PIT",
+  "INFINITY VAULT 4 OF 7 / CLOSEST: BLUEBELL BLUFFS",
+  "INFINITY VAULT 5 OF 7 / CLOSEST: FLAMING FIELDS",
+  "INFINITY VAULT 6 OF 7 / CLOSEST: RUINS REEF",
+  "INFINITY VAULT 7 OF 7 / NEW IN V44.10 · CLOSEST: PEELY'S POINT",
+  "ALL 7 INFINITY VAULTS / THE WHOLE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "ROUND 2 / ALL 8 INFINITE / RUINS",
+  "INFINITE RUINS",
+  "INFINITE RUINS 1 OF 8 / CLOSEST: WEEPING WATERS",
+  "INFINITE RUINS 2 OF 8 / CLOSEST: CRACKSHOT'S CABIN",
+  "INFINITE RUINS 3 OF 8 / CLOSEST: RIFTED RELICS",
+  "INFINITE RUINS 4 OF 8 / CLOSEST: HUNGRY HEIGHTS",
+  "INFINITE RUINS 5 OF 8 / CLOSEST: HUNGRY HEIGHTS",
+  "INFINITE RUINS 6 OF 8 / CLOSEST: HUNGRY HEIGHTS",
+  "INFINITE RUINS 7 OF 8 / CLOSEST: BITERS BAY",
+  "INFINITE RUINS 8 OF 8 / CLOSEST: PEELY'S POINT",
+  "ALL 8 INFINITE RUINS / THE WHOLE MAP",
+  "BY THE NUMBERS / VAULTS AND RUINS / BY THE NUMBERS",
+  "BY THE NUMBERS",
+  "CLOSEST VAULT + RUINS / ABOUT 110 M APART",
+  "MOST REMOTE: INFINITE RUINS / ABOUT 390 M FROM HUNGRY HEIGHTS",
+  "FARTHEST APART VAULTS / ABOUT 1,840 M APART",
+  "QUICK RECAP / 7 VAULTS / 8 RUINS",
+  "RECAP",
+  "7 VAULTS + 8 RUINS / EVERY ONE ON THE MAP",
+  "THERE ARE SEVEN INFINITY VAULTS AND",
+  "EIGHT INFINITE RUINS ON THE FORTNITE",
+  "MAP RIGHT NOW,",
+  "AND ONE OF THE VAULTS IS",
+  "BRAND NEW.",
+  "HERE'S EVERY SINGLE ONE.",
+  "THAT'S 15 SPOTS IN TOTAL.",
+  "I'LL PIN EACH ONE ON THE",
+  "OFFICIAL MAP,",
+  "TELL YOU WHERE IT IS,",
+  "AND THE CLOSEST NAMED LOCATION TO",
+  "IT.",
+  "FIRST,",
+  "WHAT CHANGED.",
+  "THE V44.10 UPDATE ON DECEMBER 18TH",
+  "TOOK THE MAP FROM 6 INFINITY",
+  "VAULTS TO 7.",
+  "THE INFINITE RUINS DIDN'T MOVE:",
+  "STILL 8.",
+  "LET'S START WITH THE 7 INFINITY",
+  "VAULTS,",
+  "GOING CLOCKWISE AROUND THE MAP.",
+  "INFINITY VAULT NUMBER ONE,",
+  "IN THE NORTH OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS SIGNAL",
+  "SUMMIT,",
+  "ABOUT 230 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS WEEPING",
+  "WATERS,",
+  "ABOUT 230.",
+  "INFINITY VAULT NUMBER TWO,",
+  "IN THE EAST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS WALLSIDE",
+  "WATCH,",
+  "ABOUT 120 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS RIFTED",
+  "RELICS,",
+  "ABOUT 440.",
+  "INFINITY VAULT NUMBER THREE,",
+  "IN THE SOUTH-EAST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS PITCHER'S",
+  "PIT,",
+  "ABOUT 110 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS BURDIES,",
+  "ABOUT 370.",
+  "INFINITY VAULT NUMBER FOUR,",
+  "ON THE FAR SOUTH EDGE OF",
+  "THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS BLUEBELL",
+  "BLUFFS,",
+  "ABOUT 70 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS HUNGRY",
+  "HEIGHTS,",
+  "ABOUT 610.",
+  "INFINITY VAULT NUMBER FIVE,",
+  "IN THE SOUTH-WEST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS FLAMING",
+  "FIELDS,",
+  "ABOUT 180 METERS AWAY,",
+  "ABOUT 390.",
+  "INFINITY VAULT NUMBER SIX,",
+  "IN THE WEST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS RUINS",
+  "REEF,",
+  "AND THE NEXT CLOSEST IS FLAMING",
+  "INFINITY VAULT NUMBER SEVEN,",
+  "NEAR THE CENTER OF THE MAP.",
+  "THIS IS THE NEW ONE FROM",
+  "THE V44.10 UPDATE!",
+  "THE CLOSEST NAMED LOCATION IS PEELY'S",
+  "POINT,",
+  "ABOUT 150 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS CRACKSHOT'S",
+  "CABIN,",
+  "ABOUT 400.",
+  "AND THERE THEY ARE,",
+  "ALL SEVEN TOGETHER.",
+  "QUICK ONE:",
+  "IF YOU'RE GRABBING ANYTHING FROM THE",
+  "ITEM SHOP,",
+  "USE CODE BAD.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "NOW THE 8 INFINITE RUINS,",
+  "CLOCKWISE AGAIN.",
+  "INFINITE RUINS NUMBER ONE,",
+  "THE CLOSEST NAMED LOCATION IS WEEPING",
+  "AND THE NEXT CLOSEST IS SIGNAL",
+  "ABOUT 260.",
+  "INFINITE RUINS NUMBER TWO,",
+  "THE CLOSEST NAMED LOCATION IS CRACKSHOT'S",
+  "ABOUT 260 METERS AWAY,",
+  "ABOUT 320.",
+  "INFINITE RUINS NUMBER THREE,",
+  "THE CLOSEST NAMED LOCATION IS RIFTED",
+  "ABOUT 350.",
+  "INFINITE RUINS NUMBER FOUR,",
+  "IN THE SOUTH OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS HUNGRY",
+  "ABOUT 320 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS BLUEBELL",
+  "ABOUT 410.",
+  "INFINITE RUINS NUMBER FIVE,",
+  "ON THE FAR SOUTH-WEST EDGE OF",
+  "ABOUT 390 METERS AWAY,",
+  "INFINITE RUINS NUMBER SIX,",
+  "ABOUT 250 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS PEELY'S",
+  "INFINITE RUINS NUMBER SEVEN,",
+  "IN THE NORTH-WEST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS BITERS",
+  "BAY,",
+  "ABOUT 270 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS RUINS",
+  "ABOUT 330.",
+  "INFINITE RUINS NUMBER EIGHT,",
+  "ABOUT 340.",
+  "ALL EIGHT INFINITE RUINS.",
+  "A FEW NUMBERS FROM ALL OF",
+  "THAT.",
+  "THE CLOSEST INFINITY VAULT AND INFINITE",
+  "RUINS ARE ONLY ABOUT 110 METERS",
+  "APART,",
+  "NEAR THE CENTER OF THE MAP,",
+  "BY PEELY'S POINT.",
+  "WANT A VAULT RIGHT NEXT TO",
+  "A NAMED LOCATION?",
+  "4 OF THEM ARE WITHIN ABOUT",
+  "150 METERS OF ONE:",
+  "BLUEBELL BLUFFS,",
+  "PITCHER'S PIT,",
+  "RUINS REEF AND WALLSIDE WATCH.",
+  "HUNGRY HEIGHTS IS THE CLOSEST NAMED",
+  "LOCATION TO THREE OF THEM,",
+  "MORE THAN ANY OTHER.",
+  "THE MOST REMOTE ONE IS AN",
+  "INFINITE RUINS,",
+  "THE CLOSEST NAMED LOCATION,",
+  "HUNGRY HEIGHTS,",
+  "IS ABOUT 390 METERS AWAY.",
+  "AND THE TWO INFINITY VAULTS FARTHEST",
+  "BY BLUEBELL BLUFFS AND BY SIGNAL",
+  "ARE ABOUT 1,840 METERS FROM EACH",
+  "OTHER.",
+  "QUICK RECAP.",
+  "SEVEN INFINITY VAULTS,",
+  "ONE OF THEM NEW IN V44.10,",
+  "AND EIGHT INFINITE RUINS,",
+  "15 SPOTS IN ALL.",
+  "WHICH ONE DO YOU DROP AT",
+  "FIRST?",
+  "TELL ME IN THE COMMENTS!",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}

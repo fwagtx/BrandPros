@@ -23,7 +23,7 @@
   },
   {
    "text": "The closest named location is Signal Summit, about 230 meters away, and the next closest is Weeping Waters, about 230.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number two, in the east of the map.",
@@ -31,7 +31,7 @@
   },
   {
    "text": "The closest named location is Wallside Watch, about 120 meters away, and the next closest is Rifted Relics, about 440.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number three, in the south-east of the map.",
@@ -39,7 +39,7 @@
   },
   {
    "text": "The closest named location is Pitcher's Pit, about 110 meters away, and the next closest is Burdies, about 370.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number four, on the far south edge of the map.",
@@ -47,7 +47,7 @@
   },
   {
    "text": "The closest named location is Bluebell Bluffs, about 70 meters away, and the next closest is Hungry Heights, about 610.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number five, in the south-west of the map.",
@@ -55,7 +55,7 @@
   },
   {
    "text": "The closest named location is Flaming Fields, about 180 meters away, and the next closest is Hungry Heights, about 390.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number six, in the west of the map.",
@@ -63,7 +63,7 @@
   },
   {
    "text": "The closest named location is Ruins Reef, about 70 meters away, and the next closest is Flaming Fields, about 390.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinity Vault number seven, near the center of the map. This is the new one from the v44.10 update!",
@@ -72,7 +72,7 @@
   },
   {
    "text": "The closest named location is Peely's Point, about 150 meters away, and the next closest is Crackshot's Cabin, about 400.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "And there they are, all seven together.",
@@ -92,7 +92,7 @@
   },
   {
    "text": "The closest named location is Weeping Waters, about 230 meters away, and the next closest is Signal Summit, about 260.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number two, in the east of the map.",
@@ -100,7 +100,7 @@
   },
   {
    "text": "The closest named location is Crackshot's Cabin, about 260 meters away, and the next closest is Rifted Relics, about 320.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number three, in the south-east of the map.",
@@ -108,7 +108,7 @@
   },
   {
    "text": "The closest named location is Rifted Relics, about 230 meters away, and the next closest is Burdies, about 350.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number four, in the south of the map.",
@@ -116,7 +116,7 @@
   },
   {
    "text": "The closest named location is Hungry Heights, about 320 meters away, and the next closest is Bluebell Bluffs, about 410.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number five, on the far south-west edge of the map.",
@@ -124,7 +124,7 @@
   },
   {
    "text": "The closest named location is Hungry Heights, about 390 meters away, and the next closest is Bluebell Bluffs, about 410.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number six, in the south-west of the map.",
@@ -132,7 +132,7 @@
   },
   {
    "text": "The closest named location is Hungry Heights, about 250 meters away, and the next closest is Peely's Point, about 400.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number seven, in the north-west of the map.",
@@ -140,7 +140,7 @@
   },
   {
    "text": "The closest named location is Biters Bay, about 270 meters away, and the next closest is Ruins Reef, about 330.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "Infinite Ruins number eight, near the center of the map.",
@@ -148,7 +148,7 @@
   },
   {
    "text": "The closest named location is Peely's Point, about 230 meters away, and the next closest is Crackshot's Cabin, about 340.",
-   "pause": 0.3
+   "pause": 0.6
   },
   {
    "text": "All eight Infinite Ruins.",
@@ -160,6 +160,10 @@
   },
   {
    "text": "The closest Infinity Vault and Infinite Ruins are only about 110 meters apart, near the center of the map, by Peely's Point.",
+   "pause": 0.3
+  },
+  {
+   "text": "Want a vault right next to a named location? 4 of them are within about 150 meters of one: Bluebell Bluffs, Pitcher's Pit, Ruins Reef and Wallside Watch.",
    "pause": 0.3
   },
   {
@@ -191,5 +195,10 @@
    "text": "Thank you for watching! Follow for more daily content.",
    "pause": 0.6
   }
- ]
+ ],
+ "voice": "af_aoede",
+ "speed": 1.25,
+ "lang": "en-us",
+ "lead": 0.2,
+ "mode": "flow"
 }

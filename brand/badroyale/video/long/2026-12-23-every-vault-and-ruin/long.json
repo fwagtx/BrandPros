@@ -188,6 +188,17 @@
    "visual": "all vault-ruins distances between official POI coordinates"
   },
   {
+   "text": "Vaults within 150 m of their closest named location: ['Bluebell Bluffs', \"Pitcher's Pit\", 'Ruins Reef', 'Wallside Watch']",
+   "source": "map.json",
+   "match": [
+    "Bluebell Bluffs",
+    "Pitcher's Pit",
+    "Ruins Reef",
+    "Wallside Watch"
+   ],
+   "visual": "distance from each Infinity Vault to its closest named POI"
+  },
+  {
    "text": "Most remote: Infinite Ruins on the far south-west edge of the map, 390 m from Hungry Heights",
    "source": "map.json",
    "match": [
@@ -635,7 +646,7 @@
   },
   {
    "type": "map",
-   "p": 41,
+   "p": 42,
    "x": 526.5,
    "y": 1368.4,
    "z": 1.35,
@@ -651,7 +662,7 @@
   },
   {
    "type": "map",
-   "p": 42,
+   "p": 43,
    "x": 901.0,
    "y": 986.55,
    "z": 1.0,
@@ -672,7 +683,7 @@
   },
   {
    "type": "title",
-   "p": 43,
+   "p": 44,
    "chapter": "Recap",
    "kicker": "QUICK RECAP",
    "lines": [
@@ -682,7 +693,7 @@
   },
   {
    "type": "map",
-   "p": 43,
+   "p": 44,
    "x": 876.1533333333333,
    "y": 952.1133333333333,
    "z": 1.0,
@@ -768,7 +779,7 @@
   },
   {
    "type": "code",
-   "p": 45
+   "p": 46
   }
  ]
 }

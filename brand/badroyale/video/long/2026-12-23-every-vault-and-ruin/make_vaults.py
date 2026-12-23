@@ -94,7 +94,7 @@ def spot(p, i, n, kind):
     lead = f"{kind} number {NUM[i]}"
     ph(f"{lead}, {where(p)}." + (" This is the new one from the v44.10 update!" if isnew else ""), 0.2)
     k2 = sorted(named, key=lambda q: m(p, q))[1]
-    ph(f"The closest named location is {k['name']}, about {r10(m(p, k))} meters away, and the next closest is {k2['name']}, about {r10(m(p, k2))}.", 0.3)
+    ph(f"The closest named location is {k['name']}, about {r10(m(p, k))} meters away, and the next closest is {k2['name']}, about {r10(m(p, k2))}.", 0.6)
     claims.append({"text": f"{kind} #{i + 1}: {where(p)}, closest named {k['name']} ~{r10(m(p, k))} m, next {k2['name']} ~{r10(m(p, k2))} m" + (" (new in 44.10)" if isnew else ""),
                    "source": "map.json", "match": [kind, k["name"], k2["name"]],
                    "visual": f"map pixel {W.px(p)}; distance between official POI coordinates"})
@@ -159,6 +159,10 @@ for p in VA + RU:
     cnt[near(p)["name"]] = cnt.get(near(p)["name"], 0) + 1
 top = max(cnt.values())
 tops = sorted(n for n, c in cnt.items() if c == top)
+close = sorted({near(v)["name"] for v in VA if m(v, near(v)) <= 150})
+ph(f"Want a vault right next to a named location? {len(close)} of them are within about 150 meters of one: " + ", ".join(close[:-1]) + f" and {close[-1]}.", 0.3)
+claims.append({"text": f"Vaults within 150 m of their closest named location: {close}", "source": "map.json", "match": close,
+               "visual": "distance from each Infinity Vault to its closest named POI"})
 assert len(tops) == 1, tops
 ph(f"{tops[0]} is the closest named location to {NUM[top - 1]} of them, more than any other.", 0.25)
 iso = max(VA + RU, key=lambda p: m(p, near(p)))
