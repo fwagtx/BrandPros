@@ -29,8 +29,9 @@
    "bpm": 126,
    "hook": "impact",
    "born": "2026-11-24",
-   "active": true,
-   "parent": null
+   "active": false,
+   "parent": null,
+   "retired": "2026-12-23"
   },
   "chip-a": {
    "style": "chip",
@@ -48,6 +49,15 @@
    "active": false,
    "parent": null,
    "note": "the voiced shop video before 2026-11-24 (baseline)"
+  },
+  "trap-b": {
+   "style": "trap",
+   "bpm": 140,
+   "hook": "arp",
+   "swing": 0.025,
+   "born": "2026-12-23",
+   "active": true,
+   "parent": "trap-a"
   }
  },
  "trials": [
@@ -740,7 +750,18 @@
    "variant": "phonk-a",
    "seed": 82045,
    "duration": 36.19,
-   "metrics": null
+   "metrics": {
+    "ig_views": 88.0,
+    "ig_avg": 4.841,
+    "ig_skip": 55.6,
+    "tt_views": 386.0,
+    "duration_tt": 36.0,
+    "yt_views": 26.0,
+    "yt_avg": 12.0,
+    "duration": 36.19,
+    "final": true,
+    "saved": "2026-12-23"
+   }
   },
   {
    "day": "2026-12-21",
@@ -764,5 +785,15 @@
    "metrics": null
   }
  ],
- "evolutions": []
+ "evolutions": [
+  {
+   "day": "2026-12-23",
+   "retired": "phonk-a",
+   "retired_mean": 0.891,
+   "best": "trap-a",
+   "best_mean": 0.987,
+   "added": "trap-b",
+   "how": "mutation of trap-a (swing)"
+  }
+ ]
 }

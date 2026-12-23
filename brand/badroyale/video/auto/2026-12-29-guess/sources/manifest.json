@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_229_Athena_Commando_F_DarkBomber.json",
+   "source": "Epic cosmetics data for Dark Bomber",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Dark%20Bomber",
+   "fetched_utc": "2026-12-23T15:46:00Z"
+  },
+  {
+   "file": "CID_364_Athena_Commando_F_SciOps.json",
+   "source": "Epic cosmetics data for Psion",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Psion",
+   "fetched_utc": "2026-12-23T15:46:00Z"
+  },
+  {
+   "file": "CID_049_Athena_Commando_M_HolidayGingerbread.json",
+   "source": "Epic cosmetics data for Merry Marauder",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Merry%20Marauder",
+   "fetched_utc": "2026-12-23T15:46:00Z"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "duration": 15.4,
+ "caption": "#EpicPartner Brand new in the Item Shop: Charlie",
+ "claims": [
+  {
+   "text": "Charlie is in the Item Shop for 2026-12-23",
+   "source": "shop.json",
+   "match": [
+    "Charlie",
+    "\"date\": \"2026-12-23"
+   ]
+  },
+  {
+   "text": "Price 1,500 V-Bucks (listed regular price 1,500)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1500, \"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-23",
+   "source": "shop.json",
+   "match": [
+    "2026-12-23T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Charlie is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Charlie"
+   ]
+  },
+  {
+   "text": "Smiling Friend is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Smiling Friend"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-22T17:00:38Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "CHARLIE",
+  "SMILING FRIEND",
+  "CHARLIE AND SMILING FRIEND",
+  "1,500 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 1",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "CHARLIE.",
+  "CHARLIE AND SMILING",
+  "FRIEND.",
+  "1,500 V-BUCKS.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "1ST.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
