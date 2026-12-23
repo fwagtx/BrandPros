@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-23",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "late",
+  "experiment": "E4-time",
+  "variant": "late"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": false,
+  "weakest_line": {
+   "i": 5,
+   "said": "¡Choque estruendoso! Del capítulo uno… mil doscientas.",
+   "heard": "¡Yo que es truendoso!  ¡Del capítulo 1, 1200!",
+   "match": 0.27
+  },
+  "size_mb": 13.9
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar dos mil novecientas monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 2.900 monedas! ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Kim Kardashian… ¡de cinco mil novecientas a tres mil! Una locura.",
+   "heard": "Y el lote de King Kardashian, de 5.900 a 3.000.  ¡Una locura!",
+   "match": 0.62
+  },
+  {
+   "i": 2,
+   "said": "¡Guarda navideño! Un clásico… y se va hoy.",
+   "heard": "¡Guarda navideño! ¡Un clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Ladrón de cajas fuertes, otro clásico… y se va hoy.",
+   "heard": "¡Ladrón de cajas fuertes! ¡Otro clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Diva fiestera: llegó ayer… y ya se va hoy.",
+   "heard": "¡Diva fiestera! Llego ayer y ya se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 5,
+   "said": "¡Choque estruendoso! Del capítulo uno… mil doscientas.",
+   "heard": "¡Yo que es truendoso!  ¡Del capítulo 1, 1200!",
+   "match": 0.27
+  },
+  {
+   "i": 6,
+   "said": "Operación navideña… de los clásicos, a ochocientas.",
+   "heard": "¡Operación navideña de los clásicos a 800!",
+   "match": 0.86
+  },
+  {
+   "i": 7,
+   "said": "¡Glifo oscuro! Un clásico… y se va hoy.",
+   "heard": "¡Glifo oscuro, un clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "said": "Desde ayer en la tienda: Saqueadora de nariz roja… mil doscientas.",
+   "heard": "Desde ayer en la tienda, saqueadora de nariz roja, mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "said": "Desde ayer en la tienda: Guarda de nariz roja… ochocientas.",
+   "heard": "¡Desde ayer en la tienda! ¡Guarda de nariz roja! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "¡Un S.A.T., le das a aceptar y listo! ¡Nos vemos mañana!",
+   "match": 0.72
+  }
+ ]
+}
