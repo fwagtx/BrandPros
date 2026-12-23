@@ -1,0 +1,24 @@
+{
+ "via": "fortnite-api.com (mirror of Epic in-game data). Epic CDN and fortnite.com are blocked from cloud sessions.",
+ "files": [
+  {
+   "file": "map.json",
+   "source": "Battle Royale map POI data",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-12-23T11:14:10Z"
+  },
+  {
+   "file": "build.json",
+   "source": "Current game build (version)",
+   "url": "https://fortnite-api.com/v2/aes",
+   "fetched_utc": "2026-12-23T11:14:10Z"
+  },
+  {
+   "file": "map-changes.json",
+   "source": "Infinity Vault / Infinite Ruins coordinates: saved 2026-12-17 and 2026-12-18 snapshots (brand/badroyale/sources/history/)",
+   "url": "https://fortnite-api.com/v1/map",
+   "fetched_utc": "2026-12-23T11:14:10Z",
+   "note": "fetched_utc is today's map fetch; the Dec 17 and Dec 18 coordinates are the saved snapshots of those days"
+  }
+ ]
+}
