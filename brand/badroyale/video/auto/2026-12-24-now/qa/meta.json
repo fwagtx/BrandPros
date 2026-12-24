@@ -1,0 +1,102 @@
+{
+ "duration": 19.2,
+ "caption": "#EpicPartner Brand new in the Item Shop: Murder Drones Bundle",
+ "claims": [
+  {
+   "text": "Murder Drones Bundle is in the Item Shop for 2026-12-24",
+   "source": "shop.json",
+   "match": [
+    "Murder Drones Bundle",
+    "\"date\": \"2026-12-24"
+   ]
+  },
+  {
+   "text": "Price 3,000 V-Bucks (listed regular price 6,800)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6800, \"finalPrice\": 3000"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-24",
+   "source": "shop.json",
+   "match": [
+    "2026-12-24T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Serial Designation N is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Serial Designation N"
+   ]
+  },
+  {
+   "text": "Uzi is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Uzi"
+   ]
+  },
+  {
+   "text": "Murder Drone Wings is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Murder Drone Wings"
+   ]
+  },
+  {
+   "text": "Solver Wings is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Solver Wings"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-23T14:00:41Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "SERIAL DESIGNATION N",
+  "UZI",
+  "MURDER DRONE WINGS",
+  "MURDER DRONES BUNDLE",
+  "SERIAL DESIGNATION N, UZI, MURDER DRONE WINGS AND 6 MORE ITEMS",
+  "3,000 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 2",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE MURDER DRONES",
+  "BUNDLE.",
+  "SERIAL DESIGNATION N,",
+  "UZI,",
+  "AND 6 MORE",
+  "ITEMS.",
+  "3,000 V-BUCKS,",
+  "INSTEAD OF 6,800.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "2ND.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}

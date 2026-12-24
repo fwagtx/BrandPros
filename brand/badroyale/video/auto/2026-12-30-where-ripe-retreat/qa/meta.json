@@ -1,0 +1,46 @@
+{
+ "duration": 15,
+ "caption": "#EpicPartner Where is Ripe Retreat in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Ripe Retreat is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Ripe Retreat"
+   ]
+  },
+  {
+   "text": "It is in the north-west of the island, nearest named location Biters Bay",
+   "source": "map-labels.png",
+   "visual": "map pixel (688, 389); nearest named POI by coordinates: Biters Bay"
+  }
+ ],
+ "text": [
+  "RIPE RETREAT",
+  "WHERE IS RIPE RETREAT? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND RIPE",
+  "RETREAT IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "NORTH-WEST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO BITERS",
+  "BAY.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
