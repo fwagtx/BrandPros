@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-24",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "hero",
+  "name": "hero",
+  "experiment": "E5-intro",
+  "variant": "hero"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 5,
+   "said": "Dirigible brillante, de los clásicos… cuesta mil doscientas.",
+   "heard": "¡Dirigible brillante de los clásicos! ¡Pues también 200!",
+   "match": 0.62
+  },
+  "size_mb": 14.1
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar cuatro mil monedas… mira esto.",
+   "heard": "¡Ojo! ¡Hoy te puedes ahorrar 4000 monedas! ¡Mira esto!",
+   "match": 0.84
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Carrera definitiva… ¡de siete mil quinientas a tres mil quinientas! Una locura.",
+   "heard": "¡Y el lote de carrera definitiva de 7.500 a 3.500! ¡Una locura!",
+   "match": 0.67
+  },
+  {
+   "i": 2,
+   "said": "¡Saqueadora de nariz roja! Un clásico… y se va hoy.",
+   "heard": "Saqueadora de nariz roja. Un clásico y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Pico Chillón, otro clásico… y se va hoy.",
+   "heard": "¡Vico Chillón otro clásico! ¡Y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "said": "¡Guarda de nariz roja! Del capítulo uno… y cuesta ochocientas.",
+   "heard": "Guarda de nariz roja del capítulo 1 y cuesta 800.",
+   "match": 0.8
+  },
+  {
+   "i": 5,
+   "said": "Dirigible brillante, de los clásicos… cuesta mil doscientas.",
+   "heard": "¡Dirigible brillante de los clásicos! ¡Pues también 200!",
+   "match": 0.62
+  },
+  {
+   "i": 6,
+   "said": "Y acaba de llegar Espumipies… ochocientas.",
+   "heard": "¡Y acaba de llegar espumipies! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "said": "Yanagiba, del capítulo seis… y se va hoy.",
+   "heard": "Ya najiva del capítulo seis y se va hoy.",
+   "match": 0.82
+  },
+  {
+   "i": 8,
+   "said": "Nuevo en la tienda: Asaltante de la alineación… por mil quinientas.",
+   "heard": "Nuevo en la tienda, asaltante de la alineación por 1.500",
+   "match": 0.82
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Asaltador agresivo… por mil quinientas.",
+   "heard": "Nueva en la tienda, asaltador agresivo, por mil quinientas.",
+   "match": 0.89
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes ve a te, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}

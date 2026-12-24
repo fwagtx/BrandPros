@@ -227,3 +227,7 @@ TikTok 0, Threads 0, Facebook 0.
 ## Voice: creator names in the long video (2026-12-23)
 - The long script runs every name through `say()` in engine/voice.py. Tfue had no entry there, so the long video would have said "fue". Added ("Tfue","Tifiú") and ("Seafue","Sifiú") to SAY: the clean track then reads "T-FU"/"C-FU", which is the right sound. Put a new English creator name in SAY once, not as a one-off spot.json respelling, so shop, spot and long videos all say it the same way.
 - A background build that runs more than 30 min needs `timeout: 7200000` (the long build was stopped at 30 min). Voice scenes are cached in long/P/vo/cache, so a restart resumes where it stopped.
+
+## New container setup (2026-12-24)
+- A fresh container's /home/user/brandpros may be checked out on another branch: `git fetch origin claude/badtiendadehoy && git checkout -B claude/badtiendadehoy FETCH_HEAD` before anything else, then `auto/setup.sh` (models ~5 GB, took ~5 min).
+- To fix a garbled price in a shop line: `shop.py fix D '{"N": "new wording"}'` re-voices only that line and remixes (~4 min). "a mil doscientas" slurred, but "cuesta mil doscientas" came out clean.

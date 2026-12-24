@@ -1892,5 +1892,36 @@
   ],
   "post_id": 482749487,
   "uuid": "4054617559879273087"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-24",
+  "at": "2026-12-23T18:48:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 24 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "hero",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "hero",
+  "items": [
+   "Carrera definitiva",
+   "Saqueadora de nariz roja",
+   "Pico Chillón",
+   "Guarda de nariz roja",
+   "Dirigible brillante",
+   "Espumipies",
+   "Yanagiba",
+   "Asaltante de la alineación",
+   "Asaltador agresivo"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 483435672,
+  "uuid": "384139667012865414"
  }
 ]
