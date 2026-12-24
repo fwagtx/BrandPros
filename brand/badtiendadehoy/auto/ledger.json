@@ -1929,5 +1929,30 @@
    "at": "2026-12-24T07:30:00-06:00",
    "why": "YouTube quota exceeded (Video Uploads per day) on the 6:48 PM post"
   }
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-30",
+  "at": "2026-12-30T11:30:00-06:00",
+  "match": "Lote del día: Murder Drones",
+  "bundle": "Murder Drones",
+  "out": "2027-01-02",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 484477203,
+  "uuid": "580082130589009426"
+ },
+ {
+  "kind": "threads",
+  "at": "2026-12-31T12:15:00-06:00",
+  "post_id": 484466028,
+  "uuid": "-7974477125023543464",
+  "match": "Jueves de fin de año 🎆",
+  "mentions_code": false
  }
 ]

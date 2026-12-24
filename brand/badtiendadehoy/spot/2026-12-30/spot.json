@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-30",
+ "day_es": "30 de diciembre",
+ "name": "Murder Drones",
+ "regular": 6800,
+ "price": 3000,
+ "save": 3800,
+ "pct": 56,
+ "count": 9,
+ "out": "2027-01-02",
+ "out_es": "2 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Designación serial N",
+  "Uzi"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "uncommon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Murder Drones? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae nueve objetos, con Designación serial N, Uzi… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote cuesta tres mil monedas. ¡Te ahorras el cincuenta y seis por ciento! Está en la tienda hasta el dos de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-24"
+}
