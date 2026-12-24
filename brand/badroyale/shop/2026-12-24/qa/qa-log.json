@@ -1,0 +1,182 @@
+{
+  "video": "badroyale-shop-2026-12-24.mp4",
+  "checked_utc": "2026-12-24T00:09:37Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "25/25 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "272 offers in today's shop",
+          "result": "PASS",
+          "why": "matched in plan.json; entries with cosmetics in shop.json, counted by reel_pick.py"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE: 3500 V-Bucks, regular 7500",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE: 4,000 V-Bucks below regular 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE: from chapter 2, season 4",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Morro: 1800 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Morro: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Morro: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Morro: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        },
+        {
+          "claim": "Serial Designation N: 1600 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Serial Designation N: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Serial Designation N: brand new this season ✨",
+          "result": "PASS",
+          "why": "matched in shop.json; introduced in the newest season in today's shop data"
+        },
+        {
+          "claim": "Serial Designation N: murder drones set",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Family Guy Bundle: 3800 V-Bucks, regular 7900",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Family Guy Bundle: biggest bundle saving today 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json; largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+        },
+        {
+          "claim": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Family Guy Bundle: brand new this season ✨",
+          "result": "PASS",
+          "why": "matched in shop.json; introduced in the newest season in today's shop data"
+        },
+        {
+          "claim": "Red-Nosed Raider: 1200 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Red-Nosed Raider: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Red-Nosed Raider: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        },
+        {
+          "claim": "Red-Nosed Raider: og · chapter 1, season 1 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sushi Master: 1200 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sushi Master: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sushi Master: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sushi Master: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "11 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.9 LUFS, true peak -3.7 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 42.9s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Hook shows dec 24, today's item shop and 3 real cards (Extra Point Bundle 3,500, Morro 1,800, 1,600 outfit); price counter rolls 7,500 regular -> 3,500 today (5,622 frame is mid-roll); Morro new and leaving at next reset, Sushi Master 1,200 leaves at next reset; real art, readable prices and stickers; grid, support-a-creator BAD and thank-you end card present; nothing cut off or overlapping.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Today's Fortnite Item Shop (dec 24): EXTRA POINT for 3,500 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop"
+}

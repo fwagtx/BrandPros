@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-24",
+ "dateLabel": "dec 24",
+ "offers": 272,
+ "picks": [
+  {
+   "key": "EXTRA_POINT_BUNDLE",
+   "name": "EXTRA POINT BUNDLE",
+   "kind": "bundle",
+   "final": 3500,
+   "regular": 7500,
+   "in": "2026-12-24",
+   "out": "2026-12-28",
+   "c1": "0d0071",
+   "c2": "000000",
+   "count": 5,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "4,000 V-Bucks below regular 🔥",
+    "from chapter 2, season 4"
+   ],
+   "claims": [
+    {
+     "text": "EXTRA POINT BUNDLE: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "EXTRA POINT BUNDLE",
+      "\"inDate\": \"2026-12-24T"
+     ]
+    },
+    {
+     "text": "EXTRA POINT BUNDLE: 4,000 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "EXTRA POINT BUNDLE",
+      "\"regularPrice\": 7500",
+      "\"finalPrice\": 3500"
+     ]
+    },
+    {
+     "text": "EXTRA POINT BUNDLE: from chapter 2, season 4",
+     "source": "shop.json",
+     "match": [
+      "EXTRA POINT BUNDLE",
+      "Introduced in Chapter 2, Season 4."
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_867_Athena_Commando_M_Myth",
+   "name": "Morro",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-24",
+   "out": "2026-12-24",
+   "c1": "441703",
+   "c2": "9c6711",
+   "count": 3,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Morro: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Morro",
+      "\"inDate\": \"2026-12-24T"
+     ]
+    },
+    {
+     "text": "Morro: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Morro",
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ]
+    },
+    {
+     "text": "Morro: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_SandedFerry",
+   "name": "Serial Designation N",
+   "kind": "outfit",
+   "final": 1600,
+   "regular": 1600,
+   "in": "2026-12-24",
+   "out": "2027-01-02",
+   "c1": "7a0e95",
+   "c2": "2a0349",
+   "count": 3,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "murder drones set"
+   ],
+   "claims": [
+    {
+     "text": "Serial Designation N: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Serial Designation N",
+      "\"inDate\": \"2026-12-24T"
+     ]
+    },
+    {
+     "text": "Serial Designation N: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Serial Designation N",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Serial Designation N: murder drones set",
+     "source": "shop.json",
+     "match": [
+      "Serial Designation N",
+      "Murder Drones"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Family_Guy_Bundle",
+   "name": "Family Guy Bundle",
+   "kind": "bundle",
+   "final": 3800,
+   "regular": 7900,
+   "in": "2026-12-21",
+   "out": "2027-01-03",
+   "c1": "ac93b5",
+   "c2": "f0b49a",
+   "count": 10,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "4,100 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "\"regularPrice\": 7900",
+      "\"finalPrice\": 3800"
+     ]
+    },
+    {
+     "text": "Family Guy Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Family Guy Bundle",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_047_Athena_Commando_F_HolidayReindeer",
+   "name": "Red-Nosed Raider",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-22",
+   "out": "2026-12-24",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Red-Nosed Raider: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Red-Nosed Raider",
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ]
+    },
+    {
+     "text": "Red-Nosed Raider: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Red-Nosed Raider: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Red-Nosed Raider",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_191_Athena_Commando_M_SushiChef",
+   "name": "Sushi Master",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2026-12-24",
+   "out": "2026-12-24",
+   "c1": "441703",
+   "c2": "9c6711",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "new in today's shop 🆕",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Sushi Master: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Sushi Master",
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ]
+    },
+    {
+     "text": "Sushi Master: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Sushi Master",
+      "\"inDate\": \"2026-12-24T"
+     ]
+    },
+    {
+     "text": "Sushi Master: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-24T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "EXTRA_POINT_BUNDLE",
+  "CID_867_Athena_Commando_M_Myth",
+  "Character_SandedFerry"
+ ],
+ "newCount": 55,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "swing": 0.025,
+  "seed": 56263,
+  "card": 12,
+  "variant": "trap-b"
+ }
+}

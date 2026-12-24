@@ -1,0 +1,251 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 24): EXTRA POINT for 3,500 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "272 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 272"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: 3500 V-Bucks, regular 7500",
+   "source": "shop.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 7500"
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"inDate\": \"2026-12-24T"
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: 4,000 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"regularPrice\": 7500",
+    "\"finalPrice\": 3500"
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: from chapter 2, season 4",
+   "source": "shop.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "Introduced in Chapter 2, Season 4."
+   ]
+  },
+  {
+   "text": "Morro: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Morro",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Morro: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Morro",
+    "\"inDate\": \"2026-12-24T"
+   ]
+  },
+  {
+   "text": "Morro: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Morro",
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ]
+  },
+  {
+   "text": "Morro: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Serial Designation N: 1600 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Serial Designation N",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Serial Designation N: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Serial Designation N",
+    "\"inDate\": \"2026-12-24T"
+   ]
+  },
+  {
+   "text": "Serial Designation N: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Serial Designation N",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Serial Designation N: murder drones set",
+   "source": "shop.json",
+   "match": [
+    "Serial Designation N",
+    "Murder Drones"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: 3800 V-Bucks, regular 7900",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 7900"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Family Guy Bundle: 4,100 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"regularPrice\": 7900",
+    "\"finalPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Family Guy Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Red-Nosed Raider: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Red-Nosed Raider",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Red-Nosed Raider: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Red-Nosed Raider",
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ]
+  },
+  {
+   "text": "Red-Nosed Raider: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Red-Nosed Raider: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Red-Nosed Raider",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Sushi Master: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Sushi Master",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Sushi Master: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Sushi Master",
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ]
+  },
+  {
+   "text": "Sushi Master: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Sushi Master",
+    "\"inDate\": \"2026-12-24T"
+   ]
+  },
+  {
+   "text": "Sushi Master: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-24T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,500",
+  "1,800",
+  "1,600",
+  "272 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "4,000 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 2, SEASON 4",
+  "EXTRA POINT",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "MORRO",
+  "BRAND NEW THIS SEASON ✨",
+  "MURDER DRONES SET",
+  "SERIAL DESIGNATION N",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "4,100 V-BUCKS BELOW REGULAR 🔥",
+  "FAMILY GUY",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "RED-NOSED RAIDER",
+  "SUSHI MASTER",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,800",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 24",
+  " "
+ ]
+}
