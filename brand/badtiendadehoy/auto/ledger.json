@@ -1922,6 +1922,12 @@
    "threads"
   ],
   "post_id": 483435672,
-  "uuid": "384139667012865414"
+  "uuid": "384139667012865414",
+  "youtube_retry": {
+   "post_id": 483541874,
+   "uuid": "4977893636878517634",
+   "at": "2026-12-24T07:30:00-06:00",
+   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:48 PM post"
+  }
  }
 ]
