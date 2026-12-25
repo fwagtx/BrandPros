@@ -1,0 +1,46 @@
+{
+ "duration": 15,
+ "caption": "#EpicPartner Where is Slurp Station in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Slurp Station is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Slurp Station"
+   ]
+  },
+  {
+   "text": "It is in the north-east of the island, nearest named location Weeping Waters",
+   "source": "map-labels.png",
+   "visual": "map pixel (1314, 512); nearest named POI by coordinates: Weeping Waters"
+  }
+ ],
+ "text": [
+  "SLURP STATION",
+  "WHERE IS SLURP STATION? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND SLURP",
+  "STATION IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "NORTH-EAST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO WEEPING",
+  "WATERS.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
