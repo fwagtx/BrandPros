@@ -1,0 +1,248 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 25): Titan Wonderland for 2,800 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "289 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 289"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Titan Wonderland Bundle: 2800 V-Bucks, regular 6600",
+   "source": "shop.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6600"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"inDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: 3,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"regularPrice\": 6600",
+    "\"finalPrice\": 2800"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Wukong: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Wukong: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"inDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Wukong: in the shop until dec 26 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"outDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Wukong: og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Rugged Beast Boy",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Rugged Beast Boy",
+    "\"inDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Rugged Beast Boy",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Rugged Beast Boy: titan wonderland set",
+   "source": "shop.json",
+   "match": [
+    "Rugged Beast Boy",
+    "Titan Wonderland"
+   ]
+  },
+  {
+   "text": "Wukong Bundle: 2500 V-Bucks, regular 3800",
+   "source": "shop.json",
+   "match": [
+    "Wukong Bundle",
+    "\"finalPrice\": 2500",
+    "\"regularPrice\": 3800"
+   ]
+  },
+  {
+   "text": "Wukong Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Wukong Bundle",
+    "\"inDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Wukong Bundle: 1,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Wukong Bundle",
+    "\"regularPrice\": 3800",
+    "\"finalPrice\": 2500"
+   ]
+  },
+  {
+   "text": "Wukong Bundle: in the shop until dec 26 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Wukong Bundle",
+    "\"outDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Ginger Gunner: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ginger Gunner",
+    "\"outDate\": \"2026-12-25T23:59:59"
+   ]
+  },
+  {
+   "text": "Ginger Gunner: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-25T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Merry Marauder: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Merry Marauder",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Merry Marauder: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Merry Marauder",
+    "\"outDate\": \"2026-12-25T23:59:59"
+   ]
+  },
+  {
+   "text": "Merry Marauder: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-25T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Merry Marauder: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Merry Marauder",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "2,800",
+  "2,000",
+  "1,800",
+  "289 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,800 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "TITAN WONDERLAND",
+  "IN THE SHOP UNTIL DEC 26 ⏰",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "WUKONG",
+  "TITAN WONDERLAND SET",
+  "RUGGED BEAST BOY",
+  "1,300 V-BUCKS BELOW REGULAR 🔥",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "GINGER GUNNER",
+  "MERRY MARAUDER",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,500",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 25",
+  " "
+ ]
+}

@@ -799,6 +799,13 @@
    "seed": 56263,
    "duration": 42.86,
    "metrics": null
+  },
+  {
+   "day": "2026-12-25",
+   "variant": "trap-b",
+   "seed": 59240,
+   "duration": 42.86,
+   "metrics": null
   }
  ],
  "evolutions": [

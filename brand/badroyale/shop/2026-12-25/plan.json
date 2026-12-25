@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-25",
+ "dateLabel": "dec 25",
+ "offers": 289,
+ "picks": [
+  {
+   "key": "Titan_Wonderland_Bundle",
+   "name": "Titan Wonderland Bundle",
+   "kind": "bundle",
+   "final": 2800,
+   "regular": 6600,
+   "in": "2026-12-25",
+   "out": "2027-01-07",
+   "c1": "523687",
+   "c2": "78b4e7",
+   "count": 10,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "3,800 V-Bucks below regular 🔥",
+    "brand new this season ✨"
+   ],
+   "claims": [
+    {
+     "text": "Titan Wonderland Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Titan Wonderland Bundle",
+      "\"inDate\": \"2026-12-25T"
+     ]
+    },
+    {
+     "text": "Titan Wonderland Bundle: 3,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Titan Wonderland Bundle",
+      "\"regularPrice\": 6600",
+      "\"finalPrice\": 2800"
+     ]
+    },
+    {
+     "text": "Titan Wonderland Bundle: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Titan Wonderland Bundle",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_071_Athena_Commando_M_Wukong",
+   "name": "Wukong",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-25",
+   "out": "2026-12-26",
+   "c1": "e3b668",
+   "c2": "aa6f1d",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "in the shop until dec 26 ⏰",
+    "og · chapter 1, season 2 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Wukong: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Wukong",
+      "\"inDate\": \"2026-12-25T"
+     ]
+    },
+    {
+     "text": "Wukong: in the shop until dec 26 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Wukong",
+      "\"outDate\": \"2026-12-26T"
+     ]
+    },
+    {
+     "text": "Wukong: og · chapter 1, season 2 🔥",
+     "source": "shop.json",
+     "match": [
+      "Wukong",
+      "Introduced in Chapter 1, Season 2."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_AptlyGoose",
+   "name": "Rugged Beast Boy",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-25",
+   "out": "2027-01-07",
+   "c1": "e2dced",
+   "c2": "705fbb",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "brand new this season ✨",
+    "titan wonderland set"
+   ],
+   "claims": [
+    {
+     "text": "Rugged Beast Boy: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Rugged Beast Boy",
+      "\"inDate\": \"2026-12-25T"
+     ]
+    },
+    {
+     "text": "Rugged Beast Boy: brand new this season ✨",
+     "source": "shop.json",
+     "match": [
+      "Rugged Beast Boy",
+      "Introduced in Chapter 8, Season 1."
+     ],
+     "visual": "introduced in the newest season in today's shop data"
+    },
+    {
+     "text": "Rugged Beast Boy: titan wonderland set",
+     "source": "shop.json",
+     "match": [
+      "Rugged Beast Boy",
+      "Titan Wonderland"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Wukong_Bundle",
+   "name": "Wukong Bundle",
+   "kind": "bundle",
+   "final": 2500,
+   "regular": 3800,
+   "in": "2026-12-25",
+   "out": "2026-12-26",
+   "c1": "e3b668",
+   "c2": "aa6f1d",
+   "count": 4,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "1,300 V-Bucks below regular 🔥",
+    "in the shop until dec 26 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Wukong Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Wukong Bundle",
+      "\"inDate\": \"2026-12-25T"
+     ]
+    },
+    {
+     "text": "Wukong Bundle: 1,300 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Wukong Bundle",
+      "\"regularPrice\": 3800",
+      "\"finalPrice\": 2500"
+     ]
+    },
+    {
+     "text": "Wukong Bundle: in the shop until dec 26 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Wukong Bundle",
+      "\"outDate\": \"2026-12-26T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_048_Athena_Commando_F_HolidayGingerbread",
+   "name": "Ginger Gunner",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-23",
+   "out": "2026-12-25",
+   "c1": "e3b668",
+   "c2": "aa6f1d",
+   "count": 2,
+   "tag": "og",
+   "emoji": "👑",
+   "facts": [
+    "og · chapter 1, season 1 🔥",
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Ginger Gunner: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Ginger Gunner",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    },
+    {
+     "text": "Ginger Gunner: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Ginger Gunner",
+      "\"outDate\": \"2026-12-25T23:59:59"
+     ]
+    },
+    {
+     "text": "Ginger Gunner: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-25T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_049_Athena_Commando_M_HolidayGingerbread",
+   "name": "Merry Marauder",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-23",
+   "out": "2026-12-25",
+   "c1": "e3b668",
+   "c2": "aa6f1d",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "og · chapter 1, season 1 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Merry Marauder: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Merry Marauder",
+      "\"outDate\": \"2026-12-25T23:59:59"
+     ]
+    },
+    {
+     "text": "Merry Marauder: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-25T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Merry Marauder: og · chapter 1, season 1 🔥",
+     "source": "shop.json",
+     "match": [
+      "Merry Marauder",
+      "Introduced in Chapter 1, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Titan_Wonderland_Bundle",
+  "CID_071_Athena_Commando_M_Wukong",
+  "Character_AptlyGoose"
+ ],
+ "newCount": 71,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "swing": 0.025,
+  "seed": 59240,
+  "card": 12,
+  "variant": "trap-b"
+ }
+}

@@ -121,7 +121,11 @@ def captions(p):
         hook, yt = f"{L} is {lead['final']:,} V-Bucks today instead of {lead['regular']:,} 🔥", f"{L} for {lead['final']:,} V-Bucks 🔥"
     else:
         hook, yt = f"{L} is in the shop for {lead['final']:,} V-Bucks 👀", f"{L} is back 👀" if lead["tag"] in ("og", "recent") else f"{L} is here 👀"
-    others = [short(c["name"]) for c in P[1:4]]
+    others = []                                                            # an outfit and its bundle share a name
+    for c in P[1:]:
+        n = short(c["name"])
+        if n != L and n not in others and len(others) < 3:
+            others.append(n)
     also = f"Also in today: {', '.join(others[:-1])} & {others[-1]}" if len(others) > 1 else (f"Also in today: {others[0]}" if others else "")
     last = [short(c["name"]) for c in P if c["out"] == p["date"]]
     gone = f"\n{' & '.join(last[:2])} {'leave' if len(last[:2]) > 1 else 'leaves'} at the next reset ⏰" if last else ""
