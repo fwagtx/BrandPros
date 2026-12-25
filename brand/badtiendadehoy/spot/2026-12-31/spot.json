@@ -1,0 +1,58 @@
+{
+ "day": "2026-12-31",
+ "day_es": "31 de diciembre",
+ "name": "Jóvenes invernales",
+ "regular": 6600,
+ "price": 2800,
+ "save": 3800,
+ "pct": 58,
+ "count": 10,
+ "out": "2027-01-07",
+ "out_es": "7 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Starfire cabaña invernal",
+  "Robin snowboarder"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "dc"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "dc"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "dc"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "dc"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "dc"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "dc"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Jóvenes invernales? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae diez objetos, con Starfire cabaña invernal, Robin snowboarder… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote cuesta dos mil ochocientas monedas. ¡Te ahorras el cincuenta y ocho por ciento! Está en la tienda hasta el siete de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-25"
+}
