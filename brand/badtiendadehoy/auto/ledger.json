@@ -1954,5 +1954,36 @@
   "uuid": "-7974477125023543464",
   "match": "Jueves de fin de año 🎆",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-25",
+  "at": "2026-12-24T18:47:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 25 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "cards",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "cards",
+  "items": [
+   "Jóvenes invernales",
+   "Espumipies",
+   "Jingu Bang",
+   "Jefe obsidiano",
+   "Cortagalletas",
+   "Nikki",
+   "Trineo de jengibre",
+   "Inhibidora invernal",
+   "Asaltante de la alineación"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 484986966,
+  "uuid": "3725194054931139156"
  }
 ]
