@@ -1,0 +1,753 @@
+{
+ "title": "Fortnite This Week: Winterfest and 14 Collabs",
+ "map": "blank",
+ "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
+ "claims": [
+  {
+   "text": "Hook: Snaffle Outfit from presents, Drop Day Dec 24 with Frozen Sprite variants, Double XP tile today, collabs this week",
+   "source": "week-news.json",
+   "match": [
+    "to unlock the Snaffle Outfit",
+    "Drop Day arrives this Thursday, December 24",
+    "Double XP and Infinite Hours",
+    "Family Guy Bundle",
+    "Murder Drones Bundle",
+    "KPop Demon Hunters Bundle",
+    "Celebration of Hogwarts Bundle"
+   ]
+  },
+  {
+   "text": "Open Four Presents for Snaffle tile, live 2026-12-21..2026-12-26",
+   "source": "week-news.json",
+   "match": [
+    "Open Four Presents for Snaffle",
+    "'Tis the season for Snaffle",
+    "Open four presents in the Winterfest cabin to unlock the Snaffle Outfit"
+   ]
+  },
+  {
+   "text": "Drop Day This Thursday tile, live 2026-12-22..2026-12-23",
+   "source": "week-news.json",
+   "match": [
+    "Drop Day This Thursday",
+    "Drop Day arrives this Thursday, December 24, at 9 AM ET with Frozen Sprite variants"
+   ]
+  },
+  {
+   "text": "Find Frozen Sprite Variants tile, live 2026-12-24..2026-12-24",
+   "source": "week-news.json",
+   "match": [
+    "Find Frozen Sprite Variants",
+    "Get ready for a super chill Drop Day",
+    "Frozen Sprite variants have arrived, so drop in and track them down before the trail goes cold"
+   ]
+  },
+  {
+   "text": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-20",
+   "source": "week-news.json",
+   "match": [
+    "Stand with Doctor Doom or the Avengers",
+    "The showdown between the Avengers and Doctor Doom has begun in Reload",
+    "Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City"
+   ]
+  },
+  {
+   "text": "Hulk Bundle and Brand New Day Bundle in 12-26; Spider-Man (Brand New Day) outfit",
+   "source": "week-news.json",
+   "match": [
+    "Hulk Bundle",
+    "Brand New Day Bundle",
+    "Spider-Man (Brand New Day)",
+    "\"in\": \"2026-12-26\""
+   ]
+  },
+  {
+   "text": "Build 44.10 every day 2026-12-19..2026-12-26; 44 places every day, same list",
+   "source": "week-news.json",
+   "match": [
+    "Release-44.10",
+    "\"2026-12-19\": 44",
+    "\"2026-12-26\": 44"
+   ]
+  },
+  {
+   "text": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-26",
+   "source": "week-news.json",
+   "match": [
+    "Double XP and Infinite Hours",
+    "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday",
+    "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests"
+   ]
+  },
+  {
+   "text": "DXP tile ('2026-12-18', '2026-12-19') and 12-25..12-26; 9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
+   "source": "week-news.json",
+   "match": [
+    "\"last_weekend_tiles\"",
+    "from 9 AM ET Saturday to 9 AM ET Sunday",
+    "2-4 PM ET and 9-11 PM ET"
+   ]
+  },
+  {
+   "text": "10 tiles this week",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Stand with Doctor Doom or the Avengers",
+    "Drake Outfits",
+    "Open Four Presents for Snaffle",
+    "More Sprite Dust and XP",
+    "Drop Day This Thursday",
+    "Find Frozen Sprite Variants",
+    "Double XP and Infinite Hours"
+   ]
+  },
+  {
+   "text": "Drake Outfits only 12-20; More Sprite Dust and XP only 12-21; 3 tiles all week",
+   "source": "week-news.json",
+   "match": [
+    "Drake Outfits",
+    "the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options",
+    "More Sprite Dust and XP",
+    "double Sprite Dust and XP, plus more Sprite Chests",
+    "A New Era Begins Now",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Mjolnir is unlocked"
+   ]
+  },
+  {
+   "text": "14 picked collab bundles with an in-date 2026-12-20..2026-12-26",
+   "source": "week-news.json",
+   "match": [
+    "Tfue Bundle",
+    "Family Guy Bundle",
+    "Holiday Kim K Bundle",
+    "HappyHappyGal's Locker Bundle",
+    "Smiling Friends Bundle",
+    "Kim Kardashian Bundle",
+    "Murder Drones Bundle",
+    "KPop Demon Hunters Bundle",
+    "Titan Wonderland Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Mikasa & Levi Bundle",
+    "Hulk Bundle",
+    "Brand New Day Bundle",
+    "Celebration of Hogwarts Bundle"
+   ]
+  },
+  {
+   "text": "Tfue Bundle: in 2026-12-20, 2400 (listed 4700), 7 items, out 2026-12-29, in today's shop True; outfits ['Seafue', 'Tfue']",
+   "source": "week-news.json",
+   "match": [
+    "Tfue Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4700",
+    "2026-12-29",
+    "Seafue",
+    "Tfue"
+   ]
+  },
+  {
+   "text": "Family Guy Bundle: in 2026-12-21, 3800 (listed 7900), 10 items, out 2027-01-03, in today's shop True; outfits ['Classic Peter Griffin', 'Glenn Quagmire']",
+   "source": "week-news.json",
+   "match": [
+    "Family Guy Bundle",
+    "\"finalPrice\": 3800",
+    "\"regularPrice\": 7900",
+    "2027-01-03",
+    "Classic Peter Griffin",
+    "Glenn Quagmire"
+   ]
+  },
+  {
+   "text": "Holiday Kim K Bundle: in 2026-12-22, 2200 (listed 3500), 4 items, out 2027-01-04, in today's shop True; outfits ['Holiday Kim K']",
+   "source": "week-news.json",
+   "match": [
+    "Holiday Kim K Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 3500",
+    "2027-01-04",
+    "Holiday Kim K"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: in 2026-12-22, 2600 (listed 4700), 6 items, out 2026-12-24, in today's shop False; outfits ['Miss Bunny Penny']",
+   "source": "week-news.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"finalPrice\": 2600",
+    "\"regularPrice\": 4700",
+    "2026-12-24",
+    "Miss Bunny Penny"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: in 2026-12-23, 3200 (listed 5800), 8 items, out 2027-01-01, in today's shop True; outfits ['Allan Red', 'Charlie Dompler']",
+   "source": "week-news.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 5800",
+    "2027-01-01",
+    "Allan Red",
+    "Charlie Dompler"
+   ]
+  },
+  {
+   "text": "Kim Kardashian Bundle: in 2026-12-23, 3000 (listed 5900), 9 items, out 2027-01-04, in today's shop True; outfits ['Iconic Kim Kardashian', 'Kim Kardashian']",
+   "source": "week-news.json",
+   "match": [
+    "Kim Kardashian Bundle",
+    "\"finalPrice\": 3000",
+    "\"regularPrice\": 5900",
+    "2027-01-04",
+    "Iconic Kim Kardashian",
+    "Kim Kardashian"
+   ]
+  },
+  {
+   "text": "Murder Drones Bundle: in 2026-12-24, 3000 (listed 6800), 9 items, out 2027-01-02, in today's shop True; outfits ['Serial Designation N', 'Uzi']",
+   "source": "week-news.json",
+   "match": [
+    "Murder Drones Bundle",
+    "\"finalPrice\": 3000",
+    "\"regularPrice\": 6800",
+    "2027-01-02",
+    "Serial Designation N",
+    "Uzi"
+   ]
+  },
+  {
+   "text": "KPop Demon Hunters Bundle: in 2026-12-24, 3500 (listed 7200), 10 items, out 2026-12-27, in today's shop True; outfits ['Rumi (HUNTR/X)', 'Mira (HUNTR/X)', 'Zoey (HUNTR/X)']",
+   "source": "week-news.json",
+   "match": [
+    "KPop Demon Hunters Bundle",
+    "\"finalPrice\": 3500",
+    "\"regularPrice\": 7200",
+    "2026-12-27",
+    "Rumi (HUNTR/X)",
+    "Mira (HUNTR/X)",
+    "Zoey (HUNTR/X)"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: in 2026-12-25, 2800 (listed 6600), 10 items, out 2027-01-07, in today's shop True; outfits ['Cabin Cozy Starfire', 'Boarder Robin', 'Chill Cyborg']",
+   "source": "week-news.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6600",
+    "2027-01-07",
+    "Cabin Cozy Starfire",
+    "Boarder Robin",
+    "Chill Cyborg"
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy & Winter Warmth Raven Bundle: in 2026-12-25, 2400 (listed 5500), 7 items, out 2027-01-07, in today's shop True; outfits ['Winter Chic Raven', 'Rugged Beast Boy']",
+   "source": "week-news.json",
+   "match": [
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 5500",
+    "2027-01-07",
+    "Winter Chic Raven",
+    "Rugged Beast Boy"
+   ]
+  },
+  {
+   "text": "Mikasa & Levi Bundle: in 2026-12-25, 2200 (listed 3000), 5 items, out 2026-12-31, in today's shop True; outfits ['Mikasa Ackermann', 'Captain Levi']",
+   "source": "week-news.json",
+   "match": [
+    "Mikasa & Levi Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 3000",
+    "2026-12-31",
+    "Mikasa Ackermann",
+    "Captain Levi"
+   ]
+  },
+  {
+   "text": "Hulk Bundle: in 2026-12-26, 1800 (listed 2600), 5 items, out 2027-01-01, in today's shop True; outfits ['Hulk']",
+   "source": "week-news.json",
+   "match": [
+    "Hulk Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2600",
+    "2027-01-01",
+    "Hulk"
+   ]
+  },
+  {
+   "text": "Brand New Day Bundle: in 2026-12-26, 2400 (listed 4900), 7 items, out 2027-01-01, in today's shop True; outfits ['Spider-Man (Brand New Day)', 'The Punisher']",
+   "source": "week-news.json",
+   "match": [
+    "Brand New Day Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 4900",
+    "2027-01-01",
+    "Spider-Man (Brand New Day)",
+    "The Punisher"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: in 2026-12-26, 3200 (listed 16700), 13 items, out 2026-12-29, in today's shop True; outfits ['Dynamic Dreamer', 'Audacious Adventurer', 'Radiant Rebel']",
+   "source": "week-news.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 16700",
+    "2026-12-29",
+    "Dynamic Dreamer",
+    "Audacious Adventurer",
+    "Radiant Rebel"
+   ]
+  },
+  {
+   "text": "Priciest ['Family Guy Bundle'], lowest ['Hulk Bundle'], biggest gap ['Celebration of Hogwarts Bundle'] (13500), most items 13 in ['Celebration of Hogwarts Bundle'], busiest ['2026-12-25', '2026-12-26'] (3 each)",
+   "source": "week-news.json",
+   "match": [
+    "Family Guy Bundle",
+    "Hulk Bundle",
+    "Celebration of Hogwarts Bundle",
+    "Celebration of Hogwarts Bundle",
+    "\"in\": \"2026-12-25\"",
+    "\"in\": \"2026-12-26\""
+   ]
+  },
+  {
+   "text": "Out after 2026-12-26: ['Tfue Bundle', 'Family Guy Bundle', 'Holiday Kim K Bundle', 'Smiling Friends Bundle', 'Kim Kardashian Bundle', 'Murder Drones Bundle', 'KPop Demon Hunters Bundle', 'Titan Wonderland Bundle', 'Rugged Beast Boy & Winter Warmth Raven Bundle', 'Mikasa & Levi Bundle', 'Hulk Bundle', 'Brand New Day Bundle', 'Celebration of Hogwarts Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Tfue Bundle",
+    "Family Guy Bundle",
+    "Holiday Kim K Bundle",
+    "Smiling Friends Bundle",
+    "Kim Kardashian Bundle",
+    "Murder Drones Bundle",
+    "KPop Demon Hunters Bundle",
+    "Titan Wonderland Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Mikasa & Levi Bundle",
+    "Hulk Bundle",
+    "Brand New Day Bundle",
+    "Celebration of Hogwarts Bundle"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "FORTNITE THIS WEEK",
+   "lines": [
+    "Winterfest week",
+    "and 14 collabs"
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 3,
+   "kicker": "IN-GAME NEWS",
+   "title": "Open Four Presents for Snaffle",
+   "lines": [
+    {
+     "p": 4,
+     "text": "'Tis the season for Snaffle!"
+    },
+    {
+     "p": 5,
+     "text": "Open four presents in the Winterfest cabin to unlock the Snaffle Outfit."
+    }
+   ],
+   "chapter": "Winterfest"
+  },
+  {
+   "type": "quote",
+   "p": 7,
+   "kicker": "IN-GAME NEWS",
+   "title": "Drop Day This Thursday",
+   "lines": [
+    {
+     "p": 8,
+     "text": "Drop Day arrives this Thursday, December 24, at 9 AM ET with Frozen Sprite variants!"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 9,
+   "kicker": "IN-GAME NEWS",
+   "title": "Find Frozen Sprite Variants",
+   "lines": [
+    {
+     "p": 10,
+     "text": "Get ready for a super chill Drop Day!"
+    },
+    {
+     "p": 11,
+     "text": "Frozen Sprite variants have arrived, so drop in and track them down before the trail goes cold."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 13,
+   "kicker": "IN-GAME NEWS",
+   "title": "Stand with Doctor Doom or the Avengers",
+   "lines": [
+    {
+     "p": 14,
+     "text": "The showdown between the Avengers and Doctor Doom has begun in Reload!"
+    },
+    {
+     "p": 15,
+     "text": "Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City."
+    }
+   ],
+   "chapter": "Doom in Reload"
+  },
+  {
+   "type": "stat",
+   "p": 17,
+   "chapter": "No update",
+   "big": "v44.10",
+   "label": "still 44 places on the map"
+  },
+  {
+   "type": "quote",
+   "p": 18,
+   "kicker": "IN-GAME NEWS",
+   "title": "Double XP and Infinite Hours",
+   "lines": [
+    {
+     "p": 19,
+     "text": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!"
+    },
+    {
+     "p": 20,
+     "text": "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."
+    }
+   ],
+   "chapter": "Double XP again"
+  },
+  {
+   "type": "stat",
+   "p": 22,
+   "chapter": "News in and out",
+   "big": "10",
+   "label": "news tiles this week"
+  },
+  {
+   "type": "stat",
+   "p": 26,
+   "chapter": "The shop",
+   "big": "14",
+   "label": "collab bundles this week"
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Tfue",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_breachcastleact.png",
+     "name": "Seafue",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_breachcastleaward.png",
+     "name": "Tfue",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 20th"
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "Family Guy",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_islanddepth.png",
+     "name": "Classic Peter Griffin",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_whistleslogan.png",
+     "name": "Glenn Quagmire",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 21st"
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "Holiday Kim K",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_haikuheron.png",
+     "name": "Holiday Kim K",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 22nd"
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "HappyHappyGal's Locker",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_bunnybr.png",
+     "name": "Miss Bunny Penny",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Smiling Friends",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_crayongush.png",
+     "name": "Allan Red",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_repsslate.png",
+     "name": "Charlie Dompler",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 23rd"
+  },
+  {
+   "type": "code",
+   "p": 37
+  },
+  {
+   "type": "items",
+   "p": 38,
+   "title": "Kim Kardashian",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_quichelorrainelime.png",
+     "name": "Iconic Kim Kardashian",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_quichelorrainecrisp.png",
+     "name": "Kim Kardashian",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 40,
+   "title": "Murder Drones",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_sandedferry.png",
+     "name": "Serial Designation N",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_shortershrubs.png",
+     "name": "Uzi",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 24th"
+  },
+  {
+   "type": "items",
+   "p": 42,
+   "title": "KPop Demon Hunters",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_loanfloat.png",
+     "name": "Rumi (HUNTR/X)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_quailwink.png",
+     "name": "Mira (HUNTR/X)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_evokefind.png",
+     "name": "Zoey (HUNTR/X)",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 44,
+   "title": "Titan Wonderland",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_blinksouter.png",
+     "name": "Cabin Cozy Starfire",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_trapsoven.png",
+     "name": "Boarder Robin",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_bleachpolo.png",
+     "name": "Chill Cyborg",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 25th"
+  },
+  {
+   "type": "items",
+   "p": 46,
+   "title": "Rugged Beast Boy & Winter Warmth Raven",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_unmixedmocha.png",
+     "name": "Winter Chic Raven",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_aptlygoose.png",
+     "name": "Rugged Beast Boy",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 48,
+   "title": "Mikasa & Levi",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_splitdiamond.png",
+     "name": "Mikasa Ackermann",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_nighthawk.png",
+     "name": "Captain Levi",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 50,
+   "title": "Hulk",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_basilstrong.png",
+     "name": "Hulk",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 26th"
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "Brand New Day",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_herbalfist.png",
+     "name": "Spider-Man (Brand New Day)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_fluidwedge.png",
+     "name": "The Punisher",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 54,
+   "title": "Celebration of Hogwarts",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_droveray.png",
+     "name": "Dynamic Dreamer",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_droveray_b.png",
+     "name": "Audacious Adventurer",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-26-week-news/img/character_droveray_c.png",
+     "name": "Radiant Rebel",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 56,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week's collabs",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 62,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Winterfest week",
+    "14 collabs"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 65
+  }
+ ]
+}

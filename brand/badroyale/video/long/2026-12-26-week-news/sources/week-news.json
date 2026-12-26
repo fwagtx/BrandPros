@@ -1,0 +1,822 @@
+{
+ "note": "Daily snapshots 2026-12-19..2026-12-26: Epic's Battle Royale news tiles (2026-12-20..2026-12-26), build and map places (sources/history/; 2026-12-19 is the day before the week), last weekend's tiles (2026-12-18, 2026-12-19), and the Item Shop bundles from the saved reset snapshots (shop/archive/). in/out = Epic's in-date and out-date for the listing.",
+ "tiles": [
+  {
+   "title": "A New Era Begins Now",
+   "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "title": "Win to Become an Infinite",
+   "body": "Welcome to the next era! Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields. Every win raises the Infinite level, and taking a break between matches is always okay: the Run picks up right where it left off.",
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "title": "The Hammer Is Down",
+   "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "title": "Stand with Doctor Doom or the Avengers",
+   "body": "The showdown between the Avengers and Doctor Doom has begun in Reload! Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City.",
+   "days": [
+    "2026-12-20"
+   ]
+  },
+  {
+   "title": "Drake Outfits",
+   "body": "Drizzy, still on top! Dress like success with the Drizzy, The Boy, or the Drake Outfit, each with customizable Style options.",
+   "days": [
+    "2026-12-20"
+   ]
+  },
+  {
+   "title": "Open Four Presents for Snaffle",
+   "body": "'Tis the season for Snaffle! Open four presents in the Winterfest cabin to unlock the Snaffle Outfit.",
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "title": "More Sprite Dust and XP",
+   "body": "Double down on the loot hunt with double Sprite Dust and XP, plus more Sprite Chests!",
+   "days": [
+    "2026-12-21"
+   ]
+  },
+  {
+   "title": "Drop Day This Thursday",
+   "body": "Drop Day arrives this Thursday, December 24, at 9 AM ET with Frozen Sprite variants!",
+   "days": [
+    "2026-12-22",
+    "2026-12-23"
+   ]
+  },
+  {
+   "title": "Find Frozen Sprite Variants",
+   "body": "Get ready for a super chill Drop Day! Frozen Sprite variants have arrived, so drop in and track them down before the trail goes cold.",
+   "days": [
+    "2026-12-24"
+   ]
+  },
+  {
+   "title": "Double XP and Infinite Hours",
+   "body": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday! Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests.",
+   "days": [
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  }
+ ],
+ "last_weekend_tiles": {
+  "A New Era Begins Now": [
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "Win to Become an Infinite": [
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "The Hammer Is Down": [
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "Conquer Iconic Ground": [
+   "2026-12-18"
+  ],
+  "Double XP and Infinite Hours": [
+   "2026-12-18",
+   "2026-12-19"
+  ],
+  "Drake Outfits": [
+   "2026-12-19"
+  ]
+ },
+ "builds": {
+  "2026-12-19": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-20": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-21": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-22": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-23": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-24": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-25": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-26": "++Fortnite+Release-44.10-CL-61568780"
+ },
+ "place_counts": {
+  "2026-12-19": 44,
+  "2026-12-20": 44,
+  "2026-12-21": 44,
+  "2026-12-22": 44,
+  "2026-12-23": 44,
+  "2026-12-24": 44,
+  "2026-12-25": 44,
+  "2026-12-26": 44
+ },
+ "bundles": {
+  "Tfue Bundle": {
+   "in": "2026-12-20",
+   "out": "2026-12-29",
+   "finalPrice": 2400,
+   "regularPrice": 4700,
+   "items": [
+    [
+     "Seafue",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Seafue Skimboard",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Seafue Slicer",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Tfue",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Neon Tfue",
+     "backpack",
+     "icon"
+    ],
+    [
+     "The Crosshair",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "The Win-dow",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Family Guy Bundle": {
+   "in": "2026-12-21",
+   "out": "2027-01-03",
+   "finalPrice": 3800,
+   "regularPrice": 7900,
+   "items": [
+    [
+     "Classic Peter Griffin",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Chip Griffin",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Stewie Griffin",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Brian Griffin",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Glenn Quagmire",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Principessa Plushie",
+     "backpack",
+     "rare"
+    ],
+    [
+     "The Ostrich",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Quagmire's Fuzzy Dice",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Hurt Knee",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Giggity-Giggity-Goo!",
+     "emote",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Holiday Kim K Bundle": {
+   "in": "2026-12-22",
+   "out": "2027-01-04",
+   "finalPrice": 2200,
+   "regularPrice": 3500,
+   "items": [
+    [
+     "Holiday Kim K",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Snowflake",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Kim’s Cozy Tote",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Selfie Control",
+     "emote",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "HappyHappyGal's Locker Bundle": {
+   "in": "2026-12-22",
+   "out": "2026-12-24",
+   "finalPrice": 2600,
+   "regularPrice": 4700,
+   "items": [
+    [
+     "Miss Bunny Penny",
+     "outfit",
+     "uncommon"
+    ],
+    [
+     "Sun Sprout",
+     "backpack",
+     "uncommon"
+    ],
+    [
+     "Pick Squeak",
+     "pickaxe",
+     "epic"
+    ],
+    [
+     "Brite Blimp",
+     "glider",
+     "epic"
+    ],
+    [
+     "Catling Gun",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Slurp!",
+     "wrap",
+     "slurp"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Smiling Friends Bundle": {
+   "in": "2026-12-23",
+   "out": "2027-01-01",
+   "finalPrice": 3200,
+   "regularPrice": 5800,
+   "items": [
+    [
+     "Allan Red",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Glep",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Clippy Smasher",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Mr. Boss Dance",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Charlie Dompler",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Smiling Friend",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Hero's Sword",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Pim",
+     "sidekick",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Kim Kardashian Bundle": {
+   "in": "2026-12-23",
+   "out": "2027-01-04",
+   "finalPrice": 3000,
+   "regularPrice": 5900,
+   "items": [
+    [
+     "Iconic Kim Kardashian",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Ring Light To Go",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Kim Kardashian",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Kim's Kit",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Full Beat Brush",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Bag Basher",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Slurp the Internet",
+     "emote",
+     "icon"
+    ],
+    [
+     "Diamond Drop",
+     "emote",
+     "icon"
+    ],
+    [
+     "Private Jet",
+     "glider",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Murder Drones Bundle": {
+   "in": "2026-12-24",
+   "out": "2027-01-02",
+   "finalPrice": 3000,
+   "regularPrice": 6800,
+   "items": [
+    [
+     "Serial Designation N",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Disassembly Claws",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Murder Drone Wings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Sneaky Drones",
+     "shoe",
+     "uncommon"
+    ],
+    [
+     "Solver Slide",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Uzi",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Solver Wings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Solver Pickaxe",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Drone Special",
+     "wrap",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "KPop Demon Hunters Bundle": {
+   "in": "2026-12-24",
+   "out": "2026-12-27",
+   "finalPrice": 3500,
+   "regularPrice": 7200,
+   "items": [
+    [
+     "Rumi (HUNTR/X)",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Mira (HUNTR/X)",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Zoey (HUNTR/X)",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Zoey's Thumbs Up",
+     "emote",
+     "icon"
+    ],
+    [
+     "Zoey's Shin-Kal",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Rumi's Sain-Geom",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Mira's Gok-Do",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Zoey's Ramyeon",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Rumi's Ramyeon",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Mira's Ramyeon",
+     "backpack",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Titan Wonderland Bundle": {
+   "in": "2026-12-25",
+   "out": "2027-01-07",
+   "finalPrice": 2800,
+   "regularPrice": 6600,
+   "items": [
+    [
+     "Cabin Cozy Starfire",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Snuggly Silkie",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Boarder Robin",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Robin's Snowboard",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Chill Cyborg",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Cyborg's Stocking",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Starfire's Snowflake Orbs",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Robin's Order",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Cybernetic Ice Climbers",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Snowbird",
+     "wrap",
+     "dc"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Rugged Beast Boy & Winter Warmth Raven Bundle": {
+   "in": "2026-12-25",
+   "out": "2027-01-07",
+   "finalPrice": 2400,
+   "regularPrice": 5500,
+   "items": [
+    [
+     "Winter Chic Raven",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Raven's Snow Globe",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Rugged Beast Boy",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Bear Boy's Gauntlets",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Dark Magic Orbs",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Gifted Game Console",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Raven's Fur Boots",
+     "shoe",
+     "dc"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Mikasa & Levi Bundle": {
+   "in": "2026-12-25",
+   "out": "2026-12-31",
+   "finalPrice": 2200,
+   "regularPrice": 3000,
+   "items": [
+    [
+     "Mikasa Ackermann",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Ore Light",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Captain Levi",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Transformation Serum",
+     "backpack",
+     "epic"
+    ],
+    [
+     "Citadel Scouts",
+     "loadingscreen",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Hulk Bundle": {
+   "in": "2026-12-26",
+   "out": "2027-01-01",
+   "finalPrice": 1800,
+   "regularPrice": 2600,
+   "items": [
+    [
+     "Hulk",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Gamma Chamber",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Demolisher",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "HULK SMASH!",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Warning: Gamma Rays",
+     "spray",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Brand New Day Bundle": {
+   "in": "2026-12-26",
+   "out": "2027-01-01",
+   "finalPrice": 2400,
+   "regularPrice": 4900,
+   "items": [
+    [
+     "Spider-Man (Brand New Day)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Arachno-Pack",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "The Punisher",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Frank's Goodie Bag",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Spider-Sense",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Web Whip",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Frank's Arsenal",
+     "pickaxe",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Celebration of Hogwarts Bundle": {
+   "in": "2026-12-26",
+   "out": "2026-12-29",
+   "finalPrice": 3200,
+   "regularPrice": 16700,
+   "items": [
+    [
+     "Dynamic Dreamer",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Audacious Adventurer",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Radiant Rebel",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Prank Prodigy",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Story Seeker",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Fearless Friend",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Hallway Hero",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Knowledge Keeper",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Mischief Maker",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Creature Caretaker",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Snowy Owl",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Firebolt",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Fiery Surprise",
+     "emote",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": true
+  }
+ }
+}
