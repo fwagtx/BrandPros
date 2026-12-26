@@ -1,0 +1,197 @@
+{
+  "video": "badroyale-2026-12-26-week-news.mp4",
+  "checked_utc": "2026-12-26T11:46:17Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "28/28 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Hook: Snaffle Outfit from presents, Drop Day Dec 24 with Frozen Sprite variants, Double XP tile today, collabs this week",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Open Four Presents for Snaffle tile, live 2026-12-21..2026-12-26",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Drop Day This Thursday tile, live 2026-12-22..2026-12-23",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Find Frozen Sprite Variants tile, live 2026-12-24..2026-12-24",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-20",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Hulk Bundle and Brand New Day Bundle in 12-26; Spider-Man (Brand New Day) outfit",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Build 44.10 every day 2026-12-19..2026-12-26; 44 places every day, same list",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-26",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "DXP tile ('2026-12-18', '2026-12-19') and 12-25..12-26; 9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "10 tiles this week",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Drake Outfits only 12-20; More Sprite Dust and XP only 12-21; 3 tiles all week",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "14 picked collab bundles with an in-date 2026-12-20..2026-12-26",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Tfue Bundle: in 2026-12-20, 2400 (listed 4700), 7 items, out 2026-12-29, in today's shop True; outfits ['Seafue', 'Tfue']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Family Guy Bundle: in 2026-12-21, 3800 (listed 7900), 10 items, out 2027-01-03, in today's shop True; outfits ['Classic Peter Griffin', 'Glenn Quagmire']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Holiday Kim K Bundle: in 2026-12-22, 2200 (listed 3500), 4 items, out 2027-01-04, in today's shop True; outfits ['Holiday Kim K']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "HappyHappyGal's Locker Bundle: in 2026-12-22, 2600 (listed 4700), 6 items, out 2026-12-24, in today's shop False; outfits ['Miss Bunny Penny']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Smiling Friends Bundle: in 2026-12-23, 3200 (listed 5800), 8 items, out 2027-01-01, in today's shop True; outfits ['Allan Red', 'Charlie Dompler']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Kim Kardashian Bundle: in 2026-12-23, 3000 (listed 5900), 9 items, out 2027-01-04, in today's shop True; outfits ['Iconic Kim Kardashian', 'Kim Kardashian']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Murder Drones Bundle: in 2026-12-24, 3000 (listed 6800), 9 items, out 2027-01-02, in today's shop True; outfits ['Serial Designation N', 'Uzi']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "KPop Demon Hunters Bundle: in 2026-12-24, 3500 (listed 7200), 10 items, out 2026-12-27, in today's shop True; outfits ['Rumi (HUNTR/X)', 'Mira (HUNTR/X)', 'Zoey (HUNTR/X)']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Titan Wonderland Bundle: in 2026-12-25, 2800 (listed 6600), 10 items, out 2027-01-07, in today's shop True; outfits ['Cabin Cozy Starfire', 'Boarder Robin', 'Chill Cyborg']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Rugged Beast Boy & Winter Warmth Raven Bundle: in 2026-12-25, 2400 (listed 5500), 7 items, out 2027-01-07, in today's shop True; outfits ['Winter Chic Raven', 'Rugged Beast Boy']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Mikasa & Levi Bundle: in 2026-12-25, 2200 (listed 3000), 5 items, out 2026-12-31, in today's shop True; outfits ['Mikasa Ackermann', 'Captain Levi']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Hulk Bundle: in 2026-12-26, 1800 (listed 2600), 5 items, out 2027-01-01, in today's shop True; outfits ['Hulk']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Brand New Day Bundle: in 2026-12-26, 2400 (listed 4900), 7 items, out 2027-01-01, in today's shop True; outfits ['Spider-Man (Brand New Day)', 'The Punisher']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Celebration of Hogwarts Bundle: in 2026-12-26, 3200 (listed 16700), 13 items, out 2026-12-29, in today's shop True; outfits ['Dynamic Dreamer', 'Audacious Adventurer', 'Radiant Rebel']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Priciest ['Family Guy Bundle'], lowest ['Hulk Bundle'], biggest gap ['Celebration of Hogwarts Bundle'] (13500), most items 13 in ['Celebration of Hogwarts Bundle'], busiest ['2026-12-25', '2026-12-26'] (3 each)",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        },
+        {
+          "claim": "Out after 2026-12-26: ['Tfue Bundle', 'Family Guy Bundle', 'Holiday Kim K Bundle', 'Smiling Friends Bundle', 'Kim Kardashian Bundle', 'Murder Drones Bundle', 'KPop Demon Hunters Bundle', 'Titan Wonderland Bundle', 'Rugged Beast Boy & Winter Warmth Raven Bundle', 'Mikasa & Levi Bundle', 'Hulk Bundle', 'Brand New Day Bundle', 'Celebration of Hogwarts Bundle']",
+          "result": "PASS",
+          "why": "matched in week-news.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "95 distinct words checked; code written as BAD in all 4 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.7 LUFS, true peak -1.6 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 362.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Week news Dec 20-26, 6:03: hook, Snaffle Outfit tile (Dec 21-26, quoted), Drop Day announced Dec 22 and Frozen Sprite variants Dec 24 (quoted), Doctor Doom vs Avengers in Reload (Dec 20), no update (44.10, 44 places all week), Double XP and Infinite Hours back (last weekend too) with CT times, tiles in and out (10), 14 collab bundles day by day with real art and prices, code ask mid and end, numbers (priciest Family Guy 3,800, lowest Hulk 1,800, biggest gap Hogwarts 13,500, most items 13, busiest Dec 25 and 26), recap, sign-off. Thumbnail readable, faces not covered. Audio -13.7 LUFS, peak -1.6 dB.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews"
+}
