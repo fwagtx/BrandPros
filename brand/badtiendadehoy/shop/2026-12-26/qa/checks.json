@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-26",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "hero",
+  "name": "hero",
+  "experiment": "E5-intro",
+  "variant": "hero"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -13.9,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "¡Y mira este lote! Celebración de Hogwarts… ¡de dieciséis mil setecientas a tres mil doscientas! Una locura.",
+   "heard": "Y mira este lote, celebración de Hogwarts, de 16.700 a 3.200, una locura.",
+   "match": 0.69
+  },
+  "size_mb": 13.1
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te puedes ahorrar trece mil quinientas monedas… mira esto.",
+   "heard": "¡Ojo! Hoy te puedes ahorrar 13.500 monedas. ¡Mira esto!",
+   "match": 0.76
+  },
+  {
+   "i": 1,
+   "said": "¡Y mira este lote! Celebración de Hogwarts… ¡de dieciséis mil setecientas a tres mil doscientas! Una locura.",
+   "heard": "Y mira este lote, celebración de Hogwarts, de 16.700 a 3.200, una locura.",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "¡Espumipies! Un clásico… y se va hoy.",
+   "heard": "Espumipies. Un clásico. Y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Jingu Bang, otro clásico… y se va hoy.",
+   "heard": "Jingubang otro clásico y se va hoy!",
+   "match": 0.8
+  },
+  {
+   "i": 4,
+   "said": "Nuevo en la tienda: Soñador supremo… por mil quinientas.",
+   "heard": "Nuevo en la tienda, soñador supremo por mil quinientas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Celestial, del capítulo dos… y se va hoy.",
+   "heard": "¡Celestial del capítulo 2 y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 6,
+   "said": "Nuevo en la tienda: Cuidadora de criaturas… por mil quinientas.",
+   "heard": "¡Nuevo en la tienda! ¡Cuidadora de criaturas por mil quinientas!",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "said": "Segadoras salvajes, del capítulo seis… y se va hoy.",
+   "heard": "¡Segadora salvajes del capítulo seis! ¡Y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Compañera confiable… mil quinientas.",
+   "heard": "Y acaba de llegar compañera confiable en 1500.",
+   "match": 0.75
+  },
+  {
+   "i": 9,
+   "said": "Nuevo en la tienda: Vigilante valiente… por mil quinientas.",
+   "heard": "Nuevo en la tienda, vigilante valiente, por mil quinientas.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pones B, A, T, le das a aceptar y listo.  Nos vemos mañana.",
+   "match": 0.8
+  }
+ ]
+}

@@ -2010,5 +2010,36 @@
   "uuid": "3532936386219102132",
   "match": "Viernes de Año Nuevo 🥳",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-26",
+  "at": "2026-12-25T18:50:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 26 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "hero",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "hero",
+  "items": [
+   "Celebración de Hogwarts",
+   "Espumipies",
+   "Jingu Bang",
+   "Soñador supremo",
+   "Celestial",
+   "Cuidadora de criaturas",
+   "Segadoras salvajes",
+   "Compañera confiable",
+   "Vigilante valiente"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 486188189,
+  "uuid": "5059524327525402045"
  }
 ]
