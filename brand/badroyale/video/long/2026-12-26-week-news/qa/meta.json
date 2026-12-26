@@ -1,5 +1,5 @@
 {
- "duration": 363.2,
+ "duration": 356.9,
  "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
  "claims": [
   {
@@ -8,7 +8,7 @@
    "match": [
     "to unlock the Snaffle Outfit",
     "Drop Day arrives this Thursday, December 24",
-    "Double XP and Infinite Hours",
+    "Stand with Doctor Doom or the Avengers",
     "Family Guy Bundle",
     "Murder Drones Bundle",
     "KPop Demon Hunters Bundle",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "text": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-20",
+   "text": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-26",
    "source": "week-news.json",
    "match": [
     "Stand with Doctor Doom or the Avengers",
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "text": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-26",
+   "text": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-25",
    "source": "week-news.json",
    "match": [
     "Double XP and Infinite Hours",
@@ -79,12 +79,11 @@
    ]
   },
   {
-   "text": "DXP tile ('2026-12-18', '2026-12-19') and 12-25..12-26; 9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
+   "text": "DXP tile ('2026-12-18', '2026-12-19') and 12-25 only; not in today's 15:41 UTC news",
    "source": "week-news.json",
    "match": [
     "\"last_weekend_tiles\"",
-    "from 9 AM ET Saturday to 9 AM ET Sunday",
-    "2-4 PM ET and 9-11 PM ET"
+    "Double XP and Infinite Hours"
    ]
   },
   {
@@ -357,7 +356,7 @@
   "IN-GAME NEWS / DOUBLE XP AND INFINITE HOURS",
   "EARN DOUBLE XP IN BATTLE ROYALE, BATTLE ROYALE FIRST-PERSON, AND RELOAD FROM 9 AM ET SATURDAY TO 9 AM ET SUNDAY!",
   "THEN DROP INTO INFINITE HOURS IN BATTLE ROYALE AND BATTLE ROYALE FIRST-PERSON, 2-4 PM ET AND 9-11 PM ET, WITH THREE SHOCKWAVES AND BOOSTED RATES OF INFINITE SPRITE VARIANTS IN ALL CHESTS.",
-  "DOUBLE XP AGAIN",
+  "DOUBLE XP NEWS",
   "10 / NEWS TILES THIS WEEK",
   "NEWS IN AND OUT",
   "14 / COLLAB BUNDLES THIS WEEK",
@@ -417,7 +416,7 @@
   "THE WINTERFEST CABIN,",
   "A FROZEN DROP DAY ON CHRISTMAS",
   "EVE,",
-  "DOUBLE XP AGAIN TODAY,",
+  "DOCTOR DOOM BACK IN THE NEWS,",
   "AND 14 COLLABS IN THE ITEM",
   "SHOP,",
   "FROM FAMILY GUY AND MURDER DRONES",
@@ -458,7 +457,9 @@
   "OVER IN RELOAD,",
   "THE MARVEL EVENT KEPT GOING.",
   "ON DECEMBER 20TH,",
-  "THIS ONE WENT UP:",
+  "THIS ONE WENT UP,",
+  "AND IT'S BACK IN THE NEWS",
+  "TODAY:",
   "STAND WITH DOCTOR DOOM OR THE",
   "AVENGERS.",
   "THE SHOWDOWN BETWEEN THE AVENGERS AND",
@@ -479,11 +480,10 @@
   "AND THE OFFICIAL MAP STILL HAS",
   "44 PLACES,",
   "THE SAME ONES AS LAST WEEK.",
-  "AND THIS WEEKEND,",
-  "DOUBLE XP AND INFINITE HOURS IS",
-  "BACK.",
-  "IT WAS UP LAST WEEKEND TOO,",
-  "AND IT WENT BACK UP YESTERDAY.",
+  "ON DECEMBER 25TH,",
+  "DOUBLE XP AND INFINITE HOURS WENT",
+  "UP AGAIN.",
+  "IT WAS UP LAST WEEKEND TOO.",
   "EARN DOUBLE XP IN BATTLE ROYALE,",
   "BATTLE ROYALE FIRST-PERSON,",
   "AND RELOAD FROM 9 AM ET",
@@ -495,14 +495,10 @@
   "WITH THREE SHOCKWAVES AND BOOSTED RATES",
   "OF INFINITE SPRITE VARIANTS IN ALL",
   "CHESTS.",
-  "IN CENTRAL TIME,",
-  "DOUBLE XP RUNS FROM 8 AM",
-  "TODAY TO 8 AM TOMORROW,",
-  "AND INFINITE HOURS ARE 1 TO",
-  "3 PM AND 8 TO 10",
-  "PM,",
-  "SO THE EVENING ROUND IS STILL",
-  "AHEAD.",
+  "THIS TIME THE TILE WAS ONLY",
+  "UP FOR THAT ONE DAY.",
+  "IT'S ALREADY GONE FROM THE IN-GAME",
+  "NEWS TODAY.",
   "10 DIFFERENT NEWS TILES WERE UP",
   "AT SOME POINT THIS WEEK.",
   "TWO MORE CAME AND WENT.",
@@ -585,7 +581,6 @@
   "3,500 V-BUCKS,",
   "LISTED AT 7,200,",
   "DECEMBER 27TH.",
-  "ON DECEMBER 25TH,",
   "TITAN WONDERLAND,",
   "WITH CABIN COZY STARFIRE,",
   "BOARDER ROBIN AND CHILL CYBORG.",
@@ -639,7 +634,8 @@
   "DOCTOR DOOM AGAINST THE AVENGERS IN",
   "RELOAD,",
   "NO UPDATE,",
-  "DOUBLE XP AND INFINITE HOURS TODAY,",
+  "DOUBLE XP NEWS FOR A SECOND",
+  "WEEKEND,",
   "AND 14 COLLABS IN THE SHOP.",
   "STILL IN THE SHOP AFTER TODAY:",
   "HOLIDAY KIM K,",

@@ -1,0 +1,96 @@
+{
+ "duration": 20,
+ "caption": "#EpicPartner Just dropped in the Item Shop: Brand New Day Bundle",
+ "claims": [
+  {
+   "text": "Brand New Day Bundle is in the Item Shop for 2026-12-26",
+   "source": "shop.json",
+   "match": [
+    "Brand New Day Bundle",
+    "\"date\": \"2026-12-26"
+   ]
+  },
+  {
+   "text": "Price 2,400 V-Bucks (listed regular price 4,900)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 4900, \"finalPrice\": 2400"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-26",
+   "source": "shop.json",
+   "match": [
+    "2026-12-26T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Spider-Man (Brand New Day) is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Spider-Man (Brand New Day)"
+   ]
+  },
+  {
+   "text": "The Punisher is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "The Punisher"
+   ]
+  },
+  {
+   "text": "Arachno-Pack is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Arachno-Pack"
+   ]
+  },
+  {
+   "text": "Frank's Goodie Bag is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Frank's Goodie Bag"
+   ]
+  }
+ ],
+ "text": [
+  "JUST DROPPED / IN THE ITEM SHOP",
+  "SPIDER-MAN (BRAND NEW DAY)",
+  "THE PUNISHER",
+  "ARACHNO-PACK",
+  "BRAND NEW DAY BUNDLE",
+  "SPIDER-MAN (BRAND NEW DAY), THE PUNISHER, ARACHNO-PACK AND 4 MORE ITEMS",
+  "2,400 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 1",
+  "JUST DROPPED IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE BRAND NEW",
+  "DAY BUNDLE.",
+  "SPIDER-MAN (BRAND NEW",
+  "DAY),",
+  "THE PUNISHER,",
+  "ARACHNO-PACK AND 4",
+  "MORE ITEMS.",
+  "2,400 V-BUCKS,",
+  "INSTEAD OF 4,900.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "1ST.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}

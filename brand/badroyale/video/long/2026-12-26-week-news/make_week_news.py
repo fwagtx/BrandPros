@@ -44,7 +44,7 @@ for f in sorted(glob.glob(os.path.join(HIST, "*-news.json"))):
             tiles.setdefault(t["title"], {"title": t["title"], "body": t["body"], "days": []})["days"].append(d)
         if d in PREV:
             prev_tiles.setdefault(t["title"], []).append(d)
-AM = os.path.join(HERE, "sources", "news-1113utc.json")   # today's 11:14 UTC snapshot
+AM = os.path.join(HERE, "sources", "news-1541utc.json")   # today's 15:41 UTC snapshot (Double XP tile gone, Doom tile back)
 for t in json.load(open(AM))["data"]["br"]["motds"]:
     e = tiles.setdefault(t["title"], {"title": t["title"], "body": t["body"], "days": []})
     if LAST not in e["days"]:
@@ -82,7 +82,7 @@ fetched = next(f["fetched_utc"] for f in man["files"] if f["file"] == "news.json
 for f in ("build.json", "map.json"):
     shutil.copy(os.path.join(SRC, f), os.path.join(HERE, "sources", f))
 files = [f for f in man["files"] if f["file"] in ("build.json", "map.json")]
-files.append({"file": "news-1113utc.json", "source": "Epic in-game news feed (Battle Royale MOTDs), this morning's snapshot",
+files.append({"file": "news-1541utc.json", "source": "Epic in-game news feed (Battle Royale MOTDs), today's 15:41 UTC snapshot",
               "url": "https://fortnite-api.com/v2/news", "fetched_utc": fetched})
 files.append({"file": "week-news.json", "source": f"News tiles, builds, map places and Item Shop bundles per day {BEFORE}..{LAST}",
               "url": "https://fortnite-api.com/v2/news", "fetched_utc": fetched,
@@ -178,25 +178,25 @@ ERA, INF, HAM, DXP = "A New Era Begins Now", "Win to Become an Infinite", "The H
 DOOM, DRAKE, SNAF = "Stand with Doctor Doom or the Avengers", "Drake Outfits", "Open Four Presents for Snaffle"
 DUST, DROP, FROZ = "More Sprite Dust and XP", "Drop Day This Thursday", "Find Frozen Sprite Variants"
 NOW = {t["title"] for t in json.load(open(AM))["data"]["br"]["motds"]}
-assert {ERA, SNAF, INF, HAM, DXP} == NOW, NOW
+assert {ERA, SNAF, INF, HAM, DOOM} == NOW, NOW
 for t in (ERA, INF, HAM):
     assert tiles[t]["days"] == days, t
 assert tiles[SNAF]["days"] == days[1:], tiles[SNAF]["days"]
-assert tiles[DOOM]["days"] == [FIRST] and tiles[DRAKE]["days"] == [FIRST] and tiles[DUST]["days"] == ["2026-12-21"]
+assert tiles[DOOM]["days"] == [FIRST, LAST] and tiles[DRAKE]["days"] == [FIRST] and tiles[DUST]["days"] == ["2026-12-21"]
 assert tiles[DROP]["days"] == ["2026-12-22", "2026-12-23"] and tiles[FROZ]["days"] == ["2026-12-24"]
-assert tiles[DXP]["days"] == ["2026-12-25", LAST] and prev_tiles.get(DXP) == list(PREV), prev_tiles.get(DXP)
+assert tiles[DXP]["days"] == ["2026-12-25"] and prev_tiles.get(DXP) == list(PREV), prev_tiles.get(DXP)
 assert len(tiles) == 10, list(tiles)
 for n in PICKS:
     assert len(outfits(n)) >= 1, n
 
 # ---- intro
 segs.append({"type": "title", "p": 0, "kicker": "FORTNITE THIS WEEK", "lines": ["Winterfest week", f"and {len(PICKS)} collabs"]})
-ph(f"A new Outfit to unlock in the Winterfest cabin, a Frozen Drop Day on Christmas Eve, Double XP again today, and {len(PICKS)} collabs in the Item Shop, from Family Guy and Murder Drones to KPop Demon Hunters and Hogwarts.")
+ph(f"A new Outfit to unlock in the Winterfest cabin, a Frozen Drop Day on Christmas Eve, Doctor Doom back in the news, and {len(PICKS)} collabs in the Item Shop, from Family Guy and Murder Drones to KPop Demon Hunters and Hogwarts.")
 ph(f"This is everything that happened in Fortnite from {day(FIRST)} to {day(LAST)}, straight from Epic's in-game news and Item Shop.", 0.25)
 ph("Let's get into it!", 0.4)
 claims.append({"text": "Hook: Snaffle Outfit from presents, Drop Day Dec 24 with Frozen Sprite variants, Double XP tile today, collabs this week",
                "source": "week-news.json",
-               "match": ["to unlock the Snaffle Outfit", "Drop Day arrives this Thursday, December 24", DXP, "Family Guy Bundle",
+               "match": ["to unlock the Snaffle Outfit", "Drop Day arrives this Thursday, December 24", DOOM, "Family Guy Bundle",
                          "Murder Drones Bundle", "KPop Demon Hunters Bundle", "Celebration of Hogwarts Bundle"]})
 
 # ---- winterfest
@@ -213,7 +213,7 @@ ph("That tile was only up for that one day.", 0.3)
 # ---- doom in reload
 quote("Doom in Reload", DOOM, ["The showdown between the Avengers and Doctor Doom has begun in Reload!",
                                "Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City."],
-      f"Over in Reload, the Marvel event kept going. On {day(FIRST)}, this one went up: Stand with Doctor Doom or the Avengers.")
+      f"Over in Reload, the Marvel event kept going. On {day(FIRST)}, this one went up, and it's back in the news today: Stand with Doctor Doom or the Avengers.")
 ph("And Marvel stayed in the shop too: the Hulk Bundle and the Brand New Day Bundle with Spider-Man both landed today.", 0.3)
 claims.append({"text": "Hulk Bundle and Brand New Day Bundle in 12-26; Spider-Man (Brand New Day) outfit", "source": "week-news.json",
                "match": ["Hulk Bundle", "Brand New Day Bundle", "Spider-Man (Brand New Day)", f'"in": "{LAST}"']})
@@ -225,13 +225,13 @@ claims.append({"text": f"Build 44.10 every day {BEFORE}..{LAST}; {NP} places eve
                "match": ["Release-44.10", f'"{BEFORE}": {NP}', f'"{LAST}": {NP}']})
 
 # ---- double xp again
-quote("Double XP again", DXP,
+quote("Double XP news", DXP,
       ["Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday!",
        "Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests."],
-      "And this weekend, Double XP and Infinite Hours is back. It was up last weekend too, and it went back up yesterday.")
-ph("In Central time, double XP runs from 8 AM today to 8 AM tomorrow, and Infinite Hours are 1 to 3 PM and 8 to 10 PM, so the evening round is still ahead.", 0.4)
-claims.append({"text": f"DXP tile {PREV} and 12-25..12-26; 9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
-               "source": "week-news.json", "match": ['"last_weekend_tiles"', "from 9 AM ET Saturday to 9 AM ET Sunday", "2-4 PM ET and 9-11 PM ET"]})
+      f"On {day('2026-12-25')}, Double XP and Infinite Hours went up again. It was up last weekend too.")
+ph("This time the tile was only up for that one day. It's already gone from the in-game news today.", 0.4)
+claims.append({"text": f"DXP tile {PREV} and 12-25 only; not in today's 15:41 UTC news", "source": "week-news.json",
+               "match": ['"last_weekend_tiles"', DXP]})
 
 # ---- tiles that came and went
 segs.append({"type": "stat", "p": len(phrases), "chapter": "News in and out", "big": str(len(tiles)), "label": "news tiles this week"})
@@ -293,7 +293,7 @@ claims.append({"text": f"Priciest {tops}, lowest {lows}, biggest gap {gaps} ({g}
 # ---- recap
 still_now = [n for n in PICKS if bundles[n]["out"] > LAST]
 segs.append({"type": "title", "p": len(phrases), "chapter": "Recap", "kicker": "QUICK RECAP", "lines": ["Winterfest week", f"{len(PICKS)} collabs"]})
-ph(f"Quick recap. Snaffle from four presents, Frozen Sprites on Drop Day, Doctor Doom against the Avengers in Reload, no update, Double XP and Infinite Hours today, and {len(PICKS)} collabs in the shop.", 0.2)
+ph(f"Quick recap. Snaffle from four presents, Frozen Sprites on Drop Day, Doctor Doom against the Avengers in Reload, no update, Double XP news for a second weekend, and {len(PICKS)} collabs in the shop.", 0.2)
 sn = [n.replace(" Bundle", "") for n in still_now]
 ph("Still in the shop after today: " + ", ".join(sn[:-1]) + f" and {sn[-1]}.", 0.25)
 claims.append({"text": f"Out after {LAST}: {still_now}", "source": "week-news.json", "match": still_now})
@@ -313,7 +313,7 @@ assert len(yt) <= 100, len(yt)
 json.dump({"youtubeTitle": yt,
            "youtube": "#EpicPartner Everything that happened in Fortnite this week ❄️ the Snaffle Outfit from four presents in the Winterfest cabin, "
                       "Drop Day on December 24 with Frozen Sprite variants, Doctor Doom vs the Avengers in Reload, no update this week "
-                      f"(still v44.10, {NP} places on the map), Double XP and Infinite Hours again this Saturday, the news tiles that came and went, "
+                      f"(still v44.10, {NP} places on the map), Double XP and Infinite Hours announced again on December 25, the news tiles that came and went, "
                       f"and {len(PICKS)} collabs in the Item Shop: " + ", ".join(n.replace(' Bundle', '') for n in PICKS) +
                       ", with every price and which ones are still in the shop. Straight from Epic's in-game news and Item Shop.\n\n"
                       "Which collab was your favorite? 👇\n\nUse code BAD in the Item Shop 💛\n\n{chapters}\n\n#Fortnite #FortniteNews #FortniteItemShop",

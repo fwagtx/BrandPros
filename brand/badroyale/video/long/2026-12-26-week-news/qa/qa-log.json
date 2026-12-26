@@ -1,6 +1,6 @@
 {
   "video": "badroyale-2026-12-26-week-news.mp4",
-  "checked_utc": "2026-12-26T11:46:17Z",
+  "checked_utc": "2026-12-26T16:28:04Z",
   "verdict": "READY TO POST",
   "results": [
     {
@@ -29,7 +29,7 @@
           "why": "matched in week-news.json"
         },
         {
-          "claim": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-20",
+          "claim": "Stand with Doctor Doom or the Avengers tile, live 2026-12-20..2026-12-26",
           "result": "PASS",
           "why": "matched in week-news.json"
         },
@@ -44,12 +44,12 @@
           "why": "matched in week-news.json"
         },
         {
-          "claim": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-26",
+          "claim": "Double XP and Infinite Hours tile, live 2026-12-25..2026-12-25",
           "result": "PASS",
           "why": "matched in week-news.json"
         },
         {
-          "claim": "DXP tile ('2026-12-18', '2026-12-19') and 12-25..12-26; 9 AM ET = 8 AM CT; 2-4 PM ET = 1-3 PM CT; 9-11 PM ET = 8-10 PM CT",
+          "claim": "DXP tile ('2026-12-18', '2026-12-19') and 12-25 only; not in today's 15:41 UTC news",
           "result": "PASS",
           "why": "matched in week-news.json"
         },
@@ -153,7 +153,7 @@
     {
       "check": "2. Spelling and grammar",
       "status": "PASS",
-      "detail": "95 distinct words checked; code written as BAD in all 4 mentions",
+      "detail": "91 distinct words checked; code written as BAD in all 4 mentions",
       "items": []
     },
     {
@@ -165,13 +165,13 @@
     {
       "check": "4. Audio",
       "status": "PASS",
-      "detail": "Integrated -13.7 LUFS, true peak -1.6 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "detail": "Integrated -13.7 LUFS, true peak -2.4 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
       "items": []
     },
     {
       "check": "5. Specs and safe zones",
       "status": "PASS",
-      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 362.7s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 356.4s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
       "items": []
     },
     {
@@ -183,7 +183,7 @@
     {
       "check": "7. Would a fan stop scrolling? Made by a person?",
       "status": "PASS",
-      "detail": "Week news Dec 20-26, 6:03: hook, Snaffle Outfit tile (Dec 21-26, quoted), Drop Day announced Dec 22 and Frozen Sprite variants Dec 24 (quoted), Doctor Doom vs Avengers in Reload (Dec 20), no update (44.10, 44 places all week), Double XP and Infinite Hours back (last weekend too) with CT times, tiles in and out (10), 14 collab bundles day by day with real art and prices, code ask mid and end, numbers (priciest Family Guy 3,800, lowest Hulk 1,800, biggest gap Hogwarts 13,500, most items 13, busiest Dec 25 and 26), recap, sign-off. Thumbnail readable, faces not covered. Audio -13.7 LUFS, peak -1.6 dB.",
+      "detail": "Rebuilt after the 15:41 UTC fetch removed the Double XP and Infinite Hours tile: Double XP is now told in the past (up Dec 25 and last weekend, gone from today's news), the Doom tile is back today. Week news Dec 20-26, 5:57: hook, Snaffle Outfit tile (quoted), Drop Day Dec 22 and Frozen Sprite variants Dec 24 (quoted), Doom vs Avengers in Reload (Dec 20 and today), no update (44.10, 44 places all week), tiles in and out (10), 14 collab bundles day by day with real art and prices, code ask mid and end, numbers, recap, sign-off. Thumbnail readable. Audio -13.7 LUFS, peak -2.4 dB.",
       "items": []
     },
     {

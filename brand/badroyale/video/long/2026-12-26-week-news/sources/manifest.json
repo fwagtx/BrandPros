@@ -5,25 +5,25 @@
    "file": "map.json",
    "source": "Battle Royale map POI data",
    "url": "https://fortnite-api.com/v1/map",
-   "fetched_utc": "2026-12-26T11:14:01Z"
+   "fetched_utc": "2026-12-26T15:41:39Z"
   },
   {
    "file": "build.json",
    "source": "Current game build (version)",
    "url": "https://fortnite-api.com/v2/aes",
-   "fetched_utc": "2026-12-26T11:14:01Z"
+   "fetched_utc": "2026-12-26T15:41:39Z"
   },
   {
-   "file": "news-1113utc.json",
-   "source": "Epic in-game news feed (Battle Royale MOTDs), this morning's snapshot",
+   "file": "news-1541utc.json",
+   "source": "Epic in-game news feed (Battle Royale MOTDs), today's 15:41 UTC snapshot",
    "url": "https://fortnite-api.com/v2/news",
-   "fetched_utc": "2026-12-26T11:14:01Z"
+   "fetched_utc": "2026-12-26T15:41:39Z"
   },
   {
    "file": "week-news.json",
    "source": "News tiles, builds, map places and Item Shop bundles per day 2026-12-19..2026-12-26",
    "url": "https://fortnite-api.com/v2/news",
-   "fetched_utc": "2026-12-26T11:14:01Z",
+   "fetched_utc": "2026-12-26T15:41:39Z",
    "note": "fetched_utc is today's snapshot; older days come from the saved daily snapshots (sources/history/, shop/archive/)"
   }
  ]
