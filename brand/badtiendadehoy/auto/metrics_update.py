@@ -40,6 +40,9 @@ def kind_day(ts, ledger=()):
     t = datetime.datetime.strptime(ts, "%Y%m%d%H%M%S").replace(tzinfo=datetime.UTC)
     near = [(abs((datetime.datetime.fromisoformat(r["at"]) - t).total_seconds()), r) for r in ledger
             if r.get("kind") in ("shop", "spot", "long") and r.get("at")]
+    # a network re-posted on its own later (e.g. the 2026-12-24 shop's YouTube after a quota error) belongs to that entry
+    near += [(abs((datetime.datetime.fromisoformat(r["youtube_retry"]["at"]) - t).total_seconds()), r) for r in ledger
+             if r.get("kind") in ("shop", "spot", "long") and (r.get("youtube_retry") or {}).get("at")]
     near = [x for x in near if x[0] <= 1800]
     if near:
         r = min(near, key=lambda x: x[0])[1]

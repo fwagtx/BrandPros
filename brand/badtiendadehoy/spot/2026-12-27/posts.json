@@ -1,7 +1,7 @@
 {
  "day": "2026-12-27",
  "at": "2026-12-27T11:30:00-06:00",
- "match": "Lote del día: Kim K festiva",
+ "match": "Lote del día: Celebración de Hogwarts",
  "video": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27.mp4",
  "cover": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27-cover.jpg",
  "calls": [
@@ -16,7 +16,7 @@
    ],
    "blogId": "8343092",
    "date": "2026-12-27T11:30:00-06:00",
-   "match": "Lote del día: Kim K festiva",
+   "match": "Lote del día: Celebración de Hogwarts",
    "info": {
     "autoPublish": true,
     "draft": false,
@@ -24,7 +24,7 @@
     "firstCommentText": "",
     "hasNotReadNotes": false,
     "media": [
-     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27.mp4"
+     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27-hogwarts.mp4"
     ],
     "mediaAltText": [],
     "shortener": false,
@@ -35,7 +35,7 @@
      "dateTime": "2026-12-27T11:30:00",
      "timezone": "America/Chicago"
     },
-    "text": "Lote del día: Kim K festiva 🛒 ¿Vale la pena?\n🔥 De 3,500 a 2,200 monedas V: te ahorras el 37%\n🎁 4 objetos: Kim K festiva, la mochila retro Copito de nieve, el pico Bolso suavecito de Kim y el gesto Selfie sin excusas\n⏰ En la tienda hasta el 4 de enero\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #lotesfortnite #fortnitemexico #skinsfortnite",
+    "text": "Lote del día: Celebración de Hogwarts 🛒 ¿Vale la pena?\n🔥 De 16,700 a 3,200 monedas V: te ahorras el 81%\n🎁 13 objetos: Soñador supremo, Aventurero atrevido y más\n⏰ En la tienda hasta el 29 de diciembre\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #lotesfortnite #fortnitemexico #skinsfortnite",
     "providers": [
      {
       "network": "tiktok"
@@ -60,7 +60,7 @@
      "privacyOption": "PUBLIC_TO_EVERYONE",
      "commercialContentThirdParty": true,
      "commercialContentOwnBrand": false,
-     "title": "Lote del día: Kim K festiva 🛒 ¿Vale la pena?\n🔥 De 3,500 a 2,200 monedas V: te ahorras el 37%\n🎁 4 objetos: Kim K festiva, la mochila retro Copito de nieve, el pico Bolso suavecito de Kim y el gesto Selfie sin excusas\n⏰ En la tienda hasta el 4 de enero\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #lotesfortnite #fortnitemexico",
+     "title": "Lote del día: Celebración de Hogwarts 🛒 ¿Vale la pena?\n🔥 De 16,700 a 3,200 monedas V: te ahorras el 81%\n🎁 13 objetos: Soñador supremo, Aventurero atrevido y más\n⏰ En la tienda hasta el 29 de diciembre\n¿Lo vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #lotesfortnite #fortnitemexico",
      "autoAddMusic": false,
      "isAigc": true
     },
@@ -76,14 +76,14 @@
      "title": ""
     },
     "youtubeData": {
-     "title": "¿Vale la pena el lote de Kim K festiva? 🛒 Fortnite | código BAD #shorts",
+     "title": "¿Vale la pena el lote de Celebración de Hogwarts? 🛒 Fortnite | código BAD #shorts",
      "type": "short",
      "privacy": "public",
      "tags": [
       "fortnite",
       "lotes fortnite",
       "tienda de fortnite",
-      "Kim K festiva",
+      "Celebración de Hogwarts",
       "codigo BAD"
      ],
      "category": "GAMING",
@@ -95,8 +95,10 @@
      "type": "POST",
      "shareAsInstagramStory": false
     },
-    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27-cover.jpg"
+    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/spot-2026-12-27-hogwarts-cover.jpg"
    }
   }
- ]
+ ],
+ "post_id": 487004823,
+ "uuid": "-6336728262775321444"
 }

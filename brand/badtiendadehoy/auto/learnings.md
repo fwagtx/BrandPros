@@ -238,3 +238,20 @@ TikTok 0, Threads 0, Facebook 0.
 ## Long video: check names before the voice step (2026-12-26)
 - To catch names before the ~40-min voice step, run only fetch + long_prep first (`import long; long.fetch(...); long.sh('python3','-I',ENGINE/long_prep.py, api, d, P)`), read long.json's lines through `voice.say()`, add any respellings, then run long_voice/render/mix/thumb/check.
 - To fix one scene's wording: edit that scene's text in long/P/long.json and re-run long_voice.py. The cache is keyed by sentence text, so only the changed sentences are re-voiced (~1 min). The timeline changes, so re-render (~20 min), mix, thumb and check, and the chapter times move with it. A name run together after "y" ("y Raven calor" → "rey bencalón") came out clean with a pause before it ("… y Raven calor invernal").
+
+## Swapping a queued Lote del día for a bigger deal (2026-12-26)
+- Celebración de Hogwarts (16,700→3,200, saves 13,500 / 81%) came in Dec 26 and leaves Dec 29, but Dec 27–29 were already queued, so the
+  normal planner would never feature it. Swapped it into Dec 27 (whose bundle, Kim K festiva, stays until Jan 4 and can be planned later):
+  `git mv spot/2026-12-27 spot/_replaced/2026-12-27-<bundle>`, copy spot/_api/shop_{es,en}.json keeping only that offerId into a
+  scratch api dir, `python3 -I engine/spot_prep.py <that dir> spot auto/ledger.json 2026-12-27 1`, build/review/ship, then
+  updateScheduledPost on the existing post (same slot and uuid, new id). `spot.py done` replaces the day's ledger entry, so the
+  replaced bundle is free to be planned again.
+- **ghmedia.publish replaces the whole media branch.** Ship → schedule one day at a time: shipping Dec 27 then Jan 1 deleted the
+  Dec 27 files before Metricool fetched them. curl still saw them (CDN cache) but Metricool got "not found", and after re-publishing
+  the same name it stayed refused (cached 404). Re-publishing under a new file name (`spot-2026-12-27-hogwarts.mp4`) worked.
+  Check stored copies with sha1 of the static.metricool.com URL vs the local file.
+- Item count "trece objetos" came out "¡Tres objetos!" on the clean track; reworded to "Son trece objetos en total, con …" — fixed.
+- Names over 30 characters ran off the frame on the hook pill and the cover; spot_template.html now wraps them onto two lines.
+  YouTube titles: `spot.yt_title()` drops the tail pieces whole instead of cutting at 100 characters ("#sho").
+- metrics_update: a YouTube retry (ledger `youtube_retry.at`) now counts as that entry's post, not a spot; fixed the stored
+  fWRSS5Z73Rw row to shop:2026-12-24|youtube.

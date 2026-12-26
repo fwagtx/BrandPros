@@ -130,6 +130,15 @@ def check(day):
     print("AUTO CHECKS", "PASS" if all(v for k, v in checks.items() if k.endswith("_ok")) else "FAIL")
 
 
+def yt_title(name):
+    """YouTube allows 100 characters: drop the tail pieces whole instead of cutting mid-word ('#sho', 2027-01-01)."""
+    q = f"¿Vale la pena {lote_de(name)}? 🛒"
+    for tail in (" Fortnite | código BAD #shorts", " Fortnite #shorts", " #shorts", ""):
+        if len(q + tail) <= 100:
+            return q + tail
+    return q[:100]
+
+
 def ship(day):
     d = sdir(day)
     if json.load(open(os.path.join(d, "review.json"))).get("status") != "PASS":
@@ -164,7 +173,7 @@ def ship(day):
                     commercialContentOwnBrand=False, title=tt, autoAddMusic=False, isAigc=True),
         instagram=dict(type="REEL", showReelOnFeed=True, isAiGenerated=True, collaborators=[], carouselTags={}),
         facebook=dict(type="REEL", title=""),
-        youtube=dict(title=f"¿Vale la pena {lote_de(data['name'])}? 🛒 Fortnite | código BAD #shorts"[:100], type="short", privacy="public",
+        youtube=dict(title=yt_title(data['name']), type="short", privacy="public",
                      tags=["fortnite", "lotes fortnite", "tienda de fortnite", data["name"], "codigo BAD"], category="GAMING", madeForKids=False,
                      isAiGeneratedContent=False),
         threads={}), thumb=curl)

@@ -1,0 +1,49 @@
+{
+ "day": "2026-12-27",
+ "day_es": "27 de diciembre",
+ "name": "Kim K festiva",
+ "regular": 3500,
+ "price": 2200,
+ "save": 1300,
+ "pct": 37,
+ "count": 4,
+ "out": "2027-01-04",
+ "out_es": "4 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Kim K festiva"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "icon"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "icon"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Kim Kei festiva? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae cuatro objetos, con Kim Kei festiva… y más. Por separado, todo costaría tres mil quinientas monedas… y el lote cuesta dos mil doscientas monedas. ¡Te ahorras el treinta y siete por ciento! Está en la tienda hasta el cuatro de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-22"
+}

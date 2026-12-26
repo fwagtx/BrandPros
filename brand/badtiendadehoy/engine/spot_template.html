@@ -45,6 +45,9 @@ function pop(dt,d=0.25){ if(dt<0) return 0; const x=clamp(dt/d); if(x>=1) return
 const stack = (t,size,stroke,cls='') => `<div class="stack ${cls}" style="font-size:${size}px"><span class="back" style="-webkit-text-stroke:${stroke}px #000">${t}</span><span class="front">${t}</span></div>`;
 const RAR = r => ['common','uncommon','rare','epic','legendary','icon'].includes(r) ? 'r-'+r : 'r-other';
 const nameSize = D.name.length > 20 ? 64 : (D.name.length > 14 ? 80 : 96);
+// names over 30 characters (e.g. 'Chico bestia musculoso y Raven calor invernal', 2027-01-01) wrap onto two lines instead of running off the frame
+const LONGNAME = D.name.length > 30;
+const WRAP = 'white-space:normal;max-width:900px;line-height:1.12';
 
 add(`<div id="sticker" class="abs"><div class="a">USA EL CÓDIGO:</div><div class="b">BAD</div></div>`);
 add(`<div id="ep" class="abs">#EpicPartner</div>`);
@@ -53,14 +56,18 @@ add(`<div id="tag" class="abs"><div class="pill plime" style="font-size:44px;pad
 if (MODE === 'cover') {
   add(`<div class="abs" style="left:0;right:0;top:560px;text-align:center">${stack('¿VALE LA PENA?', 112, 22)}</div>`);
   add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px;transform:rotate(-3deg)"><img src="${D.img}"${D.cardImg ? ` style="${D.cardImg}"` : ''}></div>`);
+  if (LONGNAME) {
+    add(`<div class="abs" style="left:0;right:0;top:1385px;text-align:center"><div class="pill pwhite" style="font-size:50px;padding:10px 26px 16px;transform:rotate(-2deg);${WRAP}">${D.name}</div><div style="height:22px"></div><div class="pill plime" style="font-size:56px;padding:10px 26px 14px;transform:rotate(-3deg);box-shadow:0 8px 0 rgba(0,0,0,.3)">AHORRA ${D.pct}% 🔥</div></div>`);
+  } else {
   add(`<div class="abs" style="left:0;right:0;top:1390px;text-align:center"><div class="pill pwhite" style="font-size:60px;padding:10px 26px 16px;transform:rotate(-2deg)">${D.name}</div></div>`);
   add(`<div class="abs" style="left:0;right:0;top:1510px;text-align:center"><div class="pill plime" style="font-size:56px;padding:10px 26px 14px;transform:rotate(-3deg);box-shadow:0 8px 0 rgba(0,0,0,.3)">AHORRA ${D.pct}% 🔥</div></div>`);
+  }
   window.render = () => {};
 } else {
   const S = Object.fromEntries(TL.scenes.map(s=>[s.id,s]));
   const q = add(`<div class="abs" style="left:0;right:0;top:560px;text-align:center">${stack('¿VALE LA PENA?', 112, 22)}</div>`);
   const card = add(`<div class="card" style="left:120px;top:720px;width:840px;height:640px"><img src="${D.img}"${D.cardImg ? ` style="${D.cardImg}"` : ''}></div>`);
-  const nm = add(`<div class="abs" style="left:0;right:0;top:1390px;text-align:center"><div class="pill pwhite" style="font-size:${nameSize}px;padding:10px 26px 16px;transform:rotate(-2deg)">${D.name}</div></div>`);
+  const nm = add(`<div class="abs" style="left:0;right:0;top:1390px;text-align:center"><div class="pill pwhite" style="font-size:${LONGNAME?54:nameSize}px;padding:10px 26px 16px;transform:rotate(-2deg);${LONGNAME?WRAP:''}">${D.name}</div></div>`);
   const nm2 = add(`<div class="abs" style="left:640px;top:560px;width:400px"><div style="font-weight:900;font-size:${D.name.length>16?54:66}px;line-height:1.05;color:#fff;text-shadow:0 4px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000">${D.name}</div></div>`);
   const cnt = add(`<div class="abs pill pdark" style="left:640px;top:880px;font-size:40px;padding:8px 20px 12px">${D.count} objetos</div>`);
   const icons = add(`<div class="abs" style="left:80px;top:1000px;display:flex;gap:16px">${D.icons.map(c=>`<div class="icon ${RAR(c.rarity)}"><img src="${c.img}"></div>`).join('')}</div>`);

@@ -1782,23 +1782,6 @@
   "mentions_code": false
  },
  {
-  "kind": "spot",
-  "day": "2026-12-27",
-  "at": "2026-12-27T11:30:00-06:00",
-  "match": "Lote del día: Kim K festiva",
-  "bundle": "Kim K festiva",
-  "out": "2027-01-04",
-  "networks": [
-   "tiktok",
-   "instagram",
-   "facebook",
-   "youtube",
-   "threads"
-  ],
-  "post_id": 480835615,
-  "uuid": "-6336728262775321444"
- },
- {
   "kind": "shop",
   "D": "2026-12-23",
   "at": "2026-12-22T20:15:00-06:00",
@@ -2063,5 +2046,54 @@
   "minutes": 4.7,
   "post_id": 486808909,
   "uuid": "-1034127710402819973"
+ },
+ {
+  "kind": "spot",
+  "day": "2026-12-27",
+  "at": "2026-12-27T11:30:00-06:00",
+  "match": "Lote del día: Celebración de Hogwarts",
+  "bundle": "Celebración de Hogwarts",
+  "out": "2026-12-29",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 487004823,
+  "uuid": "-6336728262775321444",
+  "replaced": {
+   "bundle": "Kim K festiva",
+   "post_id": 480835615,
+   "why": "Celebración de Hogwarts (−13,500, 81%) leaves Dec 29 and had no Lote del día; the same Metricool post was updated in place",
+   "files": "spot/_replaced/2026-12-27-kim-k-festiva"
+  }
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-01",
+  "at": "2027-01-01T11:30:00-06:00",
+  "match": "Lote del día: Chico bestia musculoso y Raven calor invernal",
+  "bundle": "Chico bestia musculoso y Raven calor invernal",
+  "out": "2027-01-07",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 487003468,
+  "uuid": "-6119748134301383428"
+ },
+ {
+  "kind": "threads",
+  "day": "2027-01-02",
+  "at": "2027-01-02T12:45:00-06:00",
+  "match": "Sábado de retos 🎯",
+  "code": false,
+  "post_id": 486981733,
+  "uuid": "8835961711355381203"
  }
 ]
