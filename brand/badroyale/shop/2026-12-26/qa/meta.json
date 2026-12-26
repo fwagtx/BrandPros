@@ -1,0 +1,246 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 26): Celebration of Hogwarts for 3,200 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "318 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 318"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 3200 V-Bucks, regular 16700",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 16700"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"inDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 13,500 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Audacious Adventurer: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Audacious Adventurer",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Audacious Adventurer: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Audacious Adventurer",
+    "\"inDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Audacious Adventurer: in the shop until dec 29 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Audacious Adventurer",
+    "\"outDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Audacious Adventurer: from chapter 7, season 1",
+   "source": "shop.json",
+   "match": [
+    "Audacious Adventurer",
+    "Introduced in Chapter 7, Season 1."
+   ]
+  },
+  {
+   "text": "Creature Caretaker: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Creature Caretaker",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Creature Caretaker: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Creature Caretaker",
+    "\"inDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Creature Caretaker: in the shop until dec 29 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Creature Caretaker",
+    "\"outDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Creature Caretaker: from chapter 7, season 1",
+   "source": "shop.json",
+   "match": [
+    "Creature Caretaker",
+    "Introduced in Chapter 7, Season 1."
+   ]
+  },
+  {
+   "text": "Wukong: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Wukong: og · chapter 1, season 2 🔥",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "Introduced in Chapter 1, Season 2."
+   ]
+  },
+  {
+   "text": "Wukong: added dec 25 🆕",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"inDate\": \"2026-12-25T"
+   ]
+  },
+  {
+   "text": "Wukong: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Wukong",
+    "\"outDate\": \"2026-12-26T23:59:59"
+   ]
+  },
+  {
+   "text": "Drake: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Drake",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Drake: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Drake",
+    "\"outDate\": \"2026-12-26T23:59:59"
+   ]
+  },
+  {
+   "text": "Drake: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-26T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Drake: drake set",
+   "source": "shop.json",
+   "match": [
+    "Drake",
+    "Drake"
+   ]
+  },
+  {
+   "text": "The Boy: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "The Boy",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "The Boy: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "The Boy",
+    "\"outDate\": \"2026-12-26T23:59:59"
+   ]
+  },
+  {
+   "text": "The Boy: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-26T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "The Boy: drake set",
+   "source": "shop.json",
+   "match": [
+    "The Boy",
+    "Drake"
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,200",
+  "1,500",
+  "318 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "13,500 V-BUCKS BELOW REGULAR 🔥",
+  "CELEBRATION OF HOGWARTS",
+  "IN THE SHOP UNTIL DEC 29 ⏰",
+  "FROM CHAPTER 7, SEASON 1",
+  "AUDACIOUS ADVENTURER",
+  "CREATURE CARETAKER",
+  "OG · CHAPTER 1, SEASON 2 🔥",
+  "ADDED DEC 25 🆕",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "WUKONG",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "DRAKE SET",
+  "DRAKE",
+  "THE BOY",
+  "WHAT ARE YOU BUYING? 👇",
+  "2,000",
+  "1,800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 26",
+  " "
+ ]
+}
