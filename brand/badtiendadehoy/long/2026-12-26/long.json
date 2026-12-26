@@ -1,0 +1,675 @@
+{
+ "shop_date": "2026-12-26",
+ "publish": "2026-12-26",
+ "publish_es": "26 de diciembre",
+ "bundles": [
+  {
+   "name": "Celebración de Hogwarts",
+   "regular": 16700,
+   "price": 3200,
+   "save": 13500,
+   "pct": 81,
+   "count": 13,
+   "out": "2026-12-29",
+   "out_es": "29 de diciembre",
+   "new": true,
+   "img": "img/b00.png",
+   "outfits": [
+    "Soñador supremo",
+    "Aventurero atrevido",
+    "Rebelde radiante"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Soñador supremo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Aventurero atrevido",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Rebelde radiante",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "Bromista brillante",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Cazador de cuentos",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Compañera confiable",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Vigilante valiente",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Custodia del conocimiento",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "name": "Padre de familia",
+   "regular": 7900,
+   "price": 3800,
+   "save": 4100,
+   "pct": 52,
+   "count": 10,
+   "out": "2027-01-03",
+   "out_es": "3 de enero",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Peter Griffin clásico",
+    "Glenn Quagmire"
+   ],
+   "types": [
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Peter Griffin clásico",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Glenn Quagmire",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Chip Griffin",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Stewie Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Brian Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Principessa esponjosa",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "El avestruz",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Dados de Quagmire",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Carrera definitiva",
+   "regular": 7500,
+   "price": 3500,
+   "save": 4000,
+   "pct": 53,
+   "count": 5,
+   "out": "2026-12-28",
+   "out_es": "28 de diciembre",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Líder de la línea",
+    "Asaltador agresivo",
+    "Dios del desmarque"
+   ],
+   "types": [
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Líder de la línea",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Asaltador agresivo",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Dios del desmarque",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Zar de la zona roja",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "Titán del touchdown",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "name": "Punto extra",
+   "regular": 7500,
+   "price": 3500,
+   "save": 4000,
+   "pct": 53,
+   "count": 5,
+   "out": "2026-12-28",
+   "out_es": "28 de diciembre",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Protectora de la portería",
+    "Bandolera de la banda",
+    "Asaltante de la alineación"
+   ],
+   "types": [
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Protectora de la portería",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Bandolera de la banda",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Asaltante de la alineación",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Plantilla de pase",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Pateadora prodigiosa",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "name": "Murder Drones",
+   "regular": 6800,
+   "price": 3000,
+   "save": 3800,
+   "pct": 56,
+   "count": 9,
+   "out": "2027-01-02",
+   "out_es": "2 de enero",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Designación serial N",
+    "Uzi"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Designación serial N",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Uzi",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Garras de desmontaje",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Alas de matadrones",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Drones furtivos",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Girito remediador",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "Alas de remediador",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_7.png",
+     "name": "El remediador",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Jóvenes invernales",
+   "regular": 6600,
+   "price": 2800,
+   "save": 3800,
+   "pct": 58,
+   "count": 10,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b05.png",
+   "outfits": [
+    "Starfire cabaña invernal",
+    "Robin snowboarder",
+    "Cyborg glacial"
+   ],
+   "types": [
+    "envoltorio",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Starfire cabaña invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Robin snowboarder",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Cyborg glacial",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Sedita abrigadito",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Tabla de Robin",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Calcetín de Cyborg",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Orbes gélidos de Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Pedido de Robin",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Las guerreras k-pop",
+   "regular": 7200,
+   "price": 3500,
+   "save": 3700,
+   "pct": 51,
+   "count": 10,
+   "out": "2026-12-27",
+   "out_es": "27 de diciembre",
+   "new": false,
+   "img": "img/b06.png",
+   "outfits": [
+    "Rumi (HUNTR/X)",
+    "Mira (HUNTR/X)",
+    "Zoey (HUNTR/X)"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Rumi (HUNTR/X)",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Mira (HUNTR/X)",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Zoey (HUNTR/X)",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Pulgares arriba de Zoey",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Shin-Kal de Zoey",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Sa-In-Geom de Rumi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_6.png",
+     "name": "Gok-Do de Mira",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_7.png",
+     "name": "Ramyeon de Zoey",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Chico bestia musculoso y Raven calor invernal",
+   "regular": 5500,
+   "price": 2400,
+   "save": 3100,
+   "pct": 56,
+   "count": 7,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Raven chic invernal",
+    "Chico Bestia musculoso"
+   ],
+   "types": [
+    "calzado",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Raven chic invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Chico Bestia musculoso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "Esfera de nieve de Raven",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Guanteletes del Chico Oso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Orbes de magia oscura",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "Consola de regalo",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "Botas de Raven",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Post Malone",
+   "regular": 6200,
+   "price": 3200,
+   "save": 3000,
+   "pct": 48,
+   "count": 12,
+   "out": "2026-12-27",
+   "out_es": "27 de diciembre",
+   "new": false,
+   "img": "img/b08.png",
+   "outfits": [
+    "Post Malone",
+    "Young Stoney"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Post Malone",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Young Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Bate de Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Bate de Stoney",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "rockstar",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "Congratulations",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_6.png",
+     "name": "Claymore de Posty",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b08_7.png",
+     "name": "Claymore de Posty",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Kim Kardashian",
+   "regular": 5900,
+   "price": 3000,
+   "save": 2900,
+   "pct": 49,
+   "count": 9,
+   "out": "2027-01-04",
+   "out_es": "4 de enero",
+   "new": false,
+   "img": "img/b09.png",
+   "outfits": [
+    "Kim Kardashian icónica",
+    "Kim Kardashian"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Aro de luz portátil",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Kit de Kim",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Brocha de batalla",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_5.png",
+     "name": "Cartera chic",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_6.png",
+     "name": "Rompe internet",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_7.png",
+     "name": "Lágrimas de lujo",
+     "rarity": "icon"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "Celebración de Hogwarts",
+  "Jóvenes invernales",
+  "Chico bestia musculoso y Raven calor invernal"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Celebración de Hogwarts. Son trece objetos en total, con Soñador supremo, Aventurero atrevido… y más. Por separado, todo costaría dieciséis mil setecientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras trece mil quinientas! O sea, el ochenta y uno por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el veintinueve de diciembre."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Padre de familia. Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote está en tres mil ochocientas. ¡Te ahorras cuatro mil cien! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Carrera definitiva. Trae cinco objetos, con Líder de la línea, Asaltador agresivo… y más. Por separado, todo costaría siete mil quinientas monedas… y el lote está en tres mil quinientas. ¡Te ahorras cuatro mil! O sea, el cincuenta y tres por ciento. Está disponible hasta el veintiocho de diciembre."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de Punto extra. Trae cinco objetos, con Protectora de la portería, Bandolera de la banda… y más. Por separado, todo costaría siete mil quinientas monedas… y el lote está en tres mil quinientas. ¡Te ahorras cuatro mil! O sea, el cincuenta y tres por ciento. Está disponible hasta el veintiocho de diciembre."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Murder Drones. Trae nueve objetos, con Designación serial N, Uzi… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote está en tres mil. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el dos de enero."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Jóvenes invernales. Trae diez objetos, con Starfire cabaña invernal, Robin snowboarder… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y ocho por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Las guerreras k pop. Trae diez objetos, con Rumi, Mira… y más. Por separado, todo costaría siete mil doscientas monedas… y el lote está en tres mil quinientas. ¡Te ahorras tres mil setecientas! O sea, el cincuenta y uno por ciento. Está disponible hasta el veintisiete de diciembre."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Chico bestia musculoso y Raven calor invernal. Trae siete objetos, con Raven chic invernal, Chico Bestia musculoso… y más. Por separado, todo costaría cinco mil quinientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras tres mil cien! O sea, el cincuenta y seis por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Post Malone. Trae doce objetos, con Post Malone, Young Stoney… y más. Por separado, todo costaría seis mil doscientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil! O sea, el cuarenta y ocho por ciento. Está disponible hasta el veintisiete de diciembre."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Kim Kardashian. Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en tres mil. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el cuatro de enero."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar: el lote de Chico bestia musculoso… y Raven calor invernal. En segundo, Jóvenes invernales. ¡Y en primer lugar, Celebración de Hogwarts, con el ochenta y uno por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!"
+  }
+ ]
+}
