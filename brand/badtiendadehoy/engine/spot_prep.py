@@ -82,7 +82,7 @@ for k in range(DAYS):
         dict(scene="hook", text=f"¿Vale la pena {lote_de(n)}? ¡Mira!"),
         dict(scene="detail", text=" ".join([
             # "trece objetos" is clipped to "tres" even on the clean track (Bleach, 2026-12-12): put the count last
-            (f"Trae a {', '.join(say(m) for m in names) or 'de todo'}… y más: ¡trece objetos en total!" if len(x['brItems']) == 13 else
+            (f"Son trece objetos en total, con {', '.join(say(m) for m in names) or 'de todo'}… y más." if len(x['brItems']) == 13 else   # '¡trece objetos!' came out 'tres' (2026-12-27)
              f"Trae {words(len(x['brItems']))} objetos" + (", con " + ", ".join(say(m) for m in names) if names else "") + "… y más."),
             # "Por separado costaría" slurred to "que usarías" (long video, 2026-12-12)
             f"Por separado, todo costaría {words_f(x['regularPrice'])} monedas… y el lote cuesta {words_f(x['finalPrice'])} monedas.",

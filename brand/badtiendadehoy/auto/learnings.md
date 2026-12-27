@@ -255,3 +255,9 @@ TikTok 0, Threads 0, Facebook 0.
   YouTube titles: `spot.yt_title()` drops the tail pieces whole instead of cutting at 100 characters ("#sho").
 - metrics_update: a YouTube retry (ledger `youtube_retry.at`) now counts as that entry's post, not a spot; fixed the stored
   fWRSS5Z73Rw row to shop:2026-12-24|youtube.
+
+## Respellings found 2026-12-27
+- "Kim K" came out "Kim Ka" (the Spanish letter name). voice.SAY now has ("Kim K ", "Kim Kei "); "Kim Kardashian" is untouched.
+  The Dec 27 version had a one-off respelling in its spot.json; put respellings in SAY so later scripts get them.
+- spot_prep's 13-item line now uses the wording that worked ("Son trece objetos en total, con …").
+- Whisper also invents "¡Suscríbete!" over the digital silence at the end of a spot; check the level (−180 dB = nothing there).

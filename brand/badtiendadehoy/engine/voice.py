@@ -48,7 +48,9 @@ def words_f(n):
 
 SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Iron Mouse"), ("KizunaAI", "Kizuna AI"), ("PAC-MAN", "Pacman"), ("Pac-man", "Pacman"), ("Pac-Man", "Pacman"),
        # English creator names said the Spanish way (2026-12-20 Tfue short said "el lote de fue"; "Tifiú" came out right)
-       ("Seafue", "Sifiú"), ("Tfue", "Tifiú"), ("-", " ")]
+       ("Seafue", "Sifiú"), ("Tfue", "Tifiú"),
+       # "Kim K" is said "Kim Kei" (2027-01-02 short said "Kim Ka festiva"); "Kim Kardashian" has no space after the K
+       ("Kim K ", "Kim Kei "), ("-", " ")]
 LEET = str.maketrans("0134578", "OIEASTB")
 
 

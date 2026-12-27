@@ -2089,12 +2089,11 @@
  },
  {
   "kind": "threads",
-  "day": "2027-01-02",
   "at": "2027-01-02T12:45:00-06:00",
   "match": "Sábado de retos 🎯",
-  "code": false,
   "post_id": 486981733,
-  "uuid": "8835961711355381203"
+  "uuid": "8835961711355381203",
+  "mentions_code": false
  },
  {
   "kind": "shop",
@@ -2126,5 +2125,30 @@
   ],
   "post_id": 487519471,
   "uuid": "7607048082603330634"
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-03T12:45:00-06:00",
+  "match": "Domingo de gestos 💃",
+  "post_id": 488431745,
+  "uuid": "58865222649465841",
+  "mentions_code": true
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-02",
+  "at": "2027-01-02T11:30:00-06:00",
+  "match": "Lote del día: Kim K festiva",
+  "bundle": "Kim K festiva",
+  "out": "2027-01-04",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 488445629,
+  "uuid": "1283309886390225933"
  }
 ]
