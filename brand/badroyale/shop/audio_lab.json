@@ -820,7 +820,18 @@
    "variant": "trap-b",
    "seed": 56263,
    "duration": 42.86,
-   "metrics": null
+   "metrics": {
+    "ig_views": 201.0,
+    "ig_avg": 8.089,
+    "ig_skip": 45.7,
+    "tt_views": 379.0,
+    "duration_tt": 42.0,
+    "yt_views": 124.0,
+    "yt_avg": 8.0,
+    "duration": 42.86,
+    "final": true,
+    "saved": "2026-12-27"
+   }
   },
   {
    "day": "2026-12-25",

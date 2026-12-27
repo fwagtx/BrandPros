@@ -1,0 +1,46 @@
+{
+ "duration": 15.3,
+ "caption": "#EpicPartner Where is Weeping Waters in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Weeping Waters is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Weeping Waters"
+   ]
+  },
+  {
+   "text": "It is in the north-east of the island, nearest named location Crackshot's Cabin",
+   "source": "map-labels.png",
+   "visual": "map pixel (1053, 554); nearest named POI by coordinates: Crackshot's Cabin"
+  }
+ ],
+ "text": [
+  "WEEPING WATERS",
+  "WHERE IS WEEPING WATERS? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND WEEPING",
+  "WATERS IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "NORTH-EAST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO CRACKSHOT'S",
+  "CABIN.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}
