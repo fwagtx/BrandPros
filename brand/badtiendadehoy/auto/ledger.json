@@ -2095,5 +2095,36 @@
   "code": false,
   "post_id": 486981733,
   "uuid": "8835961711355381203"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-27",
+  "at": "2026-12-26T18:45:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 27 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "cards",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "cards",
+  "items": [
+   "Kingdom hearts",
+   "Lapin",
+   "Alas resplandecientes",
+   "Renard",
+   "Pico Chillón",
+   "Mira (HUNTR/X)",
+   "Oso aéreo uno",
+   "Rumi (HUNTR/X)",
+   "Zoey (HUNTR/X)"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 487519471,
+  "uuid": "7607048082603330634"
  }
 ]

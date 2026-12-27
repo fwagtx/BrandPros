@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-27",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "cards",
+  "experiment": "E5-intro",
+  "variant": "cards"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -13.9,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 1,
+   "said": "Y el lote de Kingdom hearts… ¡de diez mil trescientas a cuatro mil quinientas! Una locura.",
+   "heard": "Y el lote de Kingdom Hearts de 10.300 a 4.500 ¡Una locura!",
+   "match": 0.67
+  },
+  "size_mb": 14.0
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras cinco mil ochocientas monedas… mira.",
+   "heard": "¡Ojo! Hoy te ahorras 5.800 monedas. ¡Mira!",
+   "match": 0.71
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Kingdom hearts… ¡de diez mil trescientas a cuatro mil quinientas! Una locura.",
+   "heard": "Y el lote de Kingdom Hearts de 10.300 a 4.500 ¡Una locura!",
+   "match": 0.67
+  },
+  {
+   "i": 2,
+   "said": "Lapin: llegó ayer… y ya se va hoy.",
+   "heard": "La pin llegó ayer y ya se va hoy.",
+   "match": 0.82
+  },
+  {
+   "i": 3,
+   "said": "Alas resplandecientes, del capítulo dos… y se va hoy.",
+   "heard": "A las resplandecientes del capítulo 2 y se va hoy.",
+   "match": 0.74
+  },
+  {
+   "i": 4,
+   "said": "Renard: llegó ayer… y ya se va hoy.",
+   "heard": "Renad llegó ayer y ya se va hoy.",
+   "match": 0.88
+  },
+  {
+   "i": 5,
+   "said": "Y acaba de llegar Pico Chillón… mil quinientas.",
+   "heard": "Y acaba de llegar Pico Chillón 1500.",
+   "match": 0.8
+  },
+  {
+   "i": 6,
+   "said": "Mira, del capítulo seis… y se va hoy.",
+   "heard": "¡Mira del capítulo 6 y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Oso aéreo uno… mil quinientas.",
+   "heard": "Y acaba de llegar ozo aéreo uno, mil quinientas.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Rumi, del capítulo seis… también se va hoy.",
+   "heard": "Ruby del capítulo seis, también se va hoy.",
+   "match": 0.88
+  },
+  {
+   "i": 9,
+   "said": "Zoey, del capítulo seis… y se va hoy.",
+   "heard": "Soy Del Capítulo 6 y se va hoy!",
+   "match": 0.75
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código VAD.",
+   "match": 0.94
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Púnete ade, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.7
+  }
+ ]
+}
