@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-27",
+ "dateLabel": "dec 27",
+ "offers": 320,
+ "picks": [
+  {
+   "key": "KINGDOM_HEARTS_Bundle",
+   "name": "KINGDOM HEARTS Bundle",
+   "kind": "bundle",
+   "final": 4500,
+   "regular": 10300,
+   "in": "2026-12-27",
+   "out": "2026-12-31",
+   "c1": "e0c78a",
+   "c2": "b19b56",
+   "count": 19,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "5,800 V-Bucks below regular 🔥",
+    "from chapter 7, season 4"
+   ],
+   "claims": [
+    {
+     "text": "KINGDOM HEARTS Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "KINGDOM HEARTS Bundle",
+      "\"inDate\": \"2026-12-27T"
+     ]
+    },
+    {
+     "text": "KINGDOM HEARTS Bundle: 5,800 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "KINGDOM HEARTS Bundle",
+      "\"regularPrice\": 10300",
+      "\"finalPrice\": 4500"
+     ]
+    },
+    {
+     "text": "KINGDOM HEARTS Bundle: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "KINGDOM HEARTS Bundle",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_093_Athena_Commando_M_Dinosaur",
+   "name": "Rex",
+   "kind": "outfit",
+   "final": 2000,
+   "regular": 2000,
+   "in": "2026-12-27",
+   "out": "2026-12-31",
+   "c1": "bf7a2c",
+   "c2": "592a08",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "og · chapter 1, season 3 🔥",
+    "dino guard set"
+   ],
+   "claims": [
+    {
+     "text": "Rex: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Rex",
+      "\"inDate\": \"2026-12-27T"
+     ]
+    },
+    {
+     "text": "Rex: og · chapter 1, season 3 🔥",
+     "source": "shop.json",
+     "match": [
+      "Rex",
+      "Introduced in Chapter 1, Season 3."
+     ]
+    },
+    {
+     "text": "Rex: dino guard set",
+     "source": "shop.json",
+     "match": [
+      "Rex",
+      "Dino Guard"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_SpireTend",
+   "name": "Sora",
+   "kind": "outfit",
+   "final": 1800,
+   "regular": 1800,
+   "in": "2026-12-27",
+   "out": "2026-12-31",
+   "c1": "e0c78a",
+   "c2": "b19b56",
+   "count": 4,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 4",
+    "kingdom hearts set"
+   ],
+   "claims": [
+    {
+     "text": "Sora: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Sora",
+      "\"inDate\": \"2026-12-27T"
+     ]
+    },
+    {
+     "text": "Sora: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "Sora",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    },
+    {
+     "text": "Sora: kingdom hearts set",
+     "source": "shop.json",
+     "match": [
+      "Sora",
+      "Kingdom Hearts"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Celebration_of_Hogwarts_Bundle",
+   "name": "Celebration of Hogwarts Bundle",
+   "kind": "bundle",
+   "final": 3200,
+   "regular": 16700,
+   "in": "2026-12-26",
+   "out": "2026-12-29",
+   "c1": "c7ab56",
+   "c2": "3e2d0e",
+   "count": 13,
+   "tag": "deal",
+   "emoji": "🔥",
+   "facts": [
+    "biggest bundle saving today 🔥",
+    "13,500 V-Bucks below regular 🔥",
+    "added dec 26 🆕"
+   ],
+   "claims": [
+    {
+     "text": "Celebration of Hogwarts Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Celebration of Hogwarts Bundle",
+      "\"regularPrice\": 16700",
+      "\"finalPrice\": 3200"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Celebration of Hogwarts Bundle: 13,500 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Celebration of Hogwarts Bundle",
+      "\"regularPrice\": 16700",
+      "\"finalPrice\": 3200"
+     ]
+    },
+    {
+     "text": "Celebration of Hogwarts Bundle: added dec 26 🆕",
+     "source": "shop.json",
+     "match": [
+      "Celebration of Hogwarts Bundle",
+      "\"inDate\": \"2026-12-26T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_651_Athena_Commando_F_HolidayPJ_C",
+   "name": "Jolly Jammer",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-25",
+   "out": "2026-12-27",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Jolly Jammer: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Jolly Jammer",
+      "\"outDate\": \"2026-12-27T23:59:59"
+     ]
+    },
+    {
+     "text": "Jolly Jammer: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-27T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Jolly Jammer: from chapter 2, season 1",
+     "source": "shop.json",
+     "match": [
+      "Jolly Jammer",
+      "Introduced in Chapter 2, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_650_Athena_Commando_F_HolidayPJ_B",
+   "name": "Holly Jammer",
+   "kind": "outfit",
+   "final": 800,
+   "regular": 800,
+   "in": "2026-12-25",
+   "out": "2026-12-27",
+   "c1": "d2bafe",
+   "c2": "3b4c70",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 2, season 1"
+   ],
+   "claims": [
+    {
+     "text": "Holly Jammer: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Holly Jammer",
+      "\"outDate\": \"2026-12-27T23:59:59"
+     ]
+    },
+    {
+     "text": "Holly Jammer: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2026-12-27T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "Holly Jammer: from chapter 2, season 1",
+     "source": "shop.json",
+     "match": [
+      "Holly Jammer",
+      "Introduced in Chapter 2, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "KINGDOM_HEARTS_Bundle",
+  "CID_093_Athena_Commando_M_Dinosaur",
+  "Character_SpireTend"
+ ],
+ "newCount": 72,
+ "music": {
+  "style": "trap",
+  "bpm": 140,
+  "hook": "arp",
+  "swing": 0.025,
+  "seed": 79013,
+  "card": 12,
+  "variant": "trap-b"
+ }
+}

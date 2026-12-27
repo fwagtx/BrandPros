@@ -1,0 +1,251 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 27): KINGDOM HEARTS for 4,500 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "320 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 320"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: 4500 V-Bucks, regular 10300",
+   "source": "shop.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"inDate\": \"2026-12-27T"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: 5,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"regularPrice\": 10300",
+    "\"finalPrice\": 4500"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Rex: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Rex: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "\"inDate\": \"2026-12-27T"
+   ]
+  },
+  {
+   "text": "Rex: og · chapter 1, season 3 🔥",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "Introduced in Chapter 1, Season 3."
+   ]
+  },
+  {
+   "text": "Rex: dino guard set",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "Dino Guard"
+   ]
+  },
+  {
+   "text": "Sora: 1800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Sora",
+    "\"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Sora: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Sora",
+    "\"inDate\": \"2026-12-27T"
+   ]
+  },
+  {
+   "text": "Sora: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Sora",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Sora: kingdom hearts set",
+   "source": "shop.json",
+   "match": [
+    "Sora",
+    "Kingdom Hearts"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 3200 V-Bucks, regular 16700",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 16700"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 13,500 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: added dec 26 🆕",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"inDate\": \"2026-12-26T"
+   ]
+  },
+  {
+   "text": "Jolly Jammer: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Jolly Jammer",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Jolly Jammer: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Jolly Jammer",
+    "\"outDate\": \"2026-12-27T23:59:59"
+   ]
+  },
+  {
+   "text": "Jolly Jammer: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-27T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Jolly Jammer: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Jolly Jammer",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  },
+  {
+   "text": "Holly Jammer: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Holly Jammer",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Holly Jammer: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Holly Jammer",
+    "\"outDate\": \"2026-12-27T23:59:59"
+   ]
+  },
+  {
+   "text": "Holly Jammer: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-27T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Holly Jammer: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Holly Jammer",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "4,500",
+  "2,000",
+  "1,800",
+  "320 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "5,800 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 7, SEASON 4",
+  "KINGDOM HEARTS",
+  "OG · CHAPTER 1, SEASON 3 🔥",
+  "DINO GUARD SET",
+  "REX",
+  "KINGDOM HEARTS SET",
+  "SORA",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "13,500 V-BUCKS BELOW REGULAR 🔥",
+  "ADDED DEC 26 🆕",
+  "CELEBRATION OF HOGWARTS",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "FROM CHAPTER 2, SEASON 1",
+  "JOLLY JAMMER",
+  "HOLLY JAMMER",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 27",
+  " "
+ ]
+}

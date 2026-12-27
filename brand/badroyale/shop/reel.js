@@ -66,7 +66,7 @@
       const emoji = mk(g, `left:774px;top:420px;width:130px;height:130px;font-size:104px;line-height:130px;text-align:center`, p.emoji);
       const facts = p.facts.map((f, j) => pill(g, f, { bg: j === 1 ? LIME : "#fff", size: 40, top: 1166, w: 720, r: j % 2 ? 2 : -2 }));
       const nm = short(p.name);
-      const big = nm.length <= 15;
+      const big = nm.length + 0.35 * (nm.match(/[A-Z]/g) || []).length <= 15;   // capitals are wider: "KINGDOM HEARTS" overflowed at 70px
       const name = mk(g, `left:190px;width:700px;top:1262px;text-align:center`,
         `<span style="display:inline-block;max-width:700px;padding:6px 30px 4px;background:#fff;border-radius:18px;${font(900, big ? 70 : 54)}line-height:1.08;color:${INK};box-shadow:0 8px 0 rgba(0,0,0,.3);white-space:${big ? "nowrap" : "normal"}">${esc(nm)}</span>`);
       name.firstChild.dataset.text = nm.toUpperCase();
