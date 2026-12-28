@@ -14,17 +14,17 @@ tonight, which bundle is actually worth it. It's one daily habit, timed to the r
 ## Platform roles
 | Platform | Role | Now | Later (once it's earned) |
 |---|---|---|---|
-| TikTok | Discovery + code conversions | Daily shop video, 6:40 PM CST, question in the caption | Trends/sounds that fit, a "Se va hoy" short at 11:30 AM |
+| TikTok | Discovery + code conversions | Daily shop video, 8:15 PM CST (6:40 PM until Dec 30), question in the caption | Trends/sounds that fit, a "Se va hoy" short at 11:30 AM |
 | Instagram | Reels + brand recognition | Same video as a Reel; full caption + 5 hashtags | Stories ("se va hoy" countdown), carousels for big bundles |
 | YouTube | Shorts for discovery + long-form for watch time | Daily Short + **long video Wed & Sat 4:00 PM**: "TOP 10 lotes con más ahorro" (5-6 min, chapters, custom thumbnail) | Weekly recap long video (needs a week of saved shop data) |
 | Facebook | Reels + community | Same video as a Reel, shorter caption | Shareable "¿qué comprarías?" posts |
-| Threads | Conversation | One question post a day (12:15 PM; 12:45 PM weekends) + the shop video at 6:40 PM | Reply to comments; polls |
+| Threads | Conversation | One question post a day (12:15 PM; 12:45 PM weekends) + the shop video at 8:15 PM | Reply to comments; polls |
 
 Each video goes out as **one Metricool post for all five networks** (owner's preference, Nov 25; auto/onepost.py):
 Instagram, Facebook, YouTube and Threads share one caption, TikTok has its own caption and YouTube its own title.
 
 ## Cadence (Central time)
-- **Daily 6:40 PM CST** (7:40 PM CDT): shop video on TikTok, IG Reels, FB Reels, YT Shorts, Threads.
+- **Daily 8:15 PM CST** (9:15 PM CDT; 6:40 PM until Dec 30, changed by test E4-time): shop video on TikTok, IG Reels, FB Reels, YT Shorts, Threads.
 - **Daily 11:30 AM**: "Lote del día" short (one bundle spotlight) on all five networks, queued 7 days ahead.
 - **Daily 12:15 PM** (12:45 PM Sat/Sun): Threads conversation post.
 - **Wednesday & Saturday 4:00 PM**: long YouTube video (the YouTube peak in the proxy data is 2-5 PM).

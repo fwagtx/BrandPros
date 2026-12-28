@@ -65,7 +65,7 @@ English, La Tiendita Bad in Spanish, CodigoBad in Portuguese) are run by other s
 
 | Run | When | What |
 |---|---|---|
-| **SHOP** | 00:07 UTC (6:07 PM CST / 7:07 PM CDT), right after the reset | Today's shop video, 40 min after the reset (6:40 PM CST), on TikTok, Instagram Reels, Facebook Reels, YouTube Shorts and Threads |
+| **SHOP** | 00:07 UTC (6:07 PM CST / 7:07 PM CDT), right after the reset | Today's shop video at the `slot` in experiments.json defaults: 'late' = 2 h 15 min after the reset (8:15 PM CST) since Dec 31 (E4-time), 'evening' = 40 min after (6:40 PM CST) before that, on TikTok, Instagram Reels, Facebook Reels, YouTube Shorts and Threads |
 | (queued) | every day **11:30 AM** | **"Lote del día"** short (one bundle spotlight, ~30 s) on all five networks, kept **7 days ahead** by the DAY run |
 | **SHOP safety** | 02:19 UTC | Same run; stops at step 1 when the shop video is already scheduled everywhere |
 | **DAY** | 10:33 AM | Check yesterday's posts, save metrics, keep 7 days of Threads conversation posts queued |

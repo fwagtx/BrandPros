@@ -261,3 +261,59 @@ TikTok 0, Threads 0, Facebook 0.
   The Dec 27 version had a one-off respelling in its spot.json; put respellings in SAY so later scripts get them.
 - spot_prep's 13-item line now uses the wording that worked ("Son trece objetos en total, con …").
 - Whisper also invents "¡Suscríbete!" over the digital silence at the end of a spot; check the level (−180 dB = nothing there).
+
+## Week 5 · 2026-12-21 → 2026-12-27 (WEEKLY review 2026-12-28)
+Numbers: Metricool, read 2026-12-28 09:30 CT (current totals, refreshed for every post since Dec 1). YouTube per-video data
+stops at the Dec 25 shop Short, so the Dec 25-27 Shorts and both long videos (Dec 23 and Dec 26, both PUBLISHED) aren't in it yet.
+
+**Experiment E4-time (8:15 PM vs 6:40 PM) → winner: `late` (8:15 PM CST), the default from Dec 31.** Read together with E2, 7
+shop Shorts per slot, all past 72 h. Total views per video (YouTube + Instagram + Facebook + Threads): late Dec 5/7/9/17/19/21/23
+mean 839, median 806; evening Dec 2/4/6/8/18/20/22 mean 686, median 735 (+22% mean, +10% median). Not worse: Instagram reach
+99 vs 88, Facebook views 41.4 vs 41.3. Per network: YouTube 681 vs 548, Instagram 114 vs 94 (each slot has one stuck reel),
+Threads 4.8 vs 3.2. Why we think it works: at 6:40 PM the shop is 40 min old and every Fortnite channel posts at once; by
+8:15 PM that wave is over and people are on their phones after dinner. Caveats: small sample; Metricool revises YouTube totals.
+Four of the evening days fall in early December, when views were higher overall, so if anything the comparison is unfair to
+late. Dec 29-30 stay at 6:40 PM so E5-intro isn't changed mid-test.
+
+**Experiment E5-intro (hero vs cards, Dec 24-30) → running, decide Jan 4.** Early Instagram read (main measure skip rate):
+hero Dec 24/26 47.2% / 51.9% (watch 9.9 / 8.4 s); cards Dec 25/27 51.0% / 56.9% (8.6 / 6.6 s). Hero is ahead, but only 2 per
+side are past 72 h.
+
+**Next week's test: E6-music (Dec 31-Jan 6), scheduled in experiments.json:** chiptune beat (`chip`) vs `bounce` under the shop
+Short, everything else pinned (cards intro, 8:15 PM, impact hook, 116 bpm). chip Dec 31/Jan 2/4/6, bounce Jan 1/3/5. Main
+measure Instagram skip rate; decide Jan 11. Test-rendered on the Dec 28 episode: chip mixes at -14.0 LUFS, and Whisper hears the
+voice over it at least as clearly as over bounce. The `arp` music hook was also rendered, but it only adds a bell call about
+12 dB under the mix in the first 0.5 s: too small a change to spend a week on.
+
+**Best and worst (posts of Dec 21-27):**
+- YouTube: Lote del día Shorts 695-1,084 (best Dec 22 Avengers: Doomsday 1,084; Dec 21 Tuff y Rudy 769). The shop Shorts are
+  falling behind: 146-620 (Dec 23 146, Dec 22 196, Dec 25 248). Across December, shop Shorts were 600-1,076 most days up to
+  Dec 13 and 108-916 since Dec 14 (median ~325), while the spots held at 559-1,084. Since the spots at 11:30 AM didn't drop, it
+  isn't the whole channel. The weaker shop Shorts span both slots and both intros, so no test explains it. Watch next week; the
+  YouTube title/first frame of the shop Short is the next suspect.
+- Instagram: 109-134 views on everything but one stuck shop reel (Dec 22, 45 views, 38 reach: the fourth stuck shop reel in
+  4 weeks; never a Lote del día). Best: Dec 23 shop 134 views with an avg watch of 14.1 s (our best ever) and Dec 25 Tfue spot
+  130 with 36.4% skip. Skip rose late in the week (Dec 26-27 shops 51.9% / 56.9%, Dec 26 spot 52%), maybe holiday scrolling;
+  E5/E6 will show whether it stays.
+- Facebook: the shop reels led this week: Dec 24 186, Dec 26 175 (Hogwarts 81% saving), Dec 23 143. Spots 1-75 (Campanas de
+  invierno 75), and three spots got 1-2 views. Facebook goes by the deal more than the format: the biggest savings win.
+- Threads: 1-6 views per post, no replies recorded (0 followers). Conversation posts 0-1 views.
+- TikTok: 0-2 plays on every video (fifth week). Still waiting on the owner's Account status check.
+- Long videos: Dec 16 = 5 views, Dec 19 = 9; Dec 23 and Dec 26 not in Metricool yet.
+
+**Followers (Metricool evolution values):** YouTube 50 → 57 (+7; +15 in each of the two weeks before). Instagram 2 → 2.
+TikTok 0, Threads 0, Facebook 0.
+
+**Broken and fixed this week:** the stat hook ran 5.1 s in its 4.5 s slot twice (now "¡Ojo! Hoy te ahorras X monedas… mira.");
+"trece objetos" heard as "tres" (now "Son trece objetos en total…"); "Kim Ka" (respelled "Kim Kei"); a 45-letter bundle name ran
+off the cover (names now wrap); a YouTube title cut to "#sho" (titles now drop whole pieces); re-publishing a media file under
+the same name after a 404 stayed refused (publish under a new name).
+
+**Next tests (queue, one variable per week):**
+- E5-intro: decide Jan 4. If hero wins, it goes into defaults from Jan 7 (after E6).
+- E6-music (Dec 31-Jan 6): chip vs bounce. Decide Jan 11.
+- Candidate E7: YouTube shop Short title/first frame (e.g. lead with the bundle name like the spots do), if the YouTube drop holds.
+- Candidate: phonk as a second beat test (clear on the voice in the Dec 28 test render).
+- Candidate: long YouTube video at 8 bundles (~3 min) vs 10 bundles, once the Dec 23/26 numbers are in.
+- Candidate (owner decision, not scheduled): one TikTok test with the branded-content toggle off, if TikTok's Account status
+  shows nothing; the disclosure stays in the caption (#EpicPartner).
