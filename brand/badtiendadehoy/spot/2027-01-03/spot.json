@@ -1,0 +1,58 @@
+{
+ "day": "2027-01-03",
+ "day_es": "3 de enero",
+ "name": "El señor de los anillos",
+ "regular": 10300,
+ "price": 4500,
+ "save": 5800,
+ "pct": 56,
+ "count": 19,
+ "out": "2027-01-10",
+ "out_es": "10 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Gandalf el Gris",
+  "Sauron"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de El señor de los anillos? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae diecinueve objetos, con Gandalf el Gris, Sauron… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote cuesta cuatro mil quinientas monedas. ¡Te ahorras el cincuenta y seis por ciento! Está en la tienda hasta el diez de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-28"
+}

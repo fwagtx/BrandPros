@@ -2181,5 +2181,30 @@
   ],
   "post_id": 489060004,
   "uuid": "1098980476403534273"
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-04T12:15:00-06:00",
+  "match": "Lunes de clásicos 🕹️",
+  "post_id": 490341177,
+  "uuid": "-7172407671428592723",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-03",
+  "at": "2027-01-03T11:30:00-06:00",
+  "match": "Lote del día: El señor de los anillos",
+  "bundle": "El señor de los anillos",
+  "out": "2027-01-10",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 490358492,
+  "uuid": "1855782304897713219"
  }
 ]

@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de El señor de los anillos? ¡Mira!",
+  "seconds": 3.64
+ },
+ {
+  "scene": "detail",
+  "text": "Trae diecinueve objetos, con Gandalf el Gris, Sauron… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote cuesta cuatro mil quinientas monedas. ¡Te ahorras el cincuenta y seis por ciento! Está en la tienda hasta el diez de enero.",
+  "seconds": 16.91
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

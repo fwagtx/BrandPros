@@ -119,7 +119,7 @@
     "main": "total views per video (YouTube + Instagram + Facebook + Threads), 7 per slot (E2 + E4): late Dec 5/7/9/17/19/21/23 = 953/1274/1059/603/806/757/423 (mean 839, median 806); evening Dec 2/4/6/8/18/20/22 = 735/471/1245/831/957/271/290 (mean 686, median 735). Late +22% on the mean, +10% on the median; late higher in 31 of 49 pairs.",
     "not_worse": "Instagram reach late 99.4 vs evening 88.1; Facebook views late 41.4 vs 41.3 (equal).",
     "per_network": "YouTube late 681 vs 548; Instagram late 114 vs 94 (each slot has one stuck reel: late Dec 5 = 18, evening Dec 18 = 4; without them 129 vs 109); Threads 4.8 vs 3.2.",
-    "caveats": "small sample; YouTube totals revise in Metricool (UYeICZbJPa0 was 915, then 358, now 916). Evening has 4 of its 7 days in early December, when views were higher overall, so the comparison leans against late, not for it."
+    "caveats": "small sample; YouTube totals revise in Metricool (UYeICZbJPa0 was 915, then 358, now 916). Evening has 4 of its 7 days in early December, when views were higher overall, so the comparison leans against late, not for it. Re-read 2026-12-28 10:40 CT: the evening Dec 18 YouTube Short (UYeICZbJPa0) came back as 360 instead of 916; with that, evening mean 606 / median 471 and late wins by more."
    }
   },
   {
