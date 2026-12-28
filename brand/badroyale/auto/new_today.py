@@ -182,7 +182,9 @@ def pick_shop(folder, day, kind, used):
     slug = os.path.basename(folder.rstrip("/"))
     cards = []
     for i in items[:3]:
-        art = i["images"].get("featured") or i["images"].get("icon")
+        # a pickaxe's or glider's "featured" picture shows a default skin holding it, which reads as a different Outfit
+        keep = i["type"]["value"] in ("outfit", "backpack")
+        art = (i["images"].get("featured") if keep else None) or i["images"].get("icon")
         if not art:
             continue
         open(os.path.join(folder, "img", f"{i['id']}.png"), "wb").write(get(art))

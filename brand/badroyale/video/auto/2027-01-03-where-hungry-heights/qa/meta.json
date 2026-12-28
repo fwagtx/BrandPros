@@ -1,0 +1,46 @@
+{
+ "duration": 15.2,
+ "caption": "#EpicPartner Where is Hungry Heights in Fortnite? 📍\nUse code BAD in the Item Shop 💛\n#fortnite #fortnitemap #fortnitelocations",
+ "claims": [
+  {
+   "text": "Hungry Heights is a place on the official map",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights"
+   ]
+  },
+  {
+   "text": "It is in the south-west of the island, nearest named location Flaming Fields",
+   "source": "map-labels.png",
+   "visual": "map pixel (696, 1174); nearest named POI by coordinates: Flaming Fields"
+  }
+ ],
+ "text": [
+  "HUNGRY HEIGHTS",
+  "WHERE IS HUNGRY HEIGHTS? / FORTNITE MAP",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "CAN'T FIND HUNGRY",
+  "HEIGHTS IN FORTNITE?",
+  "HERE'S EXACTLY WHERE",
+  "IT IS.",
+  "IT'S IN THE",
+  "SOUTH-WEST OF THE",
+  "ISLAND,",
+  "RIGHT HERE,",
+  "CLOSEST TO FLAMING",
+  "FIELDS.",
+  "SAVE THIS FOR",
+  "YOUR NEXT QUEST!",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER"
+ ]
+}

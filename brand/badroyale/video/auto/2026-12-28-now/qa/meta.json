@@ -1,0 +1,99 @@
+{
+ "duration": 16.8,
+ "caption": "#EpicPartner Brand new in the Item Shop: Gandalf the Grey",
+ "claims": [
+  {
+   "text": "Gandalf the Grey is in the Item Shop for 2026-12-28",
+   "source": "shop.json",
+   "match": [
+    "Gandalf the Grey",
+    "\"date\": \"2026-12-28"
+   ]
+  },
+  {
+   "text": "Price 1,800 V-Bucks (listed regular price 1,800)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 1800, \"finalPrice\": 1800"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-28",
+   "source": "shop.json",
+   "match": [
+    "2026-12-28T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Gandalf the Grey is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Gandalf the Grey"
+   ]
+  },
+  {
+   "text": "Gandalf's Cloak is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Gandalf's Cloak"
+   ]
+  },
+  {
+   "text": "Glamdring and Staff is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Glamdring and Staff"
+   ]
+  },
+  {
+   "text": "You Shall Not Pass! is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "You Shall Not Pass!"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-26T14:00:35Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "GANDALF THE GREY",
+  "GANDALF'S CLOAK",
+  "GLAMDRING AND STAFF",
+  "GANDALF THE GREY, GANDALF'S CLOAK, GLAMDRING AND STAFF AND YOU SHALL NOT PASS!",
+  "1,800 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 10",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "GANDALF THE GREY.",
+  "GANDALF THE GREY,",
+  "GANDALF'S CLOAK,",
+  "AND YOU SHALL",
+  "NOT PASS!.",
+  "1,800 V-BUCKS.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "10TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
