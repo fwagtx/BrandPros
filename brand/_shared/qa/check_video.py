@@ -109,7 +109,7 @@ def spelling(meta, src=None):
     for w in re.findall(r"[#@]?[A-Za-z][A-Za-z'’.\-0-9]*", text):
         if w[0] in "#@":
             continue
-        w = w.strip(".'’-").lower()
+        w = w.replace("’", "'").strip(".'-").lower()   # sources are compared with straight apostrophes too
         if w and w not in allow and not re.fullmatch(r"v?\d+(\.\d+)*", w):
             words.add(w)
     unknown = sorted(w for w in words if sp.unknown([w.replace("’", "'")]) and w.replace("'s", "") not in allow)

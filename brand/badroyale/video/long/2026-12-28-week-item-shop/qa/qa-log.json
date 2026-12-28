@@ -1,0 +1,357 @@
+{
+  "video": "badroyale-2026-12-28-week-item-shop.mp4",
+  "checked_utc": "2026-12-28T11:41:37Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "60/60 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "Hook names are bundles with an in-date this week",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "KINGDOM HEARTS Bundle: 4500 (listed 10300), in 2026-12-27 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Lord of the Rings Bundle: 4500 (listed 10300), in 2026-12-28 out 2027-01-10",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "KH and LotR: same final, regular and item count; LotR has the latest out date of the week's new bundles",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Celebration of Hogwarts Bundle: 3200 (listed 16700), in 2026-12-26 out 2026-12-29",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Holiday Kim K Bundle: 2200 (listed 3500), in 2026-12-22 out 2027-01-04",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "HappyHappyGal's Locker Bundle: 2600 (listed 4700), in 2026-12-22 out 2026-12-24",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Sleigh Team Bundle: 2400 (listed 4000), in 2026-12-22 out 2026-12-24",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Smiling Friends Bundle: 3200 (listed 5800), in 2026-12-23 out 2027-01-01",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Kim Kardashian Bundle: 3000 (listed 5900), in 2026-12-23 out 2027-01-04",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Gingerbread Bundle: 2400 (listed 4000), in 2026-12-23 out 2026-12-25",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "KPop Demon Hunters Bundle: 3500 (listed 7200), in 2026-12-24 out 2026-12-27",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Murder Drones Bundle: 3000 (listed 6800), in 2026-12-24 out 2027-01-02",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "ULTIMATE RUSH BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Titan Wonderland Bundle: 2800 (listed 6600), in 2026-12-25 out 2027-01-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Rugged Beast Boy & Winter Warmth Raven Bundle: 2400 (listed 5500), in 2026-12-25 out 2027-01-07",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Mikasa & Levi Bundle: 2200 (listed 3000), in 2026-12-25 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Brand New Day Bundle: 2400 (listed 4900), in 2026-12-26 out 2027-01-01",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hulk Bundle: 1800 (listed 2600), in 2026-12-26 out 2027-01-01",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Madison Beer Bundle: 3400 (listed 6800), in 2026-12-27 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Oberon’s Locker Bundle: 2400 (listed 4500), in 2026-12-27 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Ryu & Chun-Li Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Cammy & Guile Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Sakura & Blanka Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Manchild Bundle lowest final 800",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "The Red Reaver Bundle: 1400 (listed 2100), in 2026-12-24 out 2026-12-25",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Bring Me To Life Bundle: 1500 (listed 1700), in 2026-12-26 out 2026-12-27",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Busiest in-dates ['2026-12-25', '2026-12-28'] (8 each); sum of finals 109500",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "48 bundles with an in date 2026-12-22..2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Yuletide Ranger: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Nog Ops: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Red-Nosed Raider: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Ginger Gunner: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Merry Marauder: Introduced in Chapter 1, Season 1.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Wukong: Introduced in Chapter 1, Season 2.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Rex: Introduced in Chapter 1, Season 3.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Sushi Master: Introduced in Chapter 1, Season 5.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Cloaked Star: Introduced in Chapter 1, Season 5.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Dark Bomber: Introduced in Chapter 1, Season 6.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Longshot: Introduced in Chapter 1, Season 6.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Slushy Soldier: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Grimbles: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Red-nosed Ranger: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Krampus: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Tinseltoes: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Bendie: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Twistie: Introduced in Chapter 1, Season 7.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Psion: Introduced in Chapter 1, Season 8.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Synapse: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Bolt: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Bachii: Introduced in Chapter 1, Season 9.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "PJ Pepperoni: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Corrupted Voyager: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "Deadfall: Introduced in Chapter 1, Season X.",
+          "result": "PASS",
+          "why": "matched in og.json"
+        },
+        {
+          "claim": "EXTRA POINT BUNDLE out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hot Air Bundle out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Special Delivery Bundle out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "ULTIMATE RUSH BUNDLE out 2026-12-28",
+          "result": "PASS",
+          "why": "matched in week.json"
+        },
+        {
+          "claim": "Hot Air has Twistie and Bendie; Special Delivery has Boxy and Boxer; football bundle outfits",
+          "result": "PASS",
+          "why": "matched in week.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "56 distinct words checked; code written as BAD in all 3 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -14.1 LUFS, true peak -2.0 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1920x1080 h264 30 fps, aac 48000 Hz, 271.8s. Long YouTube video; every on-screen text box sampled 4x/s stays inside the title-safe area.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Week item shop Dec 22-28, 4:32: hook, priciest is a tie (KINGDOM HEARTS and Lord of the Rings, 4,500, listed 10,300, 19 items each, LotR until Jan 10), biggest gap Hogwarts (13,500 under), day by day with real art and prices (Holiday Kim K, Smiling Friends, KPop Demon Hunters, Murder Drones, football bundles, Teen Titans, Mikasa & Levi, Brand New Day, Hulk, Madison Beer, Street Fighter), code ask mid and end, budget picks (Manchild 800, Red Reaver 1,400), numbers (48 bundles, busiest Dec 25 and Dec 28), 25 Chapter 1 OGs from Epic data, last day (football, Hot Air, Special Delivery), recap, sign-off. Thumbnail readable, faces not covered. Audio -14.1 LUFS, peak -2.0 dB (second limiter pass; first pass peaked at -0.8).",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop"
+}

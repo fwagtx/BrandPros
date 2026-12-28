@@ -1,0 +1,953 @@
+{
+ "duration": 272.1,
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Celebration of Hogwarts Bundle",
+    "KPop Demon Hunters Bundle",
+    "Titan Wonderland Bundle"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: 4500 (listed 10300), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"final\": 4500, \"regular\": 10300, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Sora",
+    "Riku",
+    "Roxas",
+    "Kairi"
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: 4500 (listed 10300), in 2026-12-28 out 2027-01-10",
+   "source": "week.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"final\": 4500, \"regular\": 10300, \"in\": \"2026-12-28\", \"out\": \"2027-01-10\"",
+    "Gandalf the Grey",
+    "Sauron",
+    "Aragorn",
+    "Legolas"
+   ]
+  },
+  {
+   "text": "KH and LotR: same final, regular and item count; LotR has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "\"out\": \"2027-01-10\""
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 3200 (listed 16700), in 2026-12-26 out 2026-12-29",
+   "source": "week.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"final\": 3200, \"regular\": 16700, \"in\": \"2026-12-26\", \"out\": \"2026-12-29\"",
+    "Dynamic Dreamer",
+    "Audacious Adventurer",
+    "Radiant Rebel",
+    "Prank Prodigy"
+   ]
+  },
+  {
+   "text": "Holiday Kim K Bundle: 2200 (listed 3500), in 2026-12-22 out 2027-01-04",
+   "source": "week.json",
+   "match": [
+    "Holiday Kim K Bundle",
+    "\"final\": 2200, \"regular\": 3500, \"in\": \"2026-12-22\", \"out\": \"2027-01-04\"",
+    "Holiday Kim K"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: 2600 (listed 4700), in 2026-12-22 out 2026-12-24",
+   "source": "week.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"final\": 2600, \"regular\": 4700, \"in\": \"2026-12-22\", \"out\": \"2026-12-24\"",
+    "Miss Bunny Penny"
+   ]
+  },
+  {
+   "text": "The Sleigh Team Bundle: 2400 (listed 4000), in 2026-12-22 out 2026-12-24",
+   "source": "week.json",
+   "match": [
+    "The Sleigh Team Bundle",
+    "\"final\": 2400, \"regular\": 4000, \"in\": \"2026-12-22\", \"out\": \"2026-12-24\"",
+    "Dolph",
+    "Red-Nosed Raider",
+    "Red-nosed Ranger"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: 3200 (listed 5800), in 2026-12-23 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"final\": 3200, \"regular\": 5800, \"in\": \"2026-12-23\", \"out\": \"2027-01-01\"",
+    "Allan Red",
+    "Charlie Dompler"
+   ]
+  },
+  {
+   "text": "Kim Kardashian Bundle: 3000 (listed 5900), in 2026-12-23 out 2027-01-04",
+   "source": "week.json",
+   "match": [
+    "Kim Kardashian Bundle",
+    "\"final\": 3000, \"regular\": 5900, \"in\": \"2026-12-23\", \"out\": \"2027-01-04\"",
+    "Iconic Kim Kardashian",
+    "Kim Kardashian"
+   ]
+  },
+  {
+   "text": "Gingerbread Bundle: 2400 (listed 4000), in 2026-12-23 out 2026-12-25",
+   "source": "week.json",
+   "match": [
+    "Gingerbread Bundle",
+    "\"final\": 2400, \"regular\": 4000, \"in\": \"2026-12-23\", \"out\": \"2026-12-25\"",
+    "Merry Marauder",
+    "Ginger Gunner"
+   ]
+  },
+  {
+   "text": "KPop Demon Hunters Bundle: 3500 (listed 7200), in 2026-12-24 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "KPop Demon Hunters Bundle",
+    "\"final\": 3500, \"regular\": 7200, \"in\": \"2026-12-24\", \"out\": \"2026-12-27\"",
+    "Rumi (HUNTR/X)",
+    "Mira (HUNTR/X)",
+    "Zoey (HUNTR/X)"
+   ]
+  },
+  {
+   "text": "Murder Drones Bundle: 3000 (listed 6800), in 2026-12-24 out 2027-01-02",
+   "source": "week.json",
+   "match": [
+    "Murder Drones Bundle",
+    "\"final\": 3000, \"regular\": 6800, \"in\": \"2026-12-24\", \"out\": \"2027-01-02\"",
+    "Serial Designation N",
+    "Uzi"
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"final\": 3500, \"regular\": 7500, \"in\": \"2026-12-24\", \"out\": \"2026-12-28\"",
+    "Crossbar Crusher",
+    "Trench Runner",
+    "Formation Fighter",
+    "Snap Squad"
+   ]
+  },
+  {
+   "text": "ULTIMATE RUSH BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "ULTIMATE RUSH BUNDLE",
+    "\"final\": 3500, \"regular\": 7500, \"in\": \"2026-12-24\", \"out\": \"2026-12-28\"",
+    "Scrimmage Scrapper",
+    "Pass Rush Ranger",
+    "Blitz Brigade",
+    "Red Zone Renegade"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: 2800 (listed 6600), in 2026-12-25 out 2027-01-07",
+   "source": "week.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"final\": 2800, \"regular\": 6600, \"in\": \"2026-12-25\", \"out\": \"2027-01-07\"",
+    "Cabin Cozy Starfire",
+    "Boarder Robin",
+    "Chill Cyborg"
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy & Winter Warmth Raven Bundle: 2400 (listed 5500), in 2026-12-25 out 2027-01-07",
+   "source": "week.json",
+   "match": [
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "\"final\": 2400, \"regular\": 5500, \"in\": \"2026-12-25\", \"out\": \"2027-01-07\"",
+    "Winter Chic Raven",
+    "Rugged Beast Boy"
+   ]
+  },
+  {
+   "text": "Mikasa & Levi Bundle: 2200 (listed 3000), in 2026-12-25 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Mikasa & Levi Bundle",
+    "\"final\": 2200, \"regular\": 3000, \"in\": \"2026-12-25\", \"out\": \"2026-12-31\"",
+    "Mikasa Ackermann",
+    "Captain Levi"
+   ]
+  },
+  {
+   "text": "Brand New Day Bundle: 2400 (listed 4900), in 2026-12-26 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Brand New Day Bundle",
+    "\"final\": 2400, \"regular\": 4900, \"in\": \"2026-12-26\", \"out\": \"2027-01-01\"",
+    "Spider-Man (Brand New Day)",
+    "The Punisher"
+   ]
+  },
+  {
+   "text": "Hulk Bundle: 1800 (listed 2600), in 2026-12-26 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Hulk Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-26\", \"out\": \"2027-01-01\"",
+    "Hulk"
+   ]
+  },
+  {
+   "text": "Madison Beer Bundle: 3400 (listed 6800), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Madison Beer Bundle",
+    "\"final\": 3400, \"regular\": 6800, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Make You Mine Madison",
+    "Satin Angel Madison"
+   ]
+  },
+  {
+   "text": "Oberon’s Locker Bundle: 2400 (listed 4500), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Oberon’s Locker Bundle",
+    "\"final\": 2400, \"regular\": 4500, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Rex"
+   ]
+  },
+  {
+   "text": "Ryu & Chun-Li Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Ryu & Chun-Li Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Ryu",
+    "Chun-Li"
+   ]
+  },
+  {
+   "text": "Cammy & Guile Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Cammy & Guile Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Cammy",
+    "Guile"
+   ]
+  },
+  {
+   "text": "Sakura & Blanka Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Sakura & Blanka Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Sakura",
+    "Blanka"
+   ]
+  },
+  {
+   "text": "Manchild Bundle lowest final 800",
+   "source": "week.json",
+   "match": [
+    "Manchild Bundle",
+    "\"final\": 800"
+   ]
+  },
+  {
+   "text": "The Red Reaver Bundle: 1400 (listed 2100), in 2026-12-24 out 2026-12-25",
+   "source": "week.json",
+   "match": [
+    "The Red Reaver Bundle",
+    "\"final\": 1400, \"regular\": 2100, \"in\": \"2026-12-24\", \"out\": \"2026-12-25\"",
+    "Boss Obsidian"
+   ]
+  },
+  {
+   "text": "Bring Me To Life Bundle: 1500 (listed 1700), in 2026-12-26 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "Bring Me To Life Bundle",
+    "\"final\": 1500, \"regular\": 1700, \"in\": \"2026-12-26\", \"out\": \"2026-12-27\"",
+    "Graveheart"
+   ]
+  },
+  {
+   "text": "Busiest in-dates ['2026-12-25', '2026-12-28'] (8 each); sum of finals 109500",
+   "source": "week.json",
+   "match": [
+    "Cammy & Guile Bundle",
+    "Cammy & Guile Gear Bundle",
+    "Cozy Command Bundle",
+    "Gingerbread Brigade Bundle",
+    "Lord of the Rings Bundle",
+    "Mikasa & Levi Bundle",
+    "Obsession Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Ryu & Chun-Li Gear Bundle",
+    "Sakura & Blanka Bundle",
+    "Sakura & Blanka Gear Bundle",
+    "Special Operations Gear Bundle",
+    "Star Skirmish Bundle",
+    "Titan Wonderland Bundle",
+    "Wukong Bundle"
+   ]
+  },
+  {
+   "text": "48 bundles with an in date 2026-12-22..2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Angry Birds Accessories Bundle",
+    "Brand New Day Bundle",
+    "Bring Me To Life Bundle",
+    "Cammy & Guile Bundle",
+    "Cammy & Guile Gear Bundle",
+    "Celebration of Hogwarts Bundle",
+    "Cozy Command Bundle",
+    "Dandy Cane Bundle",
+    "Dark Bomber Bundle",
+    "EXTRA POINT BUNDLE",
+    "Elf Helpers Bundle",
+    "Fox & Rabbit Bundle",
+    "Gingerbread Brigade Bundle",
+    "Gingerbread Bundle",
+    "HappyHappyGal's Locker Bundle",
+    "Holiday Kim K Bundle",
+    "Hot Air Bundle",
+    "Hulk Bundle",
+    "KINGDOM HEARTS Bundle",
+    "KPop Demon Hunters Bundle",
+    "Kim Kardashian Bundle",
+    "Lord of the Rings Bundle",
+    "Madison Beer Bundle",
+    "Manchild Bundle",
+    "Mikasa & Levi Bundle",
+    "Mouse’s Locker Bundle",
+    "Murder Drones Bundle",
+    "Nike 'Abominable Snowman' Bundle",
+    "Oberon’s Locker Bundle",
+    "Obsession Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Ryu & Chun-Li Gear Bundle",
+    "Sakura & Blanka Bundle",
+    "Sakura & Blanka Gear Bundle",
+    "Smiling Friends Bundle",
+    "Snow Problem Bundle",
+    "Special Delivery Bundle",
+    "Special Operations Gear Bundle",
+    "Star Skirmish Bundle",
+    "The Red Reaver Bundle",
+    "The Sleigh Team Bundle",
+    "Titan Wonderland Bundle",
+    "ULTIMATE RUSH BUNDLE",
+    "WILD FRONTIER BUNDLE",
+    "We Like To Party! Bundle",
+    "Wukong Bundle",
+    "Yule Trooper Bundle"
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yuletide Ranger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Nog Ops: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Nog Ops\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Red-Nosed Raider: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red-Nosed Raider\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Ginger Gunner: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ginger Gunner\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Merry Marauder: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Merry Marauder\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Wukong: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Wukong\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Rex: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Rex\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Sushi Master: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sushi Master\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Cloaked Star: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Cloaked Star\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Dark Bomber: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Dark Bomber\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Longshot: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Longshot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Slushy Soldier: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Slushy Soldier\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Grimbles: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Grimbles\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Red-nosed Ranger: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red-nosed Ranger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Krampus: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Krampus\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Tinseltoes: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Tinseltoes\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Bendie: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bendie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Twistie: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Twistie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Psion: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Psion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Synapse: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Synapse\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bolt: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bolt\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bachii: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bachii\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "PJ Pepperoni: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"PJ Pepperoni\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Corrupted Voyager: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Corrupted Voyager\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Deadfall: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Deadfall\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Hot Air Bundle out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Hot Air Bundle",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Special Delivery Bundle out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Special Delivery Bundle",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "ULTIMATE RUSH BUNDLE out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "ULTIMATE RUSH BUNDLE",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Hot Air has Twistie and Bendie; Special Delivery has Boxy and Boxer; football bundle outfits",
+   "source": "week.json",
+   "match": [
+    "Hot Air Bundle",
+    "Twistie",
+    "Bendie",
+    "Special Delivery Bundle",
+    "Boxy",
+    "Boxer",
+    "Crossbar Crusher",
+    "Scrimmage Scrapper"
+   ]
+  }
+ ],
+ "text": [
+  "DEC 22 - DEC 28 / THIS WEEK'S / ITEM SHOP",
+  "PRICIEST / A TIE AT / 4,500 V-BUCKS",
+  "PRICIEST BUNDLES",
+  "KINGDOM HEARTS · 4,500 V-BUCKS",
+  "SORA",
+  "RIKU",
+  "ROXAS",
+  "KAIRI",
+  "LORD OF THE RINGS · 4,500 V-BUCKS",
+  "GANDALF THE GREY",
+  "SAURON",
+  "ARAGORN",
+  "LEGOLAS",
+  "BIGGEST GAP / HOGWARTS / 13,500 UNDER",
+  "BIGGEST GAP",
+  "CELEBRATION OF HOGWARTS · 3,200",
+  "DYNAMIC DREAMER",
+  "AUDACIOUS ADVENTURER",
+  "RADIANT REBEL",
+  "PRANK PRODIGY",
+  "DAY BY DAY / THE WEEK'S / BIG DROPS",
+  "DAY BY DAY",
+  "HOLIDAY KIM K · 2,200 V-BUCKS",
+  "HOLIDAY KIM K",
+  "DECEMBER 22ND",
+  "HAPPYHAPPYGAL'S LOCKER · 2,600",
+  "MISS BUNNY PENNY",
+  "THE SLEIGH TEAM · 2,400 V-BUCKS",
+  "DOLPH",
+  "RED-NOSED RAIDER",
+  "RED-NOSED RANGER",
+  "SMILING FRIENDS · 3,200 V-BUCKS",
+  "ALLAN RED",
+  "CHARLIE DOMPLER",
+  "DECEMBER 23RD",
+  "KIM KARDASHIAN · 3,000 V-BUCKS",
+  "ICONIC KIM KARDASHIAN",
+  "KIM KARDASHIAN",
+  "GINGERBREAD · 2,400 V-BUCKS",
+  "MERRY MARAUDER",
+  "GINGER GUNNER",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "KPOP DEMON HUNTERS · 3,500 V-BUCKS",
+  "RUMI (HUNTR/X)",
+  "MIRA (HUNTR/X)",
+  "ZOEY (HUNTR/X)",
+  "DECEMBER 24TH",
+  "MURDER DRONES · 3,000 V-BUCKS",
+  "SERIAL DESIGNATION N",
+  "UZI",
+  "EXTRA POINT BUNDLE · 3,500 V-BUCKS",
+  "CROSSBAR CRUSHER",
+  "TRENCH RUNNER",
+  "FORMATION FIGHTER",
+  "SNAP SQUAD",
+  "ULTIMATE RUSH BUNDLE · 3,500",
+  "SCRIMMAGE SCRAPPER",
+  "PASS RUSH RANGER",
+  "BLITZ BRIGADE",
+  "RED ZONE RENEGADE",
+  "TITAN WONDERLAND · 2,800 V-BUCKS",
+  "CABIN COZY STARFIRE",
+  "BOARDER ROBIN",
+  "CHILL CYBORG",
+  "DECEMBER 25TH",
+  "RUGGED BEAST BOY + WINTER WARMTH RAVEN",
+  "WINTER CHIC RAVEN",
+  "RUGGED BEAST BOY",
+  "MIKASA + LEVI · 2,200 V-BUCKS",
+  "MIKASA ACKERMANN",
+  "CAPTAIN LEVI",
+  "BRAND NEW DAY · 2,400 V-BUCKS",
+  "SPIDER-MAN (BRAND NEW DAY)",
+  "THE PUNISHER",
+  "DECEMBER 26TH",
+  "HULK · 1,800 V-BUCKS",
+  "HULK",
+  "MADISON BEER · 3,400 V-BUCKS",
+  "MAKE YOU MINE MADISON",
+  "SATIN ANGEL MADISON",
+  "DECEMBER 27TH",
+  "OBERON’S LOCKER · 2,400 V-BUCKS",
+  "REX",
+  "RYU + CHUN-LI · 2,200 V-BUCKS",
+  "RYU",
+  "CHUN-LI",
+  "DECEMBER 28TH",
+  "CAMMY + GUILE · 2,200 V-BUCKS",
+  "CAMMY",
+  "GUILE",
+  "SAKURA + BLANKA · 2,200 V-BUCKS",
+  "SAKURA",
+  "BLANKA",
+  "BUDGET PICKS / CHEAPEST / WITH AN OUTFIT",
+  "BUDGET PICKS",
+  "THE RED REAVER · 1,400 V-BUCKS",
+  "BOSS OBSIDIAN",
+  "BRING ME TO LIFE · 1,500 V-BUCKS",
+  "GRAVEHEART",
+  "BY THE NUMBERS / THE WEEK / IN NUMBERS",
+  "BY THE NUMBERS",
+  "48 / NEW BUNDLES THIS WEEK",
+  "OG CHECK / CHAPTER 1 / RETURNS",
+  "OG CHECK",
+  "CHAPTER 1 OGS THIS WEEK",
+  "NOG OPS",
+  "YULETIDE RANGER",
+  "WUKONG",
+  "CLOAKED STAR",
+  "SUSHI MASTER",
+  "DARK BOMBER",
+  "LONGSHOT",
+  "BENDIE",
+  "TWISTIE",
+  "GRIMBLES",
+  "KRAMPUS",
+  "SLUSHY SOLDIER",
+  "TINSELTOES",
+  "PSION",
+  "BACHII",
+  "BOLT",
+  "SYNAPSE",
+  "CORRUPTED VOYAGER",
+  "DEADFALL",
+  "PJ PEPPERONI",
+  "LAST DAY / IN THE SHOP / UNTIL DEC 28",
+  "LAST DAY",
+  "UNTIL DEC 28",
+  "BOXY",
+  "QUICK RECAP / KINGDOM HEARTS · LORD OF THE RINGS / STREET FIGHTER · HOGWARTS",
+  "RECAP",
+  "THIS IS THIS WEEK'S FORTNITE ITEM",
+  "SHOP!",
+  "KINGDOM HEARTS,",
+  "LORD OF THE RINGS,",
+  "STREET FIGHTER,",
+  "HOGWARTS,",
+  "KPOP DEMON HUNTERS AND TEEN TITANS,",
+  "ALL IN ONE WEEK.",
+  "SEVEN DAYS OF THE SHOP,",
+  "FROM DECEMBER 22ND TO DECEMBER 28TH,",
+  "WITH EVERY PRICE,",
+  "STRAIGHT FROM EPIC'S OWN ITEM SHOP",
+  "DATA.",
+  "LET'S GET INTO IT!",
+  "FIRST,",
+  "THE PRICIEST NEW BUNDLES OF THE",
+  "WEEK.",
+  "IT'S A TIE.",
+  "ON DECEMBER 27TH,",
+  "THE KINGDOM HEARTS BUNDLE,",
+  "WITH SORA,",
+  "RIKU,",
+  "ROXAS AND KAIRI.",
+  "19 ITEMS FOR 4,500 V-BUCKS,",
+  "LISTED AT 10,300.",
+  "IT'S IN THE SHOP UNTIL DECEMBER",
+  "31ST.",
+  "AND TODAY,",
+  "THE LORD OF THE RINGS BUNDLE,",
+  "WITH GANDALF THE GREY,",
+  "SAURON,",
+  "ARAGORN AND LEGOLAS.",
+  "ALSO 19 ITEMS FOR 4,500,",
+  "THOSE TWO ARE ALSO TIED FOR",
+  "THE MOST ITEMS IN ONE BUNDLE",
+  "THIS WEEK.",
+  "AND LORD OF THE RINGS STAYS",
+  "THE LONGEST OF ANYTHING NEW:",
+  "UNTIL JANUARY 10TH.",
+  "THE BIGGEST LISTED PRICE OF THE",
+  "WEEK WENT TO HOGWARTS.",
+  "THE CELEBRATION OF HOGWARTS BUNDLE,",
+  "WITH DYNAMIC DREAMER,",
+  "AUDACIOUS ADVENTURER,",
+  "RADIANT REBEL AND PRANK PRODIGY.",
+  "LISTED AT 16,700 V-BUCKS,",
+  "IT'S 3,200,",
+  "WITH 13 ITEMS.",
+  "THAT'S 13,500 UNDER THE LISTED PRICE,",
+  "THE BIGGEST GAP OF THE WEEK.",
+  "IT WENT LIVE ON DECEMBER 26TH,",
+  "AND IT'S IN THE SHOP UNTIL",
+  "DECEMBER 29TH.",
+  "NOW THE REST OF THE BIG",
+  "ONES,",
+  "DAY BY DAY.",
+  "ON DECEMBER 22ND,",
+  "THE HOLIDAY KIM K BUNDLE FOR",
+  "2,200,",
+  "LISTED AT 3,500,",
+  "AND HAPPYHAPPYGAL'S LOCKER FOR 2,600.",
+  "PLUS THE SLEIGH TEAM BUNDLE,",
+  "WITH DOLPH,",
+  "RED-NOSED RAIDER AND RED-NOSED RANGER,",
+  "FOR 2,400.",
+  "ON DECEMBER 23RD,",
+  "THE SMILING FRIENDS BUNDLE,",
+  "WITH ALLAN RED AND CHARLIE DOMPLER,",
+  "FOR 3,200,",
+  "AND THE KIM KARDASHIAN BUNDLE FOR",
+  "3,000.",
+  "AND THE GINGERBREAD BUNDLE,",
+  "WITH MERRY MARAUDER AND GINGER GUNNER,",
+  "IF YOU'RE GRABBING ANY OF THESE,",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "ON DECEMBER 24TH,",
+  "CHRISTMAS EVE:",
+  "THE KPOP DEMON HUNTERS BUNDLE,",
+  "WITH RUMI,",
+  "MIRA AND ZOEY,",
+  "FOR 3,500,",
+  "LISTED AT 7,200,",
+  "AND THE MURDER DRONES BUNDLE FOR",
+  "SAME DAY,",
+  "TWO FOOTBALL BUNDLES,",
+  "EXTRA POINT AND ULTIMATE RUSH,",
+  "BOTH 3,500,",
+  "LISTED AT 7,500.",
+  "ON CHRISTMAS DAY,",
+  "TEEN TITANS:",
+  "THE TITAN WONDERLAND BUNDLE,",
+  "WITH CABIN COZY STARFIRE,",
+  "BOARDER ROBIN AND CHILL CYBORG,",
+  "FOR 2,800,",
+  "AND THE RUGGED BEAST BOY AND",
+  "WINTER WARMTH RAVEN BUNDLE FOR 2,400.",
+  "PLUS THE MIKASA AND LEVI BUNDLE",
+  "FOR 2,200.",
+  "ON DECEMBER 26TH,",
+  "NEXT TO HOGWARTS,",
+  "MARVEL:",
+  "THE BRAND NEW DAY BUNDLE,",
+  "WITH SPIDER-MAN AND THE PUNISHER,",
+  "FOR 2,400,",
+  "AND THE HULK BUNDLE FOR 1,800.",
+  "NEXT TO KINGDOM HEARTS:",
+  "THE MADISON BEER BUNDLE,",
+  "WITH 11 ITEMS FOR 3,400,",
+  "LISTED AT 6,800,",
+  "AND OBERON'S LOCKER,",
+  "WITH REX,",
+  "NEXT TO LORD OF THE RINGS,",
+  "STREET FIGHTER:",
+  "RYU AND CHUN-LI,",
+  "CAMMY AND GUILE,",
+  "AND SAKURA AND BLANKA,",
+  "THREE BUNDLES AT 2,200 EACH,",
+  "UNTIL DECEMBER 31ST.",
+  "ON A BUDGET?",
+  "THE CHEAPEST NEW BUNDLE OF THE",
+  "WEEK WAS THE MANCHILD BUNDLE,",
+  "AT 800 V-BUCKS.",
+  "THE CHEAPEST WITH AN OUTFIT:",
+  "THE RED REAVER BUNDLE,",
+  "WITH BOSS OBSIDIAN,",
+  "FOR 1,400,",
+  "LISTED AT 2,100.",
+  "THEN THE BRING ME TO LIFE",
+  "BUNDLE,",
+  "WITH GRAVEHEART,",
+  "FOR 1,500.",
+  "A FEW MORE NUMBERS FROM THE",
+  "THE BUSIEST DAYS WERE CHRISTMAS DAY",
+  "WITH 8 NEW BUNDLES EACH.",
+  "BUYING EVERY NEW BUNDLE ONCE WOULD",
+  "COST 109,500 V-BUCKS.",
+  "THAT'S ABOUT 2,300 A BUNDLE ON",
+  "AVERAGE.",
+  "ADD IT ALL UP,",
+  "AND 48 NEW BUNDLES WENT LIVE",
+  "NOW,",
+  "THE OG CHECK.",
+  "25 DIFFERENT CHAPTER 1 OUTFITS WERE",
+  "IN THE SHOP THIS WEEK.",
+  "FIVE FROM CHAPTER 1,",
+  "SEASON 1,",
+  "THE HOLIDAY CREW:",
+  "GINGER GUNNER,",
+  "MERRY MARAUDER,",
+  "NOG OPS,",
+  "RED-NOSED RAIDER AND YULETIDE RANGER.",
+  "WUKONG,",
+  "FROM SEASON 2.",
+  "REX,",
+  "FROM SEASON 3.",
+  "CLOAKED STAR AND SUSHI MASTER,",
+  "FROM SEASON 5.",
+  "AND DARK BOMBER AND LONGSHOT,",
+  "FROM SEASON 6.",
+  "SEVEN FROM SEASON 7.",
+  "BENDIE,",
+  "TWISTIE,",
+  "GRIMBLES AND KRAMPUS,",
+  "PLUS RED-NOSED RANGER,",
+  "SLUSHY SOLDIER AND TINSELTOES.",
+  "PSION,",
+  "FROM SEASON 8.",
+  "BACHII,",
+  "BOLT AND SYNAPSE,",
+  "FROM SEASON 9.",
+  "AND FROM SEASON X:",
+  "CORRUPTED VOYAGER,",
+  "DEADFALL AND PJ PEPPERONI.",
+  "BOLT,",
+  "SYNAPSE AND DEADFALL WERE IN THE",
+  "SHOP ALL SEVEN DAYS.",
+  "LAST THING:",
+  "A FEW OF THIS WEEK'S BUNDLES",
+  "ARE IN THE SHOP ONLY UNTIL",
+  "TODAY.",
+  "BOTH FOOTBALL BUNDLES,",
+  "THE HOT AIR BUNDLE WITH TWISTIE",
+  "AND BENDIE,",
+  "AND THE SPECIAL DELIVERY BUNDLE WITH",
+  "BOXY AND BOXER.",
+  "QUICK RECAP.",
+  "PRICIEST:",
+  "KINGDOM HEARTS AND LORD OF THE",
+  "RINGS,",
+  "TIED AT 4,500,",
+  "WITH 19 ITEMS EACH.",
+  "BIGGEST GAP:",
+  "HOGWARTS.",
+  "48 NEW BUNDLES IN SEVEN DAYS,",
+  "AND 25 CHAPTER 1 OGS IN",
+  "THE SHOP.",
+  "WHICH BUNDLE DID YOU GRAB THIS",
+  "WEEK?",
+  "TELL ME IN THE COMMENTS!",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}
