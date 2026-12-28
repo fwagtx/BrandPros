@@ -169,7 +169,8 @@ def auto_lines(ep, seed, hook="greet"):
     segs = ep["segments"]
     bundle = segs[0]
     if hook == "stat" and bundle["kind"] == "bundle":
-        first = f"¡Ojo! Hoy te puedes ahorrar {words_f(bundle['regular'] - bundle['price'])} monedas… mira esto."
+        # shorter than "Hoy te puedes ahorrar … mira esto.", which ran 5.1 s in the 4.5 s slot (2026-12-27/28)
+        first = f"¡Ojo! Hoy te ahorras {words_f(bundle['regular'] - bundle['price'])} monedas… mira."
     else:
         first = pick(["¡Qué onda, banda! Ya cambió la tienda… y hoy viene con todo.",
                       "¡Qué onda, banda! Ya está la tienda nueva… vamos a ver qué hay.",

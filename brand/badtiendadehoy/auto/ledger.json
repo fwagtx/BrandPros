@@ -2150,5 +2150,36 @@
   ],
   "post_id": 488445629,
   "uuid": "1283309886390225933"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-28",
+  "at": "2026-12-27T18:44:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 28 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "hero",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "hero",
+  "items": [
+   "El señor de los anillos",
+   "Caída mortal",
+   "Xenópodo",
+   "Rayo",
+   "Azotador enclenque",
+   "Asaltante de la alineación",
+   "Pico Chillón",
+   "Parada en boxes",
+   "Asaltador agresivo"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 489060004,
+  "uuid": "1098980476403534273"
  }
 ]

@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-28",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "hero",
+  "name": "hero",
+  "experiment": "E5-intro",
+  "variant": "hero"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 9,
+   "said": "Asaltador agresivo, del capítulo dos… y se va hoy.",
+   "heard": "¡Haz saltador agresivo del capítulo 2 y se vaooy!",
+   "match": 0.56
+  },
+  "size_mb": 14.2
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras cinco mil ochocientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorras 5.800 monedas! ¡Mira!",
+   "match": 0.71
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de El señor de los anillos… ¡de diez mil trescientas a cuatro mil quinientas! Una locura.",
+   "heard": "Y el Lote del Señor de los Anillos, de 10.300 a 4.500 ¡Una locura!",
+   "match": 0.63
+  },
+  {
+   "i": 2,
+   "said": "¡Caída mortal! Un clásico… y se va hoy.",
+   "heard": "Caída mortal. Un clásico. Y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "Xenópodo, otro clásico… y se va hoy.",
+   "heard": "Ya no puedo otro clásico y se va hoy",
+   "match": 0.75
+  },
+  {
+   "i": 4,
+   "said": "¡Rayo! Del capítulo uno… ochocientas.",
+   "heard": "¡Rayo del capítulo uno, ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Azotador enclenque… de los clásicos, a ochocientas.",
+   "heard": "¡Azotador en clenque de los clásicos a 800!",
+   "match": 0.67
+  },
+  {
+   "i": 6,
+   "said": "Asaltante de la alineación, del capítulo dos… y se va hoy.",
+   "heard": "Asaltante de la Alineación del capítulo 2 y se va hoy.",
+   "match": 0.91
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer en la tienda: Pico Chillón… mil quinientas.",
+   "heard": "Desde ayer en la tienda, Fico Chillón, mil quinientas.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Parada en boxes, del capítulo dos… y se va hoy.",
+   "heard": "Parada en boxes del capítulo 2 y se va hoy!",
+   "match": 0.9
+  },
+  {
+   "i": 9,
+   "said": "Asaltador agresivo, del capítulo dos… y se va hoy.",
+   "heard": "¡Haz saltador agresivo del capítulo 2 y se vaooy!",
+   "match": 0.56
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAT.",
+   "match": 0.94
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes B, A, D, le das a aceptar, y listo! Nos vemos mañana!",
+   "match": 0.72
+  }
+ ]
+}
