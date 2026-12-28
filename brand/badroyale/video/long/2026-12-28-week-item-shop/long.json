@@ -1,0 +1,1380 @@
+{
+ "title": "This Week's Fortnite Item Shop",
+ "caption": "#EpicPartner Everything in the Fortnite Item Shop this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "Hook names are bundles with an in-date this week",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Celebration of Hogwarts Bundle",
+    "KPop Demon Hunters Bundle",
+    "Titan Wonderland Bundle"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: 4500 (listed 10300), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"final\": 4500, \"regular\": 10300, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Sora",
+    "Riku",
+    "Roxas",
+    "Kairi"
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: 4500 (listed 10300), in 2026-12-28 out 2027-01-10",
+   "source": "week.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"final\": 4500, \"regular\": 10300, \"in\": \"2026-12-28\", \"out\": \"2027-01-10\"",
+    "Gandalf the Grey",
+    "Sauron",
+    "Aragorn",
+    "Legolas"
+   ]
+  },
+  {
+   "text": "KH and LotR: same final, regular and item count; LotR has the latest out date of the week's new bundles",
+   "source": "week.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "\"out\": \"2027-01-10\""
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 3200 (listed 16700), in 2026-12-26 out 2026-12-29",
+   "source": "week.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"final\": 3200, \"regular\": 16700, \"in\": \"2026-12-26\", \"out\": \"2026-12-29\"",
+    "Dynamic Dreamer",
+    "Audacious Adventurer",
+    "Radiant Rebel",
+    "Prank Prodigy"
+   ]
+  },
+  {
+   "text": "Holiday Kim K Bundle: 2200 (listed 3500), in 2026-12-22 out 2027-01-04",
+   "source": "week.json",
+   "match": [
+    "Holiday Kim K Bundle",
+    "\"final\": 2200, \"regular\": 3500, \"in\": \"2026-12-22\", \"out\": \"2027-01-04\"",
+    "Holiday Kim K"
+   ]
+  },
+  {
+   "text": "HappyHappyGal's Locker Bundle: 2600 (listed 4700), in 2026-12-22 out 2026-12-24",
+   "source": "week.json",
+   "match": [
+    "HappyHappyGal's Locker Bundle",
+    "\"final\": 2600, \"regular\": 4700, \"in\": \"2026-12-22\", \"out\": \"2026-12-24\"",
+    "Miss Bunny Penny"
+   ]
+  },
+  {
+   "text": "The Sleigh Team Bundle: 2400 (listed 4000), in 2026-12-22 out 2026-12-24",
+   "source": "week.json",
+   "match": [
+    "The Sleigh Team Bundle",
+    "\"final\": 2400, \"regular\": 4000, \"in\": \"2026-12-22\", \"out\": \"2026-12-24\"",
+    "Dolph",
+    "Red-Nosed Raider",
+    "Red-nosed Ranger"
+   ]
+  },
+  {
+   "text": "Smiling Friends Bundle: 3200 (listed 5800), in 2026-12-23 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Smiling Friends Bundle",
+    "\"final\": 3200, \"regular\": 5800, \"in\": \"2026-12-23\", \"out\": \"2027-01-01\"",
+    "Allan Red",
+    "Charlie Dompler"
+   ]
+  },
+  {
+   "text": "Kim Kardashian Bundle: 3000 (listed 5900), in 2026-12-23 out 2027-01-04",
+   "source": "week.json",
+   "match": [
+    "Kim Kardashian Bundle",
+    "\"final\": 3000, \"regular\": 5900, \"in\": \"2026-12-23\", \"out\": \"2027-01-04\"",
+    "Iconic Kim Kardashian",
+    "Kim Kardashian"
+   ]
+  },
+  {
+   "text": "Gingerbread Bundle: 2400 (listed 4000), in 2026-12-23 out 2026-12-25",
+   "source": "week.json",
+   "match": [
+    "Gingerbread Bundle",
+    "\"final\": 2400, \"regular\": 4000, \"in\": \"2026-12-23\", \"out\": \"2026-12-25\"",
+    "Merry Marauder",
+    "Ginger Gunner"
+   ]
+  },
+  {
+   "text": "KPop Demon Hunters Bundle: 3500 (listed 7200), in 2026-12-24 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "KPop Demon Hunters Bundle",
+    "\"final\": 3500, \"regular\": 7200, \"in\": \"2026-12-24\", \"out\": \"2026-12-27\"",
+    "Rumi (HUNTR/X)",
+    "Mira (HUNTR/X)",
+    "Zoey (HUNTR/X)"
+   ]
+  },
+  {
+   "text": "Murder Drones Bundle: 3000 (listed 6800), in 2026-12-24 out 2027-01-02",
+   "source": "week.json",
+   "match": [
+    "Murder Drones Bundle",
+    "\"final\": 3000, \"regular\": 6800, \"in\": \"2026-12-24\", \"out\": \"2027-01-02\"",
+    "Serial Designation N",
+    "Uzi"
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"final\": 3500, \"regular\": 7500, \"in\": \"2026-12-24\", \"out\": \"2026-12-28\"",
+    "Crossbar Crusher",
+    "Trench Runner",
+    "Formation Fighter",
+    "Snap Squad"
+   ]
+  },
+  {
+   "text": "ULTIMATE RUSH BUNDLE: 3500 (listed 7500), in 2026-12-24 out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "ULTIMATE RUSH BUNDLE",
+    "\"final\": 3500, \"regular\": 7500, \"in\": \"2026-12-24\", \"out\": \"2026-12-28\"",
+    "Scrimmage Scrapper",
+    "Pass Rush Ranger",
+    "Blitz Brigade",
+    "Red Zone Renegade"
+   ]
+  },
+  {
+   "text": "Titan Wonderland Bundle: 2800 (listed 6600), in 2026-12-25 out 2027-01-07",
+   "source": "week.json",
+   "match": [
+    "Titan Wonderland Bundle",
+    "\"final\": 2800, \"regular\": 6600, \"in\": \"2026-12-25\", \"out\": \"2027-01-07\"",
+    "Cabin Cozy Starfire",
+    "Boarder Robin",
+    "Chill Cyborg"
+   ]
+  },
+  {
+   "text": "Rugged Beast Boy & Winter Warmth Raven Bundle: 2400 (listed 5500), in 2026-12-25 out 2027-01-07",
+   "source": "week.json",
+   "match": [
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "\"final\": 2400, \"regular\": 5500, \"in\": \"2026-12-25\", \"out\": \"2027-01-07\"",
+    "Winter Chic Raven",
+    "Rugged Beast Boy"
+   ]
+  },
+  {
+   "text": "Mikasa & Levi Bundle: 2200 (listed 3000), in 2026-12-25 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Mikasa & Levi Bundle",
+    "\"final\": 2200, \"regular\": 3000, \"in\": \"2026-12-25\", \"out\": \"2026-12-31\"",
+    "Mikasa Ackermann",
+    "Captain Levi"
+   ]
+  },
+  {
+   "text": "Brand New Day Bundle: 2400 (listed 4900), in 2026-12-26 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Brand New Day Bundle",
+    "\"final\": 2400, \"regular\": 4900, \"in\": \"2026-12-26\", \"out\": \"2027-01-01\"",
+    "Spider-Man (Brand New Day)",
+    "The Punisher"
+   ]
+  },
+  {
+   "text": "Hulk Bundle: 1800 (listed 2600), in 2026-12-26 out 2027-01-01",
+   "source": "week.json",
+   "match": [
+    "Hulk Bundle",
+    "\"final\": 1800, \"regular\": 2600, \"in\": \"2026-12-26\", \"out\": \"2027-01-01\"",
+    "Hulk"
+   ]
+  },
+  {
+   "text": "Madison Beer Bundle: 3400 (listed 6800), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Madison Beer Bundle",
+    "\"final\": 3400, \"regular\": 6800, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Make You Mine Madison",
+    "Satin Angel Madison"
+   ]
+  },
+  {
+   "text": "Oberon’s Locker Bundle: 2400 (listed 4500), in 2026-12-27 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Oberon’s Locker Bundle",
+    "\"final\": 2400, \"regular\": 4500, \"in\": \"2026-12-27\", \"out\": \"2026-12-31\"",
+    "Rex"
+   ]
+  },
+  {
+   "text": "Ryu & Chun-Li Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Ryu & Chun-Li Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Ryu",
+    "Chun-Li"
+   ]
+  },
+  {
+   "text": "Cammy & Guile Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Cammy & Guile Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Cammy",
+    "Guile"
+   ]
+  },
+  {
+   "text": "Sakura & Blanka Bundle: 2200 (listed 3200), in 2026-12-28 out 2026-12-31",
+   "source": "week.json",
+   "match": [
+    "Sakura & Blanka Bundle",
+    "\"final\": 2200, \"regular\": 3200, \"in\": \"2026-12-28\", \"out\": \"2026-12-31\"",
+    "Sakura",
+    "Blanka"
+   ]
+  },
+  {
+   "text": "Manchild Bundle lowest final 800",
+   "source": "week.json",
+   "match": [
+    "Manchild Bundle",
+    "\"final\": 800"
+   ]
+  },
+  {
+   "text": "The Red Reaver Bundle: 1400 (listed 2100), in 2026-12-24 out 2026-12-25",
+   "source": "week.json",
+   "match": [
+    "The Red Reaver Bundle",
+    "\"final\": 1400, \"regular\": 2100, \"in\": \"2026-12-24\", \"out\": \"2026-12-25\"",
+    "Boss Obsidian"
+   ]
+  },
+  {
+   "text": "Bring Me To Life Bundle: 1500 (listed 1700), in 2026-12-26 out 2026-12-27",
+   "source": "week.json",
+   "match": [
+    "Bring Me To Life Bundle",
+    "\"final\": 1500, \"regular\": 1700, \"in\": \"2026-12-26\", \"out\": \"2026-12-27\"",
+    "Graveheart"
+   ]
+  },
+  {
+   "text": "Busiest in-dates ['2026-12-25', '2026-12-28'] (8 each); sum of finals 109500",
+   "source": "week.json",
+   "match": [
+    "Cammy & Guile Bundle",
+    "Cammy & Guile Gear Bundle",
+    "Cozy Command Bundle",
+    "Gingerbread Brigade Bundle",
+    "Lord of the Rings Bundle",
+    "Mikasa & Levi Bundle",
+    "Obsession Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Ryu & Chun-Li Gear Bundle",
+    "Sakura & Blanka Bundle",
+    "Sakura & Blanka Gear Bundle",
+    "Special Operations Gear Bundle",
+    "Star Skirmish Bundle",
+    "Titan Wonderland Bundle",
+    "Wukong Bundle"
+   ]
+  },
+  {
+   "text": "48 bundles with an in date 2026-12-22..2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Angry Birds Accessories Bundle",
+    "Brand New Day Bundle",
+    "Bring Me To Life Bundle",
+    "Cammy & Guile Bundle",
+    "Cammy & Guile Gear Bundle",
+    "Celebration of Hogwarts Bundle",
+    "Cozy Command Bundle",
+    "Dandy Cane Bundle",
+    "Dark Bomber Bundle",
+    "EXTRA POINT BUNDLE",
+    "Elf Helpers Bundle",
+    "Fox & Rabbit Bundle",
+    "Gingerbread Brigade Bundle",
+    "Gingerbread Bundle",
+    "HappyHappyGal's Locker Bundle",
+    "Holiday Kim K Bundle",
+    "Hot Air Bundle",
+    "Hulk Bundle",
+    "KINGDOM HEARTS Bundle",
+    "KPop Demon Hunters Bundle",
+    "Kim Kardashian Bundle",
+    "Lord of the Rings Bundle",
+    "Madison Beer Bundle",
+    "Manchild Bundle",
+    "Mikasa & Levi Bundle",
+    "Mouse’s Locker Bundle",
+    "Murder Drones Bundle",
+    "Nike 'Abominable Snowman' Bundle",
+    "Oberon’s Locker Bundle",
+    "Obsession Bundle",
+    "Rugged Beast Boy & Winter Warmth Raven Bundle",
+    "Ryu & Chun-Li Bundle",
+    "Ryu & Chun-Li Gear Bundle",
+    "Sakura & Blanka Bundle",
+    "Sakura & Blanka Gear Bundle",
+    "Smiling Friends Bundle",
+    "Snow Problem Bundle",
+    "Special Delivery Bundle",
+    "Special Operations Gear Bundle",
+    "Star Skirmish Bundle",
+    "The Red Reaver Bundle",
+    "The Sleigh Team Bundle",
+    "Titan Wonderland Bundle",
+    "ULTIMATE RUSH BUNDLE",
+    "WILD FRONTIER BUNDLE",
+    "We Like To Party! Bundle",
+    "Wukong Bundle",
+    "Yule Trooper Bundle"
+   ]
+  },
+  {
+   "text": "Yuletide Ranger: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Yuletide Ranger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Nog Ops: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Nog Ops\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Red-Nosed Raider: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red-Nosed Raider\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Ginger Gunner: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Ginger Gunner\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Merry Marauder: Introduced in Chapter 1, Season 1.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Merry Marauder\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 1.\""
+   ]
+  },
+  {
+   "text": "Wukong: Introduced in Chapter 1, Season 2.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Wukong\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 2.\""
+   ]
+  },
+  {
+   "text": "Rex: Introduced in Chapter 1, Season 3.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Rex\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 3.\""
+   ]
+  },
+  {
+   "text": "Sushi Master: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Sushi Master\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Cloaked Star: Introduced in Chapter 1, Season 5.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Cloaked Star\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 5.\""
+   ]
+  },
+  {
+   "text": "Dark Bomber: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Dark Bomber\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Longshot: Introduced in Chapter 1, Season 6.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Longshot\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 6.\""
+   ]
+  },
+  {
+   "text": "Slushy Soldier: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Slushy Soldier\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Grimbles: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Grimbles\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Red-nosed Ranger: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Red-nosed Ranger\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Krampus: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Krampus\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Tinseltoes: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Tinseltoes\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Bendie: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bendie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Twistie: Introduced in Chapter 1, Season 7.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Twistie\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 7.\""
+   ]
+  },
+  {
+   "text": "Psion: Introduced in Chapter 1, Season 8.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Psion\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 8.\""
+   ]
+  },
+  {
+   "text": "Synapse: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Synapse\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bolt: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bolt\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "Bachii: Introduced in Chapter 1, Season 9.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Bachii\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season 9.\""
+   ]
+  },
+  {
+   "text": "PJ Pepperoni: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"PJ Pepperoni\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Corrupted Voyager: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Corrupted Voyager\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "Deadfall: Introduced in Chapter 1, Season X.",
+   "source": "og.json",
+   "match": [
+    "\"name\": \"Deadfall\"",
+    "\"introduction\": \"Introduced in Chapter 1, Season X.\""
+   ]
+  },
+  {
+   "text": "EXTRA POINT BUNDLE out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "EXTRA POINT BUNDLE",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Hot Air Bundle out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Hot Air Bundle",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Special Delivery Bundle out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "Special Delivery Bundle",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "ULTIMATE RUSH BUNDLE out 2026-12-28",
+   "source": "week.json",
+   "match": [
+    "ULTIMATE RUSH BUNDLE",
+    "\"out\": \"2026-12-28\""
+   ]
+  },
+  {
+   "text": "Hot Air has Twistie and Bendie; Special Delivery has Boxy and Boxer; football bundle outfits",
+   "source": "week.json",
+   "match": [
+    "Hot Air Bundle",
+    "Twistie",
+    "Bendie",
+    "Special Delivery Bundle",
+    "Boxy",
+    "Boxer",
+    "Crossbar Crusher",
+    "Scrimmage Scrapper"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "DEC 22 - DEC 28",
+   "lines": [
+    "This Week's",
+    "Item Shop"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 3,
+   "chapter": "Priciest bundles",
+   "kicker": "PRICIEST",
+   "lines": [
+    "A tie at",
+    "4,500 V-Bucks"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 4,
+   "title": "Kingdom Hearts · 4,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_spiretend.png",
+     "name": "Sora",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_vealcadet.png",
+     "name": "Riku",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_faunapike.png",
+     "name": "Roxas",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_waningcacti.png",
+     "name": "Kairi",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 5,
+   "title": "Lord of the Rings · 4,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_psychicaioli.png",
+     "name": "Gandalf the Grey",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_razorcurate.png",
+     "name": "Sauron",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_ouchbonus.png",
+     "name": "Aragorn",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_zoneolive.png",
+     "name": "Legolas",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 7,
+   "chapter": "Biggest gap",
+   "kicker": "BIGGEST GAP",
+   "lines": [
+    "Hogwarts",
+    "13,500 under"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 8,
+   "title": "Celebration of Hogwarts · 3,200",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_droveray.png",
+     "name": "Dynamic Dreamer",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_droveray_b.png",
+     "name": "Audacious Adventurer",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_droveray_c.png",
+     "name": "Radiant Rebel",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_droveray_d.png",
+     "name": "Prank Prodigy",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 10,
+   "chapter": "Day by day",
+   "kicker": "DAY BY DAY",
+   "lines": [
+    "The week's",
+    "big drops"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 11,
+   "title": "Holiday Kim K · 2,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_haikuheron.png",
+     "name": "Holiday Kim K",
+     "rarity": "icon"
+    }
+   ],
+   "chapter": "December 22nd"
+  },
+  {
+   "type": "items",
+   "p": 11,
+   "title": "HappyHappyGal's Locker · 2,600",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_bunnybr.png",
+     "name": "Miss Bunny Penny",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 11,
+   "title": "The Sleigh Team · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_641_athena_commando_m_sweaterweather.png",
+     "name": "Dolph",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_047_athena_commando_f_holidayreindeer.png",
+     "name": "Red-Nosed Raider",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_311_athena_commando_m_reindeer.png",
+     "name": "Red-nosed Ranger",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Smiling Friends · 3,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_crayongush.png",
+     "name": "Allan Red",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_repsslate.png",
+     "name": "Charlie Dompler",
+     "rarity": "epic"
+    }
+   ],
+   "chapter": "December 23rd"
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Kim Kardashian · 3,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_quichelorrainelime.png",
+     "name": "Iconic Kim Kardashian",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_quichelorrainecrisp.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 12,
+   "title": "Gingerbread · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_049_athena_commando_m_holidaygingerbread.png",
+     "name": "Merry Marauder",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_048_athena_commando_f_holidaygingerbread.png",
+     "name": "Ginger Gunner",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 13
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "KPop Demon Hunters · 3,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_loanfloat.png",
+     "name": "Rumi (HUNTR/X)",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_quailwink.png",
+     "name": "Mira (HUNTR/X)",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_evokefind.png",
+     "name": "Zoey (HUNTR/X)",
+     "rarity": "icon"
+    }
+   ],
+   "chapter": "December 24th"
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "Murder Drones · 3,000 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_sandedferry.png",
+     "name": "Serial Designation N",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_shortershrubs.png",
+     "name": "Uzi",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "EXTRA POINT BUNDLE · 3,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_944_athena_commando_f_football20_c_fo6iy.png",
+     "name": "Crossbar Crusher",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_946_athena_commando_f_football20_e_efkp3.png",
+     "name": "Trench Runner",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_942_athena_commando_f_football20_yqupk.png",
+     "name": "Formation Fighter",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_945_athena_commando_f_football20_d_g1uyt.png",
+     "name": "Snap Squad",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 14,
+   "title": "ULTIMATE RUSH BUNDLE · 3,500",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_938_athena_commando_m_football20_b_i18w6.png",
+     "name": "Scrimmage Scrapper",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_937_athena_commando_m_football20_uic2q.png",
+     "name": "Pass Rush Ranger",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_939_athena_commando_m_football20_c_9op0f.png",
+     "name": "Blitz Brigade",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_940_athena_commando_m_football20_d_zid7q.png",
+     "name": "Red Zone Renegade",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "Titan Wonderland · 2,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_blinksouter.png",
+     "name": "Cabin Cozy Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_trapsoven.png",
+     "name": "Boarder Robin",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_bleachpolo.png",
+     "name": "Chill Cyborg",
+     "rarity": "dc"
+    }
+   ],
+   "chapter": "December 25th"
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "Rugged Beast Boy + Winter Warmth Raven",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_unmixedmocha.png",
+     "name": "Winter Chic Raven",
+     "rarity": "dc"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_aptlygoose.png",
+     "name": "Rugged Beast Boy",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 16,
+   "title": "Mikasa + Levi · 2,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_splitdiamond.png",
+     "name": "Mikasa Ackermann",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_nighthawk.png",
+     "name": "Captain Levi",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Brand New Day · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_herbalfist.png",
+     "name": "Spider-Man (Brand New Day)",
+     "rarity": "marvel"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_fluidwedge.png",
+     "name": "The Punisher",
+     "rarity": "marvel"
+    }
+   ],
+   "chapter": "December 26th"
+  },
+  {
+   "type": "items",
+   "p": 17,
+   "title": "Hulk · 1,800 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_basilstrong.png",
+     "name": "Hulk",
+     "rarity": "marvel"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Madison Beer · 3,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_misttycoonhike.png",
+     "name": "Make You Mine Madison",
+     "rarity": "icon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_misttycoonlife.png",
+     "name": "Satin Angel Madison",
+     "rarity": "icon"
+    }
+   ],
+   "chapter": "December 27th"
+  },
+  {
+   "type": "items",
+   "p": 18,
+   "title": "Oberon’s Locker · 2,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_093_athena_commando_m_dinosaur.png",
+     "name": "Rex",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Ryu + Chun-Li · 2,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_023_athena_commando_m_skirmish_w1n7h.png",
+     "name": "Ryu",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_024_athena_commando_f_skirmish_qw2bq.png",
+     "name": "Chun-Li",
+     "rarity": "gaminglegends"
+    }
+   ],
+   "chapter": "December 28th"
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Cammy + Guile · 2,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_162_athena_commando_f_quarrel_e5d63.png",
+     "name": "Cammy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_161_athena_commando_m_quarrel_slxqg.png",
+     "name": "Guile",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 19,
+   "title": "Sakura + Blanka · 2,200 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_385_athena_commando_f_rumble.png",
+     "name": "Sakura",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_a_384_athena_commando_m_rumble.png",
+     "name": "Blanka",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 20,
+   "chapter": "Budget picks",
+   "kicker": "BUDGET PICKS",
+   "lines": [
+    "Cheapest",
+    "with an Outfit"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "The Red Reaver · 1,400 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_goldenguardantler.png",
+     "name": "Boss Obsidian",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 21,
+   "title": "Bring Me To Life · 1,500 V-Bucks",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/character_virtuous.png",
+     "name": "Graveheart",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 22,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week",
+    "in numbers"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 25,
+   "big": "48",
+   "label": "new bundles this week"
+  },
+  {
+   "type": "title",
+   "p": 26,
+   "chapter": "OG check",
+   "kicker": "OG CHECK",
+   "lines": [
+    "Chapter 1",
+    "returns"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 27,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_048_athena_commando_f_holidaygingerbread.png",
+     "name": "Ginger Gunner",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_049_athena_commando_m_holidaygingerbread.png",
+     "name": "Merry Marauder",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_046_athena_commando_f_holidaysweater.png",
+     "name": "Nog Ops",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_047_athena_commando_f_holidayreindeer.png",
+     "name": "Red-Nosed Raider",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_045_athena_commando_m_holidaysweater.png",
+     "name": "Yuletide Ranger",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 28,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_071_athena_commando_m_wukong.png",
+     "name": "Wukong",
+     "rarity": "legendary"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_093_athena_commando_m_dinosaur.png",
+     "name": "Rex",
+     "rarity": "legendary"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_203_athena_commando_m_cloakedstar.png",
+     "name": "Cloaked Star",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_191_athena_commando_m_sushichef.png",
+     "name": "Sushi Master",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_229_athena_commando_f_darkbomber.png",
+     "name": "Dark Bomber",
+     "rarity": "dark"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_275_athena_commando_m_sniperhood.png",
+     "name": "Longshot",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_325_athena_commando_m_wavyman.png",
+     "name": "Bendie",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_326_athena_commando_f_wavyman.png",
+     "name": "Twistie",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_304_athena_commando_m_gnome.png",
+     "name": "Grimbles",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_314_athena_commando_m_krampus.png",
+     "name": "Krampus",
+     "rarity": "legendary"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 30,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_311_athena_commando_m_reindeer.png",
+     "name": "Red-nosed Ranger",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_280_athena_commando_m_snowman.png",
+     "name": "Slushy Soldier",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_316_athena_commando_f_winterholiday.png",
+     "name": "Tinseltoes",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_364_athena_commando_f_sciops.png",
+     "name": "Psion",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_471_athena_commando_f_bani.png",
+     "name": "Bachii",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_431_athena_commando_f_stormpilot.png",
+     "name": "Bolt",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_425_athena_commando_f_cyberrunner.png",
+     "name": "Synapse",
+     "rarity": "epic"
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 32,
+   "title": "Chapter 1 OGs this week",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_499_athena_commando_f_astronautevil.png",
+     "name": "Corrupted Voyager",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_550_athena_commando_m_yellowcamoc.png",
+     "name": "Deadfall",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_482_athena_commando_f_pizzapit.png",
+     "name": "PJ Pepperoni",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 34,
+   "chapter": "Last day",
+   "kicker": "LAST DAY",
+   "lines": [
+    "In the shop",
+    "until Dec 28"
+   ]
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Until Dec 28",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_944_athena_commando_f_football20_c_fo6iy.png",
+     "name": "Crossbar Crusher",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_938_athena_commando_m_football20_b_i18w6.png",
+     "name": "Scrimmage Scrapper",
+     "rarity": "epic"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_326_athena_commando_f_wavyman.png",
+     "name": "Twistie",
+     "rarity": "rare"
+    },
+    {
+     "img": "../../badroyale/video/long/2026-12-28-week-item-shop/img/cid_740_athena_commando_f_cardboardcrew.png",
+     "name": "Boxy",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 36,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Kingdom Hearts · Lord of the Rings",
+    "Street Fighter · Hogwarts"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 40
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "note": "Outfits in the Item Shop 2026-12-22..2026-12-28 (shop/archive) whose Epic cosmetics data says 'Introduced in Chapter 1'.",
+ "outfits": [
+  {
+   "name": "Yuletide Ranger",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23"
+   ]
+  },
+  {
+   "name": "Nog Ops",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23"
+   ]
+  },
+  {
+   "name": "Red-Nosed Raider",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ]
+  },
+  {
+   "name": "Ginger Gunner",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
+   ]
+  },
+  {
+   "name": "Merry Marauder",
+   "introduction": "Introduced in Chapter 1, Season 1.",
+   "shop_days": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
+   ]
+  },
+  {
+   "name": "Wukong",
+   "introduction": "Introduced in Chapter 1, Season 2.",
+   "shop_days": [
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "name": "Rex",
+   "introduction": "Introduced in Chapter 1, Season 3.",
+   "shop_days": [
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Sushi Master",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-24"
+   ]
+  },
+  {
+   "name": "Cloaked Star",
+   "introduction": "Introduced in Chapter 1, Season 5.",
+   "shop_days": [
+    "2026-12-25"
+   ]
+  },
+  {
+   "name": "Dark Bomber",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23"
+   ]
+  },
+  {
+   "name": "Longshot",
+   "introduction": "Introduced in Chapter 1, Season 6.",
+   "shop_days": [
+    "2026-12-26"
+   ]
+  },
+  {
+   "name": "Slushy Soldier",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Grimbles",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-22"
+   ]
+  },
+  {
+   "name": "Red-nosed Ranger",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ]
+  },
+  {
+   "name": "Krampus",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23"
+   ]
+  },
+  {
+   "name": "Tinseltoes",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ]
+  },
+  {
+   "name": "Bendie",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Twistie",
+   "introduction": "Introduced in Chapter 1, Season 7.",
+   "shop_days": [
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Psion",
+   "introduction": "Introduced in Chapter 1, Season 8.",
+   "shop_days": [
+    "2026-12-23"
+   ]
+  },
+  {
+   "name": "Synapse",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Bolt",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Bachii",
+   "introduction": "Introduced in Chapter 1, Season 9.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "PJ Pepperoni",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-25"
+   ]
+  },
+  {
+   "name": "Corrupted Voyager",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "name": "Deadfall",
+   "introduction": "Introduced in Chapter 1, Season X.",
+   "shop_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ]
+  }
+ ]
+}
