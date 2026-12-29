@@ -2206,5 +2206,36 @@
   ],
   "post_id": 490358492,
   "uuid": "1855782304897713219"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-29",
+  "at": "2026-12-28T18:43:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 29 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "cards",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "cards",
+  "items": [
+   "Deadpool y Wolverine",
+   "Dominadora",
+   "Hot Rod",
+   "Soñador supremo",
+   "Avión chatarra",
+   "Cuidadora de criaturas",
+   "Golpe astillado",
+   "Compañera confiable",
+   "Nikki"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 491138064,
+  "uuid": "-75032967534393827"
  }
 ]

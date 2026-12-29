@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-29",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "cards",
+  "experiment": "E5-intro",
+  "variant": "cards"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 9,
+   "said": "Nikki, del capítulo siete… y se va hoy.",
+   "heard": "¡Niki, el capítulo 7! ¡Y se va hoy!",
+   "match": 0.62
+  },
+  "size_mb": 13.5
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras cuatro mil monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorras 4.000 monedas! ¡Mira!",
+   "match": 0.75
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Deadpool y Wolverine… ¡de siete mil seiscientas a tres mil seiscientas! Una locura.",
+   "heard": "Y el lote de Deadpool y Wolverine de 7.600 a 3.600 ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "Y acaba de llegar Dominadora… ochocientas.",
+   "heard": "¡Y acaba de llegar dominadora! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "said": "¡Hot Rod! Un clásico… y se va hoy.",
+   "heard": "Hot Rod, un clásico, y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Soñador supremo, del capítulo siete… y se va hoy.",
+   "heard": "Soñador supremo del capítulo 7 y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 5,
+   "said": "Nuevo en la tienda: Avión chatarra… por mil doscientas.",
+   "heard": "Nuevo en la tienda, avión chatarra por mil doscientas.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Cuidadora de criaturas, del capítulo siete… y se va hoy.",
+   "heard": "Cuidadora de Criaturas, del capítulo 7 y se va hoy!",
+   "match": 0.9
+  },
+  {
+   "i": 7,
+   "said": "Nuevo hoy: el pico Golpe astillado… por ochocientas.",
+   "heard": "¡Nuevo hoy! El fijo golpe hastillado por ochocientas.",
+   "match": 0.75
+  },
+  {
+   "i": 8,
+   "said": "Compañera confiable, del capítulo siete… y se va hoy.",
+   "heard": "Compañera confiable del capítulo 7 y se va hoy.",
+   "match": 0.89
+  },
+  {
+   "i": 9,
+   "said": "Nikki, del capítulo siete… y se va hoy.",
+   "heard": "¡Niki, el capítulo 7! ¡Y se va hoy!",
+   "match": 0.62
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes B-A-D, le das a aceptar y listo, nos vemos mañana!",
+   "match": 0.72
+  }
+ ]
+}
