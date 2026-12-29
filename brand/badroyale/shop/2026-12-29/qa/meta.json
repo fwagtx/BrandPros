@@ -1,0 +1,253 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 29): Deadpool & Wolverine for 3,600 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "355 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 355"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Deadpool & Wolverine Bundle: 3600 V-Bucks, regular 7600",
+   "source": "shop.json",
+   "match": [
+    "Deadpool & Wolverine Bundle",
+    "\"finalPrice\": 3600",
+    "\"regularPrice\": 7600"
+   ]
+  },
+  {
+   "text": "Deadpool & Wolverine Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Deadpool & Wolverine Bundle",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Deadpool & Wolverine Bundle: 4,000 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Deadpool & Wolverine Bundle",
+    "\"regularPrice\": 7600",
+    "\"finalPrice\": 3600"
+   ]
+  },
+  {
+   "text": "Deadpool & Wolverine Bundle: in the shop until jan 1 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Deadpool & Wolverine Bundle",
+    "\"outDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Power Chord: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Power Chord",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Power Chord: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Power Chord",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Power Chord: og · chapter 1, season 3 🔥",
+   "source": "shop.json",
+   "match": [
+    "Power Chord",
+    "Introduced in Chapter 1, Season 3."
+   ]
+  },
+  {
+   "text": "Power Chord: volume 11 set",
+   "source": "shop.json",
+   "match": [
+    "Power Chord",
+    "Volume 11"
+   ]
+  },
+  {
+   "text": "Chris Redfield: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Chris Redfield",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Chris Redfield: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Chris Redfield",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Chris Redfield: from chapter 2, season 8",
+   "source": "shop.json",
+   "match": [
+    "Chris Redfield",
+    "Introduced in Chapter 2, Season 8."
+   ]
+  },
+  {
+   "text": "Chris Redfield: s.t.a.r.s. team set",
+   "source": "shop.json",
+   "match": [
+    "Chris Redfield",
+    "S.T.A.R.S. Team"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 3200 V-Bucks, regular 16700",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 16700"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: 13,500 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"regularPrice\": 16700",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Celebration of Hogwarts Bundle: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Celebration of Hogwarts Bundle",
+    "\"outDate\": \"2026-12-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Dominator: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Dominator: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Dominator: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Dominator: storm fusion set",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "Storm Fusion"
+   ]
+  },
+  {
+   "text": "Slushy Soldier: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Slushy Soldier",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Slushy Soldier: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Slushy Soldier",
+    "\"outDate\": \"2026-12-29T23:59:59"
+   ]
+  },
+  {
+   "text": "Slushy Soldier: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-29T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Slushy Soldier: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Slushy Soldier",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,600",
+  "2,000",
+  "1,500",
+  "355 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "4,000 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL JAN 1 ⏰",
+  "DEADPOOL & WOLVERINE",
+  "OG · CHAPTER 1, SEASON 3 🔥",
+  "VOLUME 11 SET",
+  "POWER CHORD",
+  "FROM CHAPTER 2, SEASON 8",
+  "S.T.A.R.S. TEAM SET",
+  "CHRIS REDFIELD",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "13,500 V-BUCKS BELOW REGULAR 🔥",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "CELEBRATION OF HOGWARTS",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "STORM FUSION SET",
+  "DOMINATOR",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "SLUSHY SOLDIER",
+  "WHAT ARE YOU BUYING? 👇",
+  "3,200",
+  "800",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 29",
+  " "
+ ]
+}
