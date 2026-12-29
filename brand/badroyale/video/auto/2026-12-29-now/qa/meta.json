@@ -1,0 +1,95 @@
+{
+ "duration": 18.7,
+ "caption": "#EpicPartner Just dropped in the Item Shop: Wasteland Warriors Bundle",
+ "claims": [
+  {
+   "text": "Wasteland Warriors Bundle is in the Item Shop for 2026-12-29",
+   "source": "shop.json",
+   "match": [
+    "Wasteland Warriors Bundle",
+    "\"date\": \"2026-12-29"
+   ]
+  },
+  {
+   "text": "Price 2,000 V-Bucks (listed regular price 4,400)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 4400, \"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-29",
+   "source": "shop.json",
+   "match": [
+    "2026-12-29T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Ruckus is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Ruckus"
+   ]
+  },
+  {
+   "text": "Mayhem is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Mayhem"
+   ]
+  },
+  {
+   "text": "Puncture Pack is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Puncture Pack"
+   ]
+  },
+  {
+   "text": "Spike Chamber is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Spike Chamber"
+   ]
+  }
+ ],
+ "text": [
+  "JUST DROPPED / IN THE ITEM SHOP",
+  "RUCKUS",
+  "MAYHEM",
+  "PUNCTURE PACK",
+  "WASTELAND WARRIORS BUNDLE",
+  "RUCKUS, MAYHEM, PUNCTURE PACK AND 3 MORE ITEMS",
+  "2,000 V-BUCKS",
+  "IN THE SHOP UNTIL DEC 30",
+  "JUST DROPPED IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE WASTELAND WARRIORS",
+  "BUNDLE.",
+  "RUCKUS,",
+  "MAYHEM,",
+  "PUNCTURE PACK AND",
+  "3 MORE ITEMS.",
+  "2,000 V-BUCKS,",
+  "INSTEAD OF 4,400.",
+  "IT'S IN THE",
+  "SHOP UNTIL DECEMBER",
+  "30TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
