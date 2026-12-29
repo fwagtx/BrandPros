@@ -2241,7 +2241,16 @@
    "post_id": 491280421,
    "uuid": "2928694858120710025",
    "at": "2026-12-29T07:30:00-06:00",
-   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:43 PM post; TikTok, Instagram, Facebook, Threads PUBLISHED"
+   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:43 PM post; TikTok, Instagram, Facebook, Threads PUBLISHED",
+   "result": "PUBLISHED 7:30 AM CT (_QTzqnD2xuI)"
   }
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-05T12:15:00-06:00",
+  "match": "Martes de estilo 🎨",
+  "post_id": 492426561,
+  "uuid": "-4756802542621342794",
+  "mentions_code": false
  }
 ]
