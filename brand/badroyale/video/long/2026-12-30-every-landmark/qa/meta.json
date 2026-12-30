@@ -1,0 +1,454 @@
+{
+ "duration": 286.7,
+ "caption": "#EpicPartner Every landmark on the Fortnite map. Use code BAD in the Item Shop.\n#Fortnite #FortniteMap",
+ "claims": [
+  {
+   "text": "14 unique landmark POIs (not Infinity Vault / Infinite Ruins) and 15 named location POIs of 44",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Wally's Repairs",
+    "Snow Abode",
+    "Immobile Home",
+    "Big Bullseye",
+    "The Hideaway",
+    "Terra-Bull Tractors",
+    "Butter Barn",
+    "Carl's Castle",
+    "Sunsoak Power Facility",
+    "Bluebell Cape",
+    "Banana Sands",
+    "Last Point",
+    "Smol Beans"
+   ],
+   "visual": "count of UnNamedPOI.Landmark POIs minus vaults and ruins; count of POI.Generic"
+  },
+  {
+   "text": "Game build is v44.10",
+   "source": "build.json",
+   "match": [
+    "Release-44.10"
+   ]
+  },
+  {
+   "text": "Snow Abode: in the north-east of the map, closest named Slurp Station ~310 m, next Signal Summit ~320 m, closest landmark Immobile Home ~510 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Slurp Station",
+    "Signal Summit",
+    "Immobile Home"
+   ],
+   "visual": "map pixel (1166.3, 372.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home: in the north-east of the map, closest named Slurp Station ~260 m, next Crackshot's Cabin ~300 m, closest landmark Wally's Repairs ~230 m",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Slurp Station",
+    "Crackshot's Cabin",
+    "Wally's Repairs"
+   ],
+   "visual": "map pixel (1298.6, 684.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs: in the east of the map, closest named Wallside Watch ~330 m, next Slurp Station ~350 m, closest landmark Immobile Home ~230 m",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Wallside Watch",
+    "Slurp Station",
+    "Immobile Home"
+   ],
+   "visual": "map pixel (1450.1, 701.0); distances between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn: in the south-east of the map, closest named Burdies ~210 m, next Wallside Watch ~340 m, closest landmark Wally's Repairs ~630 m",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Burdies",
+    "Wallside Watch",
+    "Wally's Repairs"
+   ],
+   "visual": "map pixel (1387.1, 1113.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle: on the far south edge of the map, closest named Pitcher's Pit ~410 m, next Bluebell Bluffs ~480 m, closest landmark Smol Beans ~530 m",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit",
+    "Bluebell Bluffs",
+    "Smol Beans"
+   ],
+   "visual": "map pixel (1012.1, 1553.2); distances between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans: in the south of the map, closest named Pitcher's Pit ~320 m, next Hungry Heights ~350 m, closest landmark The Hideaway ~190 m",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Pitcher's Pit",
+    "Hungry Heights",
+    "The Hideaway"
+   ],
+   "visual": "map pixel (922.7, 1216.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye: near the center of the map, closest named Peely's Point ~330 m, next Rifted Relics ~400 m, closest landmark The Hideaway ~360 m",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Peely's Point",
+    "Rifted Relics",
+    "The Hideaway"
+   ],
+   "visual": "map pixel (894.6, 916.4); distances between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway: in the south of the map, closest named Hungry Heights ~200 m, next Pitcher's Pit ~510 m, closest landmark Smol Beans ~190 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights",
+    "Pitcher's Pit",
+    "Smol Beans"
+   ],
+   "visual": "map pixel (821.7, 1140.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape: on the far south-west edge of the map, closest named Bluebell Bluffs ~350 m, next Hungry Heights ~720 m, closest landmark Butter Barn ~650 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Bluebell Bluffs",
+    "Hungry Heights",
+    "Butter Barn"
+   ],
+   "visual": "map pixel (467.8, 1589.9); distances between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn: in the south-west of the map, closest named Hungry Heights ~280 m, next Flaming Fields ~290 m, closest landmark Terra-Bull Tractors ~370 m",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Hungry Heights",
+    "Flaming Fields",
+    "Terra-Bull Tractors"
+   ],
+   "visual": "map pixel (509.0, 1163.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors: in the west of the map, closest named Peely's Point ~330 m, next Hungry Heights ~370 m, closest landmark Butter Barn ~370 m",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Peely's Point",
+    "Hungry Heights",
+    "Butter Barn"
+   ],
+   "visual": "map pixel (618.9, 944.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Last Point: on the far west edge of the map, closest named Ruins Reef ~260 m, next Flaming Fields ~440 m, closest landmark Terra-Bull Tractors ~660 m",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Ruins Reef",
+    "Flaming Fields",
+    "Terra-Bull Tractors"
+   ],
+   "visual": "map pixel (200.8, 829.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands: on the far north-west edge of the map, closest named Biters Bay ~330 m, next Ripe Retreat ~360 m, closest landmark Sunsoak Power Facility ~630 m",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Biters Bay",
+    "Ripe Retreat",
+    "Sunsoak Power Facility"
+   ],
+   "visual": "map pixel (458.8, 324.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility: in the north of the map, closest named Ripe Retreat ~280 m, next Weeping Waters ~330 m, closest landmark Snow Abode ~520 m",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Ripe Retreat",
+    "Weeping Waters",
+    "Snow Abode"
+   ],
+   "visual": "map pixel (842.4, 487.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Landmark closest to a named location: The Hideaway ~200 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights"
+   ],
+   "visual": "smallest landmark-to-closest-named distance"
+  },
+  {
+   "text": "Most remote landmark: Carl's Castle on the far south edge of the map, ~410 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit"
+   ],
+   "visual": "largest landmark-to-closest-named distance"
+  },
+  {
+   "text": "Closest landmark pair: The Hideaway / Smol Beans ~190 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Smol Beans"
+   ],
+   "visual": "all landmark-landmark distances between official POI coordinates"
+  },
+  {
+   "text": "Farthest landmark pair: Snow Abode / Bluebell Cape ~2120 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Bluebell Cape"
+   ],
+   "visual": "all landmark-landmark distances between official POI coordinates"
+  },
+  {
+   "text": "Closest named location count per landmark: max ['Hungry Heights', \"Peely's Point\", \"Pitcher's Pit\", 'Slurp Station'] with 2; named locations closest to none: 5 ([\"Crackshot's Cabin\", 'Flaming Fields', 'Rifted Relics', 'Signal Summit', 'Weeping Waters'])",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Peely's Point",
+    "Pitcher's Pit",
+    "Slurp Station"
+   ],
+   "visual": "closest named POI for each landmark"
+  }
+ ],
+ "text": [
+  "EVERY ONE ON THE MAP / EVERY LANDMARK / ON THE FORTNITE MAP",
+  "14 / LANDMARKS ON THE MAP",
+  "ALL 14 LANDMARKS / THE WHOLE MAP",
+  "PART 1 / LANDMARKS 1 TO 7",
+  "LANDMARKS 1 TO 7",
+  "SNOW ABODE / LANDMARK 1 OF 14 · CLOSEST: SLURP STATION",
+  "IMMOBILE HOME / LANDMARK 2 OF 14 · CLOSEST: SLURP STATION",
+  "WALLY'S REPAIRS / LANDMARK 3 OF 14 · CLOSEST: WALLSIDE WATCH",
+  "THE BAD TURN / LANDMARK 4 OF 14 · CLOSEST: BURDIES",
+  "CARL'S CASTLE / LANDMARK 5 OF 14 · CLOSEST: PITCHER'S PIT",
+  "SMOL BEANS / LANDMARK 6 OF 14 · CLOSEST: PITCHER'S PIT",
+  "BIG BULLSEYE / LANDMARK 7 OF 14 · CLOSEST: PEELY'S POINT",
+  "LANDMARKS 1 TO 7 / PART 1",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT",
+  "PART 2 / LANDMARKS 8 TO 14",
+  "LANDMARKS 8 TO 14",
+  "THE HIDEAWAY / LANDMARK 8 OF 14 · CLOSEST: HUNGRY HEIGHTS",
+  "BLUEBELL CAPE / LANDMARK 9 OF 14 · CLOSEST: BLUEBELL BLUFFS",
+  "BUTTER BARN / LANDMARK 10 OF 14 · CLOSEST: HUNGRY HEIGHTS",
+  "TERRA-BULL TRACTORS / LANDMARK 11 OF 14 · CLOSEST: PEELY'S POINT",
+  "LAST POINT / LANDMARK 12 OF 14 · CLOSEST: RUINS REEF",
+  "BANANA SANDS / LANDMARK 13 OF 14 · CLOSEST: BITERS BAY",
+  "SUNSOAK POWER FACILITY / LANDMARK 14 OF 14 · CLOSEST: RIPE RETREAT",
+  "LANDMARKS 8 TO 14 / PART 2",
+  "BY THE NUMBERS / LANDMARKS / BY THE NUMBERS",
+  "BY THE NUMBERS",
+  "CLOSEST TO A NAMED LOCATION: THE HIDEAWAY / ABOUT 200 M FROM HUNGRY HEIGHTS",
+  "MOST REMOTE: CARL'S CASTLE / ABOUT 410 M FROM PITCHER'S PIT",
+  "CLOSEST PAIR OF LANDMARKS / ABOUT 190 M APART",
+  "FARTHEST APART / ABOUT 2,120 M APART",
+  "QUICK RECAP / 14 LANDMARKS / ALL PINNED",
+  "RECAP",
+  "ALL 14 LANDMARKS / EVERY ONE ON THE MAP",
+  "THERE ARE FOURTEEN UNIQUE LANDMARKS ON",
+  "THE FORTNITE MAP RIGHT NOW,",
+  "AND MOST PLAYERS COULDN'T POINT TO",
+  "HALF OF THEM.",
+  "HERE'S EVERY SINGLE ONE.",
+  "14 LANDMARKS,",
+  "ON TOP OF THE FIFTEEN NAMED",
+  "LOCATIONS.",
+  "I'LL PIN EACH ONE ON THE",
+  "OFFICIAL MAP,",
+  "TELL YOU WHERE IT IS,",
+  "THE CLOSEST NAMED LOCATIONS,",
+  "AND THE CLOSEST OTHER LANDMARK.",
+  "HERE THEY ALL ARE AT ONCE.",
+  "WE'LL GO CLOCKWISE AROUND THE MAP,",
+  "STARTING IN THE NORTH-EAST OF THE",
+  "MAP.",
+  "PART ONE:",
+  "LANDMARKS ONE TO SEVEN.",
+  "NUMBER ONE:",
+  "SNOW ABODE,",
+  "IN THE NORTH-EAST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS SLURP",
+  "STATION,",
+  "ABOUT 310 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS SIGNAL",
+  "SUMMIT,",
+  "ABOUT 320.",
+  "THE CLOSEST OTHER LANDMARK IS IMMOBILE",
+  "HOME,",
+  "ABOUT 510 METERS AWAY.",
+  "NUMBER TWO:",
+  "IMMOBILE HOME,",
+  "ABOUT 260 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS CRACKSHOT'S",
+  "CABIN,",
+  "ABOUT 300.",
+  "THE CLOSEST OTHER LANDMARK IS WALLY'S",
+  "REPAIRS,",
+  "ABOUT 230 METERS AWAY.",
+  "NUMBER THREE:",
+  "WALLY'S REPAIRS,",
+  "IN THE EAST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS WALLSIDE",
+  "WATCH,",
+  "ABOUT 330 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS SLURP",
+  "ABOUT 350.",
+  "NUMBER FOUR:",
+  "THE BAD TURN,",
+  "IN THE SOUTH-EAST OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS BURDIES,",
+  "ABOUT 210 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS WALLSIDE",
+  "ABOUT 340.",
+  "ABOUT 630 METERS AWAY.",
+  "NUMBER FIVE:",
+  "CARL'S CASTLE,",
+  "ON THE FAR SOUTH EDGE OF",
+  "THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS PITCHER'S",
+  "PIT,",
+  "ABOUT 410 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS BLUEBELL",
+  "BLUFFS,",
+  "ABOUT 480.",
+  "THE CLOSEST OTHER LANDMARK IS SMOL",
+  "BEANS,",
+  "ABOUT 530 METERS AWAY.",
+  "NUMBER SIX:",
+  "SMOL BEANS,",
+  "IN THE SOUTH OF THE MAP.",
+  "ABOUT 320 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS HUNGRY",
+  "HEIGHTS,",
+  "THE CLOSEST OTHER LANDMARK IS THE",
+  "HIDEAWAY,",
+  "ABOUT 190 METERS AWAY.",
+  "NUMBER SEVEN:",
+  "BIG BULLSEYE,",
+  "NEAR THE CENTER OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS PEELY'S",
+  "POINT,",
+  "AND THE NEXT CLOSEST IS RIFTED",
+  "RELICS,",
+  "ABOUT 400.",
+  "ABOUT 360 METERS AWAY.",
+  "THAT'S THE FIRST SEVEN.",
+  "QUICK ONE BEFORE PART TWO:",
+  "IF YOU'RE GRABBING ANYTHING FROM THE",
+  "ITEM SHOP,",
+  "USE CODE BAD.",
+  "IT REALLY HELPS THE CHANNEL.",
+  "PART TWO:",
+  "LANDMARKS EIGHT TO FOURTEEN.",
+  "NUMBER EIGHT:",
+  "THE HIDEAWAY,",
+  "THE CLOSEST NAMED LOCATION IS HUNGRY",
+  "ABOUT 200 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS PITCHER'S",
+  "ABOUT 510.",
+  "NUMBER NINE:",
+  "BLUEBELL CAPE,",
+  "ON THE FAR SOUTH-WEST EDGE OF",
+  "THE CLOSEST NAMED LOCATION IS BLUEBELL",
+  "ABOUT 350 METERS AWAY,",
+  "ABOUT 720.",
+  "THE CLOSEST OTHER LANDMARK IS BUTTER",
+  "BARN,",
+  "ABOUT 650 METERS AWAY.",
+  "NUMBER TEN:",
+  "BUTTER BARN,",
+  "IN THE SOUTH-WEST OF THE MAP.",
+  "ABOUT 280 METERS AWAY,",
+  "AND THE NEXT CLOSEST IS FLAMING",
+  "FIELDS,",
+  "ABOUT 290.",
+  "THE CLOSEST OTHER LANDMARK IS TERRA-BULL",
+  "TRACTORS,",
+  "ABOUT 370 METERS AWAY.",
+  "NUMBER ELEVEN:",
+  "TERRA-BULL TRACTORS,",
+  "IN THE WEST OF THE MAP.",
+  "ABOUT 370.",
+  "NUMBER TWELVE:",
+  "LAST POINT,",
+  "ON THE FAR WEST EDGE OF",
+  "THE CLOSEST NAMED LOCATION IS RUINS",
+  "REEF,",
+  "ABOUT 440.",
+  "ABOUT 660 METERS AWAY.",
+  "NUMBER THIRTEEN:",
+  "BANANA SANDS,",
+  "ON THE FAR NORTH-WEST EDGE OF",
+  "THE CLOSEST NAMED LOCATION IS BITERS",
+  "BAY,",
+  "AND THE NEXT CLOSEST IS RIPE",
+  "RETREAT,",
+  "ABOUT 360.",
+  "THE CLOSEST OTHER LANDMARK IS SUNSOAK",
+  "POWER FACILITY,",
+  "NUMBER FOURTEEN:",
+  "SUNSOAK POWER FACILITY,",
+  "IN THE NORTH OF THE MAP.",
+  "THE CLOSEST NAMED LOCATION IS RIPE",
+  "AND THE NEXT CLOSEST IS WEEPING",
+  "WATERS,",
+  "ABOUT 330.",
+  "THE CLOSEST OTHER LANDMARK IS SNOW",
+  "ABODE,",
+  "ABOUT 520 METERS AWAY.",
+  "THAT'S THE LAST SEVEN.",
+  "A FEW NUMBERS FROM ALL OF",
+  "THAT.",
+  "THE LANDMARK CLOSEST TO A NAMED",
+  "LOCATION IS THE HIDEAWAY,",
+  "ONLY ABOUT 200 METERS FROM HUNGRY",
+  "HEIGHTS.",
+  "THE MOST REMOTE IS CARL'S CASTLE,",
+  "THE CLOSEST NAMED LOCATION,",
+  "PITCHER'S PIT,",
+  "IS ABOUT 410 METERS AWAY.",
+  "THE TWO LANDMARKS CLOSEST TO EACH",
+  "OTHER ARE THE HIDEAWAY AND SMOL",
+  "ABOUT 190 METERS APART.",
+  "AND THE TWO FARTHEST APART ARE",
+  "SNOW ABODE AND BLUEBELL CAPE,",
+  "ABOUT 2,120 METERS FROM EACH OTHER.",
+  "5 OF THE 15 NAMED LOCATIONS",
+  "AREN'T THE CLOSEST TO ANY LANDMARK",
+  "AT ALL.",
+  "QUICK RECAP:",
+  "FOURTEEN LANDMARKS,",
+  "FROM SNOW ABODE ALL THE WAY",
+  "ROUND TO SUNSOAK POWER FACILITY.",
+  "WHICH LANDMARK DO YOU DROP AT?",
+  "TELL ME IN THE COMMENTS!",
+  "USE CODE BAD IN THE ITEM",
+  "SHOP.",
+  "THANK YOU FOR WATCHING!",
+  "FOLLOW FOR MORE DAILY CONTENT.",
+  "CODE BAD · ROYALE",
+  "#EPICPARTNER"
+ ]
+}

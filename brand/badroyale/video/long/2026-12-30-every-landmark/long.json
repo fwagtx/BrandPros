@@ -1,0 +1,851 @@
+{
+ "title": "Every Landmark on the Fortnite Map",
+ "map": "blank",
+ "caption": "#EpicPartner Every landmark on the Fortnite map. Use code BAD in the Item Shop.\n#Fortnite #FortniteMap",
+ "claims": [
+  {
+   "text": "14 unique landmark POIs (not Infinity Vault / Infinite Ruins) and 15 named location POIs of 44",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Wally's Repairs",
+    "Snow Abode",
+    "Immobile Home",
+    "Big Bullseye",
+    "The Hideaway",
+    "Terra-Bull Tractors",
+    "Butter Barn",
+    "Carl's Castle",
+    "Sunsoak Power Facility",
+    "Bluebell Cape",
+    "Banana Sands",
+    "Last Point",
+    "Smol Beans"
+   ],
+   "visual": "count of UnNamedPOI.Landmark POIs minus vaults and ruins; count of POI.Generic"
+  },
+  {
+   "text": "Game build is v44.10",
+   "source": "build.json",
+   "match": [
+    "Release-44.10"
+   ]
+  },
+  {
+   "text": "Snow Abode: in the north-east of the map, closest named Slurp Station ~310 m, next Signal Summit ~320 m, closest landmark Immobile Home ~510 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Slurp Station",
+    "Signal Summit",
+    "Immobile Home"
+   ],
+   "visual": "map pixel (1166.3, 372.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Immobile Home: in the north-east of the map, closest named Slurp Station ~260 m, next Crackshot's Cabin ~300 m, closest landmark Wally's Repairs ~230 m",
+   "source": "map.json",
+   "match": [
+    "Immobile Home",
+    "Slurp Station",
+    "Crackshot's Cabin",
+    "Wally's Repairs"
+   ],
+   "visual": "map pixel (1298.6, 684.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Wally's Repairs: in the east of the map, closest named Wallside Watch ~330 m, next Slurp Station ~350 m, closest landmark Immobile Home ~230 m",
+   "source": "map.json",
+   "match": [
+    "Wally's Repairs",
+    "Wallside Watch",
+    "Slurp Station",
+    "Immobile Home"
+   ],
+   "visual": "map pixel (1450.1, 701.0); distances between official POI coordinates"
+  },
+  {
+   "text": "The Bad Turn: in the south-east of the map, closest named Burdies ~210 m, next Wallside Watch ~340 m, closest landmark Wally's Repairs ~630 m",
+   "source": "map.json",
+   "match": [
+    "The Bad Turn",
+    "Burdies",
+    "Wallside Watch",
+    "Wally's Repairs"
+   ],
+   "visual": "map pixel (1387.1, 1113.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Carl's Castle: on the far south edge of the map, closest named Pitcher's Pit ~410 m, next Bluebell Bluffs ~480 m, closest landmark Smol Beans ~530 m",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit",
+    "Bluebell Bluffs",
+    "Smol Beans"
+   ],
+   "visual": "map pixel (1012.1, 1553.2); distances between official POI coordinates"
+  },
+  {
+   "text": "Smol Beans: in the south of the map, closest named Pitcher's Pit ~320 m, next Hungry Heights ~350 m, closest landmark The Hideaway ~190 m",
+   "source": "map.json",
+   "match": [
+    "Smol Beans",
+    "Pitcher's Pit",
+    "Hungry Heights",
+    "The Hideaway"
+   ],
+   "visual": "map pixel (922.7, 1216.6); distances between official POI coordinates"
+  },
+  {
+   "text": "Big Bullseye: near the center of the map, closest named Peely's Point ~330 m, next Rifted Relics ~400 m, closest landmark The Hideaway ~360 m",
+   "source": "map.json",
+   "match": [
+    "Big Bullseye",
+    "Peely's Point",
+    "Rifted Relics",
+    "The Hideaway"
+   ],
+   "visual": "map pixel (894.6, 916.4); distances between official POI coordinates"
+  },
+  {
+   "text": "The Hideaway: in the south of the map, closest named Hungry Heights ~200 m, next Pitcher's Pit ~510 m, closest landmark Smol Beans ~190 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights",
+    "Pitcher's Pit",
+    "Smol Beans"
+   ],
+   "visual": "map pixel (821.7, 1140.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Bluebell Cape: on the far south-west edge of the map, closest named Bluebell Bluffs ~350 m, next Hungry Heights ~720 m, closest landmark Butter Barn ~650 m",
+   "source": "map.json",
+   "match": [
+    "Bluebell Cape",
+    "Bluebell Bluffs",
+    "Hungry Heights",
+    "Butter Barn"
+   ],
+   "visual": "map pixel (467.8, 1589.9); distances between official POI coordinates"
+  },
+  {
+   "text": "Butter Barn: in the south-west of the map, closest named Hungry Heights ~280 m, next Flaming Fields ~290 m, closest landmark Terra-Bull Tractors ~370 m",
+   "source": "map.json",
+   "match": [
+    "Butter Barn",
+    "Hungry Heights",
+    "Flaming Fields",
+    "Terra-Bull Tractors"
+   ],
+   "visual": "map pixel (509.0, 1163.3); distances between official POI coordinates"
+  },
+  {
+   "text": "Terra-Bull Tractors: in the west of the map, closest named Peely's Point ~330 m, next Hungry Heights ~370 m, closest landmark Butter Barn ~370 m",
+   "source": "map.json",
+   "match": [
+    "Terra-Bull Tractors",
+    "Peely's Point",
+    "Hungry Heights",
+    "Butter Barn"
+   ],
+   "visual": "map pixel (618.9, 944.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Last Point: on the far west edge of the map, closest named Ruins Reef ~260 m, next Flaming Fields ~440 m, closest landmark Terra-Bull Tractors ~660 m",
+   "source": "map.json",
+   "match": [
+    "Last Point",
+    "Ruins Reef",
+    "Flaming Fields",
+    "Terra-Bull Tractors"
+   ],
+   "visual": "map pixel (200.8, 829.1); distances between official POI coordinates"
+  },
+  {
+   "text": "Banana Sands: on the far north-west edge of the map, closest named Biters Bay ~330 m, next Ripe Retreat ~360 m, closest landmark Sunsoak Power Facility ~630 m",
+   "source": "map.json",
+   "match": [
+    "Banana Sands",
+    "Biters Bay",
+    "Ripe Retreat",
+    "Sunsoak Power Facility"
+   ],
+   "visual": "map pixel (458.8, 324.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Sunsoak Power Facility: in the north of the map, closest named Ripe Retreat ~280 m, next Weeping Waters ~330 m, closest landmark Snow Abode ~520 m",
+   "source": "map.json",
+   "match": [
+    "Sunsoak Power Facility",
+    "Ripe Retreat",
+    "Weeping Waters",
+    "Snow Abode"
+   ],
+   "visual": "map pixel (842.4, 487.4); distances between official POI coordinates"
+  },
+  {
+   "text": "Landmark closest to a named location: The Hideaway ~200 m from Hungry Heights",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Hungry Heights"
+   ],
+   "visual": "smallest landmark-to-closest-named distance"
+  },
+  {
+   "text": "Most remote landmark: Carl's Castle on the far south edge of the map, ~410 m from Pitcher's Pit",
+   "source": "map.json",
+   "match": [
+    "Carl's Castle",
+    "Pitcher's Pit"
+   ],
+   "visual": "largest landmark-to-closest-named distance"
+  },
+  {
+   "text": "Closest landmark pair: The Hideaway / Smol Beans ~190 m",
+   "source": "map.json",
+   "match": [
+    "The Hideaway",
+    "Smol Beans"
+   ],
+   "visual": "all landmark-landmark distances between official POI coordinates"
+  },
+  {
+   "text": "Farthest landmark pair: Snow Abode / Bluebell Cape ~2120 m",
+   "source": "map.json",
+   "match": [
+    "Snow Abode",
+    "Bluebell Cape"
+   ],
+   "visual": "all landmark-landmark distances between official POI coordinates"
+  },
+  {
+   "text": "Closest named location count per landmark: max ['Hungry Heights', \"Peely's Point\", \"Pitcher's Pit\", 'Slurp Station'] with 2; named locations closest to none: 5 ([\"Crackshot's Cabin\", 'Flaming Fields', 'Rifted Relics', 'Signal Summit', 'Weeping Waters'])",
+   "source": "map.json",
+   "match": [
+    "Hungry Heights",
+    "Peely's Point",
+    "Pitcher's Pit",
+    "Slurp Station"
+   ],
+   "visual": "closest named POI for each landmark"
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "EVERY ONE ON THE MAP",
+   "lines": [
+    "Every Landmark",
+    "on the Fortnite Map"
+   ]
+  },
+  {
+   "type": "stat",
+   "p": 1,
+   "big": "14",
+   "label": "landmarks on the map"
+  },
+  {
+   "type": "map",
+   "p": 2,
+   "x": 860.7785714285714,
+   "y": 931.1428571428571,
+   "z": 0.55,
+   "name": "All 14 landmarks",
+   "sub": "the whole map",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": ""
+    },
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    },
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    },
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": ""
+    },
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    },
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    },
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": ""
+    },
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": ""
+    },
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    },
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    },
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    },
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": ""
+    },
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    },
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 3,
+   "chapter": "Landmarks 1 to 7",
+   "kicker": "PART 1",
+   "lines": [
+    "Landmarks 1 to 7"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 4,
+   "x": 1166.3,
+   "y": 372.4,
+   "z": 1.35,
+   "name": "Snow Abode",
+   "sub": "landmark 1 of 14 · closest: Slurp Station",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 7,
+   "x": 1298.6,
+   "y": 684.6,
+   "z": 1.35,
+   "name": "Immobile Home",
+   "sub": "landmark 2 of 14 · closest: Slurp Station",
+   "pins": [
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 10,
+   "x": 1450.1,
+   "y": 701.0,
+   "z": 1.35,
+   "name": "Wally's Repairs",
+   "sub": "landmark 3 of 14 · closest: Wallside Watch",
+   "pins": [
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 13,
+   "x": 1387.1,
+   "y": 1113.3,
+   "z": 1.35,
+   "name": "The Bad Turn",
+   "sub": "landmark 4 of 14 · closest: Burdies",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 16,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 1.35,
+   "name": "Carl's Castle",
+   "sub": "landmark 5 of 14 · closest: Pitcher's Pit",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 19,
+   "x": 922.7,
+   "y": 1216.6,
+   "z": 1.35,
+   "name": "Smol Beans",
+   "sub": "landmark 6 of 14 · closest: Pitcher's Pit",
+   "pins": [
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 22,
+   "x": 894.6,
+   "y": 916.4,
+   "z": 1.35,
+   "name": "Big Bullseye",
+   "sub": "landmark 7 of 14 · closest: Peely's Point",
+   "pins": [
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 25,
+   "x": 1161.642857142857,
+   "y": 936.7857142857143,
+   "z": 0.7,
+   "name": "Landmarks 1 to 7",
+   "sub": "part 1",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    },
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": ""
+    },
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    },
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": ""
+    },
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    },
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    },
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 26
+  },
+  {
+   "type": "title",
+   "p": 27,
+   "chapter": "Landmarks 8 to 14",
+   "kicker": "PART 2",
+   "lines": [
+    "Landmarks 8 to 14"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 28,
+   "x": 821.7,
+   "y": 1140.3,
+   "z": 1.35,
+   "name": "The Hideaway",
+   "sub": "landmark 8 of 14 · closest: Hungry Heights",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 31,
+   "x": 467.8,
+   "y": 1589.9,
+   "z": 1.35,
+   "name": "Bluebell Cape",
+   "sub": "landmark 9 of 14 · closest: Bluebell Bluffs",
+   "pins": [
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 34,
+   "x": 509.0,
+   "y": 1163.3,
+   "z": 1.35,
+   "name": "Butter Barn",
+   "sub": "landmark 10 of 14 · closest: Hungry Heights",
+   "pins": [
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 37,
+   "x": 618.9,
+   "y": 944.1,
+   "z": 1.35,
+   "name": "Terra-Bull Tractors",
+   "sub": "landmark 11 of 14 · closest: Peely's Point",
+   "pins": [
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 40,
+   "x": 200.8,
+   "y": 829.1,
+   "z": 1.35,
+   "name": "Last Point",
+   "sub": "landmark 12 of 14 · closest: Ruins Reef",
+   "pins": [
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 43,
+   "x": 458.8,
+   "y": 324.4,
+   "z": 1.35,
+   "name": "Banana Sands",
+   "sub": "landmark 13 of 14 · closest: Biters Bay",
+   "pins": [
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 46,
+   "x": 842.4,
+   "y": 487.4,
+   "z": 1.35,
+   "name": "Sunsoak Power Facility",
+   "sub": "landmark 14 of 14 · closest: Ripe Retreat",
+   "pins": [
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 49,
+   "x": 559.9142857142857,
+   "y": 925.5,
+   "z": 0.7,
+   "name": "Landmarks 8 to 14",
+   "sub": "part 2",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    },
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    },
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": ""
+    },
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": ""
+    },
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    },
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": ""
+    },
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 50,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "Landmarks",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 51,
+   "x": 821.7,
+   "y": 1140.3,
+   "z": 1.35,
+   "name": "Closest to a named location: The Hideaway",
+   "sub": "about 200 m from Hungry Heights",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 52,
+   "x": 1012.1,
+   "y": 1553.2,
+   "z": 1.35,
+   "name": "Most remote: Carl's Castle",
+   "sub": "about 410 m from Pitcher's Pit",
+   "pins": [
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 53,
+   "x": 872.2,
+   "y": 1178.4499999999998,
+   "z": 1.35,
+   "name": "Closest pair of landmarks",
+   "sub": "about 190 m apart",
+   "pins": [
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    },
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "p": 54,
+   "x": 817.05,
+   "y": 981.1500000000001,
+   "z": 1.0,
+   "name": "Farthest apart",
+   "sub": "about 2,120 m apart",
+   "pins": [
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    },
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 56,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "14 landmarks",
+    "all pinned"
+   ]
+  },
+  {
+   "type": "map",
+   "p": 56,
+   "x": 860.7785714285714,
+   "y": 931.1428571428571,
+   "z": 0.55,
+   "name": "All 14 landmarks",
+   "sub": "every one on the map",
+   "pins": [
+    {
+     "x": 1387.1,
+     "y": 1113.3,
+     "label": ""
+    },
+    {
+     "x": 1450.1,
+     "y": 701.0,
+     "label": ""
+    },
+    {
+     "x": 1166.3,
+     "y": 372.4,
+     "label": ""
+    },
+    {
+     "x": 1298.6,
+     "y": 684.6,
+     "label": ""
+    },
+    {
+     "x": 894.6,
+     "y": 916.4,
+     "label": ""
+    },
+    {
+     "x": 821.7,
+     "y": 1140.3,
+     "label": ""
+    },
+    {
+     "x": 618.9,
+     "y": 944.1,
+     "label": ""
+    },
+    {
+     "x": 509.0,
+     "y": 1163.3,
+     "label": ""
+    },
+    {
+     "x": 1012.1,
+     "y": 1553.2,
+     "label": ""
+    },
+    {
+     "x": 842.4,
+     "y": 487.4,
+     "label": ""
+    },
+    {
+     "x": 467.8,
+     "y": 1589.9,
+     "label": ""
+    },
+    {
+     "x": 458.8,
+     "y": 324.4,
+     "label": ""
+    },
+    {
+     "x": 200.8,
+     "y": 829.1,
+     "label": ""
+    },
+    {
+     "x": 922.7,
+     "y": 1216.6,
+     "label": ""
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "p": 58
+  }
+ ]
+}
