@@ -1,0 +1,67 @@
+[
+ {
+  "scene": "intro",
+  "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!",
+  "seconds": 12.51
+ },
+ {
+  "scene": "b0",
+  "text": "Número uno: el lote de El señor de los anillos. Trae diecinueve objetos, con Gandalf el Gris, Sauron… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras cinco mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el diez de enero.",
+  "seconds": 21.46
+ },
+ {
+  "scene": "b1",
+  "text": "Número dos: el lote de Kingdom hearts. Trae diecinueve objetos, con Sora, Riku… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras cinco mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el treinta y uno de diciembre.",
+  "seconds": 21.05
+ },
+ {
+  "scene": "b2",
+  "text": "Número tres: el lote de Padre de familia. Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote está en tres mil ochocientas. ¡Te ahorras cuatro mil cien! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero.",
+  "seconds": 21.1
+ },
+ {
+  "scene": "b3",
+  "text": "Número cuatro: el lote de Deadpool y Wolverine. Trae dieciséis objetos, con Wolverine, Deadpool… y más. Por separado, todo costaría siete mil seiscientas monedas… y el lote está en tres mil seiscientas. ¡Te ahorras cuatro mil! O sea, el cincuenta y tres por ciento. Está disponible hasta el primero de enero.",
+  "seconds": 20.1
+ },
+ {
+  "scene": "b4",
+  "text": "Número cinco: Murder Drones. Trae nueve objetos, con Designación serial N, Uzi… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote está en tres mil. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el dos de enero.",
+  "seconds": 20.69
+ },
+ {
+  "scene": "b5",
+  "text": "Número seis: el lote de Jóvenes invernales. Trae diez objetos, con Starfire cabaña invernal, Robin snowboarder… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y ocho por ciento. Está disponible hasta el siete de enero.",
+  "seconds": 22.63
+ },
+ {
+  "scene": "b6",
+  "text": "Número siete: el lote de Batman del futuro. Trae once objetos, con Batman del futuro, Guasón… y más. Por separado, todo costaría seis mil doscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil cuatrocientas! O sea, el cincuenta y cinco por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el dos de enero.",
+  "seconds": 24.05
+ },
+ {
+  "scene": "b7",
+  "text": "Número ocho: el lote de Madison Beer. Trae once objetos, con Madison Make You Mine, Madison angelical… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras tres mil cuatrocientas! O sea, el cincuenta por ciento. Está disponible hasta el treinta y uno de diciembre.",
+  "seconds": 22.31
+ },
+ {
+  "scene": "b8",
+  "text": "Número nueve: el lote de Chico bestia musculoso y Raven calor invernal. Trae siete objetos, con Raven chic invernal, Chico Bestia musculoso… y más. Por separado, todo costaría cinco mil quinientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras tres mil cien! O sea, el cincuenta y seis por ciento. Está disponible hasta el siete de enero.",
+  "seconds": 24.27
+ },
+ {
+  "scene": "b9",
+  "text": "Número diez: el lote de Kim Kardashian. Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en tres mil. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el cuatro de enero.",
+  "seconds": 20.72
+ },
+ {
+  "scene": "top",
+  "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, El señor de los anillos. En segundo, Chico bestia musculoso y Raven calor invernal. ¡Y en primer lugar, Jóvenes invernales, con el cincuenta y ocho por ciento!",
+  "seconds": 13.71
+ },
+ {
+  "scene": "outro",
+  "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!",
+  "seconds": 12.38
+ }
+]

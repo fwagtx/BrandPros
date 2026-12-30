@@ -1,0 +1,718 @@
+{
+ "shop_date": "2026-12-30",
+ "publish": "2026-12-30",
+ "publish_es": "30 de diciembre",
+ "bundles": [
+  {
+   "name": "El señor de los anillos",
+   "regular": 10300,
+   "price": 4500,
+   "save": 5800,
+   "pct": 56,
+   "count": 19,
+   "out": "2027-01-10",
+   "out_es": "10 de enero",
+   "new": false,
+   "img": "img/b00.png",
+   "outfits": [
+    "Gandalf el Gris",
+    "Sauron",
+    "Aragorn"
+   ],
+   "types": [
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Gandalf el Gris",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Sauron",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Aragorn",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "Legolas",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Glamdring y báculo",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "Capa de Gandalf",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "¡Tú no pasarás!",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Maza de Sauron",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Kingdom hearts",
+   "regular": 10300,
+   "price": 4500,
+   "save": 5800,
+   "pct": 56,
+   "count": 19,
+   "out": "2026-12-31",
+   "out_es": "31 de diciembre",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Sora",
+    "Riku",
+    "Roxas"
+   ],
+   "types": [
+    "calzado",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Sora",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Riku",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Roxas",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Kairi",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Llave espada",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Llave espada",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "Celebración de la llave espada",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Devoraalmas",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "name": "Padre de familia",
+   "regular": 7900,
+   "price": 3800,
+   "save": 4100,
+   "pct": 52,
+   "count": 10,
+   "out": "2027-01-03",
+   "out_es": "3 de enero",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Peter Griffin clásico",
+    "Glenn Quagmire"
+   ],
+   "types": [
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Peter Griffin clásico",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Glenn Quagmire",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Chip Griffin",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Stewie Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "Brian Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Principessa esponjosa",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "El avestruz",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "Dados de Quagmire",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Deadpool y Wolverine",
+   "regular": 7600,
+   "price": 3600,
+   "save": 4000,
+   "pct": 53,
+   "count": 16,
+   "out": "2027-01-01",
+   "out_es": "1 de enero",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Wolverine (a pluma y tinta)",
+    "Deadpool (a pluma y tinta)"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Wolverine (a pluma y tinta)",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Deadpool (a pluma y tinta)",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Broma de Wade",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Garras de Wolverine",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Hora de hacer SNIKT",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "Globo de Wolverine",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "Amarillo y azul clásicos",
+     "rarity": "marvel"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "Headpool",
+     "rarity": "marvel"
+    }
+   ]
+  },
+  {
+   "name": "Murder Drones",
+   "regular": 6800,
+   "price": 3000,
+   "save": 3800,
+   "pct": 56,
+   "count": 9,
+   "out": "2027-01-02",
+   "out_es": "2 de enero",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Designación serial N",
+    "Uzi"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Designación serial N",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Uzi",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Garras de desmontaje",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Alas de matadrones",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Drones furtivos",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Girito remediador",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "Alas de remediador",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b04_7.png",
+     "name": "El remediador",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Jóvenes invernales",
+   "regular": 6600,
+   "price": 2800,
+   "save": 3800,
+   "pct": 58,
+   "count": 10,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b05.png",
+   "outfits": [
+    "Starfire cabaña invernal",
+    "Robin snowboarder",
+    "Cyborg glacial"
+   ],
+   "types": [
+    "envoltorio",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Starfire cabaña invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Robin snowboarder",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Cyborg glacial",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Sedita abrigadito",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Tabla de Robin",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Calcetín de Cyborg",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Orbes gélidos de Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Pedido de Robin",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Batman del futuro",
+   "regular": 6200,
+   "price": 2800,
+   "save": 3400,
+   "pct": 55,
+   "count": 11,
+   "out": "2027-01-02",
+   "out_es": "2 de enero",
+   "new": true,
+   "img": "img/b06.png",
+   "outfits": [
+    "Batman del futuro",
+    "Guasón (futuro)"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Batman del futuro",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Guasón (futuro)",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Alas de Batman del futuro",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Batarang (futuro)",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "Batarang (futuro)",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Guasón sorpresa",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_6.png",
+     "name": "Batman alerta",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b06_7.png",
+     "name": "Mazo de Jolly Jack",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Madison Beer",
+   "regular": 6800,
+   "price": 3400,
+   "save": 3400,
+   "pct": 50,
+   "count": 11,
+   "out": "2026-12-31",
+   "out_es": "31 de diciembre",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Madison Make You Mine",
+    "Madison angelical"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Madison Make You Mine",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Madison angelical",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "Arma de Madison",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Alas angelicales de Madison",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Peluches de Mookie y Maple",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "Bittersweet",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "Yes Baby",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b07_7.png",
+     "name": "Voz de Madison",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Chico bestia musculoso y Raven calor invernal",
+   "regular": 5500,
+   "price": 2400,
+   "save": 3100,
+   "pct": 56,
+   "count": 7,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b08.png",
+   "outfits": [
+    "Raven chic invernal",
+    "Chico Bestia musculoso"
+   ],
+   "types": [
+    "calzado",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Raven chic invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Chico Bestia musculoso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Esfera de nieve de Raven",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Guanteletes del Chico Oso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "Orbes de magia oscura",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "Consola de regalo",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_6.png",
+     "name": "Botas de Raven",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Kim Kardashian",
+   "regular": 5900,
+   "price": 3000,
+   "save": 2900,
+   "pct": 49,
+   "count": 9,
+   "out": "2027-01-04",
+   "out_es": "4 de enero",
+   "new": false,
+   "img": "img/b09.png",
+   "outfits": [
+    "Kim Kardashian icónica",
+    "Kim Kardashian"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Aro de luz portátil",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Kit de Kim",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Brocha de batalla",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_5.png",
+     "name": "Cartera chic",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_6.png",
+     "name": "Rompe internet",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_7.png",
+     "name": "Lágrimas de lujo",
+     "rarity": "icon"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "Jóvenes invernales",
+  "Chico bestia musculoso y Raven calor invernal",
+  "El señor de los anillos"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de El señor de los anillos. Trae diecinueve objetos, con Gandalf el Gris, Sauron… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras cinco mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el diez de enero."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Kingdom hearts. Trae diecinueve objetos, con Sora, Riku… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras cinco mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el treinta y uno de diciembre."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de Padre de familia. Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote está en tres mil ochocientas. ¡Te ahorras cuatro mil cien! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de Deadpool y Wolverine. Trae dieciséis objetos, con Wolverine, Deadpool… y más. Por separado, todo costaría siete mil seiscientas monedas… y el lote está en tres mil seiscientas. ¡Te ahorras cuatro mil! O sea, el cincuenta y tres por ciento. Está disponible hasta el primero de enero."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: Murder Drones. Trae nueve objetos, con Designación serial N, Uzi… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote está en tres mil. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el dos de enero."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Jóvenes invernales. Trae diez objetos, con Starfire cabaña invernal, Robin snowboarder… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y ocho por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Batman del futuro. Trae once objetos, con Batman del futuro, Guasón… y más. Por separado, todo costaría seis mil doscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil cuatrocientas! O sea, el cincuenta y cinco por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el dos de enero."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Madison Beer. Trae once objetos, con Madison Make You Mine, Madison angelical… y más. Por separado, todo costaría seis mil ochocientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras tres mil cuatrocientas! O sea, el cincuenta por ciento. Está disponible hasta el treinta y uno de diciembre."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Chico bestia musculoso y Raven calor invernal. Trae siete objetos, con Raven chic invernal, Chico Bestia musculoso… y más. Por separado, todo costaría cinco mil quinientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras tres mil cien! O sea, el cincuenta y seis por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Kim Kardashian. Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en tres mil. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el cuatro de enero."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, El señor de los anillos. En segundo, Chico bestia musculoso y Raven calor invernal. ¡Y en primer lugar, Jóvenes invernales, con el cincuenta y ocho por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!"
+  }
+ ]
+}

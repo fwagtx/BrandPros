@@ -259,6 +259,7 @@ TikTok 0, Threads 0, Facebook 0.
   fWRSS5Z73Rw row to shop:2026-12-24|youtube.
 
 ## Respellings found 2026-12-27
+- 2026-12-30 long: "el lote de Murder Drones" came out "Mulder Drones" twice in the long video's take (the Dec 30 Lote del día's take said "múrder"); "Número cinco: Murder Drones." came out right. "Madison Beer" is said "Madison Bier" (fine). To re-voice one long scene before the render: stop the job after LONG VOICE OK, edit long.json, re-run long_voice (only the changed scene) and continue.
 - 2026-12-30: "Catwoman" came out "que tuman" → `("Catwoman", "Cat Gúman")` in voice.SAY (heard "Cat Guman cero"). "Golpe astillado" drops the t ("asillado") unless the line has room around it; "hastillado" (silent h) is fine.
 - "Kim K" came out "Kim Ka" (the Spanish letter name). voice.SAY now has ("Kim K ", "Kim Kei "); "Kim Kardashian" is untouched.
   The Dec 27 version had a one-off respelling in its spot.json; put respellings in SAY so later scripts get them.
