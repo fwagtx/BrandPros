@@ -2252,5 +2252,36 @@
   "post_id": 492426561,
   "uuid": "-4756802542621342794",
   "mentions_code": false
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-30",
+  "at": "2026-12-29T18:49:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 30 de diciembre 🛒",
+  "experiment": "E5-intro",
+  "variant": "hero",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "hero",
+  "items": [
+   "Batman del futuro",
+   "Dominadora",
+   "Avión chatarra",
+   "Catwoman cero",
+   "Golpe astillado",
+   "Ventisca valiente",
+   "Garras de gata",
+   "Grace Ashcroft",
+   "Oso aéreo uno"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 493209742,
+  "uuid": "-5675480484296701393"
  }
 ]

@@ -258,6 +258,7 @@ TikTok 0, Threads 0, Facebook 0.
   fWRSS5Z73Rw row to shop:2026-12-24|youtube.
 
 ## Respellings found 2026-12-27
+- 2026-12-30: "Catwoman" came out "que tuman" → `("Catwoman", "Cat Gúman")` in voice.SAY (heard "Cat Guman cero"). "Golpe astillado" drops the t ("asillado") unless the line has room around it; "hastillado" (silent h) is fine.
 - "Kim K" came out "Kim Ka" (the Spanish letter name). voice.SAY now has ("Kim K ", "Kim Kei "); "Kim Kardashian" is untouched.
   The Dec 27 version had a one-off respelling in its spot.json; put respellings in SAY so later scripts get them.
 - spot_prep's 13-item line now uses the wording that worked ("Son trece objetos en total, con …").

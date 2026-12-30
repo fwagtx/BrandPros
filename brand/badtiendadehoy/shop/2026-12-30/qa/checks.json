@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-30",
+ "variant": {
+  "slot": "evening",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "hero",
+  "name": "hero",
+  "experiment": "E5-intro",
+  "variant": "hero"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -13.9,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 9,
+   "said": "¡Oso aéreo uno! Del capítulo uno… mil quinientas.",
+   "heard": "¡Oso Aéreo 1 del capítulo 1, 1500!",
+   "match": 0.53
+  },
+  "size_mb": 12.3
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras tres mil cuatrocientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorras 3400 monedas! ¡Mira!",
+   "match": 0.75
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Batman del futuro… ¡de seis mil doscientas a dos mil ochocientas! Una locura.",
+   "heard": "Y el lote de Batman del futuro de 6.200 a 2.800 ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "Desde ayer en la tienda: Dominadora… ochocientas.",
+   "heard": "Desde ayer en la tienda, dominadora 800.",
+   "match": 0.86
+  },
+  {
+   "i": 3,
+   "said": "¡Avión chatarra! Un clásico… y se va hoy.",
+   "heard": "Avión Chatarra, un clásico, y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Nuevo hoy en la tienda: Cat Gúman cero… por mil doscientas.",
+   "heard": "¡Nuevo hoy en la tienda!  ¡CAT GUMANCERO!  ¡Por mil doscientas!",
+   "match": 0.86
+  },
+  {
+   "i": 5,
+   "said": "Golpe astillado, otro clásico… y se va hoy.",
+   "heard": "Golpe asillado, otro clásico y se va hoy!",
+   "match": 0.88
+  },
+  {
+   "i": 6,
+   "said": "Desde ayer en la tienda: Ventisca valiente… mil doscientas.",
+   "heard": "Desde ayer en la tienda, ¡Ventiz Cavaliente!  ¡1200!",
+   "match": 0.59
+  },
+  {
+   "i": 7,
+   "said": "Y acaba de llegar Garras de gata… ochocientas.",
+   "heard": "¡Y acaba de llegar garras de gata! ¡Ochocientas!",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "said": "Desde ayer en la tienda: Grace Ashcroft… mil quinientas.",
+   "heard": "Desde ayer en la tienda, Grace Ashcroft 1500",
+   "match": 0.82
+  },
+  {
+   "i": 9,
+   "said": "¡Oso aéreo uno! Del capítulo uno… mil quinientas.",
+   "heard": "¡Oso Aéreo 1 del capítulo 1, 1500!",
+   "match": 0.53
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAT.",
+   "match": 0.94
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune fe a te, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}

@@ -50,7 +50,9 @@ SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Ir
        # English creator names said the Spanish way (2026-12-20 Tfue short said "el lote de fue"; "Tifiú" came out right)
        ("Seafue", "Sifiú"), ("Tfue", "Tifiú"),
        # "Kim K" is said "Kim Kei" (2027-01-02 short said "Kim Ka festiva"); "Kim Kardashian" has no space after the K
-       ("Kim K ", "Kim Kei "), ("-", " ")]
+       ("Kim K ", "Kim Kei "),
+       # "Catwoman" came out "que tuman" (2026-12-30 shop); said the Mexican way, "Cat Gúman"
+       ("Catwoman", "Cat Gúman"), ("-", " ")]
 LEET = str.maketrans("0134578", "OIEASTB")
 
 
