@@ -2282,6 +2282,12 @@
    "threads"
   ],
   "post_id": 493209742,
-  "uuid": "-5675480484296701393"
+  "uuid": "-5675480484296701393",
+  "youtube_retry": {
+   "post_id": 493331947,
+   "uuid": "-3996941750342433940",
+   "at": "2026-12-30T07:30:00-06:00",
+   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:49 PM post; TikTok, Instagram, Facebook, Threads PUBLISHED"
+  }
  }
 ]
