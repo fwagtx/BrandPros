@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Lola Bunny y Pato Lucas? ¡Mira!",
+  "seconds": 3.73
+ },
+ {
+  "scene": "detail",
+  "text": "Trae siete objetos, con Pato Lucas, Lola Bunny… y más. Por separado, todo costaría cinco mil cien monedas… y el lote cuesta tres mil doscientas monedas. ¡Te ahorras el treinta y siete por ciento! Está en la tienda hasta el cinco de enero.",
+  "seconds": 15.87
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

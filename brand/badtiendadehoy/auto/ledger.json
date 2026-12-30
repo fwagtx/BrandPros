@@ -2287,7 +2287,8 @@
    "post_id": 493331947,
    "uuid": "-3996941750342433940",
    "at": "2026-12-30T07:30:00-06:00",
-   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:49 PM post; TikTok, Instagram, Facebook, Threads PUBLISHED"
+   "why": "YouTube quota exceeded (Video Uploads per day) on the 6:49 PM post; TikTok, Instagram, Facebook, Threads PUBLISHED",
+   "result": "PUBLISHED mekVxQS_zqs"
   }
  },
  {
@@ -2311,5 +2312,30 @@
   "minutes": 4.7,
   "post_id": 494153612,
   "uuid": "165102008054727994"
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-06T12:15:00-06:00",
+  "match": "Miércoles de Reyes 👑",
+  "post_id": 494471697,
+  "uuid": "-8466641177761397952",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-04",
+  "at": "2027-01-04T11:30:00-06:00",
+  "match": "Lote del día: Lola Bunny y Pato Lucas",
+  "bundle": "Lola Bunny y Pato Lucas",
+  "out": "2027-01-05",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 494488464,
+  "uuid": "-3034313083940615069"
  }
 ]

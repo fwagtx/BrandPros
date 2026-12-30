@@ -1,0 +1,58 @@
+{
+ "day": "2027-01-04",
+ "day_es": "4 de enero",
+ "name": "Lola Bunny y Pato Lucas",
+ "regular": 5100,
+ "price": 3200,
+ "save": 1900,
+ "pct": 37,
+ "count": 7,
+ "out": "2027-01-05",
+ "out_es": "5 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Pato Lucas",
+  "Lola Bunny"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "uncommon"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Lola Bunny y Pato Lucas? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae siete objetos, con Pato Lucas, Lola Bunny… y más. Por separado, todo costaría cinco mil cien monedas… y el lote cuesta tres mil doscientas monedas. ¡Te ahorras el treinta y siete por ciento! Está en la tienda hasta el cinco de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-30"
+}

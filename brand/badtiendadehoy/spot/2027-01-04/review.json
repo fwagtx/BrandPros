@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Lola Bunny y Pato Lucas (Lote Lola Bunny y Pato Lucas in shop_es.json: 5,100→3,200, in Dec 30, out Jan 5). Clean voice track: '¿Vale la pena el lote de Lola Boony y Pato Lucas? ¡Mira! Trae siete objetos, con Pato Lucas, Lola Boony y más. Por separado, todo costaría 5,100 monedas. Y el lote cuesta 3,200 monedas. Te ahorras el 37%. Está en la tienda hasta el 5 de enero… usa el código BAD, B-A-D. ¡Gracias!' (Bunny said the English way, recognisable). Mix 'Pale la pena', 'compato', 'BAD-P-A-D' are music masking. Frames: hook ¿VALE LA PENA? with the full art and name chip, '4 de enero' date chip; detail 7 objetos with item icons, 5,100 struck, 3,200, 'Te ahorras 1,900 (37%)', 'Hasta el 5 de enero'; CTA, APOYA A UN CREADOR: BAD end; cover AHORRA 37%, nothing cut off. Smaller saving than most (37%), but it is the only bundle in the shop that stays past Jan 4 and has not been featured. AUTO CHECKS PASS (−14.1 LUFS, 34.9 s)."
+}
