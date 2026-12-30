@@ -1,0 +1,252 @@
+{
+ "duration": 42.86,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 30): Lola Bunny & Daffy Duck for 3,200 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "357 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 357"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Lola Bunny & Daffy Duck Bundle: 3200 V-Bucks, regular 5100",
+   "source": "shop.json",
+   "match": [
+    "Lola Bunny & Daffy Duck Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 5100"
+   ]
+  },
+  {
+   "text": "Lola Bunny & Daffy Duck Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Lola Bunny & Daffy Duck Bundle",
+    "\"inDate\": \"2026-12-30T"
+   ]
+  },
+  {
+   "text": "Lola Bunny & Daffy Duck Bundle: 1,900 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Lola Bunny & Daffy Duck Bundle",
+    "\"regularPrice\": 5100",
+    "\"finalPrice\": 3200"
+   ]
+  },
+  {
+   "text": "Lola Bunny & Daffy Duck Bundle: from chapter 7, season 2",
+   "source": "shop.json",
+   "match": [
+    "Lola Bunny & Daffy Duck Bundle",
+    "Introduced in Chapter 7, Season 2."
+   ]
+  },
+  {
+   "text": "Bao Bros: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Bao Bros",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Bao Bros: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Bao Bros",
+    "\"inDate\": \"2026-12-30T"
+   ]
+  },
+  {
+   "text": "Bao Bros: in the shop until dec 31 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Bao Bros",
+    "\"outDate\": \"2026-12-31T"
+   ]
+  },
+  {
+   "text": "Bao Bros: from chapter 2, season 1",
+   "source": "shop.json",
+   "match": [
+    "Bao Bros",
+    "Introduced in Chapter 2, Season 1."
+   ]
+  },
+  {
+   "text": "Catwoman Comic Book Outfit: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Catwoman Comic Book Outfit",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Catwoman Comic Book Outfit: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Catwoman Comic Book Outfit",
+    "\"inDate\": \"2026-12-30T"
+   ]
+  },
+  {
+   "text": "Catwoman Comic Book Outfit: in the shop until jan 2 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Catwoman Comic Book Outfit",
+    "\"outDate\": \"2027-01-02T"
+   ]
+  },
+  {
+   "text": "Catwoman Comic Book Outfit: og · chapter 1, season X 🔥",
+   "source": "shop.json",
+   "match": [
+    "Catwoman Comic Book Outfit",
+    "Introduced in Chapter 1, Season X."
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: 4500 V-Bucks, regular 10300",
+   "source": "shop.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300"
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"regularPrice\": 10300",
+    "\"finalPrice\": 4500"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Lord of the Rings Bundle: 5,800 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"regularPrice\": 10300",
+    "\"finalPrice\": 4500"
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: brand new this season ✨",
+   "source": "shop.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "Introduced in Chapter 8, Season 1."
+   ],
+   "visual": "introduced in the newest season in today's shop data"
+  },
+  {
+   "text": "Mayhem: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Mayhem",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Mayhem: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Mayhem",
+    "\"outDate\": \"2026-12-30T23:59:59"
+   ]
+  },
+  {
+   "text": "Mayhem: added dec 29 🆕",
+   "source": "shop.json",
+   "match": [
+    "Mayhem",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Mayhem: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-30T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Ruckus: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Ruckus",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Ruckus: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Ruckus",
+    "\"outDate\": \"2026-12-30T23:59:59"
+   ]
+  },
+  {
+   "text": "Ruckus: added dec 29 🆕",
+   "source": "shop.json",
+   "match": [
+    "Ruckus",
+    "\"inDate\": \"2026-12-29T"
+   ]
+  },
+  {
+   "text": "Ruckus: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-30T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,200",
+  "1,500",
+  "357 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "1,900 V-BUCKS BELOW REGULAR 🔥",
+  "FROM CHAPTER 7, SEASON 2",
+  "LOLA BUNNY & DAFFY DUCK",
+  "IN THE SHOP UNTIL DEC 31 ⏰",
+  "FROM CHAPTER 2, SEASON 1",
+  "BAO BROS",
+  "IN THE SHOP UNTIL JAN 2 ⏰",
+  "OG · CHAPTER 1, SEASON X 🔥",
+  "CATWOMAN COMIC BOOK OUTFIT",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "5,800 V-BUCKS BELOW REGULAR 🔥",
+  "BRAND NEW THIS SEASON ✨",
+  "LORD OF THE RINGS",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "ADDED DEC 29 🆕",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "MAYHEM",
+  "RUCKUS",
+  "WHAT ARE YOU BUYING? 👇",
+  "4,500",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 30",
+  " "
+ ]
+}

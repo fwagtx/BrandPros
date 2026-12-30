@@ -204,3 +204,4 @@ One line per run: date, run, what posted (time, networks) or why not.
 - 2026-12-29 SHOP: posted 6:20 PM CT Dec 28 on TikTok, Instagram, Facebook, YouTube (lead Deadpool & Wolverine Bundle 3,600; music chip-a)
 - 2026-12-29 SHOP safety: TikTok, Instagram, Facebook PUBLISHED; YouTube ERROR (Metricool YouTube API 'Video Uploads per day' quota exceeded); re-queued YouTube for 2:30 AM CT Dec 29 after the midnight PT quota reset (id 491245461)
 - 2026-12-29 DAY: news_removed More Sprite Dust and XP (no queued post used it, nothing pulled); 12:30 new in shop Wasteland Warriors Bundle 2,000 (4 networks); 4:30 Jan 4 Guess the Season Dominator/Rex/Ether (4 networks); queue full through Jan 4; Dec 28 all PUBLISHED except shop YouTube (quota ERROR, re-queue published 2:30 AM); audio lab: chip-a 1.003 best active, old-voice 1.428
+- 2026-12-30 SHOP: posted 6:25 PM CT Dec 29 on TikTok, Instagram, Facebook, YouTube (lead Lola Bunny & Daffy Duck Bundle 3,200; music trap-a)
