@@ -1,0 +1,95 @@
+{
+ "duration": 19.7,
+ "caption": "#EpicPartner Just dropped in the Item Shop: Batman Beyond Bundle",
+ "claims": [
+  {
+   "text": "Batman Beyond Bundle is in the Item Shop for 2026-12-30",
+   "source": "shop.json",
+   "match": [
+    "Batman Beyond Bundle",
+    "\"date\": \"2026-12-30"
+   ]
+  },
+  {
+   "text": "Price 2,800 V-Bucks (listed regular price 6,200)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 6200, \"finalPrice\": 2800"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-30",
+   "source": "shop.json",
+   "match": [
+    "2026-12-30T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Batman Beyond is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Batman Beyond"
+   ]
+  },
+  {
+   "text": "The Joker (Beyond) is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "The Joker (Beyond)"
+   ]
+  },
+  {
+   "text": "Batarang (Beyond) is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Batarang (Beyond)"
+   ]
+  },
+  {
+   "text": "Joker in the Box is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Joker in the Box"
+   ]
+  }
+ ],
+ "text": [
+  "JUST DROPPED / IN THE ITEM SHOP",
+  "BATMAN BEYOND",
+  "THE JOKER (BEYOND)",
+  "BATARANG (BEYOND)",
+  "BATMAN BEYOND BUNDLE",
+  "BATMAN BEYOND, THE JOKER (BEYOND), BATARANG (BEYOND) AND 6 MORE ITEMS",
+  "2,800 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 2",
+  "JUST DROPPED IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE BATMAN BEYOND",
+  "BUNDLE.",
+  "BATMAN BEYOND,",
+  "THE JOKER (BEYOND),",
+  "BATARANG (BEYOND) AND",
+  "6 MORE ITEMS.",
+  "2,800 V-BUCKS,",
+  "INSTEAD OF 6,200.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "2ND.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
