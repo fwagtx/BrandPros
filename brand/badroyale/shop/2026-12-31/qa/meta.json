@@ -1,0 +1,238 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (dec 31): Buzz Lightyear & Emperor Zurg for 3,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "398 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 398"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Buzz Lightyear & Emperor Zurg Bundle: 3400 V-Bucks, regular 6700",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 6700"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear & Emperor Zurg Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "\"inDate\": \"2026-12-31T"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear & Emperor Zurg Bundle: 3,300 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "\"regularPrice\": 6700",
+    "\"finalPrice\": 3400"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear & Emperor Zurg Bundle: in the shop until jan 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "\"outDate\": \"2027-01-03T"
+   ]
+  },
+  {
+   "text": "DJ Bop: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "DJ Bop",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "DJ Bop: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "DJ Bop",
+    "\"inDate\": \"2026-12-31T"
+   ]
+  },
+  {
+   "text": "DJ Bop: in the shop until jan 2 ⏰",
+   "source": "shop.json",
+   "match": [
+    "DJ Bop",
+    "\"outDate\": \"2027-01-02T"
+   ]
+  },
+  {
+   "text": "DJ Bop: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "DJ Bop",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  },
+  {
+   "text": "Buzz Lightyear: 1600 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear",
+    "\"inDate\": \"2026-12-31T"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear: in the shop until jan 3 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear",
+    "\"outDate\": \"2027-01-03T"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear: from chapter 7, season 2",
+   "source": "shop.json",
+   "match": [
+    "Buzz Lightyear",
+    "Introduced in Chapter 7, Season 2."
+   ]
+  },
+  {
+   "text": "Dominator: 800 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "\"finalPrice\": 800"
+   ]
+  },
+  {
+   "text": "Dominator: og · chapter 1, season 1 🔥",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "Introduced in Chapter 1, Season 1."
+   ]
+  },
+  {
+   "text": "Dominator: storm fusion set",
+   "source": "shop.json",
+   "match": [
+    "Dominator",
+    "Storm Fusion"
+   ]
+  },
+  {
+   "text": "Rex: 2000 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "\"finalPrice\": 2000"
+   ]
+  },
+  {
+   "text": "Rex: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "\"outDate\": \"2026-12-31T23:59:59"
+   ]
+  },
+  {
+   "text": "Rex: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-31T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Rex: og · chapter 1, season 3 🔥",
+   "source": "shop.json",
+   "match": [
+    "Rex",
+    "Introduced in Chapter 1, Season 3."
+   ]
+  },
+  {
+   "text": "Sugarplum: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Sugarplum",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Sugarplum: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Sugarplum",
+    "\"outDate\": \"2026-12-31T23:59:59"
+   ]
+  },
+  {
+   "text": "Sugarplum: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2026-12-31T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "Sugarplum: og · chapter 1, season 7 🔥",
+   "source": "shop.json",
+   "match": [
+    "Sugarplum",
+    "Introduced in Chapter 1, Season 7."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "3,400",
+  "2,000",
+  "1,600",
+  "398 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "3,300 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL JAN 3 ⏰",
+  "BUZZ LIGHTYEAR & EMPEROR ZURG",
+  "IN THE SHOP UNTIL JAN 2 ⏰",
+  "OG · CHAPTER 1, SEASON 7 🔥",
+  "DJ BOP",
+  "FROM CHAPTER 7, SEASON 2",
+  "BUZZ LIGHTYEAR",
+  "OG · CHAPTER 1, SEASON 1 🔥",
+  "STORM FUSION SET",
+  "DOMINATOR",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "OG · CHAPTER 1, SEASON 3 🔥",
+  "REX",
+  "SUGARPLUM",
+  "WHAT ARE YOU BUYING? 👇",
+  "800",
+  "1,500",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "dec 31",
+  " "
+ ]
+}

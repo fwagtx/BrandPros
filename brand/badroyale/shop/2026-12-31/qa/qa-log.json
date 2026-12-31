@@ -1,0 +1,177 @@
+{
+  "video": "badroyale-shop-2026-12-31.mp4",
+  "checked_utc": "2026-12-31T15:45:09Z",
+  "verdict": "READY TO POST",
+  "results": [
+    {
+      "check": "1. Facts",
+      "status": "PASS",
+      "detail": "24/24 claims verified against saved official data",
+      "items": [
+        {
+          "claim": "398 offers in today's shop",
+          "result": "PASS",
+          "why": "matched in plan.json; entries with cosmetics in shop.json, counted by reel_pick.py"
+        },
+        {
+          "claim": "Buzz Lightyear & Emperor Zurg Bundle: 3400 V-Bucks, regular 6700",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear & Emperor Zurg Bundle: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear & Emperor Zurg Bundle: 3,300 V-Bucks below regular 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear & Emperor Zurg Bundle: in the shop until jan 3 ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "DJ Bop: 2000 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "DJ Bop: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "DJ Bop: in the shop until jan 2 ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "DJ Bop: og · chapter 1, season 7 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear: 1600 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear: new in today's shop 🆕",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear: in the shop until jan 3 ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Buzz Lightyear: from chapter 7, season 2",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Dominator: 800 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Dominator: og · chapter 1, season 1 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Dominator: storm fusion set",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Rex: 2000 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Rex: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Rex: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        },
+        {
+          "claim": "Rex: og · chapter 1, season 3 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sugarplum: 1500 V-Bucks",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sugarplum: leaves at the next reset ⏰",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        },
+        {
+          "claim": "Sugarplum: the reset is 7 PM ET · 6 PM CT 👀",
+          "result": "PASS",
+          "why": "matched in shop.json; 00:00 UTC = 7 PM ET = 6 PM CT"
+        },
+        {
+          "claim": "Sugarplum: og · chapter 1, season 7 🔥",
+          "result": "PASS",
+          "why": "matched in shop.json"
+        }
+      ]
+    },
+    {
+      "check": "2. Spelling and grammar",
+      "status": "PASS",
+      "detail": "8 distinct words checked; code written as BAD in all 2 mentions",
+      "items": []
+    },
+    {
+      "check": "3. Frames",
+      "status": "PASS",
+      "detail": "No black frames, no frozen stretches over 1.5 s. Contact sheet (1 frame/s) reviewed by eye: contact-sheet.png",
+      "items": []
+    },
+    {
+      "check": "4. Audio",
+      "status": "PASS",
+      "detail": "Integrated -13.9 LUFS, true peak -4.5 dBTP, no clipping, no silence gaps. All sound is original synthesis (no game rips, no copyrighted music). No voiceover in this cut.",
+      "items": []
+    },
+    {
+      "check": "5. Specs and safe zones",
+      "status": "PASS",
+      "detail": "1080x1920 h264 60 fps, aac 48000 Hz, 35.6s. Fits TikTok, Reels, Shorts, X, Facebook, Threads. Every on-screen text box sampled 4x/s stays out of the top bar, bottom caption area and button column.",
+      "items": []
+    },
+    {
+      "check": "6. Disclosure and wording",
+      "status": "PASS",
+      "detail": "#EpicPartner is the first hashtag in caption line 1 and on screen in every sampled frame from 0.0s. No discount, giveaway, endorsement or filler-CTA wording.",
+      "items": []
+    },
+    {
+      "check": "7. Would a fan stop scrolling? Made by a person?",
+      "status": "PASS",
+      "detail": "Hook shows dec 31, today's item shop and 3 real cards (Buzz Lightyear & Emperor Zurg 3,400, DJ Bop 2,000, a 1,600 outfit); 3,400 V-Bucks today with 3,300 below regular sticker; DJ Bop new in today's shop 2,000; Sugarplum 1,500 leaves at next reset; two-line name label fits; grid, support-a-creator BAD and thank-you end card present; nothing cut off or overlapping. Late run (triggers delayed ~15h), so it posts mid-morning CT.",
+      "items": []
+    },
+    {
+      "check": "8. Owner approval",
+      "status": "PASS",
+      "detail": "Standing approval for autopilot (owner, 2026-10-28): posts when checks 1-7 all PASS.",
+      "items": []
+    }
+  ],
+  "caption": "#EpicPartner Today's Fortnite Item Shop (dec 31): Buzz Lightyear & Emperor Zurg for 3,400 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop"
+}
