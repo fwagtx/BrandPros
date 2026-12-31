@@ -1,0 +1,102 @@
+{
+ "duration": 20,
+ "caption": "#EpicPartner Brand new in the Item Shop: Society Masquerade Bundle",
+ "claims": [
+  {
+   "text": "Society Masquerade Bundle is in the Item Shop for 2026-12-31",
+   "source": "shop.json",
+   "match": [
+    "Society Masquerade Bundle",
+    "\"date\": \"2026-12-31"
+   ]
+  },
+  {
+   "text": "Price 2,300 V-Bucks (listed regular price 5,900)",
+   "source": "shop.json",
+   "match": [
+    "\"regularPrice\": 5900, \"finalPrice\": 2300"
+   ]
+  },
+  {
+   "text": "Listing started 2026-12-31",
+   "source": "shop.json",
+   "match": [
+    "2026-12-31T00:00:00Z"
+   ]
+  },
+  {
+   "text": "Masquerade Valeria is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Masquerade Valeria"
+   ]
+  },
+  {
+   "text": "Masquerade Nisha is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Masquerade Nisha"
+   ]
+  },
+  {
+   "text": "Masquerade Montague is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Masquerade Montague"
+   ]
+  },
+  {
+   "text": "Gilded Bulwark is part of the listing",
+   "source": "shop.json",
+   "match": [
+    "Gilded Bulwark"
+   ]
+  },
+  {
+   "text": "Brand new: first added to the game in the last 14 days",
+   "source": "shop.json",
+   "match": [
+    "\"added\": \"2026-12-18T00:57:50Z\""
+   ]
+  }
+ ],
+ "text": [
+  "BRAND NEW / IN THE ITEM SHOP",
+  "MASQUERADE VALERIA",
+  "MASQUERADE NISHA",
+  "MASQUERADE MONTAGUE",
+  "SOCIETY MASQUERADE BUNDLE",
+  "MASQUERADE VALERIA, MASQUERADE NISHA, MASQUERADE MONTAGUE AND 6 MORE ITEMS",
+  "2,300 V-BUCKS",
+  "IN THE SHOP UNTIL JAN 6",
+  "BRAND NEW IN",
+  "THE FORTNITE ITEM",
+  "SHOP!",
+  "THE SOCIETY MASQUERADE",
+  "BUNDLE.",
+  "MASQUERADE VALERIA,",
+  "MASQUERADE NISHA,",
+  "MASQUERADE MONTAGUE AND",
+  "6 MORE ITEMS.",
+  "2,300 V-BUCKS,",
+  "INSTEAD OF 5,900.",
+  "IT'S IN THE",
+  "SHOP UNTIL JANUARY",
+  "6TH.",
+  "ARE YOU GETTING",
+  "IT?",
+  "USE CODE BAD",
+  "IN THE ITEM",
+  "SHOP.",
+  "IT REALLY HELPS",
+  "THE CHANNEL.",
+  "THANK YOU FOR",
+  "WATCHING!",
+  "FOLLOW FOR MORE",
+  "DAILY CONTENT.",
+  "#EPICPARTNER",
+  "ARE YOU / GETTING IT?",
+  "CODE / BAD / ITEM SHOP → SUPPORT-A-CREATOR / #EPICPARTNER",
+  "THANK YOU FOR WATCHING! / FOLLOW FOR MORE DAILY CONTENT"
+ ]
+}
