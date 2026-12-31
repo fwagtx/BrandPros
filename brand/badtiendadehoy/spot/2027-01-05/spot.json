@@ -1,0 +1,58 @@
+{
+ "day": "2027-01-05",
+ "day_es": "5 de enero",
+ "name": "Baile de Máscaras",
+ "regular": 5900,
+ "price": 2300,
+ "save": 3600,
+ "pct": 61,
+ "count": 9,
+ "out": "2027-01-06",
+ "out_es": "6 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Valeria de gala",
+  "Nisha de gala"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "epic"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "rare"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "rare"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Baile de Máscaras? ¡Mira!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae nueve objetos, con Valeria de gala, Nisha de gala… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote cuesta dos mil trescientas monedas. ¡Te ahorras el sesenta y uno por ciento! Está en la tienda hasta el seis de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2026-12-31"
+}

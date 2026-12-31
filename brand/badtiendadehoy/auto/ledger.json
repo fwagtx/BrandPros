@@ -2337,5 +2337,62 @@
   ],
   "post_id": 494488464,
   "uuid": "-3034313083940615069"
+ },
+ {
+  "kind": "shop",
+  "D": "2026-12-31",
+  "at": "2026-12-31T11:09:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 31 de diciembre 🛒",
+  "experiment": "E6-music",
+  "variant": "chip",
+  "hook": "stat",
+  "music": "chip",
+  "intro": "cards",
+  "items": [
+   "Baile de Máscaras",
+   "Eco caminavientos",
+   "Sonda planetaria",
+   "Piloto de acero dracónico",
+   "Fijación",
+   "Ventisca valiente",
+   "Pico Chillón",
+   "Calavera centellante",
+   "Oso aéreo uno"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 496476300,
+  "uuid": "-4870935732098939344",
+  "late": "SHOP trigger reached the session 16 h late; posted 11:09 AM CT on D instead of 8:15 PM D-1"
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-07T12:15:00-06:00",
+  "match": "Jueves de primeras compras 🛍️",
+  "post_id": 496476937,
+  "uuid": "9055350676115309392",
+  "mentions_code": true
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-05",
+  "at": "2027-01-05T11:30:00-06:00",
+  "match": "Lote del día: Baile de Máscaras",
+  "bundle": "Baile de Máscaras",
+  "out": "2027-01-06",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 496489849,
+  "uuid": "2479394849465582020"
  }
 ]

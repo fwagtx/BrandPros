@@ -1,0 +1,105 @@
+{
+ "D": "2026-12-31",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "chip",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "chip",
+  "experiment": "E6-music",
+  "variant": "chip"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 9,
+   "said": "Oso aéreo uno… de los clásicos, a mil quinientas.",
+   "heard": "Oso AR-1 de los clásicos a 1.500",
+   "match": 0.56
+  },
+  "size_mb": 14.0
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras tres mil seiscientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorras 3600 monedas! ¡Mira!",
+   "match": 0.75
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Baile de Máscaras… ¡de cinco mil novecientas a dos mil trescientas! Una locura.",
+   "heard": "Y el lote de baile de máscaras de 5.900 a 2.300  ¡Una locura!",
+   "match": 0.69
+  },
+  {
+   "i": 2,
+   "said": "Eco caminavientos, del capítulo dos… y se va hoy.",
+   "heard": "¡Eco Camina Vientos del capítulo 2! ¡Y se va hoy!",
+   "match": 0.74
+  },
+  {
+   "i": 3,
+   "said": "¡Sonda planetaria! Un clásico… y se va hoy.",
+   "heard": "Sonda Planetaria. Un clásico. Y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Y acaba de llegar Piloto de acero dracónico… mil quinientas.",
+   "heard": "Y acaba de llegar piloto de acero dracónico.  ¡1500!",
+   "match": 0.84
+  },
+  {
+   "i": 5,
+   "said": "Fijación, otro clásico… y se va hoy.",
+   "heard": "Fijación otro clásico y se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Ventisca valiente, del capítulo dos… y se va hoy.",
+   "heard": "¡Ventizca valiente del capítulo 2 y se va hoy!",
+   "match": 0.78
+  },
+  {
+   "i": 7,
+   "said": "Y el pico Chillón se va hoy… mil quinientas.",
+   "heard": "Y el pico chillón se va hoy, mil guiñatas.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Y acaba de llegar Calavera centellante… mil doscientas.",
+   "heard": "Y acaba de llegar Calavera Esentillante, mil doscientas.",
+   "match": 0.88
+  },
+  {
+   "i": 9,
+   "said": "Oso aéreo uno… de los clásicos, a mil quinientas.",
+   "heard": "Oso AR-1 de los clásicos a 1.500",
+   "match": 0.56
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes B, A, D, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}

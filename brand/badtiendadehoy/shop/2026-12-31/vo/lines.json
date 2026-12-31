@@ -1,0 +1,102 @@
+{
+ "hook": "stat",
+ "voice": "voz-3-mujer-hype",
+ "lines": [
+  {
+   "i": 0,
+   "text": "¡Ojo! Hoy te ahorras tres mil seiscientas monedas… mira.",
+   "seconds": 4.3,
+   "slot": 4.5,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 1,
+   "text": "Y el lote de Baile de Máscaras… ¡de cinco mil novecientas a dos mil trescientas! Una locura.",
+   "seconds": 5.94,
+   "slot": 6.83,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 2,
+   "text": "Eco caminavientos, del capítulo dos… y se va hoy.",
+   "seconds": 3.4,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 3,
+   "text": "¡Sonda planetaria! Un clásico… y se va hoy.",
+   "seconds": 3.8,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 4,
+   "text": "Y acaba de llegar Piloto de acero dracónico… mil quinientas.",
+   "seconds": 4.27,
+   "slot": 4.56,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 5,
+   "text": "Fijación, otro clásico… y se va hoy.",
+   "seconds": 2.89,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 6,
+   "text": "Ventisca valiente, del capítulo dos… y se va hoy.",
+   "seconds": 3.33,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 7,
+   "text": "Y el pico Chillón se va hoy… mil quinientas.",
+   "seconds": 2.7,
+   "slot": 4.43,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 8,
+   "text": "Y acaba de llegar Calavera centellante… mil doscientas.",
+   "seconds": 4.08,
+   "slot": 4.46,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 9,
+   "text": "Oso aéreo uno… de los clásicos, a mil quinientas.",
+   "seconds": 4.01,
+   "slot": 4.53,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 10,
+   "text": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "seconds": 6.0,
+   "slot": 6.73,
+   "speed": 1.0,
+   "status": "OK"
+  },
+  {
+   "i": 11,
+   "text": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "seconds": 5.1,
+   "slot": 4.93,
+   "speed": 1.034,
+   "status": "OK"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Baile de Máscaras? ¡Mira!",
+  "seconds": 3.35
+ },
+ {
+  "scene": "detail",
+  "text": "Trae nueve objetos, con Valeria de gala, Nisha de gala… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote cuesta dos mil trescientas monedas. ¡Te ahorras el sesenta y uno por ciento! Está en la tienda hasta el seis de enero.",
+  "seconds": 16.07
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]

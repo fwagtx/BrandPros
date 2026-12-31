@@ -1,0 +1,4 @@
+{
+ "status": "PASS",
+ "notes": "Baile de Máscaras (Lote Baile de Máscaras in shop_es.json: 5,900→2,300, in Dec 31, out Jan 6; 9 items: Valeria de gala, Nisha de gala and more). Clean voice track: '¿Vale la pena el lote de baile de máscaras? ¡Mira! Trae nueve objetos con valeria de gala, nicha de gala, y más. Por separado, todo costaría 5,900 monedas. Y el lote cuesta 2,300 monedas. Te ahorras el 61%. Está en la tienda hasta el 6 de enero… usa el código BAD, B-A-D. ¡Gracias!' ('Nicha' = Nisha said the Spanish way, accepted; the second '¡Gracias!' is Whisper over digital silence, -240 dB from 30 s). Mix 'Contra en nueve', 'anilla', 'P-A-D' are music masking. Frames: hook ¿VALE LA PENA? with full art and name chip, '5 de enero' date chip; detail 9 objetos with icons, 5,900 struck, 2,300, 'Te ahorras 3,600 (61%)', 'Hasta el 6 de enero'; CTA, APOYA A UN CREADOR: BAD end; cover AHORRA 61%, nothing cut off. AUTO CHECKS PASS (−14.0 LUFS, 34.7 s)."
+}

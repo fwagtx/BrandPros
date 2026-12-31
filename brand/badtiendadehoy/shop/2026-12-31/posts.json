@@ -1,0 +1,111 @@
+{
+ "D": "2026-12-31",
+ "at": "2026-12-31T11:09:00-06:00",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "chip",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "chip",
+  "experiment": "E6-music",
+  "variant": "chip"
+ },
+ "video": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-31.mp4",
+ "cover": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-31-cover.jpg",
+ "calls": [
+  {
+   "network": "all",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "facebook",
+    "youtube",
+    "threads"
+   ],
+   "blogId": "8343092",
+   "date": "2026-12-31T11:09:00-06:00",
+   "match": "La tienda de Fortnite de hoy, 31 de diciembre 🛒",
+   "info": {
+    "autoPublish": true,
+    "draft": false,
+    "descendants": [],
+    "firstCommentText": "",
+    "hasNotReadNotes": false,
+    "media": [
+     "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-31.mp4"
+    ],
+    "mediaAltText": [],
+    "shortener": false,
+    "smartLinkData": {
+     "ids": []
+    },
+    "publicationDate": {
+     "dateTime": "2026-12-31T11:09:00",
+     "timezone": "America/Chicago"
+    },
+    "text": "La tienda de Fortnite de hoy, 31 de diciembre 🛒\n🔥 Lote de Baile de Máscaras: de 5,900 a 2,300 monedas V\n🆕 Nuevo hoy: Piloto de acero dracónico, Calavera centellante\n⏰ Se va hoy: Eco caminavientos, Sonda planetaria, Fijación\n¿Qué vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendadefortnite #fortnitemexico #fortnitelatam #skinsfortnite",
+    "providers": [
+     {
+      "network": "tiktok"
+     },
+     {
+      "network": "instagram"
+     },
+     {
+      "network": "facebook"
+     },
+     {
+      "network": "youtube"
+     },
+     {
+      "network": "threads"
+     }
+    ],
+    "tiktokData": {
+     "disableComment": false,
+     "disableDuet": false,
+     "disableStitch": false,
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "commercialContentThirdParty": true,
+     "commercialContentOwnBrand": false,
+     "title": "La tienda de Fortnite de hoy, 31 de diciembre 🛒\n🔥 Lote de Baile de Máscaras: de 5,900 a 2,300 monedas V\n🆕 Nuevo hoy: Piloto de acero dracónico, Calavera centellante\n⏰ Se va hoy: Eco caminavientos, Sonda planetaria, Fijación\n¿Qué vas a comprar? 👇\nUsa el código BAD en la tienda 💚 #EpicPartner\n#fortnite #tiendafortnite #fortnitemexico #fortnitelatam",
+     "autoAddMusic": false,
+     "isAigc": true
+    },
+    "instagramData": {
+     "type": "REEL",
+     "showReelOnFeed": true,
+     "isAiGenerated": true,
+     "collaborators": [],
+     "carouselTags": {}
+    },
+    "facebookData": {
+     "type": "REEL",
+     "title": ""
+    },
+    "youtubeData": {
+     "title": "La tienda de Fortnite de hoy 🛒 31 de diciembre | código BAD #shorts",
+     "type": "short",
+     "privacy": "public",
+     "tags": [
+      "fortnite",
+      "tienda de fortnite",
+      "fortnite mexico",
+      "codigo BAD"
+     ],
+     "category": "GAMING",
+     "madeForKids": false,
+     "isAiGeneratedContent": false
+    },
+    "threadsData": {},
+    "videoThumbnailUrl": "https://raw.githubusercontent.com/fwagtx/BrandPros/refs/heads/claude/badtiendadehoy-media/shop-2026-12-31-cover.jpg"
+   }
+  }
+ ],
+ "post_id": 496476300,
+ "uuid": "-4870935732098939344"
+}
