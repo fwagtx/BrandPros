@@ -1,0 +1,248 @@
+{
+ "duration": 35.63,
+ "caption": "#EpicPartner Today's Fortnite Item Shop (jan 1): Five Nights at Freddy's for 4,500 V-Bucks and 5 more picks.\nUse code BAD in the Item Shop 💛\n#Fortnite #FortniteItemShop",
+ "claims": [
+  {
+   "text": "324 offers in today's shop",
+   "source": "plan.json",
+   "match": [
+    "\"offers\": 324"
+   ],
+   "visual": "entries with cosmetics in shop.json, counted by reel_pick.py"
+  },
+  {
+   "text": "Five Nights at Freddy's Bundle: 4500 V-Bucks, regular 11000",
+   "source": "shop.json",
+   "match": [
+    "Five Nights at Freddy's Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 11000"
+   ]
+  },
+  {
+   "text": "Five Nights at Freddy's Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Five Nights at Freddy's Bundle",
+    "\"inDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Five Nights at Freddy's Bundle: biggest bundle saving today 🔥",
+   "source": "shop.json",
+   "match": [
+    "Five Nights at Freddy's Bundle",
+    "\"regularPrice\": 11000",
+    "\"finalPrice\": 4500"
+   ],
+   "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+  },
+  {
+   "text": "Five Nights at Freddy's Bundle: 6,500 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Five Nights at Freddy's Bundle",
+    "\"regularPrice\": 11000",
+    "\"finalPrice\": 4500"
+   ]
+  },
+  {
+   "text": "Foxy The Pirate: 1600 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Foxy The Pirate",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Foxy The Pirate: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Foxy The Pirate",
+    "\"inDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Foxy The Pirate: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Foxy The Pirate",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Foxy The Pirate: five nights at freddy's set",
+   "source": "shop.json",
+   "match": [
+    "Foxy The Pirate",
+    "Five Nights at Freddy's"
+   ]
+  },
+  {
+   "text": "Bonnie the Rabbit: 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Bonnie the Rabbit",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "Bonnie the Rabbit: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Bonnie the Rabbit",
+    "\"inDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Bonnie the Rabbit: from chapter 7, season 4",
+   "source": "shop.json",
+   "match": [
+    "Bonnie the Rabbit",
+    "Introduced in Chapter 7, Season 4."
+   ]
+  },
+  {
+   "text": "Bonnie the Rabbit: five nights at freddy's set",
+   "source": "shop.json",
+   "match": [
+    "Bonnie the Rabbit",
+    "Five Nights at Freddy's"
+   ]
+  },
+  {
+   "text": "Mountain Monk Bundle: 1600 V-Bucks, regular 2500",
+   "source": "shop.json",
+   "match": [
+    "Mountain Monk Bundle",
+    "\"finalPrice\": 1600",
+    "\"regularPrice\": 2500"
+   ]
+  },
+  {
+   "text": "Mountain Monk Bundle: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Mountain Monk Bundle",
+    "\"inDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Mountain Monk Bundle: 900 V-Bucks below regular 🔥",
+   "source": "shop.json",
+   "match": [
+    "Mountain Monk Bundle",
+    "\"regularPrice\": 2500",
+    "\"finalPrice\": 1600"
+   ]
+  },
+  {
+   "text": "Mountain Monk Bundle: in the shop until jan 2 ⏰",
+   "source": "shop.json",
+   "match": [
+    "Mountain Monk Bundle",
+    "\"outDate\": \"2027-01-02T"
+   ]
+  },
+  {
+   "text": "Party Trooper: 1200 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "Party Trooper",
+    "\"finalPrice\": 1200"
+   ]
+  },
+  {
+   "text": "Party Trooper: leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "Party Trooper",
+    "\"outDate\": \"2027-01-01T23:59:59"
+   ]
+  },
+  {
+   "text": "Party Trooper: new in today's shop 🆕",
+   "source": "shop.json",
+   "match": [
+    "Party Trooper",
+    "\"inDate\": \"2027-01-01T"
+   ]
+  },
+  {
+   "text": "Party Trooper: the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2027-01-01T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "MJ (No Way Home): 1500 V-Bucks",
+   "source": "shop.json",
+   "match": [
+    "MJ (No Way Home)",
+    "\"finalPrice\": 1500"
+   ]
+  },
+  {
+   "text": "MJ (No Way Home): leaves at the next reset ⏰",
+   "source": "shop.json",
+   "match": [
+    "MJ (No Way Home)",
+    "\"outDate\": \"2027-01-01T23:59:59"
+   ]
+  },
+  {
+   "text": "MJ (No Way Home): the reset is 7 PM ET · 6 PM CT 👀",
+   "source": "shop.json",
+   "match": [
+    "\"outDate\": \"2027-01-01T23:59:59"
+   ],
+   "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+  },
+  {
+   "text": "MJ (No Way Home): from chapter 3, season 1",
+   "source": "shop.json",
+   "match": [
+    "MJ (No Way Home)",
+    "Introduced in Chapter 3, Season 1."
+   ]
+  }
+ ],
+ "text": [
+  "TODAY'S ITEM SHOP 🛒",
+  "4,500",
+  "1,600",
+  "1,500",
+  "324 OFFERS IN TODAY'S SHOP",
+  "HERE'S WHAT'S NEW TODAY 👀",
+  "NEW IN TODAY'S SHOP 🆕",
+  "BIGGEST BUNDLE SAVING TODAY 🔥",
+  "6,500 V-BUCKS BELOW REGULAR 🔥",
+  "FIVE NIGHTS AT FREDDY'S",
+  "FROM CHAPTER 7, SEASON 4",
+  "FIVE NIGHTS AT FREDDY'S SET",
+  "FOXY THE PIRATE",
+  "BONNIE THE RABBIT",
+  "900 V-BUCKS BELOW REGULAR 🔥",
+  "IN THE SHOP UNTIL JAN 2 ⏰",
+  "MOUNTAIN MONK",
+  "LEAVES AT THE NEXT RESET ⏰",
+  "THE RESET IS 7 PM ET · 6 PM CT 👀",
+  "PARTY TROOPER",
+  "FROM CHAPTER 3, SEASON 1",
+  "MJ (NO WAY HOME)",
+  "WHAT ARE YOU BUYING? 👇",
+  "1,200",
+  "USE CODE BAD IN THE ITEM SHOP 💛",
+  "CREATOR CODE",
+  "#EPICPARTNER",
+  "ACCEPT",
+  "SUPPORT-A-CREATOR: BAD",
+  "THANK YOU FOR WATCHING! 💛",
+  "FOLLOW FOR MORE DAILY CONTENT",
+  "USE CODE: BAD",
+  "jan 1",
+  " "
+ ]
+}

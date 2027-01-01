@@ -935,6 +935,13 @@
    "seed": 23496,
    "duration": 35.62,
    "metrics": null
+  },
+  {
+   "day": "2027-01-01",
+   "variant": "phonk-b",
+   "seed": 57462,
+   "duration": 35.62,
+   "metrics": null
   }
  ],
  "evolutions": [

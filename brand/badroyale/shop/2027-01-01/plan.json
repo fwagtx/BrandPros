@@ -1,0 +1,302 @@
+{
+ "date": "2027-01-01",
+ "dateLabel": "jan 1",
+ "offers": 324,
+ "picks": [
+  {
+   "key": "Five_Nights_at_Freddys_Bundle",
+   "name": "Five Nights at Freddy's Bundle",
+   "kind": "bundle",
+   "final": 4500,
+   "regular": 11000,
+   "in": "2027-01-01",
+   "out": "2027-01-07",
+   "c1": "56000e",
+   "c2": "f85a9e",
+   "count": 18,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "biggest bundle saving today 🔥",
+    "6,500 V-Bucks below regular 🔥"
+   ],
+   "claims": [
+    {
+     "text": "Five Nights at Freddy's Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Five Nights at Freddy's Bundle",
+      "\"inDate\": \"2027-01-01T"
+     ]
+    },
+    {
+     "text": "Five Nights at Freddy's Bundle: biggest bundle saving today 🔥",
+     "source": "shop.json",
+     "match": [
+      "Five Nights at Freddy's Bundle",
+      "\"regularPrice\": 11000",
+      "\"finalPrice\": 4500"
+     ],
+     "visual": "largest regularPrice - finalPrice among today's bundles (reel_pick.py)"
+    },
+    {
+     "text": "Five Nights at Freddy's Bundle: 6,500 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Five Nights at Freddy's Bundle",
+      "\"regularPrice\": 11000",
+      "\"finalPrice\": 4500"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "Character_JigsawWaste",
+   "name": "Foxy The Pirate",
+   "kind": "outfit",
+   "final": 1600,
+   "regular": 1600,
+   "in": "2027-01-01",
+   "out": "2027-01-07",
+   "c1": "56000e",
+   "c2": "f85a9e",
+   "count": 3,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 4",
+    "five nights at freddy's set"
+   ],
+   "claims": [
+    {
+     "text": "Foxy The Pirate: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Foxy The Pirate",
+      "\"inDate\": \"2027-01-01T"
+     ]
+    },
+    {
+     "text": "Foxy The Pirate: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "Foxy The Pirate",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    },
+    {
+     "text": "Foxy The Pirate: five nights at freddy's set",
+     "source": "shop.json",
+     "match": [
+      "Foxy The Pirate",
+      "Five Nights at Freddy's"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Character_TearErrand",
+   "name": "Bonnie the Rabbit",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2027-01-01",
+   "out": "2027-01-07",
+   "c1": "56000e",
+   "c2": "f85a9e",
+   "count": 2,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "from chapter 7, season 4",
+    "five nights at freddy's set"
+   ],
+   "claims": [
+    {
+     "text": "Bonnie the Rabbit: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Bonnie the Rabbit",
+      "\"inDate\": \"2027-01-01T"
+     ]
+    },
+    {
+     "text": "Bonnie the Rabbit: from chapter 7, season 4",
+     "source": "shop.json",
+     "match": [
+      "Bonnie the Rabbit",
+      "Introduced in Chapter 7, Season 4."
+     ]
+    },
+    {
+     "text": "Bonnie the Rabbit: five nights at freddy's set",
+     "source": "shop.json",
+     "match": [
+      "Bonnie the Rabbit",
+      "Five Nights at Freddy's"
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "Mountain_Monk_Bundle",
+   "name": "Mountain Monk Bundle",
+   "kind": "bundle",
+   "final": 1600,
+   "regular": 2500,
+   "in": "2027-01-01",
+   "out": "2027-01-02",
+   "c1": "441703",
+   "c2": "9c6711",
+   "count": 4,
+   "tag": "new",
+   "emoji": "🔥",
+   "facts": [
+    "new in today's shop 🆕",
+    "900 V-Bucks below regular 🔥",
+    "in the shop until jan 2 ⏰"
+   ],
+   "claims": [
+    {
+     "text": "Mountain Monk Bundle: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Mountain Monk Bundle",
+      "\"inDate\": \"2027-01-01T"
+     ]
+    },
+    {
+     "text": "Mountain Monk Bundle: 900 V-Bucks below regular 🔥",
+     "source": "shop.json",
+     "match": [
+      "Mountain Monk Bundle",
+      "\"regularPrice\": 2500",
+      "\"finalPrice\": 1600"
+     ]
+    },
+    {
+     "text": "Mountain Monk Bundle: in the shop until jan 2 ⏰",
+     "source": "shop.json",
+     "match": [
+      "Mountain Monk Bundle",
+      "\"outDate\": \"2027-01-02T"
+     ]
+    }
+   ],
+   "kindLabel": "bundle"
+  },
+  {
+   "key": "CID_920_Athena_Commando_M_PartyTrooper",
+   "name": "Party Trooper",
+   "kind": "outfit",
+   "final": 1200,
+   "regular": 1200,
+   "in": "2027-01-01",
+   "out": "2027-01-01",
+   "c1": "441703",
+   "c2": "9c6711",
+   "count": 1,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "new in today's shop 🆕",
+    "the reset is 7 PM ET · 6 PM CT 👀"
+   ],
+   "claims": [
+    {
+     "text": "Party Trooper: leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "Party Trooper",
+      "\"outDate\": \"2027-01-01T23:59:59"
+     ]
+    },
+    {
+     "text": "Party Trooper: new in today's shop 🆕",
+     "source": "shop.json",
+     "match": [
+      "Party Trooper",
+      "\"inDate\": \"2027-01-01T"
+     ]
+    },
+    {
+     "text": "Party Trooper: the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2027-01-01T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    }
+   ],
+   "kindLabel": "outfit"
+  },
+  {
+   "key": "CID_A_317_Athena_Commando_F_Lateral_HIKN9",
+   "name": "MJ (No Way Home)",
+   "kind": "outfit",
+   "final": 1500,
+   "regular": 1500,
+   "in": "2026-12-26",
+   "out": "2027-01-01",
+   "c1": "013e25",
+   "c2": "0e3c16",
+   "count": 2,
+   "tag": "last",
+   "emoji": "⏰",
+   "facts": [
+    "leaves at the next reset ⏰",
+    "the reset is 7 PM ET · 6 PM CT 👀",
+    "from chapter 3, season 1"
+   ],
+   "claims": [
+    {
+     "text": "MJ (No Way Home): leaves at the next reset ⏰",
+     "source": "shop.json",
+     "match": [
+      "MJ (No Way Home)",
+      "\"outDate\": \"2027-01-01T23:59:59"
+     ]
+    },
+    {
+     "text": "MJ (No Way Home): the reset is 7 PM ET · 6 PM CT 👀",
+     "source": "shop.json",
+     "match": [
+      "\"outDate\": \"2027-01-01T23:59:59"
+     ],
+     "visual": "00:00 UTC = 7 PM ET = 6 PM CT"
+    },
+    {
+     "text": "MJ (No Way Home): from chapter 3, season 1",
+     "source": "shop.json",
+     "match": [
+      "MJ (No Way Home)",
+      "Introduced in Chapter 3, Season 1."
+     ]
+    }
+   ],
+   "kindLabel": "outfit"
+  }
+ ],
+ "hero": [
+  "Five_Nights_at_Freddys_Bundle",
+  "Character_JigsawWaste",
+  "Character_TearErrand"
+ ],
+ "newCount": 26,
+ "music": {
+  "style": "phonk",
+  "bpm": 128,
+  "hook": "impact",
+  "lead": "cowbell",
+  "seed": 57462,
+  "card": 8,
+  "variant": "phonk-b"
+ }
+}
