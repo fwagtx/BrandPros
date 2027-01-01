@@ -87,7 +87,12 @@ def main(data_path, as_of):
             put(u, "threads", vals); continue
         m = re.search(r"La tienda de Fortnite de hoy, (\d+) de (\w+)", t)
         if m:
-            put(u, "threads", vals, "shop", f"2026-{MES[m.group(2)]:02d}-{int(m.group(1)):02d}"); continue
+            # Year from as_of, or the year before when that date would be more than 2 days ahead
+            # (2027-01-01: the year was fixed at 2026, so the Jan 1 shop row went to 2026-01-01).
+            y = int(as_of[:4]); md = (MES[m.group(2)], int(m.group(1)))
+            if datetime.date(y, *md) > datetime.date.fromisoformat(as_of) + datetime.timedelta(days=2):
+                y -= 1
+            put(u, "threads", vals, "shop", f"{y}-{md[0]:02d}-{md[1]:02d}"); continue
         m = re.search(r"Lote del día: ([^🛒\n]+)", t)
         if m:
             rec = [r for r in L if r.get("kind") == "spot" and r.get("match", "").strip().endswith(m.group(1).strip())]

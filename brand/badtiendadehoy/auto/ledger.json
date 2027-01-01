@@ -2427,5 +2427,30 @@
   "post_id": 497055657,
   "uuid": "8917563943258180378",
   "result": "PUBLISHED all 5 (TikTok 7725657297812294926, IG DhotTkBBLfm, FB 30057319440560869, YT e7jzegjIXrc, TH DhotUK2hERi)"
+ },
+ {
+  "kind": "threads",
+  "at": "2027-01-08T12:15:00-06:00",
+  "match": "Viernes de lotes 📦",
+  "post_id": 497967331,
+  "uuid": "3671171998846700195",
+  "mentions_code": false
+ },
+ {
+  "kind": "spot",
+  "day": "2027-01-06",
+  "at": "2027-01-06T11:30:00-06:00",
+  "match": "Lote del día: Five Nights at Freddy's",
+  "bundle": "Five Nights at Freddy's",
+  "out": "2027-01-07",
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 497980537,
+  "uuid": "-3191258805896525603"
  }
 ]

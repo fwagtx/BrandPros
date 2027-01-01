@@ -1,0 +1,58 @@
+{
+ "day": "2027-01-06",
+ "day_es": "6 de enero",
+ "name": "Five Nights at Freddy's",
+ "regular": 11000,
+ "price": 4500,
+ "save": 6500,
+ "pct": 59,
+ "count": 18,
+ "out": "2027-01-07",
+ "out_es": "7 de enero",
+ "img": "img/bundle.png",
+ "outfits": [
+  "Freddy Fazbear",
+  "Foxy The Pirate"
+ ],
+ "icons": [
+  {
+   "img": "img/i0.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i1.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i2.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i3.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i4.png",
+   "rarity": "gaminglegends"
+  },
+  {
+   "img": "img/i5.png",
+   "rarity": "gaminglegends"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "¿Vale la pena el lote de Five Nights at Freddy's? ¡Vamos a ver!"
+  },
+  {
+   "scene": "detail",
+   "text": "Trae dieciocho objetos, con Freddy Fazbear, Foxy The Pirate… y más. Por separado, todo costaría once mil monedas… y el lote cuesta cuatro mil quinientas monedas. ¡Te ahorras el cincuenta y nueve por ciento! Está en la tienda hasta el siete de enero."
+  },
+  {
+   "scene": "cta",
+   "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!"
+  }
+ ],
+ "shop_date": "2027-01-01"
+}

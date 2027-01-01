@@ -1,0 +1,17 @@
+[
+ {
+  "scene": "hook",
+  "text": "¿Vale la pena el lote de Five Nights at Freddy's? ¡Vamos a ver!",
+  "seconds": 3.98
+ },
+ {
+  "scene": "detail",
+  "text": "Trae dieciocho objetos, con Freddy Fazbear, Foxy The Pirate… y más. Por separado, todo costaría once mil monedas… y el lote cuesta cuatro mil quinientas monedas. ¡Te ahorras el cincuenta y nueve por ciento! Está en la tienda hasta el siete de enero.",
+  "seconds": 15.9
+ },
+ {
+  "scene": "cta",
+  "text": "¿Lo vas a comprar? Dímelo en los comentarios… y si lo compras, usa el código BAD: be, a, de. ¡Gracias!",
+  "seconds": 8.32
+ }
+]
