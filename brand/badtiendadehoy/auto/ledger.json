@@ -2368,7 +2368,8 @@
   ],
   "post_id": 496476300,
   "uuid": "-4870935732098939344",
-  "late": "SHOP trigger reached the session 16 h late; posted 11:09 AM CT on D instead of 8:15 PM D-1"
+  "late": "SHOP trigger reached the session 16 h late; posted 11:09 AM CT on D instead of 8:15 PM D-1",
+  "result": "PUBLISHED all 5 (TikTok 7725517921102974222, IG DhnvePyJ9Jh, FB 1491372309237858, YT iDGDe2qSeG8, TH Dhnvb7BAIyS)"
  },
  {
   "kind": "threads",
@@ -2394,5 +2395,36 @@
   ],
   "post_id": 496489849,
   "uuid": "2479394849465582020"
+ },
+ {
+  "kind": "shop",
+  "D": "2027-01-01",
+  "at": "2026-12-31T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 1 de enero 🛒",
+  "experiment": "E6-music",
+  "variant": "bounce",
+  "hook": "stat",
+  "music": "bounce",
+  "intro": "cards",
+  "items": [
+   "Five Nights at Freddy's",
+   "Soldado fiestero",
+   "Jinete de bisutería",
+   "Piloto de acero dracónico",
+   "Combate disco",
+   "Dominadora",
+   "Espectáculo de luces",
+   "Calavera centellante",
+   "Destello deslumbrante"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": 497055657,
+  "uuid": "8917563943258180378"
  }
 ]

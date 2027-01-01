@@ -1,0 +1,105 @@
+{
+ "D": "2027-01-01",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "bounce",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "bounce",
+  "experiment": "E6-music",
+  "variant": "bounce"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras seis mil quinientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorra 6.500 monedas! ¡Mira!",
+   "match": 0.59
+  },
+  "size_mb": 13.8
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras seis mil quinientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorra 6.500 monedas! ¡Mira!",
+   "match": 0.59
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Five Nights at Freddy's… ¡de once mil a cuatro mil quinientas! Una locura.",
+   "heard": "y el lote de Five Nights at Freddy's de 11.000 a 4.500, ¡una locura!",
+   "match": 0.74
+  },
+  {
+   "i": 2,
+   "said": "Soldado fiestero, del capítulo dos… y se va hoy.",
+   "heard": "¡Soldado Fiestero del capítulo 2 y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 3,
+   "said": "¡Jinete de bisutería! Un clásico… y se va hoy.",
+   "heard": "Ginete de Visitería, un clásico, y se va hoy!",
+   "match": 0.78
+  },
+  {
+   "i": 4,
+   "said": "Piloto de acero dracónico: llegó ayer… y ya se va hoy.",
+   "heard": "¡Piloto de acero dracónico!  Llegó ayer y ya se va hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "said": "Desde ayer en la tienda: Combate disco… mil quinientas.",
+   "heard": "Desde ayer en la tienda, combate disco, mil quinientas.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Dominadora, otro clásico… ochocientas.",
+   "heard": "¡Dominadora otro clásico 800!",
+   "match": 0.75
+  },
+  {
+   "i": 7,
+   "said": "Desde ayer en la tienda: Espectáculo de luces… seiscientas.",
+   "heard": "Desde ayer en la tienda, espectáculo de luces, 600.",
+   "match": 0.89
+  },
+  {
+   "i": 8,
+   "said": "Desde ayer en la tienda: Calavera centellante… mil doscientas.",
+   "heard": "Desde ayer en la tienda, Calavera Centellante 1200",
+   "match": 0.82
+  },
+  {
+   "i": 9,
+   "said": "Desde ayer en la tienda: Destello deslumbrante… ochocientas.",
+   "heard": "Desde ayer en la tienda  Destelio deslumbrante  800",
+   "match": 0.75
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Pune B, A, T, le das a aceptar y listo.  Nos vemos mañana.",
+   "match": 0.72
+  }
+ ]
+}
