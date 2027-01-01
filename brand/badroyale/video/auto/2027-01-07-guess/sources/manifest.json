@@ -1,0 +1,23 @@
+{
+ "via": "fortnite-api.com (mirror of Epic's cosmetics data)",
+ "files": [
+  {
+   "file": "CID_038_Athena_Commando_M_Disco.json",
+   "source": "Epic cosmetics data for Funk Ops",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Funk%20Ops",
+   "fetched_utc": "2027-01-01T15:42:11Z"
+  },
+  {
+   "file": "CID_097_Athena_Commando_F_RockerPunk.json",
+   "source": "Epic cosmetics data for Power Chord",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Power%20Chord",
+   "fetched_utc": "2027-01-01T15:42:11Z"
+  },
+  {
+   "file": "CID_452_Athena_Commando_F_CyberFu.json",
+   "source": "Epic cosmetics data for Focus",
+   "url": "https://fortnite-api.com/v2/cosmetics/br/search?type=outfit&name=Focus",
+   "fetched_utc": "2027-01-01T15:42:11Z"
+  }
+ ]
+}
