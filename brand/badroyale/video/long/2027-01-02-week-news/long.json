@@ -1,0 +1,826 @@
+{
+ "title": "Fortnite This Week: Infinite Hours and 17 Collabs",
+ "map": "blank",
+ "caption": "#EpicPartner Everything that happened in Fortnite this week. Use code BAD in the Item Shop.\n#Fortnite #FortniteNews",
+ "claims": [
+  {
+   "text": "Hook: Infinite Hours this Saturday; Marvel tiles gone; collabs this week",
+   "source": "week-news.json",
+   "match": [
+    "Infinite Hours This Saturday",
+    "The Hammer Is Down",
+    "Stand with Doctor Doom or the Avengers",
+    "Five Nights at Freddy's Bundle",
+    "Hazbin Hotel Bundle",
+    "Batman Beyond Bundle",
+    "Anakin Skywalker Bundle",
+    "Darth Maul Bundle",
+    "Padmé Amidala Bundle"
+   ]
+  },
+  {
+   "text": "Infinite Hours This Saturday tile, live 2027-01-01..2027-01-02",
+   "source": "week-news.json",
+   "match": [
+    "Infinite Hours This Saturday",
+    "Infinite Hours arrive this Saturday, 2-4 PM ET and 9-11 PM ET, in Battle Royale and Battle Royale First-Person",
+    "Drop in with three Shockwaves and find boosted rates of Frozen Sprite variants in all chests"
+   ]
+  },
+  {
+   "text": "Open Four Presents for Snaffle tile, live 2026-12-27..2027-01-02",
+   "source": "week-news.json",
+   "match": [
+    "Open Four Presents for Snaffle",
+    "'Tis the season for Snaffle",
+    "Open four presents in the Winterfest cabin to unlock the Snaffle Outfit"
+   ]
+  },
+  {
+   "text": "The Hammer Is Down tile, live 2026-12-27..2026-12-30",
+   "source": "week-news.json",
+   "match": [
+    "The Hammer Is Down",
+    "Wield the power of Thor",
+    "Mjolnir is unlocked and waiting on the Continent"
+   ]
+  },
+  {
+   "text": "Stand with Doctor Doom or the Avengers tile, live 2026-12-27..2026-12-31",
+   "source": "week-news.json",
+   "match": [
+    "Stand with Doctor Doom or the Avengers",
+    "The showdown between the Avengers and Doctor Doom has begun in Reload"
+   ]
+  },
+  {
+   "text": "Doctor Doom Outfit tile, live 2026-12-31..2027-01-01",
+   "source": "week-news.json",
+   "match": [
+    "Doctor Doom Outfit",
+    "None shall stand above Doom",
+    "The Doctor Doom Outfit is back in the Item Shop"
+   ]
+  },
+  {
+   "text": "Doom Bundle in 2026-12-29 out 2027-01-01, 2400 (listed 3900), 8 items",
+   "source": "week-news.json",
+   "match": [
+    "Doom Bundle",
+    "\"finalPrice\": 2400",
+    "\"regularPrice\": 3900",
+    "2027-01-01"
+   ]
+  },
+  {
+   "text": "A Very Kim Holiday tile, live 2027-01-02..2027-01-02",
+   "source": "week-news.json",
+   "match": [
+    "A Very Kim Holiday",
+    "Holiday style, upgraded"
+   ]
+  },
+  {
+   "text": "A Very Kim Holiday names the Holiday Kim K Outfit, Selfie Control Emote, Kim’s Cozy Tote Pickaxe",
+   "source": "week-news.json",
+   "match": [
+    "A Very Kim Holiday",
+    "Holiday Kim K Outfit",
+    "Selfie Control Emote",
+    "Kim’s Cozy Tote Pickaxe"
+   ]
+  },
+  {
+   "text": "9 tiles this week; Sprite Dust only 12-28; Era and Infinite all week",
+   "source": "week-news.json",
+   "match": [
+    "A New Era Begins Now",
+    "Open Four Presents for Snaffle",
+    "Win to Become an Infinite",
+    "The Hammer Is Down",
+    "Stand with Doctor Doom or the Avengers",
+    "More Sprite Dust and XP",
+    "Doctor Doom Outfit",
+    "Infinite Hours This Saturday",
+    "A Very Kim Holiday",
+    "double Sprite Dust and XP, plus more Sprite Chests"
+   ]
+  },
+  {
+   "text": "Build 44.10 every day 2026-12-26..2027-01-02; 44 places every day, same list",
+   "source": "week-news.json",
+   "match": [
+    "Release-44.10",
+    "\"2026-12-26\": 44",
+    "\"2027-01-02\": 44"
+   ]
+  },
+  {
+   "text": "17 picked collab bundles with an in-date 2026-12-27..2027-01-02",
+   "source": "week-news.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Madison Beer Bundle",
+    "Lord of the Rings Bundle",
+    "Deadpool & Wolverine Bundle",
+    "Raccoon City Survivors Bundle",
+    "S.T.A.R.S. Team Bundle",
+    "Doom Bundle",
+    "Scarlet Witch Bundle",
+    "Batman Beyond Bundle",
+    "Lola Bunny & Daffy Duck Bundle",
+    "Playboi Carti Bundle",
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "Five Nights at Freddy's Bundle",
+    "Hazbin Hotel Bundle",
+    "Anakin Skywalker Bundle",
+    "Darth Maul Bundle",
+    "Padmé Amidala Bundle"
+   ]
+  },
+  {
+   "text": "KINGDOM HEARTS Bundle: in 2026-12-27, 4500 (listed 10300), 19 items, out 2026-12-31, in today's shop False; outfits ['Sora', 'Riku', 'Roxas']",
+   "source": "week-news.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300",
+    "2026-12-31",
+    "Sora",
+    "Riku",
+    "Roxas"
+   ]
+  },
+  {
+   "text": "Madison Beer Bundle: in 2026-12-27, 3400 (listed 6800), 11 items, out 2026-12-31, in today's shop False; outfits ['Make You Mine Madison', 'Satin Angel Madison']",
+   "source": "week-news.json",
+   "match": [
+    "Madison Beer Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 6800",
+    "2026-12-31",
+    "Make You Mine Madison",
+    "Satin Angel Madison"
+   ]
+  },
+  {
+   "text": "Lord of the Rings Bundle: in 2026-12-28, 4500 (listed 10300), 19 items, out 2027-01-10, in today's shop True; outfits ['Gandalf the Grey', 'Sauron', 'Aragorn']",
+   "source": "week-news.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 10300",
+    "2027-01-10",
+    "Gandalf the Grey",
+    "Sauron",
+    "Aragorn"
+   ]
+  },
+  {
+   "text": "Deadpool & Wolverine Bundle: in 2026-12-29, 3600 (listed 7600), 16 items, out 2027-01-01, in today's shop False; outfits ['Wolverine (Pen & Ink)', 'Deadpool (Pen & Ink)']",
+   "source": "week-news.json",
+   "match": [
+    "Deadpool & Wolverine Bundle",
+    "\"finalPrice\": 3600",
+    "\"regularPrice\": 7600",
+    "2027-01-01",
+    "Wolverine (Pen & Ink)",
+    "Deadpool (Pen & Ink)"
+   ]
+  },
+  {
+   "text": "Raccoon City Survivors Bundle: in 2026-12-29, 2100 (listed 4000), 6 items, out 2027-01-02, in today's shop True; outfits ['Leon S. Kennedy', 'Claire Redfield']",
+   "source": "week-news.json",
+   "match": [
+    "Raccoon City Survivors Bundle",
+    "\"finalPrice\": 2100",
+    "\"regularPrice\": 4000",
+    "2027-01-02",
+    "Leon S. Kennedy",
+    "Claire Redfield"
+   ]
+  },
+  {
+   "text": "S.T.A.R.S. Team Bundle: in 2026-12-29, 2100 (listed 3000), 5 items, out 2027-01-02, in today's shop True; outfits ['Chris Redfield', 'Jill Valentine']",
+   "source": "week-news.json",
+   "match": [
+    "S.T.A.R.S. Team Bundle",
+    "\"finalPrice\": 2100",
+    "\"regularPrice\": 3000",
+    "2027-01-02",
+    "Chris Redfield",
+    "Jill Valentine"
+   ]
+  },
+  {
+   "text": "Scarlet Witch Bundle: in 2026-12-29, 1800 (listed 2600), 5 items, out 2027-01-01, in today's shop False; outfits ['Scarlet Witch']",
+   "source": "week-news.json",
+   "match": [
+    "Scarlet Witch Bundle",
+    "\"finalPrice\": 1800",
+    "\"regularPrice\": 2600",
+    "2027-01-01",
+    "Scarlet Witch"
+   ]
+  },
+  {
+   "text": "Batman Beyond Bundle: in 2026-12-30, 2800 (listed 6200), 11 items, out 2027-01-02, in today's shop True; outfits ['Batman Beyond', 'The Joker (Beyond)']",
+   "source": "week-news.json",
+   "match": [
+    "Batman Beyond Bundle",
+    "\"finalPrice\": 2800",
+    "\"regularPrice\": 6200",
+    "2027-01-02",
+    "Batman Beyond",
+    "The Joker (Beyond)"
+   ]
+  },
+  {
+   "text": "Lola Bunny & Daffy Duck Bundle: in 2026-12-30, 3200 (listed 5100), 7 items, out 2027-01-05, in today's shop True; outfits ['Daffy Duck', 'Lola Bunny']",
+   "source": "week-news.json",
+   "match": [
+    "Lola Bunny & Daffy Duck Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 5100",
+    "2027-01-05",
+    "Daffy Duck",
+    "Lola Bunny"
+   ]
+  },
+  {
+   "text": "Playboi Carti Bundle: in 2026-12-31, 3200 (listed 6600), 12 items, out 2027-01-03, in today's shop True; outfits ['Playboi Carti', 'King Vamp Carti']",
+   "source": "week-news.json",
+   "match": [
+    "Playboi Carti Bundle",
+    "\"finalPrice\": 3200",
+    "\"regularPrice\": 6600",
+    "2027-01-03",
+    "Playboi Carti",
+    "King Vamp Carti"
+   ]
+  },
+  {
+   "text": "Buzz Lightyear & Emperor Zurg Bundle: in 2026-12-31, 3400 (listed 6700), 11 items, out 2027-01-03, in today's shop True; outfits ['Buzz Lightyear', 'Emperor Zurg']",
+   "source": "week-news.json",
+   "match": [
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "\"finalPrice\": 3400",
+    "\"regularPrice\": 6700",
+    "2027-01-03",
+    "Buzz Lightyear",
+    "Emperor Zurg"
+   ]
+  },
+  {
+   "text": "Five Nights at Freddy's Bundle: in 2027-01-01, 4500 (listed 11000), 18 items, out 2027-01-07, in today's shop True; outfits ['Freddy Fazbear', 'Foxy The Pirate', 'Chica the Chicken']",
+   "source": "week-news.json",
+   "match": [
+    "Five Nights at Freddy's Bundle",
+    "\"finalPrice\": 4500",
+    "\"regularPrice\": 11000",
+    "2027-01-07",
+    "Freddy Fazbear",
+    "Foxy The Pirate",
+    "Chica the Chicken"
+   ]
+  },
+  {
+   "text": "Hazbin Hotel Bundle: in 2027-01-02, 4000 (listed 10900), 17 items, out 2027-01-06, in today's shop True; outfits ['Alastor', 'Princess Charlie Morningstar', 'Vagatha']",
+   "source": "week-news.json",
+   "match": [
+    "Hazbin Hotel Bundle",
+    "\"finalPrice\": 4000",
+    "\"regularPrice\": 10900",
+    "2027-01-06",
+    "Alastor",
+    "Princess Charlie Morningstar",
+    "Vagatha"
+   ]
+  },
+  {
+   "text": "Anakin Skywalker Bundle: in 2027-01-02, 2300 (listed 3600), 7 items, out 2027-01-06, in today's shop True; outfits ['Anakin Skywalker']",
+   "source": "week-news.json",
+   "match": [
+    "Anakin Skywalker Bundle",
+    "\"finalPrice\": 2300",
+    "\"regularPrice\": 3600",
+    "2027-01-06",
+    "Anakin Skywalker"
+   ]
+  },
+  {
+   "text": "Darth Maul Bundle: in 2027-01-02, 2200 (listed 3100), 5 items, out 2027-01-06, in today's shop True; outfits ['Darth Maul']",
+   "source": "week-news.json",
+   "match": [
+    "Darth Maul Bundle",
+    "\"finalPrice\": 2200",
+    "\"regularPrice\": 3100",
+    "2027-01-06",
+    "Darth Maul"
+   ]
+  },
+  {
+   "text": "Padmé Amidala Bundle: in 2027-01-02, 2100 (listed 2800), 4 items, out 2027-01-06, in today's shop True; outfits ['Padmé Amidala']",
+   "source": "week-news.json",
+   "match": [
+    "Padmé Amidala Bundle",
+    "\"finalPrice\": 2100",
+    "\"regularPrice\": 2800",
+    "2027-01-06",
+    "Padmé Amidala"
+   ]
+  },
+  {
+   "text": "Priciest ['KINGDOM HEARTS Bundle', 'Lord of the Rings Bundle', \"Five Nights at Freddy's Bundle\"], lowest ['Scarlet Witch Bundle'], biggest gap ['Hazbin Hotel Bundle'] (6900), most items 19 in ['KINGDOM HEARTS Bundle', 'Lord of the Rings Bundle'], busiest ['2026-12-29'] (5 each)",
+   "source": "week-news.json",
+   "match": [
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "Five Nights at Freddy's Bundle",
+    "Scarlet Witch Bundle",
+    "Hazbin Hotel Bundle",
+    "KINGDOM HEARTS Bundle",
+    "Lord of the Rings Bundle",
+    "\"in\": \"2026-12-29\""
+   ]
+  },
+  {
+   "text": "Out after 2027-01-02: ['Lord of the Rings Bundle', 'Lola Bunny & Daffy Duck Bundle', 'Playboi Carti Bundle', 'Buzz Lightyear & Emperor Zurg Bundle', \"Five Nights at Freddy's Bundle\", 'Hazbin Hotel Bundle', 'Anakin Skywalker Bundle', 'Darth Maul Bundle', 'Padmé Amidala Bundle']",
+   "source": "week-news.json",
+   "match": [
+    "Lord of the Rings Bundle",
+    "Lola Bunny & Daffy Duck Bundle",
+    "Playboi Carti Bundle",
+    "Buzz Lightyear & Emperor Zurg Bundle",
+    "Five Nights at Freddy's Bundle",
+    "Hazbin Hotel Bundle",
+    "Anakin Skywalker Bundle",
+    "Darth Maul Bundle",
+    "Padmé Amidala Bundle"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "type": "title",
+   "p": 0,
+   "kicker": "FORTNITE THIS WEEK",
+   "lines": [
+    "Infinite Hours today",
+    "and 17 collabs"
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 3,
+   "kicker": "IN-GAME NEWS",
+   "title": "Infinite Hours This Saturday",
+   "lines": [
+    {
+     "p": 4,
+     "text": "Infinite Hours arrive this Saturday, 2-4 PM ET and 9-11 PM ET, in Battle Royale and Battle Royale First-Person!"
+    },
+    {
+     "p": 5,
+     "text": "Drop in with three Shockwaves and find boosted rates of Frozen Sprite variants in all chests."
+    }
+   ],
+   "chapter": "Infinite Hours"
+  },
+  {
+   "type": "quote",
+   "p": 7,
+   "kicker": "IN-GAME NEWS",
+   "title": "Open Four Presents for Snaffle",
+   "lines": [
+    {
+     "p": 8,
+     "text": "'Tis the season for Snaffle!"
+    },
+    {
+     "p": 9,
+     "text": "Open four presents in the Winterfest cabin to unlock the Snaffle Outfit."
+    }
+   ],
+   "chapter": "Winterfest"
+  },
+  {
+   "type": "quote",
+   "p": 11,
+   "kicker": "IN-GAME NEWS",
+   "title": "The Hammer Is Down",
+   "lines": [
+    {
+     "p": 12,
+     "text": "Wield the power of Thor!"
+    },
+    {
+     "p": 13,
+     "text": "Mjolnir is unlocked and waiting on the Continent."
+    }
+   ],
+   "chapter": "Marvel wraps up"
+  },
+  {
+   "type": "quote",
+   "p": 15,
+   "kicker": "IN-GAME NEWS",
+   "title": "Stand with Doctor Doom or the Avengers",
+   "lines": [
+    {
+     "p": 16,
+     "text": "The showdown between the Avengers and Doctor Doom has begun in Reload!"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 17,
+   "kicker": "IN-GAME NEWS",
+   "title": "Doctor Doom Outfit",
+   "lines": [
+    {
+     "p": 18,
+     "text": "None shall stand above Doom!"
+    },
+    {
+     "p": 19,
+     "text": "The Doctor Doom Outfit is back in the Item Shop."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "p": 21,
+   "kicker": "IN-GAME NEWS",
+   "title": "A Very Kim Holiday",
+   "lines": [
+    {
+     "p": 22,
+     "text": "Holiday style, upgraded!"
+    }
+   ],
+   "chapter": "New today"
+  },
+  {
+   "type": "stat",
+   "p": 24,
+   "chapter": "News in and out",
+   "big": "9",
+   "label": "news tiles this week"
+  },
+  {
+   "type": "stat",
+   "p": 27,
+   "chapter": "No update",
+   "big": "v44.10",
+   "label": "still 44 places on the map"
+  },
+  {
+   "type": "stat",
+   "p": 28,
+   "chapter": "The shop",
+   "big": "17",
+   "label": "collab bundles this week"
+  },
+  {
+   "type": "items",
+   "p": 29,
+   "title": "KINGDOM HEARTS",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_spiretend.png",
+     "name": "Sora",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_vealcadet.png",
+     "name": "Riku",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_faunapike.png",
+     "name": "Roxas",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 27th"
+  },
+  {
+   "type": "items",
+   "p": 31,
+   "title": "Madison Beer",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_misttycoonhike.png",
+     "name": "Make You Mine Madison",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_misttycoonlife.png",
+     "name": "Satin Angel Madison",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 33,
+   "title": "Lord of the Rings",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_psychicaioli.png",
+     "name": "Gandalf the Grey",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_razorcurate.png",
+     "name": "Sauron",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_ouchbonus.png",
+     "name": "Aragorn",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 28th"
+  },
+  {
+   "type": "items",
+   "p": 35,
+   "title": "Deadpool & Wolverine",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_olivestomp.png",
+     "name": "Wolverine (Pen & Ink)",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_driedsilk.png",
+     "name": "Deadpool (Pen & Ink)",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 29th"
+  },
+  {
+   "type": "items",
+   "p": 37,
+   "title": "Raccoon City Survivors",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_fallvalleyblink.png",
+     "name": "Leon S. Kennedy",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_fallvalleycharge.png",
+     "name": "Claire Redfield",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 39,
+   "title": "S.T.A.R.S. Team",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/cid_a_221_athena_commando_m_relish_8364h.png",
+     "name": "Chris Redfield",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/cid_a_222_athena_commando_f_relish_g6s5t.png",
+     "name": "Jill Valentine",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 41,
+   "title": "Scarlet Witch",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/cid_a_399_athena_commando_f_ultralight.png",
+     "name": "Scarlet Witch",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 43,
+   "title": "Batman Beyond",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_guidequiz.png",
+     "name": "Batman Beyond",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_finchvisit.png",
+     "name": "The Joker (Beyond)",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 30th"
+  },
+  {
+   "type": "code",
+   "p": 45
+  },
+  {
+   "type": "items",
+   "p": 46,
+   "title": "Lola Bunny & Daffy Duck",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_notchgnarl.png",
+     "name": "Daffy Duck",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_brinegleam.png",
+     "name": "Lola Bunny",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 48,
+   "title": "Playboi Carti",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_summitreedgrit.png",
+     "name": "Playboi Carti",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_summitreedmolt.png",
+     "name": "King Vamp Carti",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "December 31st"
+  },
+  {
+   "type": "items",
+   "p": 50,
+   "title": "Buzz Lightyear & Emperor Zurg",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_taperslink.png",
+     "name": "Buzz Lightyear",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_dandyflare.png",
+     "name": "Emperor Zurg",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 52,
+   "title": "Five Nights at Freddy's",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_guardhence.png",
+     "name": "Freddy Fazbear",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_jigsawwaste.png",
+     "name": "Foxy The Pirate",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_sushiaware.png",
+     "name": "Chica the Chicken",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "January 1st"
+  },
+  {
+   "type": "items",
+   "p": 54,
+   "title": "Hazbin Hotel",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_acidwhale.png",
+     "name": "Alastor",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_smoothgriffin.png",
+     "name": "Princess Charlie Morningstar",
+     "rarity": "epic",
+     "price": null
+    },
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_widowfoam.png",
+     "name": "Vagatha",
+     "rarity": "epic",
+     "price": null
+    }
+   ],
+   "chapter": "January 2nd"
+  },
+  {
+   "type": "items",
+   "p": 56,
+   "title": "Anakin Skywalker",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_plottwist.png",
+     "name": "Anakin Skywalker",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 58,
+   "title": "Darth Maul",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_cirrusvine.png",
+     "name": "Darth Maul",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "items",
+   "p": 60,
+   "title": "Padmé Amidala",
+   "items": [
+    {
+     "img": "../../badroyale/video/long/2027-01-02-week-news/img/character_ironblaze.png",
+     "name": "Padmé Amidala",
+     "rarity": "epic",
+     "price": null
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "p": 62,
+   "chapter": "By the numbers",
+   "kicker": "BY THE NUMBERS",
+   "lines": [
+    "The week's collabs",
+    "by the numbers"
+   ]
+  },
+  {
+   "type": "title",
+   "p": 68,
+   "chapter": "Recap",
+   "kicker": "QUICK RECAP",
+   "lines": [
+    "Infinite Hours today",
+    "17 collabs"
+   ]
+  },
+  {
+   "type": "code",
+   "p": 71
+  }
+ ]
+}

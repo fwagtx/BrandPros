@@ -1,0 +1,1174 @@
+{
+ "note": "Daily snapshots 2026-12-26..2027-01-02: Epic's Battle Royale news tiles (2026-12-27..2027-01-02, one snapshot a day; 2027-01-02 is today's 11:14 UTC fetch), build and map places (sources/history/; 2026-12-26 is the day before the week), and the Item Shop bundles from the saved reset snapshots (shop/archive/). in/out = Epic's in-date and out-date for the listing.",
+ "tiles": [
+  {
+   "title": "A New Era Begins Now",
+   "body": "Explore an uncharted Continent, win a match to become an Infinite and carry the winning loadout into an active match! Wield powerful new loot, try the limited-time Battle Royale First-Person game mode, and more.",
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ]
+  },
+  {
+   "title": "Open Four Presents for Snaffle",
+   "body": "'Tis the season for Snaffle! Open four presents in the Winterfest cabin to unlock the Snaffle Outfit.",
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ]
+  },
+  {
+   "title": "Win to Become an Infinite",
+   "body": "Welcome to the next era! Lock in a Victory to become an Infinite, then invade an ongoing match with the same loadout and slightly increased shields. Every win raises the Infinite level, and taking a break between matches is always okay: the Run picks up right where it left off.",
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ]
+  },
+  {
+   "title": "The Hammer Is Down",
+   "body": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+   "days": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ]
+  },
+  {
+   "title": "Stand with Doctor Doom or the Avengers",
+   "body": "The showdown between the Avengers and Doctor Doom has begun in Reload! Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City.",
+   "days": [
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ]
+  },
+  {
+   "title": "More Sprite Dust and XP",
+   "body": "Double down on the loot hunt with double Sprite Dust and XP, plus more Sprite Chests!",
+   "days": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "title": "Doctor Doom Outfit",
+   "body": "None shall stand above Doom! The Doctor Doom Outfit is back in the Item Shop.",
+   "days": [
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  {
+   "title": "Infinite Hours This Saturday",
+   "body": "Infinite Hours arrive this Saturday, 2-4 PM ET and 9-11 PM ET, in Battle Royale and Battle Royale First-Person! Drop in with three Shockwaves and find boosted rates of Frozen Sprite variants in all chests.",
+   "days": [
+    "2027-01-01",
+    "2027-01-02"
+   ]
+  },
+  {
+   "title": "A Very Kim Holiday",
+   "body": "Holiday style, upgraded! Highly customizable Holiday Kim K Outfit, the Selfie Control Emote, the Kim’s Cozy Tote Pickaxe, and more Kim K keepsakes keep the look fresh all season.",
+   "days": [
+    "2027-01-02"
+   ]
+  }
+ ],
+ "builds": {
+  "2026-12-26": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-27": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-28": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-29": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-30": "++Fortnite+Release-44.10-CL-61568780",
+  "2026-12-31": "++Fortnite+Release-44.10-CL-61568780",
+  "2027-01-01": "++Fortnite+Release-44.10-CL-61568780",
+  "2027-01-02": "++Fortnite+Release-44.10-CL-61568780"
+ },
+ "place_counts": {
+  "2026-12-26": 44,
+  "2026-12-27": 44,
+  "2026-12-28": 44,
+  "2026-12-29": 44,
+  "2026-12-30": 44,
+  "2026-12-31": 44,
+  "2027-01-01": 44,
+  "2027-01-02": 44
+ },
+ "bundles": {
+  "KINGDOM HEARTS Bundle": {
+   "in": "2026-12-27",
+   "out": "2026-12-31",
+   "finalPrice": 4500,
+   "regularPrice": 10300,
+   "items": [
+    [
+     "Sora",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Keyblade",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Keyblade",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Keyblade Flourish",
+     "emote",
+     "gaminglegends"
+    ],
+    [
+     "Riku",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Soul Eater",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Soul Eater",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Roxas",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Oathkeeper & Oblivion",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Oathkeeper & Oblivion",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Kairi",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Destiny's Embrace",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Destiny's Embrace",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Lil' Gummi Ship",
+     "emote",
+     "gaminglegends"
+    ],
+    [
+     "Shadow Steppers",
+     "shoe",
+     "gaminglegends"
+    ],
+    [
+     "Sea-Salt Ice Cream",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Arpeggio",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Arpeggio",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "The Heart of All Worlds",
+     "loadingscreen",
+     "uncommon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Madison Beer Bundle": {
+   "in": "2026-12-27",
+   "out": "2026-12-31",
+   "finalPrice": 3400,
+   "regularPrice": 6800,
+   "items": [
+    [
+     "Make You Mine Madison",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Madison's OG Pickaxe",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Satin Angel Madison",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Madison's Angel Wings",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Mookie & Maple Plushies",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Bittersweet",
+     "emote",
+     "icon"
+    ],
+    [
+     "Yes Baby",
+     "emote",
+     "icon"
+    ],
+    [
+     "Madison's Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Madison's Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Madison's Glam Wrap",
+     "wrap",
+     "icon"
+    ],
+    [
+     "Rooftop Madison",
+     "loadingscreen",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Lord of the Rings Bundle": {
+   "in": "2026-12-28",
+   "out": "2027-01-10",
+   "finalPrice": 4500,
+   "regularPrice": 10300,
+   "items": [
+    [
+     "Gandalf the Grey",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Glamdring and Staff",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Gandalf's Cloak",
+     "backpack",
+     "rare"
+    ],
+    [
+     "You Shall Not Pass!",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Sauron",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Sauron's Mace",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Aragorn",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Anduril",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Aragorn's Cloak",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Evenstar",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Legolas",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Elven Knives",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Legolas' Quiver",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Legolas' Cloak",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Gollum",
+     "sidekick",
+     "uncommon"
+    ],
+    [
+     "Gwaihir the Windlord",
+     "glider",
+     "epic"
+    ],
+    [
+     "Eye of Sauron",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Eye of Sauron",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Gandalf's Fireworks",
+     "backpack",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Deadpool & Wolverine Bundle": {
+   "in": "2026-12-29",
+   "out": "2027-01-01",
+   "finalPrice": 3600,
+   "regularPrice": 7600,
+   "items": [
+    [
+     "Wolverine (Pen & Ink)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Wade's Prank",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Wolverine's Claws",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "SNIKT-ing Go Time",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Wolverine Dropper",
+     "glider",
+     "marvel"
+    ],
+    [
+     "Classic Yellow & Blue",
+     "wrap",
+     "marvel"
+    ],
+    [
+     "Deadpool (Pen & Ink)",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Headpool",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "DP's Katanas",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "What!? No Way!",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Deadpool Dropper",
+     "glider",
+     "marvel"
+    ],
+    [
+     "Wrap-pool",
+     "wrap",
+     "marvel"
+    ],
+    [
+     "DP's Bass",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "DP's Bass",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Wolverine's Axe",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Wolverine's Axe",
+     "pickaxe",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Raccoon City Survivors Bundle": {
+   "in": "2026-12-29",
+   "out": "2027-01-02",
+   "finalPrice": 2100,
+   "regularPrice": 4000,
+   "items": [
+    [
+     "Leon S. Kennedy",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Attaché Case",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Claire Redfield",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "R.P.D. Keys",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Leon's Combat Knife",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Umbrella Parasol",
+     "pickaxe",
+     "gaminglegends"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "S.T.A.R.S. Team Bundle": {
+   "in": "2026-12-29",
+   "out": "2027-01-02",
+   "finalPrice": 2100,
+   "regularPrice": 3000,
+   "items": [
+    [
+     "Chris Redfield",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Green Herb",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Jill Valentine",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Saving Keystroke",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Survival",
+     "loadingscreen",
+     "gaminglegends"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Doom Bundle": {
+   "in": "2026-12-29",
+   "out": "2027-01-01",
+   "finalPrice": 2400,
+   "regularPrice": 3900,
+   "items": [
+    [
+     "Doom",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Doom's Cloak",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "The Doomblade",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Fist of Doom",
+     "glider",
+     "marvel"
+    ],
+    [
+     "Doom's Domain",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Glory to Latveria",
+     "wrap",
+     "marvel"
+    ],
+    [
+     "Doom",
+     "loadingscreen",
+     "marvel"
+    ],
+    [
+     "Pandora's Armor Doom",
+     "loadingscreen",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Scarlet Witch Bundle": {
+   "in": "2026-12-29",
+   "out": "2027-01-01",
+   "finalPrice": 1800,
+   "regularPrice": 2600,
+   "items": [
+    [
+     "Scarlet Witch",
+     "outfit",
+     "marvel"
+    ],
+    [
+     "Wanda's Cloak",
+     "backpack",
+     "marvel"
+    ],
+    [
+     "Chaos Hand Axe",
+     "pickaxe",
+     "marvel"
+    ],
+    [
+     "Psychic Energy Manipulation",
+     "emote",
+     "marvel"
+    ],
+    [
+     "Through the Mirror Dimension",
+     "loadingscreen",
+     "marvel"
+    ]
+   ],
+   "in_todays_shop": false
+  },
+  "Batman Beyond Bundle": {
+   "in": "2026-12-30",
+   "out": "2027-01-02",
+   "finalPrice": 2800,
+   "regularPrice": 6200,
+   "items": [
+    [
+     "Batman Beyond",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Batman Beyond Wings",
+     "glider",
+     "dc"
+    ],
+    [
+     "Batarang (Beyond)",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "Batarang (Beyond)",
+     "backpack",
+     "dc"
+    ],
+    [
+     "The Joker (Beyond)",
+     "outfit",
+     "dc"
+    ],
+    [
+     "Joker in the Box",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Batman's Surveillance",
+     "emote",
+     "dc"
+    ],
+    [
+     "Jolly Jack Sledge",
+     "pickaxe",
+     "dc"
+    ],
+    [
+     "3 Jokerz Monte",
+     "wrap",
+     "dc"
+    ],
+    [
+     "Batman Beyond Axe",
+     "backpack",
+     "dc"
+    ],
+    [
+     "Batman Beyond Axe",
+     "pickaxe",
+     "dc"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Lola Bunny & Daffy Duck Bundle": {
+   "in": "2026-12-30",
+   "out": "2027-01-05",
+   "finalPrice": 3200,
+   "regularPrice": 5100,
+   "items": [
+    [
+     "Daffy Duck",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Duck Dodgers' Rocket",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Lola Bunny",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Bunny Hops",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Quacking Up",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Lola's Game Ball",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "The Golden Daffy",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Playboi Carti Bundle": {
+   "in": "2026-12-31",
+   "out": "2027-01-03",
+   "finalPrice": 3200,
+   "regularPrice": 6600,
+   "items": [
+    [
+     "Playboi Carti",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Carti Spinner",
+     "backpack",
+     "icon"
+    ],
+    [
+     "King Vamp Carti",
+     "outfit",
+     "icon"
+    ],
+    [
+     "Carti's VAMP Wings",
+     "backpack",
+     "icon"
+    ],
+    [
+     "EVIL J0RDAN",
+     "emote",
+     "icon"
+    ],
+    [
+     "Rather Lie",
+     "emote",
+     "icon"
+    ],
+    [
+     "Playboi",
+     "wrap",
+     "icon"
+    ],
+    [
+     "Carti's ROCKSTAR",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Carti's ROCKSTAR",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Antagonist Mic",
+     "backpack",
+     "icon"
+    ],
+    [
+     "Antagonist Mic",
+     "pickaxe",
+     "icon"
+    ],
+    [
+     "Carti's Mob",
+     "loadingscreen",
+     "icon"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Buzz Lightyear & Emperor Zurg Bundle": {
+   "in": "2026-12-31",
+   "out": "2027-01-03",
+   "finalPrice": 3400,
+   "regularPrice": 6700,
+   "items": [
+    [
+     "Buzz Lightyear",
+     "outfit",
+     "epic"
+    ],
+    [
+     "The Big One",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Buzz Blastaxe",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Lightyear Wings",
+     "glider",
+     "epic"
+    ],
+    [
+     "To infinity...",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Emperor Zurg",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Zurg Blaster Pack",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Zurg Blastaxe",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Destroy Buzz",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Buzz Lightyear Mic",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Buzz Lightyear Mic",
+     "pickaxe",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Five Nights at Freddy's Bundle": {
+   "in": "2027-01-01",
+   "out": "2027-01-07",
+   "finalPrice": 4500,
+   "regularPrice": 11000,
+   "items": [
+    [
+     "Freddy Fazbear",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Freddy-oke Machine",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Foxy The Pirate",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Foxy's Hook",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Foxy's Side Stage",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Chica the Chicken",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Chica Chicake",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Bonnie the Rabbit",
+     "outfit",
+     "gaminglegends"
+    ],
+    [
+     "Bonnie's Guitar Case",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "The Fazbear Band",
+     "emote",
+     "gaminglegends"
+    ],
+    [
+     "Surveillance Feed Floater",
+     "emote",
+     "gaminglegends"
+    ],
+    [
+     "Freddy Slippers",
+     "shoe",
+     "gaminglegends"
+    ],
+    [
+     "Mr. Cupcake",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Freddy's Mic",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Freddy's Mic",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Bonnie's Blazin' Guitar",
+     "backpack",
+     "gaminglegends"
+    ],
+    [
+     "Bonnie's Blazin' Guitar",
+     "pickaxe",
+     "gaminglegends"
+    ],
+    [
+     "Freddy Fazbear's Pizza",
+     "wrap",
+     "gaminglegends"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Hazbin Hotel Bundle": {
+   "in": "2027-01-02",
+   "out": "2027-01-06",
+   "finalPrice": 4000,
+   "regularPrice": 10900,
+   "items": [
+    [
+     "Alastor",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Alastor's Radio",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Alastor's Staff",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Princess Charlie Morningstar",
+     "outfit",
+     "epic"
+    ],
+    [
+     "KeeKee",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Vagatha",
+     "outfit",
+     "epic"
+    ],
+    [
+     "Vagatha's Wings",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Alastor's Scheme",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "A Happy Day...",
+     "emote",
+     "uncommon"
+    ],
+    [
+     "Alastor's Smile Slippers",
+     "shoe",
+     "uncommon"
+    ],
+    [
+     "Vagatha's Spear",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Charlie's Trident",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Hazbin Grin",
+     "wrap",
+     "rare"
+    ],
+    [
+     "Morningstar's Mic",
+     "backpack",
+     "rare"
+    ],
+    [
+     "Morningstar's Mic",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Alastor's Ivories",
+     "pickaxe",
+     "rare"
+    ],
+    [
+     "Alastor's Ivories",
+     "backpack",
+     "rare"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Anakin Skywalker Bundle": {
+   "in": "2027-01-02",
+   "out": "2027-01-06",
+   "finalPrice": 2300,
+   "regularPrice": 3600,
+   "items": [
+    [
+     "Anakin Skywalker",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Jedi Holocron",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Fusion Cutter",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "Anakin's Jedi Interceptor",
+     "glider",
+     "starwars"
+    ],
+    [
+     "Actis-Class",
+     "wrap",
+     "starwars"
+    ],
+    [
+     "Lightspeed Interceptor",
+     "emoji",
+     "starwars"
+    ],
+    [
+     "Lil' Podracer",
+     "emote",
+     "starwars"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Darth Maul Bundle": {
+   "in": "2027-01-02",
+   "out": "2027-01-06",
+   "finalPrice": 2200,
+   "regularPrice": 3100,
+   "items": [
+    [
+     "Darth Maul",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Sith Probe Droid",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Maul's Poleaxe",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "Sith Infiltrator",
+     "glider",
+     "starwars"
+    ],
+    [
+     "Menacing Presence",
+     "wrap",
+     "starwars"
+    ]
+   ],
+   "in_todays_shop": true
+  },
+  "Padmé Amidala Bundle": {
+   "in": "2027-01-02",
+   "out": "2027-01-06",
+   "finalPrice": 2100,
+   "regularPrice": 2800,
+   "items": [
+    [
+     "Padmé Amidala",
+     "outfit",
+     "starwars"
+    ],
+    [
+     "Japor Snippet",
+     "backpack",
+     "starwars"
+    ],
+    [
+     "Royal Naboo Staff",
+     "pickaxe",
+     "starwars"
+    ],
+    [
+     "Naboo Yacht",
+     "glider",
+     "starwars"
+    ]
+   ],
+   "in_todays_shop": true
+  }
+ }
+}

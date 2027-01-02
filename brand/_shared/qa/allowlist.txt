@@ -49,3 +49,4 @@ freddys
 wrap-up
 collab
 collabs
+unlockable
