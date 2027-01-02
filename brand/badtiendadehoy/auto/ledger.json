@@ -2482,6 +2482,12 @@
    "threads"
   ],
   "post_id": "498626908",
-  "uuid": "3061500670190045337"
+  "uuid": "3061500670190045337",
+  "result": "PUBLISHED 4 of 5 (TikTok 7726028462976224526, IG DhrSIz_xsR3, FB 1182751441351166, TH DhrSI8TT1KN); YouTube ERROR: Metricool's daily 'Video Uploads' quota exceeded",
+  "youtube_retry": {
+   "post_id": 498755378,
+   "uuid": "-8363532049874270581",
+   "at": "2027-01-02T07:30:00-06:00"
+  }
  }
 ]
