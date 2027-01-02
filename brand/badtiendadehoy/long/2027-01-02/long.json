@@ -1,0 +1,719 @@
+{
+ "shop_date": "2027-01-02",
+ "publish": "2027-01-02",
+ "publish_es": "2 de enero",
+ "bundles": [
+  {
+   "name": "Hotel Hazbin",
+   "regular": 10900,
+   "price": 4000,
+   "save": 6900,
+   "pct": 63,
+   "count": 17,
+   "out": "2027-01-06",
+   "out_es": "6 de enero",
+   "new": true,
+   "img": "img/b00.png",
+   "outfits": [
+    "Alastor",
+    "Princesa Charlie Morningstar",
+    "Vagatha"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b00_0.png",
+     "name": "Alastor",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_1.png",
+     "name": "Princesa Charlie Morningstar",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_2.png",
+     "name": "Vagatha",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b00_3.png",
+     "name": "Radio de Alastor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_4.png",
+     "name": "Bastón de Alastor",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_5.png",
+     "name": "KeeKee",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_6.png",
+     "name": "Alas de Vagatha",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b00_7.png",
+     "name": "Ardid de Alastor",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "name": "Five Nights at Freddy's",
+   "regular": 11000,
+   "price": 4500,
+   "save": 6500,
+   "pct": 59,
+   "count": 18,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b01.png",
+   "outfits": [
+    "Freddy Fazbear",
+    "Foxy The Pirate",
+    "Chica The Chicken"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b01_0.png",
+     "name": "Freddy Fazbear",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_1.png",
+     "name": "Foxy The Pirate",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_2.png",
+     "name": "Chica The Chicken",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_3.png",
+     "name": "Bonnie the Rabbit",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_4.png",
+     "name": "Máquina de karaoke de Freddy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_5.png",
+     "name": "Garfio de Foxy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_6.png",
+     "name": "Escenario secundario de Foxy",
+     "rarity": "gaminglegends"
+    },
+    {
+     "img": "img/b01_7.png",
+     "name": "Cupcake de Chica",
+     "rarity": "gaminglegends"
+    }
+   ]
+  },
+  {
+   "name": "El señor de los anillos",
+   "regular": 10300,
+   "price": 4500,
+   "save": 5800,
+   "pct": 56,
+   "count": 19,
+   "out": "2027-01-10",
+   "out_es": "10 de enero",
+   "new": false,
+   "img": "img/b02.png",
+   "outfits": [
+    "Gandalf el Gris",
+    "Sauron",
+    "Aragorn"
+   ],
+   "types": [
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b02_0.png",
+     "name": "Gandalf el Gris",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_1.png",
+     "name": "Sauron",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_2.png",
+     "name": "Aragorn",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_3.png",
+     "name": "Legolas",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b02_4.png",
+     "name": "Glamdring y báculo",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_5.png",
+     "name": "Capa de Gandalf",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b02_6.png",
+     "name": "¡Tú no pasarás!",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b02_7.png",
+     "name": "Maza de Sauron",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Padre de familia",
+   "regular": 7900,
+   "price": 3800,
+   "save": 4100,
+   "pct": 52,
+   "count": 10,
+   "out": "2027-01-03",
+   "out_es": "3 de enero",
+   "new": false,
+   "img": "img/b03.png",
+   "outfits": [
+    "Peter Griffin clásico",
+    "Glenn Quagmire"
+   ],
+   "types": [
+    "compañero",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b03_0.png",
+     "name": "Peter Griffin clásico",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_1.png",
+     "name": "Glenn Quagmire",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b03_2.png",
+     "name": "Chip Griffin",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_3.png",
+     "name": "Stewie Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b03_4.png",
+     "name": "Brian Griffin",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b03_5.png",
+     "name": "Principessa esponjosa",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_6.png",
+     "name": "El avestruz",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b03_7.png",
+     "name": "Dados de Quagmire",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Jóvenes invernales",
+   "regular": 6600,
+   "price": 2800,
+   "save": 3800,
+   "pct": 58,
+   "count": 10,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b04.png",
+   "outfits": [
+    "Starfire cabaña invernal",
+    "Robin snowboarder",
+    "Cyborg glacial"
+   ],
+   "types": [
+    "envoltorio",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b04_0.png",
+     "name": "Starfire cabaña invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_1.png",
+     "name": "Robin snowboarder",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_2.png",
+     "name": "Cyborg glacial",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_3.png",
+     "name": "Sedita abrigadito",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_4.png",
+     "name": "Tabla de Robin",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_5.png",
+     "name": "Calcetín de Cyborg",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_6.png",
+     "name": "Orbes gélidos de Starfire",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b04_7.png",
+     "name": "Pedido de Robin",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Baile de Máscaras",
+   "regular": 5900,
+   "price": 2300,
+   "save": 3600,
+   "pct": 61,
+   "count": 9,
+   "out": "2027-01-06",
+   "out_es": "6 de enero",
+   "new": false,
+   "img": "img/b05.png",
+   "outfits": [
+    "Valeria de gala",
+    "Nisha de gala",
+    "Montesco de gala"
+   ],
+   "types": [
+    "calzado",
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b05_0.png",
+     "name": "Valeria de gala",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_1.png",
+     "name": "Nisha de gala",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_2.png",
+     "name": "Montesco de gala",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b05_3.png",
+     "name": "Abanico llamaeterna",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_4.png",
+     "name": "Baluarte dorado",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_5.png",
+     "name": "Hoja diamantina",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b05_6.png",
+     "name": "Diamond Rain",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b05_7.png",
+     "name": "Tacones ígneos",
+     "rarity": "uncommon"
+    }
+   ]
+  },
+  {
+   "name": "Playboi Carti",
+   "regular": 6600,
+   "price": 3200,
+   "save": 3400,
+   "pct": 52,
+   "count": 12,
+   "out": "2027-01-03",
+   "out_es": "3 de enero",
+   "new": false,
+   "img": "img/b06.png",
+   "outfits": [
+    "Playboi Carti",
+    "Carti King Vamp"
+   ],
+   "types": [
+    "envoltorio",
+    "gesto",
+    "mochila",
+    "pantalla de carga",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b06_0.png",
+     "name": "Playboi Carti",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_1.png",
+     "name": "Carti King Vamp",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_2.png",
+     "name": "Rueda de Carti",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_3.png",
+     "name": "Alas Vamp de Carti",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_4.png",
+     "name": "EVIL J0RDAN",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_5.png",
+     "name": "Rather Lie",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_6.png",
+     "name": "Playboi",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b06_7.png",
+     "name": "ROCKSTAR de Carti",
+     "rarity": "icon"
+    }
+   ]
+  },
+  {
+   "name": "Buzz Lightyear y Emperador Zurg",
+   "regular": 6700,
+   "price": 3400,
+   "save": 3300,
+   "pct": 49,
+   "count": 11,
+   "out": "2027-01-03",
+   "out_es": "3 de enero",
+   "new": false,
+   "img": "img/b07.png",
+   "outfits": [
+    "Buzz Lightyear",
+    "Emperador Zurg"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b07_0.png",
+     "name": "Buzz Lightyear",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b07_1.png",
+     "name": "Emperador Zurg",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b07_2.png",
+     "name": "El grande",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b07_3.png",
+     "name": "Rayo espacial",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b07_4.png",
+     "name": "Alas de Lightyear",
+     "rarity": "epic"
+    },
+    {
+     "img": "img/b07_5.png",
+     "name": "Al infinito...",
+     "rarity": "uncommon"
+    },
+    {
+     "img": "img/b07_6.png",
+     "name": "Munición de Zurg",
+     "rarity": "rare"
+    },
+    {
+     "img": "img/b07_7.png",
+     "name": "Arma de iones de Zurg",
+     "rarity": "rare"
+    }
+   ]
+  },
+  {
+   "name": "Chico bestia musculoso y Raven calor invernal",
+   "regular": 5500,
+   "price": 2400,
+   "save": 3100,
+   "pct": 56,
+   "count": 7,
+   "out": "2027-01-07",
+   "out_es": "7 de enero",
+   "new": false,
+   "img": "img/b08.png",
+   "outfits": [
+    "Raven chic invernal",
+    "Chico Bestia musculoso"
+   ],
+   "types": [
+    "calzado",
+    "mochila",
+    "pico",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b08_0.png",
+     "name": "Raven chic invernal",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_1.png",
+     "name": "Chico Bestia musculoso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_2.png",
+     "name": "Esfera de nieve de Raven",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_3.png",
+     "name": "Guanteletes del Chico Oso",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_4.png",
+     "name": "Orbes de magia oscura",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_5.png",
+     "name": "Consola de regalo",
+     "rarity": "dc"
+    },
+    {
+     "img": "img/b08_6.png",
+     "name": "Botas de Raven",
+     "rarity": "dc"
+    }
+   ]
+  },
+  {
+   "name": "Kim Kardashian",
+   "regular": 5900,
+   "price": 3000,
+   "save": 2900,
+   "pct": 49,
+   "count": 9,
+   "out": "2027-01-04",
+   "out_es": "4 de enero",
+   "new": false,
+   "img": "img/b09.png",
+   "outfits": [
+    "Kim Kardashian icónica",
+    "Kim Kardashian"
+   ],
+   "types": [
+    "gesto",
+    "mochila",
+    "pico",
+    "planeador",
+    "skin"
+   ],
+   "icons": [
+    {
+     "img": "img/b09_0.png",
+     "name": "Kim Kardashian icónica",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_1.png",
+     "name": "Kim Kardashian",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_2.png",
+     "name": "Aro de luz portátil",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_3.png",
+     "name": "Kit de Kim",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_4.png",
+     "name": "Brocha de batalla",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_5.png",
+     "name": "Cartera chic",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_6.png",
+     "name": "Rompe internet",
+     "rarity": "icon"
+    },
+    {
+     "img": "img/b09_7.png",
+     "name": "Lágrimas de lujo",
+     "rarity": "icon"
+    }
+   ]
+  }
+ ],
+ "top3": [
+  "Hotel Hazbin",
+  "Baile de Máscaras",
+  "Five Nights at Freddy's"
+ ],
+ "lines": [
+  {
+   "scene": "intro",
+   "text": "¡Qué onda, banda! Hoy te enseño los diez lotes con más ahorro de la tienda de Fortnite: qué traen, cuánto te ahorras… y hasta cuándo están. Al final, el top tres por porcentaje. ¡Vamos!"
+  },
+  {
+   "scene": "b0",
+   "text": "Número uno: el lote de Hotel Jásbin. Trae diecisiete objetos, con Alastor, Princesa Charlie Morningstar… y más. Por separado, todo costaría diez mil novecientas monedas… y el lote está en cuatro mil. ¡Te ahorras seis mil novecientas! O sea, el sesenta y tres por ciento. Y ojo: llegó hoy a la tienda. Está disponible hasta el seis de enero."
+  },
+  {
+   "scene": "b1",
+   "text": "Número dos: el lote de Five Nights at Freddy's. Trae dieciocho objetos, con Freddy Fazbear, Foxy The Pirate… y más. Por separado, todo costaría once mil monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras seis mil quinientas! O sea, el cincuenta y nueve por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b2",
+   "text": "Número tres: el lote de El señor de los anillos. Trae diecinueve objetos, con Gandalf el Gris, Sauron… y más. Por separado, todo costaría diez mil trescientas monedas… y el lote está en cuatro mil quinientas. ¡Te ahorras cinco mil ochocientas! O sea, el cincuenta y seis por ciento. Está disponible hasta el diez de enero."
+  },
+  {
+   "scene": "b3",
+   "text": "Número cuatro: el lote de Padre de familia. Trae diez objetos, con Peter Griffin clásico, Glenn Quagmire… y más. Por separado, todo costaría siete mil novecientas monedas… y el lote está en tres mil ochocientas. ¡Te ahorras cuatro mil cien! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero."
+  },
+  {
+   "scene": "b4",
+   "text": "Número cinco: el lote de Jóvenes invernales. Trae diez objetos, con Starfire cabaña invernal, Robin snowboarder… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote está en dos mil ochocientas. ¡Te ahorras tres mil ochocientas! O sea, el cincuenta y ocho por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b5",
+   "text": "Número seis: el lote de Baile de Máscaras. Trae nueve objetos: Nisha de gala, Valeria de gala… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en dos mil trescientas. ¡Te ahorras tres mil seiscientas! O sea, el sesenta y uno por ciento. Está disponible hasta el seis de enero."
+  },
+  {
+   "scene": "b6",
+   "text": "Número siete: el lote de Playboi Carti. Trae doce objetos, con Playboi Carti, Carti King Vamp… y más. Por separado, todo costaría seis mil seiscientas monedas… y el lote está en tres mil doscientas. ¡Te ahorras tres mil cuatrocientas! O sea, el cincuenta y dos por ciento. Está disponible hasta el tres de enero."
+  },
+  {
+   "scene": "b7",
+   "text": "Número ocho: el lote de Buzz Lightyear y Emperador Zurg. Trae once objetos, con Buzz Lightyear, Emperador Zurg… y más. Por separado, todo costaría seis mil setecientas monedas… y el lote está en tres mil cuatrocientas. ¡Te ahorras tres mil trescientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el tres de enero."
+  },
+  {
+   "scene": "b8",
+   "text": "Número nueve: el lote de Chico bestia musculoso y Raven calor invernal. Trae siete objetos, con Raven chic invernal, Chico Bestia musculoso… y más. Por separado, todo costaría cinco mil quinientas monedas… y el lote está en dos mil cuatrocientas. ¡Te ahorras tres mil cien! O sea, el cincuenta y seis por ciento. Está disponible hasta el siete de enero."
+  },
+  {
+   "scene": "b9",
+   "text": "Número diez: el lote de Kim Kardashian. Trae nueve objetos, con Kim Kardashian icónica, Kim Kardashian… y más. Por separado, todo costaría cinco mil novecientas monedas… y el lote está en tres mil. ¡Te ahorras dos mil novecientas! O sea, el cuarenta y nueve por ciento. Está disponible hasta el cuatro de enero."
+  },
+  {
+   "scene": "top",
+   "text": "¿Y cuáles tienen el mayor porcentaje de ahorro? En tercer lugar, Five Nights at Freddy's. En segundo, Baile de Máscaras. ¡Y en primer lugar, Hotel Jásbin, con el sesenta y tres por ciento!"
+  },
+  {
+   "scene": "outro",
+   "text": "¿Tú cuál vas a comprar? Déjamelo en los comentarios. Si te sirvió, suscríbete para la próxima guía… y si compras algo, usa el código BAD: be, a, de… en la tienda. ¡Nos vemos!"
+  }
+ ]
+}

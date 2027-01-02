@@ -1,0 +1,96 @@
+{
+ "total": 282.597,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "dur": 14.11,
+   "voice_at": 0.6,
+   "voice_len": 12.51
+  },
+  {
+   "id": "b0",
+   "start": 14.11,
+   "dur": 24.988,
+   "voice_at": 14.61,
+   "voice_len": 23.388
+  },
+  {
+   "id": "b1",
+   "start": 39.098,
+   "dur": 23.004,
+   "voice_at": 39.598,
+   "voice_len": 21.404
+  },
+  {
+   "id": "b2",
+   "start": 62.102,
+   "dur": 23.027,
+   "voice_at": 62.602,
+   "voice_len": 21.427
+  },
+  {
+   "id": "b3",
+   "start": 85.128,
+   "dur": 23.094,
+   "voice_at": 85.628,
+   "voice_len": 21.494
+  },
+  {
+   "id": "b4",
+   "start": 108.222,
+   "dur": 24.074,
+   "voice_at": 108.722,
+   "voice_len": 22.474
+  },
+  {
+   "id": "b5",
+   "start": 132.296,
+   "dur": 22.996,
+   "voice_at": 132.796,
+   "voice_len": 21.396
+  },
+  {
+   "id": "b6",
+   "start": 155.292,
+   "dur": 22.597,
+   "voice_at": 155.792,
+   "voice_len": 20.997
+  },
+  {
+   "id": "b7",
+   "start": 177.889,
+   "dur": 24.14,
+   "voice_at": 178.389,
+   "voice_len": 22.54
+  },
+  {
+   "id": "b8",
+   "start": 202.029,
+   "dur": 25.869,
+   "voice_at": 202.529,
+   "voice_len": 24.268
+  },
+  {
+   "id": "b9",
+   "start": 227.898,
+   "dur": 22.323,
+   "voice_at": 228.398,
+   "voice_len": 20.723
+  },
+  {
+   "id": "top",
+   "start": 250.22,
+   "dur": 13.601,
+   "voice_at": 250.62,
+   "voice_len": 11.801
+  },
+  {
+   "id": "outro",
+   "start": 263.822,
+   "dur": 18.776,
+   "voice_at": 264.222,
+   "voice_len": 12.376
+  }
+ ]
+}
