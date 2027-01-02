@@ -1,0 +1,105 @@
+{
+ "D": "2027-01-02",
+ "variant": {
+  "slot": "late",
+  "hook": "stat",
+  "music": {
+   "style": "chip",
+   "bpm": 116,
+   "hook": "impact"
+  },
+  "intro": "cards",
+  "name": "chip",
+  "experiment": "E6-music",
+  "variant": "chip"
+ },
+ "checks": {
+  "loudness_ok": true,
+  "lufs": -14.0,
+  "duration_ok": true,
+  "duration": 62.166667,
+  "voice_fits": true,
+  "speech_ok": true,
+  "weakest_line": {
+   "i": 4,
+   "said": "Calavera centellante también se va hoy… mil doscientas.",
+   "heard": "Calavero es entallante también se va hoy.  1200!",
+   "match": 0.5
+  },
+  "size_mb": 13.6
+ },
+ "speech": [
+  {
+   "i": 0,
+   "said": "¡Ojo! Hoy te ahorras seis mil novecientas monedas… mira.",
+   "heard": "¡Ojo! ¡Hoy te ahorras 6900 monedas! ¡Mira!",
+   "match": 0.75
+  },
+  {
+   "i": 1,
+   "said": "Y el lote de Hotel Hazbin… ¡de diez mil novecientas a cuatro mil! Una locura.",
+   "heard": "Y el lote de hotel Jaspin, de 10.900 a 4.000 ¡Una locura!",
+   "match": 0.62
+  },
+  {
+   "i": 2,
+   "said": "Cat Gúman cero, del capítulo dos… y se va hoy.",
+   "heard": "¡Cut Gumancero del capítulo 2 y se va hoy!",
+   "match": 0.63
+  },
+  {
+   "i": 3,
+   "said": "¡Combate disco! Un clásico… y se va hoy.",
+   "heard": "¡Combate disco! ¡Un clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "said": "Calavera centellante también se va hoy… mil doscientas.",
+   "heard": "Calavero es entallante también se va hoy.  1200!",
+   "match": 0.5
+  },
+  {
+   "i": 5,
+   "said": "Espectáculo de luces, otro clásico… y se va hoy.",
+   "heard": "¡Espectáculo de luces! ¡Otro clásico! ¡Y se va hoy!",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "said": "Grace Ashcroft, del capítulo siete… y se va hoy.",
+   "heard": "¡Grace Ashcroft del capítulo 7!  ¡Y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 7,
+   "said": "¡Garras de gata! Del capítulo uno… ochocientas.",
+   "heard": "¡Garras de gata!  Del capítulo 1, 800.",
+   "match": 0.71
+  },
+  {
+   "i": 8,
+   "said": "Destello deslumbrante, del capítulo seis… y se va hoy.",
+   "heard": "Destello deslumbrante del capítulo 6  Y se va hoy!",
+   "match": 0.89
+  },
+  {
+   "i": 9,
+   "said": "Y Dominadora, de los clásicos… por ochocientas.",
+   "heard": "y dominadora de los clásicos por ochocientas.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "said": "¿Y tú qué vas a comprar? Déjamelo en los comentarios… y si compras algo, usa el código BAD.",
+   "heard": "¿Y tú qué vas a comprar?  Déjamelo en los comentarios.  Y si compras algo, usa el código BAD.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "said": "Pones be, a, de… le das aceptar… ¡y listo! ¡Nos vemos mañana!",
+   "heard": "Punes, ve, ade, le das a aceptar y listo, nos vemos mañana.",
+   "match": 0.67
+  }
+ ]
+}

@@ -52,7 +52,9 @@ SAY = [("A$AP", "Asap"), ("PWR", "Power"), ("RX1", "R X uno"), ("Ironmouse", "Ir
        # "Kim K" is said "Kim Kei" (2027-01-02 short said "Kim Ka festiva"); "Kim Kardashian" has no space after the K
        ("Kim K ", "Kim Kei "),
        # "Catwoman" came out "que tuman" (2026-12-30 shop); said the Mexican way, "Cat Gúman"
-       ("Catwoman", "Cat Gúman"), ("-", " ")]
+       ("Catwoman", "Cat Gúman"),
+       # "Hotel Hazbin" came out "hotel Aspin" (silent h, 2027-01-02 shop); fans say "Jásbin"
+       ("Hazbin", "Jásbin"), ("-", " ")]
 LEET = str.maketrans("0134578", "OIEASTB")
 
 

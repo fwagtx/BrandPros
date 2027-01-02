@@ -30,7 +30,8 @@ def main(model_dir, shop, new):
         best = None
         for attempt in range(3):
             torch.manual_seed(vj.get("seed", 7) + attempt)
-            wavs, sr = model.generate_voice_clone(text=text, language="Spanish", voice_clone_prompt=prompt)
+            # Apply the respellings like voice.py does (2027-01-02: without this, "Hazbin" stayed "Aspin" on a fix).
+            wavs, sr = model.generate_voice_clone(text=V.say(text), language="Spanish", voice_clone_prompt=prompt)
             w = wavs[0]
             idx = np.where(np.abs(w) > 0.01)[0]
             if len(idx): w = w[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)]

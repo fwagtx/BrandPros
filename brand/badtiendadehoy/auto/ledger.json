@@ -2452,5 +2452,36 @@
   ],
   "post_id": 497980537,
   "uuid": "-3191258805896525603"
+ },
+ {
+  "kind": "shop",
+  "D": "2027-01-02",
+  "at": "2027-01-01T20:15:00-06:00",
+  "match": "La tienda de Fortnite de hoy, 2 de enero 🛒",
+  "experiment": "E6-music",
+  "variant": "chip",
+  "hook": "stat",
+  "music": "chip",
+  "intro": "cards",
+  "items": [
+   "Hotel Hazbin",
+   "Catwoman cero",
+   "Combate disco",
+   "Calavera centellante",
+   "Espectáculo de luces",
+   "Grace Ashcroft",
+   "Garras de gata",
+   "Destello deslumbrante",
+   "Dominadora"
+  ],
+  "networks": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube",
+   "threads"
+  ],
+  "post_id": "498626908",
+  "uuid": "3061500670190045337"
  }
 ]
